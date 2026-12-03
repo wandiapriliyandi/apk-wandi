@@ -1,5 +1,5 @@
 {
-  "version": "1.2.3",
-  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/learn-inggris/LearnInggris-v1.2.3.apk",
-  "notes": "1 iklan offline terbundel (Tumbler, gambar di dalam APK) untuk mode tanpa internet; online tetap rotasi katalog."
+  "version": "1.2.4",
+  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/learn-inggris/LearnInggris-v1.2.4.apk",
+  "notes": "Audio listening diperbaiki (pemutar ditulis ulang + tombol Tes Suara) dan pembaruan kini terunduh otomatis di latar, tinggal ketuk Pasang."
 }
