@@ -1,5 +1,5 @@
 {
-  "version": "1.2.4",
-  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/learn-inggris/LearnInggris-v1.2.4.apk",
-  "notes": "Audio listening diperbaiki (pemutar ditulis ulang + tombol Tes Suara) dan pembaruan kini terunduh otomatis di latar, tinggal ketuk Pasang."
+  "version": "1.2.5",
+  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/learn-inggris/LearnInggris-v1.2.5.apk",
+  "notes": "Semua audio listening diganti aksen British (suara Magnus)."
 }
