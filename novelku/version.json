@@ -1,5 +1,5 @@
 {
-  "version": "1.2.1",
-  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/novelku/NovelKu-v1.2.1.apk",
-  "notes": "Genre baku: filter Jelajah & pilihan Studio kini memakai 17 genre baku (plus genre kustom tetap bisa). Sampul kosong tampil placeholder rapi. Halaman Tentang lebih ringkas."
+  "version": "1.2.2",
+  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/novelku/NovelKu-v1.2.2.apk",
+  "notes": "Koreksi genre baku: tambah genre Sekolah (latar sekolah/pesantren/kampus) — daftar baku kini 18 genre. Senja di Serambi kini juga bergenre Sekolah."
 }
