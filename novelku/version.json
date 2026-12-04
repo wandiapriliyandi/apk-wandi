@@ -1,5 +1,5 @@
 {
-  "version": "1.4.6",
-  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/novelku/NovelKu-v1.4.6.apk",
-  "notes": "Perbaikan unduhan pembaruan: unduhan kini punya jalur cadangan (lewat unduhan dalam aplikasi atau browser) sehingga tidak lagi gagal di sebagian HP. Pasang versi ini satu kali secara manual dari berkas APK, setelah itu pembaruan berikutnya berjalan dari dalam aplikasi."
+  "version": "1.4.7",
+  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/novelku/NovelKu-v1.4.7.apk",
+  "notes": "Versi ramping: ukuran aplikasi kembali kecil (sekitar 3,5 MB). Katalog novel kini sepenuhnya diambil dari internet (Git) dan disimpan sebagai cache di HP — tidak ada lagi salinan novel di dalam aplikasi. Bila belum pernah membuka katalog dan tidak ada koneksi, aplikasi menampilkan pesan luring."
 }
