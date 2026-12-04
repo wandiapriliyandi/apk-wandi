@@ -1,5 +1,5 @@
 {
-  "version": "1.1.1",
-  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/novelku/NovelKu-v1.1.1.apk",
-  "notes": "Modal login lebih ringkas + navigasi bawah baru: ikon modern gaya Material 3."
+  "version": "1.2.1",
+  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/novelku/NovelKu-v1.2.1.apk",
+  "notes": "Genre baku: filter Jelajah & pilihan Studio kini memakai 17 genre baku (plus genre kustom tetap bisa). Sampul kosong tampil placeholder rapi. Halaman Tentang lebih ringkas."
 }
