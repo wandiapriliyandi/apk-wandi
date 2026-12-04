@@ -1,5 +1,5 @@
 {
-  "version": "1.1.0",
-  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/novelku/NovelKu-v1.1.0.apk",
-  "notes": "Data novel kini dari Git publik (novel baru tanpa update APK), pencatat klik iklan, auto-update latar, tampilan modern. Login Google belum aktif — menunggu Firebase pemilik."
+  "version": "1.1.1",
+  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/novelku/NovelKu-v1.1.1.apk",
+  "notes": "Modal login lebih ringkas + navigasi bawah baru: ikon modern gaya Material 3."
 }
