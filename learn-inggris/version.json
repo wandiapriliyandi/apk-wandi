@@ -1,5 +1,5 @@
 {
-  "version": "1.3.5",
-  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/learn-inggris/LearnInggris-v1.3.5.apk",
-  "notes": "Pencatat klik iklan: setiap klik iklan kini tercatat (produk, perangkat, IP) untuk laporan affiliate. Alur membuka iklan tidak berubah."
+  "version": "1.3.6",
+  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/learn-inggris/LearnInggris-v1.3.6.apk",
+  "notes": "Soal cocok diperbaiki: kata selalu di kiri dan arti di kanan (kanan-kiri), dan setiap pasangan yang cocok mendapat warna kotak berbeda dari pasangan lain."
 }
