@@ -1,5 +1,5 @@
 {
-  "version": "1.4.5",
-  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/novelku/NovelKu-v1.4.5.apk",
-  "notes": "Halaman Jelajah sekarang berpaginasi: 24 novel per halaman dengan tombol Sebelumnya/Berikutnya dan nomor halaman, bekerja di atas filter genre dan pencarian. Posisi halaman terakhir diingat saat kembali dari detail novel."
+  "version": "1.4.6",
+  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/novelku/NovelKu-v1.4.6.apk",
+  "notes": "Perbaikan unduhan pembaruan: unduhan kini punya jalur cadangan (lewat unduhan dalam aplikasi atau browser) sehingga tidak lagi gagal di sebagian HP. Pasang versi ini satu kali secara manual dari berkas APK, setelah itu pembaruan berikutnya berjalan dari dalam aplikasi."
 }
