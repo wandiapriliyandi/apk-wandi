@@ -1,5 +1,5 @@
 {
-  "version": "1.4.7",
-  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/novelku/NovelKu-v1.4.7.apk",
-  "notes": "Versi ramping: ukuran aplikasi kembali kecil (sekitar 3,5 MB). Katalog novel kini sepenuhnya diambil dari internet (Git) dan disimpan sebagai cache di HP — tidak ada lagi salinan novel di dalam aplikasi. Bila belum pernah membuka katalog dan tidak ada koneksi, aplikasi menampilkan pesan luring."
+  "version": "1.5.7",
+  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/novelku/NovelKu-v1.5.7.apk",
+  "notes": "Novel Unggulan di Beranda kini dinamis: pilihan berubah tiap hari (novel terbaru, pilihan harian, novel tamat terpanjang, dan novel mendidik) — katalog tetap diambil dari internet seperti biasa."
 }
