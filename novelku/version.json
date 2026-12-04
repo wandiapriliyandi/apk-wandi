@@ -1,5 +1,5 @@
 {
-  "version": "1.3.4",
-  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/novelku/NovelKu-v1.3.4.apk",
-  "notes": "Perbaikan cek pembaruan yang membeku di sebagian HP: watchdog independen memastikan status akhir selalu tampil. Dari v1.3.3."
+  "version": "1.3.5",
+  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/novelku/NovelKu-v1.3.5.apk",
+  "notes": "Tombol Back sekarang kembali bertahap: dari halaman baca ke detail novel, lalu ke beranda, barulah keluar aplikasi. Gambar iklan yang gagal dimuat kini tampil placeholder netral. Dari v1.3.4."
 }
