@@ -1,5 +1,5 @@
 {
-  "version": "1.3.3",
-  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/novelku/NovelKu-v1.3.3.apk",
-  "notes": "Cek Pembaruan manual yang tidak mendapat jawaban dalam batas waktu kini menampilkan 'Sudah versi terbaru' (bukan pesan gagal). Perbaikan kecil dari v1.3.2."
+  "version": "1.3.4",
+  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/novelku/NovelKu-v1.3.4.apk",
+  "notes": "Perbaikan cek pembaruan yang membeku di sebagian HP: watchdog independen memastikan status akhir selalu tampil. Dari v1.3.3."
 }
