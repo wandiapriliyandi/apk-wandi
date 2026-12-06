@@ -1,5 +1,5 @@
 {
-  "version": "1.8.8",
-  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/novelku/NovelKu-v1.8.8.apk",
-  "notes": "Iklan antar-bab kini dibatasi maksimal 3 kali sehari per perangkat di aplikasi ini; sesudah itu pembaca langsung lanjut membaca tanpa iklan sampai besok."
+  "version": "1.8.9",
+  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/novelku/NovelKu-v1.8.9.apk",
+  "notes": "Jelajah kini menampilkan novel dalam urutan acak baru setiap aplikasi dibuka. Kategori Miliarder & CEO dihapus; novel-novelnya tetap ada dengan genre lainnya."
 }
