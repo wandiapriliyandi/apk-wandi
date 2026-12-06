@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
-  "apk": "https://apk-wandi.pages.dev/unduhku/UnduhKu-v1.0.0.apk",
-  "notes": "UnduhKu pertama: unduh video YouTube (terbaik/720p/360p) + audio MP3 dan video TikTok tanpa watermark + pos foto TikTok, langsung di HP. Bagikan tautan ke UnduhKu atau salin tautan lalu buka UnduhKu. yt-dlp bisa diperbarui dari Pengaturan."
+  "version": "1.1.0",
+  "apk": "https://apk-wandi.pages.dev/unduhku/UnduhKu-v1.1.0.apk",
+  "notes": "Baru: Instagram (video/Reel + foto & carousel ukuran penuh) dan Threads (foto) ikut bisa diunduh, tetap tanpa login. YouTube + TikTok seperti sebelumnya. Catatan jujur: video Threads belum bisa (Threads tidak membuka berkas videonya untuk akses anonim) dan pos IG yang menuntut login tidak didukung."
 }
