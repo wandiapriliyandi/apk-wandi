@@ -1,5 +1,5 @@
 {
-  "version": "1.8.7",
-  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/novelku/NovelKu-v1.8.7.apk",
-  "notes": "Semua kategori novel kini tampil sekaligus di halaman Jelajah — tidak perlu lagi menggeser ke samping untuk melihat kategori lainnya."
+  "version": "1.8.8",
+  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/novelku/NovelKu-v1.8.8.apk",
+  "notes": "Iklan antar-bab kini dibatasi maksimal 3 kali sehari per perangkat di aplikasi ini; sesudah itu pembaca langsung lanjut membaca tanpa iklan sampai besok."
 }
