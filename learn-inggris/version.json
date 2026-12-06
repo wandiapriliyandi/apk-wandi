@@ -1,5 +1,5 @@
 {
-  "version": "1.3.7",
-  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/learn-inggris/LearnInggris-v1.3.7.apk",
-  "notes": "Iklan dibatasi maksimal 3x dalam sehari per perangkat; sesudah batas tercapai, belajar lanjut tanpa iklan sampai hari berikutnya."
+  "version": "1.3.8",
+  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/learn-inggris/LearnInggris-v1.3.8.apk",
+  "notes": "Sistem pembaruan diperkeras menyamai NovelKu: cek versi berlapis (fetch WebView diutamakan, CapacitorHttp cadangan) dengan penjaga waktu di semua panggilan plugin, timeout dianggap sudah terbaru, unduh APK berlapis, dan native-bridge.js kini terkemas di APK. Batas iklan 3x sehari tetap berlaku."
 }
