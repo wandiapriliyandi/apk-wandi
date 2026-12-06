@@ -1,5 +1,5 @@
 {
-  "version": "1.3.6",
-  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/learn-inggris/LearnInggris-v1.3.6.apk",
-  "notes": "Soal cocok diperbaiki: kata selalu di kiri dan arti di kanan (kanan-kiri), dan setiap pasangan yang cocok mendapat warna kotak berbeda dari pasangan lain."
+  "version": "1.3.7",
+  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/learn-inggris/LearnInggris-v1.3.7.apk",
+  "notes": "Iklan dibatasi maksimal 3x dalam sehari per perangkat; sesudah batas tercapai, belajar lanjut tanpa iklan sampai hari berikutnya."
 }
