@@ -1,5 +1,5 @@
 {
-  "version": "1.3.9",
-  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/learn-inggris/LearnInggris-v1.3.9.apk",
-  "notes": "Nama aplikasi diganti dari Learn Inggris menjadi Learn English (nama tampil saja; paket tetap id.learn.inggris). Launcher, judul, dan katalog myApk kini memakai Learn English."
+  "version": "1.4.9",
+  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/learn-inggris/LearnInggris-v1.4.9.apk",
+  "notes": "Kosakata CEFR terkoreksi lengkap: level A2, B1, B2, C1, dan C2 ditambahkan dari buku PDF terkoreksi (9.826 kata baru, total 10.844 kata). Pilih level CEFR di bagian atas Peta. Data A1 tidak berubah."
 }
