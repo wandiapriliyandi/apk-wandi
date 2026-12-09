@@ -1,5 +1,5 @@
 {
-  "version": "1.4.10",
-  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/learn-inggris/LearnInggris-v1.4.10.apk",
-  "notes": "Listening diperbaiki untuk SEMUA level (A1-C2): sekarang memakai suara bawaan HP (TTS Android, aksen Inggris AS) — kata di level A2 ke atas yang sebelumnya diam kini bersuara. Aplikasi juga jauh lebih ringan: dari 8,2 MB menjadi 3,9 MB karena berkas MP3 per kata tidak lagi dibundel."
+  "version": "1.5.10",
+  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/learn-inggris/LearnInggris-v1.5.10.apk",
+  "notes": "Baru: halaman Daftar Kata! Sekarang semua 10.844 kata (A1-C2) bisa dibaca per level dan tema, dicari, dan didengarkan satu-satu dengan suara bawaan HP (Inggris AS) — tanpa harus masuk pelajaran dulu."
 }
