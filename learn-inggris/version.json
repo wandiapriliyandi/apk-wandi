@@ -1,5 +1,5 @@
 {
-  "version": "1.4.9",
-  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/learn-inggris/LearnInggris-v1.4.9.apk",
-  "notes": "Kosakata CEFR terkoreksi lengkap: level A2, B1, B2, C1, dan C2 ditambahkan dari buku PDF terkoreksi (9.826 kata baru, total 10.844 kata). Pilih level CEFR di bagian atas Peta. Data A1 tidak berubah."
+  "version": "1.4.10",
+  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/learn-inggris/LearnInggris-v1.4.10.apk",
+  "notes": "Listening diperbaiki untuk SEMUA level (A1-C2): sekarang memakai suara bawaan HP (TTS Android, aksen Inggris AS) — kata di level A2 ke atas yang sebelumnya diam kini bersuara. Aplikasi juga jauh lebih ringan: dari 8,2 MB menjadi 3,9 MB karena berkas MP3 per kata tidak lagi dibundel."
 }
