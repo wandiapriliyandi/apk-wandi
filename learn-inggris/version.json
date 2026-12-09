@@ -1,5 +1,5 @@
 {
-  "version": "1.6.11",
-  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/learn-inggris/LearnInggris-v1.6.11.apk",
-  "notes": "Perbaikan: soal Mencocokkan tidak lagi memunculkan sinonim bersamaan (mis. bookstore dan bookshop yang sama-sama berarti toko buku), jadi tidak ada lagi jawaban benar yang dinilai salah."
+  "version": "1.6.12",
+  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/learn-inggris/LearnInggris-v1.6.12.apk",
+  "notes": "Perbaikan lanjutan Mencocokkan: kata yang artinya tumpang tindih pun tidak lagi serumde (mis. everybody dan everyone), selain sinonim persis seperti dad/father dan bookstore/bookshop."
 }
