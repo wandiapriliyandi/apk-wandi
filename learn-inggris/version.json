@@ -1,5 +1,5 @@
 {
-  "version": "1.6.10",
-  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/learn-inggris/LearnInggris-v1.6.10.apk",
-  "notes": "Baru: mode Tebak Kata (listening)! Dengarkan kata yang diucapkan suara bawaan HP (Inggris AS), lalu ketik kata itu. Sesi 10 soal per tema, bisa dengar ulang sepuasnya, ada petunjuk cara baca dan tombol menyerah yang membuka jawaban."
+  "version": "1.6.11",
+  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/learn-inggris/LearnInggris-v1.6.11.apk",
+  "notes": "Perbaikan: soal Mencocokkan tidak lagi memunculkan sinonim bersamaan (mis. bookstore dan bookshop yang sama-sama berarti toko buku), jadi tidak ada lagi jawaban benar yang dinilai salah."
 }
