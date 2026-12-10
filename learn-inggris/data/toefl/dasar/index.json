@@ -490,8 +490,8 @@
       "title": "Listening: Percakapan Kampus",
       "subtitle": "10 percakapan kampus: ide utama, detail, inferensi, sikap, dan maksud pembicara",
       "kind": "listening",
-      "questions": 50,
-      "packages": 5
+      "questions": 150,
+      "packages": 15
     },
     {
       "id": "dasar-listening-kuliah",
@@ -500,8 +500,8 @@
       "title": "Listening: Kuliah Akademik",
       "subtitle": "Menangkap ide utama, organisasi, detail, sebab-akibat, dan inferensi dalam kuliah profesor",
       "kind": "listening",
-      "questions": 50,
-      "packages": 5
+      "questions": 150,
+      "packages": 15
     },
     {
       "id": "dasar-reading-utama",
@@ -510,8 +510,8 @@
       "title": "Reading: Ide Utama & Detail",
       "subtitle": "Menemukan gagasan utama, detail pendukung, struktur organisasi, dan ringkasan bacaan akademik",
       "kind": "reading",
-      "questions": 50,
-      "packages": 5
+      "questions": 150,
+      "packages": 15
     },
     {
       "id": "dasar-reading-inferensi",
@@ -520,8 +520,8 @@
       "title": "Reading: Inferensi & Kosakata",
       "subtitle": "Menarik kesimpulan dari bukti bacaan, menebak makna kata dari konteks, dan melacak rujukan kata ganti",
       "kind": "reading",
-      "questions": 50,
-      "packages": 5
+      "questions": 150,
+      "packages": 15
     },
     {
       "id": "dasar-writing-email",
@@ -530,8 +530,8 @@
       "title": "Writing: Email Singkat",
       "subtitle": "Email kampus dan kerja yang jelas, sopan, dan langsung ke tujuan",
       "kind": "writing",
-      "questions": 25,
-      "packages": 5
+      "questions": 75,
+      "packages": 15
     },
     {
       "id": "dasar-writing-diskusi",
@@ -540,8 +540,8 @@
       "title": "Writing: Diskusi Akademik",
       "subtitle": "Menanggapi pertanyaan profesor dan pendapat teman dengan alasan dan contoh",
       "kind": "writing",
-      "questions": 25,
-      "packages": 5
+      "questions": 75,
+      "packages": 15
     }
   ]
 }
