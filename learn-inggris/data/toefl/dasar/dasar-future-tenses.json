@@ -893,6 +893,831 @@
         ],
         "answer": 1,
         "explain": "Latihan sedang berlangsung pada momen yang sama minggu depan, sehingga will be training tepat. Trained berarti latihan sudah selesai di masa lampau."
+      },
+      {
+        "q": "The soup needs a little salt. I ___ some right now.",
+        "options": [
+          "will add",
+          "added",
+          "adds",
+          "have added"
+        ],
+        "answer": 0,
+        "explain": "Keputusan dibuat tepat saat berbicara, sehingga will add adalah pilihan tepat untuk tindakan spontan ini. Pengecoh terdekat have added berarti garam sudah ditambahkan, padahal pembicara baru menyadari supnya kurang garam."
+      },
+      {
+        "q": "We have already paid for the flight and hotel. We ___ two weeks in Lombok in July.",
+        "options": [
+          "spent",
+          "are going to spend",
+          "spends",
+          "have spent"
+        ],
+        "answer": 1,
+        "explain": "Rencana liburan sudah diputuskan dan dibayar, jadi be going to spend menunjukkan niat yang sudah ada sebelum berbicara. Pengecoh terdekat have spent berarti waktu dua minggu itu sudah dijalani, bukan direncanakan untuk bulan Juli."
+      },
+      {
+        "q": "The river is rising very fast after hours of rain. The low bridge ___ soon.",
+        "options": [
+          "flooded",
+          "floods yesterday",
+          "is going to flood",
+          "has flooded"
+        ],
+        "answer": 2,
+        "explain": "Prediksi ini bertumpu pada bukti sekarang, yaitu air sungai yang naik cepat, sehingga is going to flood paling tepat. Pengecoh terdekat has flooded menyatakan banjir sudah terjadi, sedangkan kalimat ini memperingatkan kejadian yang hampir tiba."
+      },
+      {
+        "q": "I promise I ___ on time for the meeting tomorrow.",
+        "options": [
+          "was",
+          "have been",
+          "am being",
+          "will be"
+        ],
+        "answer": 3,
+        "explain": "Janji tentang keadaan mendatang memakai will be, karena pembicara berkomitmen untuk hadir tepat waktu besok. Pengecoh terdekat have been menunjuk pengalaman atau keadaan sebelum sekarang, bukan janji untuk rapat mendatang."
+      },
+      {
+        "q": "According to the cinema timetable, the film ___ at half past seven tonight.",
+        "options": [
+          "starts",
+          "started",
+          "will have started",
+          "starting"
+        ],
+        "answer": 0,
+        "explain": "Jadwal tetap memakai simple present starts walaupun filmnya diputar nanti malam. Pengecoh terdekat will have started berarti film sudah mulai sebelum suatu batas waktu, padahal kalimat hanya menyebut jam mulai menurut jadwal."
+      },
+      {
+        "q": "My appointment is confirmed for four tomorrow. I ___ the lawyer then.",
+        "options": [
+          "met",
+          "am meeting",
+          "will have met",
+          "meets"
+        ],
+        "answer": 1,
+        "explain": "Rencana dekat yang sudah diatur dengan orang dan waktu tertentu memakai present continuous am meeting. Pengecoh terdekat will have met berarti pertemuan sudah selesai sebelum titik acuan, bukan pertemuan yang dijadwalkan pukul empat."
+      },
+      {
+        "q": "At eight tomorrow morning, the candidates ___ a written test.",
+        "options": [
+          "took",
+          "takes",
+          "will be taking",
+          "have taken"
+        ],
+        "answer": 2,
+        "explain": "Pada titik waktu tertentu besok pagi tes sedang berlangsung, sehingga future continuous will be taking tepat. Pengecoh terdekat have taken berarti tes sudah selesai sebelum sekarang, bertentangan dengan keterangan besok pagi."
+      },
+      {
+        "q": "By Friday afternoon, I ___ the application form to the office.",
+        "options": [
+          "submitted yesterday",
+          "submits",
+          "submit last week",
+          "will have submitted"
+        ],
+        "answer": 3,
+        "explain": "Kata by Friday afternoon menandai batas mendatang dan pengiriman harus sudah selesai sebelum batas itu, jadi will have submitted tepat. Pengecoh terdekat submitted yesterday menempatkan pengiriman di masa lampau dan mengabaikan batas hari Jumat."
+      },
+      {
+        "q": "Dina has prepared all her documents because she ___ for a scholarship abroad.",
+        "options": [
+          "is going to apply",
+          "applied",
+          "applies yesterday",
+          "has applied"
+        ],
+        "answer": 0,
+        "explain": "Persiapan dokumen menunjukkan keputusan sudah dibuat sebelum berbicara, sehingga is going to apply tepat. Pengecoh terdekat has applied berarti lamaran sudah dikirim, padahal dokumen baru disiapkan untuk rencana itu."
+      },
+      {
+        "q": "You look lost. I ___ you the way to the station.",
+        "options": [
+          "showed",
+          "will show",
+          "shows",
+          "have shown"
+        ],
+        "answer": 1,
+        "explain": "Tawaran bantuan ini muncul spontan saat melihat orang kebingungan, jadi will show tepat. Pengecoh terdekat have shown berarti petunjuk sudah diberikan, sedangkan tawaran itu baru diucapkan sekarang."
+      },
+      {
+        "q": "Many experts believe that robots ___ doctors with routine tasks in the future.",
+        "options": [
+          "helped",
+          "helps yesterday",
+          "will help",
+          "have helped"
+        ],
+        "answer": 2,
+        "explain": "Keyakinan umum tentang masa depan memakai will help sebagai prediksi. Pengecoh terdekat have helped membatasi bantuan robot pada kejadian yang sudah terjadi, bukan perkembangan mendatang."
+      },
+      {
+        "q": "The school calendar says the final exam ___ on Monday morning.",
+        "options": [
+          "began",
+          "beginning last week",
+          "has begun",
+          "begins"
+        ],
+        "answer": 3,
+        "explain": "Kalender sekolah adalah jadwal resmi, sehingga simple present begins dipakai untuk ujian mendatang. Pengecoh terdekat has begun berarti ujian sudah dimulai, padahal jadwalnya adalah Senin pagi yang akan datang."
+      },
+      {
+        "q": "Please take your seats. The ceremony is ___ begin in a moment.",
+        "options": [
+          "about to",
+          "about",
+          "will about",
+          "be about"
+        ],
+        "answer": 0,
+        "explain": "Pola be about to berarti sesuatu akan terjadi sangat segera, sehingga about to melengkapi is dengan benar. Pengecoh terdekat about saja tidak membentuk pola baku dan tidak menyampaikan makna hampir mulai."
+      },
+      {
+        "q": "Do not worry about the date. I ___ it this time.",
+        "options": [
+          "will not forgot",
+          "will not forget",
+          "not will forget",
+          "will not forgets"
+        ],
+        "answer": 1,
+        "explain": "Janji negatif memakai will not diikuti kata kerja dasar forget. Pengecoh terdekat will not forgets salah karena sesudah modal will kata kerja tidak boleh memakai akhiran -s."
+      },
+      {
+        "q": "Will you ___ the window, please? The room is getting cold.",
+        "options": [
+          "closes",
+          "closed",
+          "close",
+          "closing yesterday"
+        ],
+        "answer": 2,
+        "explain": "Permintaan dengan will you harus diikuti kata kerja dasar close. Pengecoh terdekat closes adalah bentuk simple present orang ketiga dan tidak dapat mengikuti modal will."
+      },
+      {
+        "q": "Shall we ___ the tickets online before they sell out?",
+        "options": [
+          "books",
+          "booked",
+          "booking last night",
+          "book"
+        ],
+        "answer": 3,
+        "explain": "Shall we dipakai untuk usul dan harus diikuti kata kerja dasar book. Pengecoh terdekat books salah karena akhiran -s tidak dipakai sesudah shall."
+      },
+      {
+        "q": "We have decided to keep the house, so we are not going to ___ it this year.",
+        "options": [
+          "sell",
+          "sold",
+          "sells",
+          "selling yesterday"
+        ],
+        "answer": 0,
+        "explain": "Sesudah be going to kata kerja harus berbentuk dasar, yaitu sell, untuk menyatakan rencana negatif. Pengecoh terdekat sold adalah bentuk lampau dan tidak dapat mengikuti going to."
+      },
+      {
+        "q": "At midnight tonight I ___ , so please do not call me then.",
+        "options": [
+          "slept",
+          "will be sleeping",
+          "sleeps",
+          "have slept"
+        ],
+        "answer": 1,
+        "explain": "Pada titik tengah malam nanti kegiatan tidur sedang berlangsung, sehingga will be sleeping tepat. Pengecoh terdekat have slept berarti tidur sudah selesai, bukan sedang berlangsung pada waktu yang disebut."
+      },
+      {
+        "q": "The damaged bridge will have ___ by the time traffic resumes tomorrow.",
+        "options": [
+          "be repair",
+          "repairing",
+          "been repaired",
+          "repairs"
+        ],
+        "answer": 2,
+        "explain": "Future perfect pasif memakai will have been ditambah bentuk ketiga, sehingga been repaired tepat untuk jembatan yang menerima tindakan. Pengecoh terdekat repairing berbentuk aktif dan tidak cocok karena jembatan tidak memperbaiki dirinya sendiri."
+      },
+      {
+        "q": "The new school rules will ___ announced at tomorrow's assembly.",
+        "options": [
+          "been",
+          "being",
+          "is",
+          "be"
+        ],
+        "answer": 3,
+        "explain": "Future pasif sederhana memakai will be ditambah bentuk ketiga announced, jadi be adalah pengisi yang benar. Pengecoh terdekat been hanya dipakai sesudah have, misalnya will have been announced, bukan langsung sesudah will."
+      },
+      {
+        "q": "Sari has her ticket ready. She ___ to Makassar tomorrow morning.",
+        "options": [
+          "is flying",
+          "flew",
+          "has flown",
+          "fly yesterday"
+        ],
+        "answer": 0,
+        "explain": "Perjalanan yang sudah diatur untuk waktu dekat dapat memakai present continuous is flying. Pengecoh terdekat has flown berarti penerbangan sudah selesai, padahal tiket disiapkan untuk besok pagi."
+      },
+      {
+        "q": "The pharmacy ___ at nine tonight, according to the sign on the door.",
+        "options": [
+          "closed yesterday",
+          "closes",
+          "has closed",
+          "closing last week"
+        ],
+        "answer": 1,
+        "explain": "Jam tutup pada papan pengumuman adalah jadwal, sehingga simple present closes dipakai untuk nanti malam. Pengecoh terdekat has closed berarti apotek sudah tutup sekarang, bukan menurut jadwal pukul sembilan."
+      },
+      {
+        "q": "When she ___ tomorrow, we will begin the discussion.",
+        "options": [
+          "will arrive",
+          "arrived",
+          "arrives",
+          "arriving"
+        ],
+        "answer": 2,
+        "explain": "Klausa waktu sesudah when memakai simple present arrives untuk kejadian mendatang, sedangkan will berada pada klausa utama. Pengecoh terdekat will arrive adalah kesalahan umum karena will tidak dipakai sesudah when untuk merujuk masa depan."
+      },
+      {
+        "q": "As soon as he ___ his work, he will call you.",
+        "options": [
+          "will finish",
+          "finished yesterday",
+          "finishing",
+          "finishes"
+        ],
+        "answer": 3,
+        "explain": "Sesudah as soon as, kejadian mendatang dinyatakan dengan simple present finishes dan hasil mendatang memakai will call. Pengecoh terdekat will finish salah karena will tidak ditempatkan dalam klausa waktu tersebut."
+      },
+      {
+        "q": "Before the class ___ tomorrow, please read the first chapter.",
+        "options": [
+          "begins",
+          "will begin",
+          "began",
+          "beginning yesterday"
+        ],
+        "answer": 0,
+        "explain": "Klausa before memakai simple present begins untuk awal kelas besok, bukan will. Pengecoh terdekat will begin terdengar logis, tetapi pola klausa waktu bahasa Inggris menuntut present untuk kejadian mendatang."
+      },
+      {
+        "q": "After she ___ next year, she will work in a hospital.",
+        "options": [
+          "will graduate",
+          "graduates",
+          "graduated last year",
+          "graduating"
+        ],
+        "answer": 1,
+        "explain": "Sesudah after, kelulusan tahun depan dinyatakan dengan simple present graduates, lalu klausa utama memakai will work. Pengecoh terdekat will graduate salah karena will tidak dipakai dalam klausa waktu after."
+      },
+      {
+        "q": "We will wait here until the rain ___ .",
+        "options": [
+          "will stop",
+          "stopped yesterday",
+          "stops",
+          "stopping"
+        ],
+        "answer": 2,
+        "explain": "Klausa until memakai simple present stops untuk hujan yang berhenti di masa mendatang. Pengecoh terdekat will stop adalah pengecoh utama, tetapi will hanya dipakai pada klausa utama we will wait."
+      },
+      {
+        "q": "If you press this button, the door ___ automatically.",
+        "options": [
+          "opened yesterday",
+          "opens last night",
+          "opening",
+          "will open"
+        ],
+        "answer": 3,
+        "explain": "Kondisional tipe pertama memakai simple present pada klausa if dan will open pada klausa hasil. Pengecoh terdekat opened yesterday tidak dapat menjadi akibat mendatang dari tombol yang ditekan."
+      },
+      {
+        "q": "Unless you hurry, you ___ the last bus.",
+        "options": [
+          "will miss",
+          "missed yesterday",
+          "misses last night",
+          "missing"
+        ],
+        "answer": 0,
+        "explain": "Unless berarti jika tidak, dan akibat mendatang pada klausa utama memakai will miss. Pengecoh terdekat missed yesterday berarti bus sudah terlewat, padahal peringatan ini masih memberi kesempatan untuk bergegas."
+      },
+      {
+        "q": "Take an umbrella in case it ___ later.",
+        "options": [
+          "will rain",
+          "rains",
+          "rained yesterday",
+          "raining"
+        ],
+        "answer": 1,
+        "explain": "Sesudah in case, kemungkinan mendatang dinyatakan dengan simple present rains, bukan will. Pengecoh terdekat will rain salah karena pola in case mengikuti aturan klausa syarat dan waktu yang memakai present."
+      },
+      {
+        "q": "By December, Mr. Anton ___ at this school for ten years.",
+        "options": [
+          "taught yesterday",
+          "teaches last year",
+          "will have been teaching",
+          "teach ago"
+        ],
+        "answer": 2,
+        "explain": "Durasi sepuluh tahun dihitung sampai batas mendatang bulan Desember, sehingga future perfect continuous will have been teaching tepat. Pengecoh terdekat taught yesterday hanya melaporkan pengajaran lampau tanpa durasi yang mencapai batas itu."
+      },
+      {
+        "q": "By next month, I ___ Rina for five years.",
+        "options": [
+          "will have been knowing",
+          "knew yesterday",
+          "know last year",
+          "will have known"
+        ],
+        "answer": 3,
+        "explain": "Know adalah kata kerja keadaan yang tidak lazim memakai bentuk continuous, jadi future perfect will have known tepat untuk durasi sampai bulan depan. Pengecoh terdekat will have been knowing salah karena know tidak menunjukkan proses yang sedang berlangsung."
+      },
+      {
+        "q": "Will you ___ the car tonight, or may I borrow it?",
+        "options": [
+          "be using",
+          "use yesterday",
+          "used",
+          "uses"
+        ],
+        "answer": 0,
+        "explain": "Future continuous be using menanyakan rencana atau pemakaian yang sudah diperkirakan dengan nada sopan dan tidak menekan. Pengecoh terdekat used menempatkan pemakaian mobil di masa lampau, padahal yang ditanyakan adalah nanti malam."
+      },
+      {
+        "q": "I ___ Dr. Maya tomorrow as part of my regular checkup schedule.",
+        "options": [
+          "saw yesterday",
+          "will be seeing",
+          "sees last week",
+          "see ago"
+        ],
+        "answer": 1,
+        "explain": "Future continuous will be seeing cocok untuk pertemuan mendatang yang merupakan bagian dari jadwal rutin. Pengecoh terdekat saw yesterday berarti pemeriksaan sudah terjadi, bertentangan dengan kata tomorrow."
+      },
+      {
+        "q": "All students ___ their forms to the office by Friday.",
+        "options": [
+          "will to submit",
+          "are submit",
+          "are to submit",
+          "submit yesterday"
+        ],
+        "answer": 2,
+        "explain": "Pola be to submit menyatakan instruksi atau kewajiban resmi yang harus dipenuhi sebelum Jumat. Pengecoh terdekat will to submit salah karena will tidak pernah diikuti to sebelum kata kerja dasar."
+      },
+      {
+        "q": "The flight from Jakarta ___ at nine this evening, according to the board.",
+        "options": [
+          "is due arrive",
+          "will due to arrive",
+          "is due arriving",
+          "is due to arrive"
+        ],
+        "answer": 3,
+        "explain": "Pola be due to arrive menyatakan kedatangan yang dijadwalkan atau diharapkan pada waktu tertentu. Pengecoh terdekat is due arrive kehilangan to yang wajib ada sesudah due dalam pola ini."
+      },
+      {
+        "q": "She has her coat on and is on the point of ___ the house.",
+        "options": [
+          "leaving",
+          "leave",
+          "left",
+          "leaves"
+        ],
+        "answer": 0,
+        "explain": "Pola be on the point of harus diikuti kata kerja -ing, sehingga leaving tepat untuk keberangkatan yang sangat segera. Pengecoh terdekat leave adalah bentuk dasar dan tidak dapat mengikuti preposisi of dalam pola ini."
+      },
+      {
+        "q": "With this much preparation, our team is ___ the competition.",
+        "options": [
+          "bound win",
+          "bound to win",
+          "will bound to win",
+          "bound winning"
+        ],
+        "answer": 1,
+        "explain": "Pola be bound to win berarti kemenangan hampir pasti terjadi berdasarkan keadaan sekarang. Pengecoh terdekat bound win kehilangan to yang wajib menghubungkan bound dengan kata kerja dasar."
+      },
+      {
+        "q": "Fuel prices are ___ again next month, according to analysts.",
+        "options": [
+          "likely rise",
+          "will likely rising",
+          "likely to rise",
+          "likely risen"
+        ],
+        "answer": 2,
+        "explain": "Pola be likely to rise menyatakan kemungkinan besar terjadi di masa mendatang. Pengecoh terdekat likely rise tidak lengkap karena likely dalam pola ini memerlukan to sebelum kata kerja dasar."
+      },
+      {
+        "q": "He has studied consistently, so he is ___ the entrance test.",
+        "options": [
+          "certain pass",
+          "will certain to pass",
+          "certain passing",
+          "certain to pass"
+        ],
+        "answer": 3,
+        "explain": "Pola be certain to pass menyatakan keyakinan kuat bahwa hasil mendatang akan terjadi. Pengecoh terdekat certain pass kehilangan to yang wajib ada antara certain dan kata kerja dasar."
+      },
+      {
+        "q": "I ___ you last night, but my phone battery died.",
+        "options": [
+          "was going to call",
+          "will call",
+          "am going to call tomorrow",
+          "call yesterday"
+        ],
+        "answer": 0,
+        "explain": "Was going to call menyatakan rencana lampau yang tidak terlaksana karena baterai ponsel mati. Pengecoh terdekat will call menunjuk masa depan dari sekarang dan tidak menjelaskan rencana semalam yang gagal."
+      },
+      {
+        "q": "She said she ___ at seven, so we waited at the gate.",
+        "options": [
+          "will arrives",
+          "would arrive",
+          "would arrives",
+          "arrive yesterday"
+        ],
+        "answer": 1,
+        "explain": "Would arrive adalah bentuk future in the past untuk melaporkan janji atau rencana yang diucapkan sebelumnya. Pengecoh terdekat would arrives salah karena sesudah would kata kerja harus berbentuk dasar tanpa -s."
+      },
+      {
+        "q": "I ___ the office when the manager suddenly called my name.",
+        "options": [
+          "will leave",
+          "am about to leave tomorrow",
+          "was about to leave",
+          "leave yesterday"
+        ],
+        "answer": 2,
+        "explain": "Was about to leave menyatakan tindakan yang hampir terjadi pada momen lampau sebelum disela panggilan manajer. Pengecoh terdekat will leave menunjuk keputusan mendatang dan tidak cocok dengan urutan kejadian lampau itu."
+      },
+      {
+        "q": "He promised that by Friday he ___ the report.",
+        "options": [
+          "will finishes",
+          "would have finish",
+          "finish yesterday",
+          "would have finished"
+        ],
+        "answer": 3,
+        "explain": "Would have finished menyatakan penyelesaian sebelum batas Jumat dari sudut pandang janji di masa lampau. Pengecoh terdekat would have finish salah karena sesudah have harus dipakai bentuk ketiga finished."
+      },
+      {
+        "q": "After you ___ your homework, you may play outside.",
+        "options": [
+          "have finished",
+          "will finish",
+          "finish yesterday",
+          "finished last week"
+        ],
+        "answer": 0,
+        "explain": "Present perfect have finished dalam klausa after menekankan pekerjaan rumah selesai sebelum izin bermain diberikan. Pengecoh terdekat will finish salah karena will tidak dipakai dalam klausa waktu after untuk urutan mendatang ini."
+      },
+      {
+        "q": "If you ___ by six, we will leave for the station together.",
+        "options": [
+          "will finish",
+          "have finished",
+          "finish yesterday",
+          "finished last night"
+        ],
+        "answer": 1,
+        "explain": "Klausa if dapat memakai present perfect have finished untuk syarat penyelesaian sebelum pukul enam, sedangkan hasil memakai will leave. Pengecoh terdekat will finish salah karena will tidak ditempatkan dalam klausa syarat tipe pertama."
+      },
+      {
+        "q": "At six tomorrow evening, Mother ___ dinner in the kitchen.",
+        "options": [
+          "cooked yesterday",
+          "cooks last night",
+          "will be cooking",
+          "has cooked"
+        ],
+        "answer": 2,
+        "explain": "Kata at six menandai momen besok sore ketika kegiatan memasak sedang berlangsung, jadi will be cooking tepat. Pengecoh terdekat has cooked berarti masakan sudah selesai sebelum sekarang."
+      },
+      {
+        "q": "By six tomorrow evening, Mother ___ dinner for everyone.",
+        "options": [
+          "cooked yesterday",
+          "cooks last night",
+          "cook ago",
+          "will have cooked"
+        ],
+        "answer": 3,
+        "explain": "Kata by six menandai batas besok sore dan makan malam harus sudah selesai sebelum batas itu, jadi will have cooked tepat. Pengecoh terdekat cooked yesterday memindahkan penyelesaian ke kemarin dan mengabaikan batas mendatang."
+      },
+      {
+        "q": "By June next year, we ___ in this apartment for three years.",
+        "options": [
+          "will have been living",
+          "lived yesterday",
+          "live last year",
+          "lives ago"
+        ],
+        "answer": 0,
+        "explain": "Durasi tinggal tiga tahun dihitung sampai batas bulan Juni tahun depan, sehingga will have been living tepat. Pengecoh terdekat lived yesterday tidak menunjukkan durasi yang berlanjut sampai batas mendatang."
+      },
+      {
+        "q": "How long will you have been ___ here by next year?",
+        "options": [
+          "work",
+          "working",
+          "worked",
+          "works"
+        ],
+        "answer": 1,
+        "explain": "Future perfect continuous memakai will have been ditambah kata kerja -ing, sehingga working tepat untuk menanyakan durasi sampai tahun depan. Pengecoh terdekat worked adalah bentuk ketiga dan hanya cocok untuk future perfect tanpa been."
+      },
+      {
+        "q": "I asked him twice for help, but he ___ me.",
+        "options": [
+          "will not helps",
+          "not will help",
+          "will not help",
+          "helped yesterday"
+        ],
+        "answer": 2,
+        "explain": "Will not help di sini menyatakan penolakan atau ketidakmauan, bukan sekadar prediksi masa depan. Pengecoh terdekat will not helps salah karena kata kerja sesudah will not harus berbentuk dasar."
+      },
+      {
+        "q": "On quiet afternoons, Grandfather ___ by the window for hours.",
+        "options": [
+          "will sits",
+          "sat tomorrow",
+          "sitting yesterday",
+          "will sit"
+        ],
+        "answer": 3,
+        "explain": "Will sit di sini menggambarkan kebiasaan khas yang berulang, bukan hanya satu kejadian mendatang. Pengecoh terdekat will sits salah karena modal will selalu diikuti kata kerja dasar sit."
+      },
+      {
+        "q": "Are you ___ for the training program next month?",
+        "options": [
+          "going to apply",
+          "go to apply",
+          "will to apply",
+          "goes to apply"
+        ],
+        "answer": 0,
+        "explain": "Pertanyaan rencana memakai are you going to apply untuk menanyakan keputusan yang mungkin sudah dibuat. Pengecoh terdekat will to apply salah karena will tidak diikuti to dan tidak membentuk pertanyaan rencana seperti ini."
+      },
+      {
+        "q": "We ___ at dawn tomorrow, so please pack tonight.",
+        "options": [
+          "left",
+          "are leaving",
+          "have left",
+          "leaves yesterday"
+        ],
+        "answer": 1,
+        "explain": "Present continuous are leaving menyatakan keberangkatan dekat yang sudah diatur untuk besok subuh. Pengecoh terdekat have left berarti rombongan sudah berangkat, padahal mereka masih diminta berkemas malam ini."
+      },
+      {
+        "q": "On the second day, the tour ___ the old palace after breakfast.",
+        "options": [
+          "visited yesterday",
+          "has visited",
+          "visits",
+          "visiting last week"
+        ],
+        "answer": 2,
+        "explain": "Itinerary perjalanan memakai simple present visits untuk kegiatan terjadwal pada hari kedua. Pengecoh terdekat has visited berarti kunjungan sudah selesai, bukan bagian rencana perjalanan yang akan datang."
+      },
+      {
+        "q": "By the time the train arrives, we ___ our tickets online.",
+        "options": [
+          "bought yesterday",
+          "buy last week",
+          "buys ago",
+          "will have bought"
+        ],
+        "answer": 3,
+        "explain": "Pembelian tiket selesai sebelum kereta tiba, sehingga future perfect will have bought tepat. Pengecoh terdekat bought yesterday mengikat pembelian pada kemarin, padahal urutannya ditentukan oleh kedatangan kereta mendatang."
+      },
+      {
+        "q": "Please do not call at noon tomorrow because I ___ my project to the class.",
+        "options": [
+          "will be presenting",
+          "presented yesterday",
+          "presents last night",
+          "have presented"
+        ],
+        "answer": 0,
+        "explain": "Pada pukul dua belas besok presentasi sedang berlangsung, jadi will be presenting tepat. Pengecoh terdekat have presented berarti presentasi sudah selesai dan tidak ada alasan melarang telepon pada waktu itu."
+      },
+      {
+        "q": "He looks pale and dizzy. He ___ .",
+        "options": [
+          "fainted yesterday",
+          "is going to faint",
+          "faints last night",
+          "has fainted"
+        ],
+        "answer": 1,
+        "explain": "Wajah pucat dan rasa pusing adalah bukti sekarang bahwa pingsan hampir terjadi, sehingga is going to faint tepat. Pengecoh terdekat has fainted berarti ia sudah pingsan, padahal tanda-tandanya baru terlihat."
+      },
+      {
+        "q": "I think the economy ___ gradually over the next two years.",
+        "options": [
+          "recovered yesterday",
+          "recovers last year",
+          "will recover",
+          "recover ago"
+        ],
+        "answer": 2,
+        "explain": "I think memperkenalkan pendapat atau prediksi, sehingga will recover tepat untuk dua tahun mendatang. Pengecoh terdekat recovered yesterday hanya melaporkan pemulihan lampau dan bertentangan dengan jangka waktu mendatang."
+      },
+      {
+        "q": "We have run out of milk. I ___ some on my way home.",
+        "options": [
+          "bought yesterday",
+          "buys last night",
+          "have bought",
+          "will buy"
+        ],
+        "answer": 3,
+        "explain": "Keputusan membeli susu muncul spontan setelah mengetahui susu habis, jadi will buy tepat. Pengecoh terdekat have bought berarti susu sudah dibeli, padahal persediaan justru baru diketahui kosong."
+      },
+      {
+        "q": "Shall I ___ your coat while you sign the form?",
+        "options": [
+          "take",
+          "takes",
+          "took",
+          "taking yesterday"
+        ],
+        "answer": 0,
+        "explain": "Shall I take adalah tawaran bantuan sopan dan shall harus diikuti kata kerja dasar take. Pengecoh terdekat takes salah karena akhiran -s tidak dipakai sesudah shall."
+      },
+      {
+        "q": "The task is difficult, but we are not going to ___ up.",
+        "options": [
+          "gave",
+          "give",
+          "gives",
+          "giving yesterday"
+        ],
+        "answer": 1,
+        "explain": "Be going to give up menyatakan keputusan untuk tidak menyerah, dan sesudah going to harus ada kata kerja dasar give. Pengecoh terdekat gave adalah bentuk lampau yang tidak dapat mengikuti going to."
+      },
+      {
+        "q": "The concert ___ at seven, according to the organizer's announcement.",
+        "options": [
+          "is scheduled begin",
+          "will scheduled to begin",
+          "is scheduled to begin",
+          "is scheduled beginning"
+        ],
+        "answer": 2,
+        "explain": "Pola be scheduled to begin menyatakan acara yang telah dijadwalkan secara resmi. Pengecoh terdekat is scheduled begin kehilangan to yang wajib ada sebelum kata kerja dasar."
+      },
+      {
+        "q": "The company ___ its new application next week after months of testing.",
+        "options": [
+          "is set launch",
+          "will set to launches",
+          "is set launching",
+          "is set to launch"
+        ],
+        "answer": 3,
+        "explain": "Pola be set to launch berarti perusahaan siap dan dijadwalkan meluncurkan aplikasi minggu depan. Pengecoh terdekat is set launch tidak lengkap karena set dalam pola ini memerlukan to."
+      },
+      {
+        "q": "Heavy rain ___ throughout the night, the weather office says.",
+        "options": [
+          "is expected to continue",
+          "is expected continue",
+          "will expected to continue",
+          "is expected continuing"
+        ],
+        "answer": 0,
+        "explain": "Pola be expected to continue menyatakan perkiraan resmi bahwa hujan akan berlanjut. Pengecoh terdekat is expected continue kehilangan to yang menghubungkan expected dengan kata kerja dasar."
+      },
+      {
+        "q": "The train ___ at platform three in ten minutes, but it may be late.",
+        "options": [
+          "is supposed arrive",
+          "is supposed to arrive",
+          "will supposed to arrive",
+          "is supposed arriving"
+        ],
+        "answer": 1,
+        "explain": "Pola be supposed to arrive menyatakan kedatangan yang diharapkan menurut jadwal, walaupun masih mungkin terlambat. Pengecoh terdekat is supposed arrive salah karena supposed memerlukan to sebelum kata kerja dasar."
+      },
+      {
+        "q": "The lesson ___ at eight, so students should be seated before then.",
+        "options": [
+          "is meant start",
+          "will meant to start",
+          "is meant to start",
+          "is meant starting"
+        ],
+        "answer": 2,
+        "explain": "Pola be meant to start menyatakan waktu mulai yang direncanakan atau seharusnya terjadi. Pengecoh terdekat is meant start kehilangan to yang wajib ada dalam pola tersebut."
+      },
+      {
+        "q": "Unless it ___ tomorrow, we will hold the picnic in the garden.",
+        "options": [
+          "will rain",
+          "rained yesterday",
+          "raining",
+          "rains"
+        ],
+        "answer": 3,
+        "explain": "Klausa unless memakai simple present rains untuk syarat mendatang, sedangkan will berada pada klausa utama. Pengecoh terdekat will rain salah karena will tidak dipakai sesudah unless dalam pola kondisional ini."
+      },
+      {
+        "q": "Provided that you ___ early, you will catch the first train.",
+        "options": [
+          "leave",
+          "will leave",
+          "left yesterday",
+          "leaving"
+        ],
+        "answer": 0,
+        "explain": "Provided that memperkenalkan syarat dan memakai simple present leave untuk keberangkatan mendatang. Pengecoh terdekat will leave salah karena will ditempatkan pada klausa hasil, bukan klausa syarat."
+      },
+      {
+        "q": "As long as you ___ carefully, you will be safe on the road.",
+        "options": [
+          "will drive",
+          "drive",
+          "drove yesterday",
+          "driving"
+        ],
+        "answer": 1,
+        "explain": "As long as memakai simple present drive untuk syarat yang berlaku selama perjalanan mendatang. Pengecoh terdekat will drive adalah kesalahan pola karena will hanya dipakai pada klausa utama will be safe."
+      },
+      {
+        "q": "Take a spare key in case you ___ yours at the office.",
+        "options": [
+          "will lose",
+          "lost yesterday",
+          "lose",
+          "losing"
+        ],
+        "answer": 2,
+        "explain": "Sesudah in case, kemungkinan mendatang dinyatakan dengan simple present lose, bukan will lose. Pengecoh terdekat will lose terdengar masuk akal, tetapi pola in case menuntut present untuk kemungkinan yang diantisipasi."
+      },
+      {
+        "q": "By next year, one thousand trees ___ along the river.",
+        "options": [
+          "planted yesterday",
+          "plants last year",
+          "plant ago",
+          "will have been planted"
+        ],
+        "answer": 3,
+        "explain": "Future perfect pasif will have been planted menyatakan penanaman seribu pohon selesai sebelum batas tahun depan. Pengecoh terdekat planted yesterday hanya menyebut penanaman kemarin dan tidak mencapai target sampai batas itu."
+      },
+      {
+        "q": "By 2030, the factory ___ since 2020 without a major shutdown.",
+        "options": [
+          "will have been operating",
+          "operated yesterday",
+          "operates last year",
+          "operate ago"
+        ],
+        "answer": 0,
+        "explain": "Durasi operasi sejak 2020 dihitung sampai batas tahun 2030, sehingga future perfect continuous will have been operating tepat. Pengecoh terdekat operated yesterday tidak menunjukkan proses panjang yang mencapai batas mendatang."
+      },
+      {
+        "q": "Professor Lee ___ tomorrow's lecture as scheduled, so no substitute is needed.",
+        "options": [
+          "gave yesterday",
+          "will be giving",
+          "gives last week",
+          "has given"
+        ],
+        "answer": 1,
+        "explain": "Future continuous will be giving menyatakan kuliah besok berlangsung sebagai bagian dari jadwal yang sudah berjalan. Pengecoh terdekat has given berarti kuliah sudah selesai, padahal dosen pengganti dibahas untuk besok."
+      },
+      {
+        "q": "By the time you return next month, we ___ the house for eight weeks.",
+        "options": [
+          "renovated yesterday",
+          "renovates last year",
+          "will have been renovating",
+          "renovate ago"
+        ],
+        "answer": 2,
+        "explain": "Durasi renovasi delapan minggu dihitung sampai kepulangan bulan depan, sehingga will have been renovating tepat. Pengecoh terdekat renovated yesterday hanya melaporkan renovasi lampau tanpa hubungan durasi ke batas mendatang."
       }
     ]
   }

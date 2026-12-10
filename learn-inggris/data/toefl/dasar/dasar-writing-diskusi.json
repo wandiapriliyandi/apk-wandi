@@ -1,445 +1,1205 @@
 {
-  "id": "dasar-writing-diskusi",
-  "section": "Writing Dasar",
-  "title": "Writing: Diskusi Akademik",
-  "subtitle": "Menanggapi pertanyaan profesor dan pendapat teman dengan alasan dan contoh",
-  "minutes": 25,
-  "lesson": {
-    "intro": "Diskusi akademik yang baik menyatakan pendapatmu sendiri, menanggapi pendapat teman, lalu mendukungnya dengan alasan dan contoh yang spesifik.",
-    "points": [
-      {
-        "h": "Pendapat sendiri di awal",
-        "body": "Jangan hanya mengulang pertanyaan profesor. Nyatakan posisimu dalam satu kalimat yang jelas sejak awal paragraf.",
-        "example": "In my opinion, universities should keep some classes online."
-      },
-      {
-        "h": "Tanggapi teman dengan sopan",
-        "body": "Sebut nama teman dan idenya, lalu setuju atau sanggah dengan alasan. Menyangkal tanpa mengakui idenya terasa menyerang.",
-        "example": "I agree with Lena that online classes save time, but discussion is harder online."
-      },
-      {
-        "h": "Contoh yang spesifik",
-        "body": "Contoh nyata lebih meyakinkan daripada klaim umum. Sebut situasi, orang, atau hasil yang konkret.",
-        "example": "For example, my cousin in a small town can join lectures without moving to the city."
-      },
-      {
-        "h": "Kesimpulan singkat",
-        "body": "Tutup dengan menegaskan kembali pendapatmu dalam kata yang berbeda, bukan mengulang kalimat pertama persis sama.",
-        "example": "Overall, a mix of online and face-to-face classes seems most practical."
-      }
-    ],
-    "tips": [
-      "Satu paragraf fokus pada satu pendapat utama.",
-      "Gunakan however dan on the other hand untuk pertentangan.",
-      "Contoh harus mendukung alasan, bukan topik baru."
-    ],
-    "comparisons": [
-      {
-        "title": "I agree with vs I agree to",
-        "left": "I agree with Lena. (setuju dengan orang atau pendapat)",
-        "right": "I agree to the plan. (menyetujui usulan atau rencana)",
-        "note": "Agree with dipakai untuk orang dan pendapat, agree to untuk usulan, rencana, atau syarat. Tertukar keduanya adalah kesalahan umum."
-      },
-      {
-        "title": "However vs Although",
-        "left": "Online classes are flexible. However, discussion is harder. (dua kalimat)",
-        "right": "Although online classes are flexible, discussion is harder. (satu kalimat)",
-        "note": "However menghubungkan dua kalimat terpisah dan diikuti koma. Although membuka klausa bawahan dalam satu kalimat yang sama, jadi jangan menulis although di awal kalimat kedua yang berdiri sendiri tanpa klausa utama."
-      },
-      {
-        "title": "For example vs For instance",
-        "left": "For example, students save travel time. (contoh konkret)",
-        "right": "For instance, students save travel time. (makna sama, sedikit lebih formal)",
-        "note": "Keduanya benar dan bisa saling menggantikan. Yang penting contoh sesudahnya benar-benar contoh, bukan pengulangan klaim umum."
-      },
-      {
-        "title": "In my opinion vs I think that",
-        "left": "In my opinion, uniforms reduce pressure. (pendapat, formal)",
-        "right": "I think that uniforms reduce pressure. (pendapat, lebih santai)",
-        "note": "Keduanya menyatakan pendapat. In my opinion terasa lebih akademik, dan tidak perlu ditambah that sesudahnya."
-      }
-    ]
-  },
-  "packages": [
-    {
-      "prompt": "Professor: Should universities keep some classes online after the pandemic?\nLena: Online classes save time and money for students who live far away.\nMarco: Face-to-face classes build stronger discussion and motivation.\nWrite your response. State your opinion, respond to Lena or Marco, and give a specific example. Write 110 to 140 words.",
-      "writeSec": 600,
-      "targetWords": 125,
-      "framework": [
-        "Pendapat sendiri dalam satu kalimat",
-        "Tanggapi Lena atau Marco dengan nama",
-        "Alasan + contoh spesifik",
-        "Kesimpulan singkat"
-      ],
-      "example": "In my opinion, universities should keep some classes online, especially large lectures. I agree with Lena that online classes save time and money, because many students travel more than an hour to campus. For example, my friend lives in a small town and can now attend morning lectures from home, so she no longer misses class when buses are late. However, Marco is also right that discussion is weaker online. Therefore, seminars and group work should stay face-to-face. Overall, a mixed system gives students flexibility without losing real interaction.",
-      "checklist": [
-        "Pendapat sendiri jelas di awal",
-        "Menanggapi pendapat teman dengan nama",
-        "Ada contoh spesifik, bukan klaim umum",
-        "Ada kata penghubung pertentangan yang benar",
-        "Kesimpulan menegaskan pendapat"
-      ],
-      "questions": [
-        {
-          "q": "Which sentence states an opinion most clearly?",
-          "options": [
-            "In my opinion, universities should keep some classes online.",
-            "Online classes are a topic today.",
-            "Lena and Marco have different ideas.",
-            "Many students use computers at home."
-          ],
-          "answer": 0,
-          "explain": "Kalimat ini menyatakan posisi penulis secara langsung dengan in my opinion. Pilihan lain hanya menyebut topik, merangkum teman, atau memberi fakta tanpa pendapat."
-        },
-        {
-          "q": "Choose the correct sentence for agreeing with a classmate.",
-          "options": [
-            "I am agree with Lena that online classes save time.",
-            "I agree to Lena that online classes save time.",
-            "I agree with Lena that online classes save time.",
-            "I agree with Lena online classes save time that."
-          ],
-          "answer": 2,
-          "explain": "Agree with dipakai untuk orang, dan agree adalah kata kerja sehingga tidak memakai am. Agree to dipakai untuk usulan atau rencana, bukan orang."
-        },
-        {
-          "q": "Which connector is used correctly?",
-          "options": [
-            "Online classes are flexible, however discussion is harder.",
-            "Online classes are flexible. However, discussion is harder.",
-            "However online classes are flexible, discussion is harder.",
-            "Online classes are flexible however, discussion is harder."
-          ],
-          "answer": 1,
-          "explain": "However menghubungkan dua kalimat terpisah dan diikuti koma. Menulisnya di tengah satu kalimat dengan koma saja membuat kalimat sambung yang salah tanda baca."
-        },
-        {
-          "q": "Which example best supports the idea that online classes save time?",
-          "options": [
-            "Many students like technology.",
-            "Online classes use the internet.",
-            "Universities have big campuses.",
-            "My friend no longer spends two hours on buses every morning."
-          ],
-          "answer": 3,
-          "explain": "Contoh ini konkret dan langsung membuktikan hemat waktu. Pilihan lain adalah klaim umum atau fakta yang tidak berhubungan dengan alasan yang didukung."
-        },
-        {
-          "q": "Choose the best concluding sentence.",
-          "options": [
-            "That is all I want to say.",
-            "Overall, a mixed system seems most practical for students.",
-            "Online classes are online classes.",
-            "Thank you for reading my opinion."
-          ],
-          "answer": 1,
-          "explain": "Overall menandai kesimpulan dan menegaskan pendapat dengan kata baru. Pilihan lain berhenti tiba-tiba, mengulang tanpa makna, atau terdengar seperti penutup surat."
-        }
-      ]
-    },
-    {
-      "prompt": "Professor: Should students be allowed to use AI tools for homework?\nSari: AI helps students understand difficult ideas faster.\nTom: Students may copy answers without learning.\nWrite your response. State your opinion, respond to Sari or Tom, and give a specific example. Write 110 to 140 words.",
-      "writeSec": 600,
-      "targetWords": 125,
-      "framework": [
-        "Pendapat sendiri + batasan yang jelas",
-        "Tanggapi Sari atau Tom dengan nama",
-        "Contoh pemakaian yang benar atau salah",
-        "Kesimpulan singkat"
-      ],
-      "example": "In my opinion, students should be allowed to use AI tools for homework, but only as a study aid, not as a replacement for their own work. I agree with Sari that AI can explain difficult ideas in simpler words. For example, when I did not understand a statistics formula, an AI tool gave me a step-by-step example, and then I solved the next questions myself. However, Tom's concern is valid, because copying a finished essay teaches nothing. Teachers should therefore ask students to explain their answers in class. Used honestly, AI can support learning instead of weakening it.",
-      "checklist": [
-        "Pendapat disertai batasan yang jelas",
-        "Menanggapi teman dengan nama",
-        "Contoh spesifik pemakaian AI",
-        "Mengakui sisi berlawanan dengan sopan",
-        "Kesimpulan tidak mengulang persis"
-      ],
-      "questions": [
-        {
-          "q": "Which sentence gives an opinion with a clear limit?",
-          "options": [
-            "AI is interesting for students.",
-            "Homework is sometimes difficult.",
-            "Sari and Tom disagree about AI.",
-            "Students should use AI only as a study aid, not to copy answers."
-          ],
-          "answer": 3,
-          "explain": "Kalimat ini menyatakan posisi sekaligus batasannya, sehingga pendapatnya matang. Pilihan lain tidak menyatakan sikap penulis terhadap pertanyaan profesor."
-        },
-        {
-          "q": "Choose the correct sentence about what AI can do.",
-          "options": [
-            "AI can explain difficult ideas in simpler words.",
-            "AI can explains difficult ideas in simpler words.",
-            "AI can to explain difficult ideas in simpler words.",
-            "AI cans explain difficult ideas in simpler words."
-          ],
-          "answer": 0,
-          "explain": "Sesudah modal can harus verb dasar explain tanpa s dan tanpa to. Cans bukan bentuk modal yang benar."
-        },
-        {
-          "q": "Which sentence disagrees politely?",
-          "options": [
-            "Tom is completely wrong about this.",
-            "Nobody should listen to Tom.",
-            "Tom's concern is valid, but copying is not the only way to use AI.",
-            "Tom does not understand students at all."
-          ],
-          "answer": 2,
-          "explain": "Kalimat ini mengakui kekhawatiran Tom lalu memberi sisi lain, jadi sanggahannya sopan dan akademik. Pilihan lain menyerang orangnya, bukan idenya."
-        },
-        {
-          "q": "Choose the sentence with correct parallel structure.",
-          "options": [
-            "AI can explain ideas, give examples, and check answers.",
-            "AI can explain ideas, giving examples, and checks answers.",
-            "AI can explain ideas, examples, and check answers.",
-            "AI can explaining ideas, give examples, and check answers."
-          ],
-          "answer": 0,
-          "explain": "Sesudah can, semua verb dalam daftar harus bentuk dasar: explain, give, check. Mencampur giving atau checks memutus kesejajaran."
-        },
-        {
-          "q": "Which example supports honest use of AI?",
-          "options": [
-            "A student copied an essay and got a high score.",
-            "AI answers are usually long.",
-            "I asked AI to explain a formula, then solved the next questions myself.",
-            "Many students have phones."
-          ],
-          "answer": 2,
-          "explain": "Contoh ini menunjukkan AI dipakai untuk memahami, lalu siswa bekerja sendiri. Contoh menyalin justru mendukung sisi berlawanan."
-        }
-      ]
-    },
-    {
-      "prompt": "Professor: Is it better for students to live in dormitories or at home with family?\nAna: Dormitories teach independence and social skills.\nBen: Living at home saves money and gives family support.\nWrite your response. State your opinion, respond to Ana or Ben, and give a specific example. Write 110 to 140 words.",
-      "writeSec": 600,
-      "targetWords": 125,
-      "framework": [
-        "Pendapat sendiri di awal",
-        "Tanggapi Ana atau Ben dengan nama",
-        "Alasan biaya, kemandirian, atau dukungan + contoh",
-        "Kesimpulan singkat"
-      ],
-      "example": "In my opinion, living in a dormitory is better for most university students, even though it costs more. I agree with Ana that dormitories teach independence, because students must manage their own time, money, and meals. For example, my older sister learned to cook and plan her budget after one semester in a dormitory. Ben is right that living at home saves money, and family support is valuable during stressful weeks. Still, university is a good time to practice adult life with friends nearby. For students who can afford it, dormitory life is a useful investment.",
-      "checklist": [
-        "Pendapat jelas sejak awal",
-        "Menanggapi teman dengan nama",
-        "Contoh spesifik tentang kemandirian atau biaya",
-        "Sisi berlawanan diakui dengan sopan",
-        "Kesimpulan sesuai pendapat awal"
-      ],
-      "questions": [
-        {
-          "q": "Which sentence best introduces the writer's opinion?",
-          "options": [
-            "Dormitories and homes are different places.",
-            "In my opinion, dormitory life is better for most students.",
-            "Ana and Ben talked about housing.",
-            "Students need a place to sleep."
-          ],
-          "answer": 1,
-          "explain": "Kalimat ini langsung menjawab pertanyaan profesor dengan posisi penulis. Pilihan lain hanya fakta umum atau ringkasan pendapat teman."
-        },
-        {
-          "q": "Choose the correct sentence about student responsibilities.",
-          "options": [
-            "Students must managing their own time and money.",
-            "Students must to manage their own time and money.",
-            "Students must manages their own time and money.",
-            "Students must manage their own time and money."
-          ],
-          "answer": 3,
-          "explain": "Sesudah modal must harus verb dasar manage. To manage, manages, dan managing semuanya salah sesudah must."
-        },
-        {
-          "q": "Which connector shows a concession correctly?",
-          "options": [
-            "Dormitories cost more, because they teach independence.",
-            "Dormitories cost more. Still, they teach independence.",
-            "Dormitories cost more, so they teach independence.",
-            "Dormitories cost more, unless they teach independence."
-          ],
-          "answer": 1,
-          "explain": "Still menunjukkan pengakuan atas sisi berlawanan lalu tetap pada pendapat. Because dan so mengubah hubungan menjadi sebab-akibat yang tidak masuk akal di sini."
-        },
-        {
-          "q": "Choose the correct comparative sentence.",
-          "options": [
-            "Dormitory life is more expensive that living at home.",
-            "Dormitory life is expensiver than living at home.",
-            "Dormitory life is most expensive than living at home.",
-            "Dormitory life is more expensive than living at home."
-          ],
-          "answer": 3,
-          "explain": "Kata sifat panjang expensive memakai more expensive than. Expensiver tidak baku, most untuk superlative, dan pasangannya than bukan that."
-        },
-        {
-          "q": "Which example best supports independence in dormitories?",
-          "options": [
-            "My sister learned to cook and plan her budget in one semester.",
-            "Dormitories are near the campus.",
-            "Many students like their families.",
-            "Rooms usually have two beds."
-          ],
-          "answer": 0,
-          "explain": "Contoh ini menunjukkan keterampilan mandiri yang nyata. Pilihan lain fakta tempat tinggal yang tidak membuktikan kemandirian."
-        }
-      ]
-    },
-    {
-      "prompt": "Professor: Should the school week be four days instead of five?\nMia: A longer weekend helps students rest and study better.\nLeo: Shorter weeks mean longer, more tiring school days.\nWrite your response. State your opinion, respond to Mia or Leo, and give a specific example. Write 110 to 140 words.",
-      "writeSec": 600,
-      "targetWords": 125,
-      "framework": [
-        "Pendapat sendiri di awal",
-        "Tanggapi Mia atau Leo dengan nama",
-        "Alasan istirahat, fokus, atau kelelahan + contoh",
-        "Kesimpulan singkat"
-      ],
-      "example": "In my opinion, a four-day school week could work well if schools plan it carefully. I agree with Mia that a longer weekend helps students rest, because many students now spend Saturday and Sunday only catching up on homework. For example, during a long holiday last year, I returned to class with more energy and finished my assignments faster. Leo's worry about longer days is reasonable, so schools should not simply add two hours to every day. Instead, they could reduce repeated activities. With smart planning, students can rest more without learning less.",
-      "checklist": [
-        "Pendapat disertai syarat yang masuk akal",
-        "Menanggapi teman dengan nama",
-        "Contoh spesifik dari pengalaman",
-        "Kekhawatiran lawan diakui",
-        "Kesimpulan menegaskan syarat pendapat"
-      ],
-      "questions": [
-        {
-          "q": "Which sentence states a conditional opinion correctly?",
-          "options": [
-            "A four-day week could work if schools will plan it carefully.",
-            "A four-day week could works if schools plan it carefully.",
-            "A four-day week could work if schools plan it carefully.",
-            "A four-day week could work if schools planning it carefully."
-          ],
-          "answer": 2,
-          "explain": "Sesudah could harus verb dasar work, dan klausa if memakai present simple plan. Will tidak dipakai dalam klausa if untuk syarat masa depan seperti ini."
-        },
-        {
-          "q": "Choose the correct sentence about a longer weekend.",
-          "options": [
-            "A longer weekend helps students rest.",
-            "A longer weekend help students rest.",
-            "A longer weekend helps students to resting.",
-            "A longer weekend helping students rest."
-          ],
-          "answer": 0,
-          "explain": "Subjek tunggal weekend memakai helps, dan help someone + verb dasar rest. Help tanpa s salah untuk subjek tunggal."
-        },
-        {
-          "q": "Which phrase politely acknowledges Leo's point?",
-          "options": [
-            "Leo clearly has not thought about this.",
-            "Leo is afraid of change, as usual.",
-            "Leo's worry is reasonable, so schools must plan carefully.",
-            "Nobody cares about longer days."
-          ],
-          "answer": 2,
-          "explain": "Kalimat ini mengakui kekhawatiran Leo sebagai masuk akal lalu menjawabnya dengan solusi. Pilihan lain meremehkan orangnya dan tidak akademik."
-        },
-        {
-          "q": "Choose the sentence with the correct comparative.",
-          "options": [
-            "Students returned with much energy than before.",
-            "Students returned with more energy than before.",
-            "Students returned with more energy that before.",
-            "Students returned with the more energy than before."
-          ],
-          "answer": 1,
-          "explain": "Perbandingan memakai more + kata benda + than. Much tidak dipakai dalam pola perbandingan ini, dan pasangannya than bukan that."
-        },
-        {
-          "q": "Which conclusion matches a conditional opinion?",
-          "options": [
-            "Therefore, schools must change immediately.",
-            "That is why five days is perfect.",
-            "Weekends are always good for everyone.",
-            "With smart planning, students can rest more without learning less."
-          ],
-          "answer": 3,
-          "explain": "Kesimpulan ini menjaga syarat pendapat awal, yaitu perencanaan yang baik. Pilihan lain terlalu mutlak atau berbalik dari pendapat penulis."
-        }
-      ]
-    },
-    {
-      "prompt": "Professor: Should every university student learn a second foreign language?\nNina: Languages open job opportunities in many countries.\nOmar: Students already have heavy workloads in their main subjects.\nWrite your response. State your opinion, respond to Nina or Omar, and give a specific example. Write 110 to 140 words.",
-      "writeSec": 600,
-      "targetWords": 125,
-      "framework": [
-        "Pendapat sendiri di awal",
-        "Tanggapi Nina atau Omar dengan nama",
-        "Alasan peluang kerja atau beban belajar + contoh",
-        "Kesimpulan singkat"
-      ],
-      "example": "In my opinion, every university student should learn at least one second foreign language, even at a basic level. I agree with Nina that languages open job opportunities, because many companies now work with partners in other countries. For example, my neighbor got a hotel job partly because she could speak basic Japanese with guests. Omar is right that workloads are heavy, so universities should offer flexible online courses instead of adding many classroom hours. A basic level is enough to start. In a connected world, one more language is a practical advantage, not a luxury.",
-      "checklist": [
-        "Pendapat jelas dan terukur",
-        "Menanggapi teman dengan nama",
-        "Contoh spesifik peluang kerja",
-        "Beban belajar lawan diakui + solusi",
-        "Kesimpulan menegaskan manfaat"
-      ],
-      "questions": [
-        {
-          "q": "Which sentence best states the writer's opinion?",
-          "options": [
-            "Languages are spoken in many countries.",
-            "Every student should learn at least one second foreign language.",
-            "Nina and Omar have different views.",
-            "University subjects can be heavy."
-          ],
-          "answer": 1,
-          "explain": "Should menunjukkan rekomendasi penulis secara langsung. Pilihan lain fakta umum atau ringkasan, bukan pendapat."
-        },
-        {
-          "q": "Choose the correct sentence about international companies.",
-          "options": [
-            "Many companies to work with partners in other countries.",
-            "Many companies works with partners in other countries.",
-            "Many companies working with partners in other countries.",
-            "Many companies work with partners in other countries."
-          ],
-          "answer": 3,
-          "explain": "Subjek jamak companies memakai verb dasar work. Works untuk subjek tunggal, dan working tanpa be tidak membentuk kalimat lengkap."
-        },
-        {
-          "q": "Which sentence gives a specific example?",
-          "options": [
-            "My neighbor got a hotel job because she could speak basic Japanese.",
-            "Languages are useful for jobs.",
-            "Jobs are important for graduates.",
-            "Hotels welcome many guests."
-          ],
-          "answer": 0,
-          "explain": "Contoh ini menyebut orang, pekerjaan, dan bahasa yang dipakai, jadi buktinya konkret. Pilihan lain klaim umum tanpa bukti."
-        },
-        {
-          "q": "Choose the correct sentence with instead of.",
-          "options": [
-            "Offer online courses instead to adding classroom hours.",
-            "Offer online courses instead of add classroom hours.",
-            "Offer online courses instead of adding classroom hours.",
-            "Offer online courses instead of adds classroom hours."
-          ],
-          "answer": 2,
-          "explain": "Sesudah instead of harus verb-ing adding. Instead to dan adds salah pola, karena instead of adalah preposisi frasa."
-        },
-        {
-          "q": "Which closing sentence is strongest?",
-          "options": [
-            "One more language is a practical advantage, not a luxury.",
-            "Languages are languages.",
-            "Thank you, Professor, for the question.",
-            "Students are busy every day."
-          ],
-          "answer": 0,
-          "explain": "Kalimat penutup ini menegaskan nilai pendapat dengan kontras yang jelas. Pilihan lain kosong, seperti penutup surat, atau hanya mengulang masalah."
-        }
-      ]
-    }
+ "id": "dasar-writing-diskusi",
+ "section": "Writing Dasar",
+ "title": "Writing: Diskusi Akademik",
+ "subtitle": "Menanggapi pertanyaan profesor dan pendapat teman dengan alasan dan contoh",
+ "minutes": 25,
+ "lesson": {
+  "intro": "Diskusi akademik yang baik menyatakan pendapatmu sendiri, menanggapi pendapat teman, lalu mendukungnya dengan alasan dan contoh yang spesifik.",
+  "points": [
+   {
+    "h": "Pendapat sendiri di awal",
+    "body": "Jangan hanya mengulang pertanyaan profesor. Nyatakan posisimu dalam satu kalimat yang jelas sejak awal paragraf.",
+    "example": "In my opinion, universities should keep some classes online."
+   },
+   {
+    "h": "Tanggapi teman dengan sopan",
+    "body": "Sebut nama teman dan idenya, lalu setuju atau sanggah dengan alasan. Menyangkal tanpa mengakui idenya terasa menyerang.",
+    "example": "I agree with Lena that online classes save time, but discussion is harder online."
+   },
+   {
+    "h": "Contoh yang spesifik",
+    "body": "Contoh nyata lebih meyakinkan daripada klaim umum. Sebut situasi, orang, atau hasil yang konkret.",
+    "example": "For example, my cousin in a small town can join lectures without moving to the city."
+   },
+   {
+    "h": "Kesimpulan singkat",
+    "body": "Tutup dengan menegaskan kembali pendapatmu dalam kata yang berbeda, bukan mengulang kalimat pertama persis sama.",
+    "example": "Overall, a mix of online and face-to-face classes seems most practical."
+   }
+  ],
+  "tips": [
+   "Satu paragraf fokus pada satu pendapat utama.",
+   "Gunakan however dan on the other hand untuk pertentangan.",
+   "Contoh harus mendukung alasan, bukan topik baru."
+  ],
+  "comparisons": [
+   {
+    "title": "I agree with vs I agree to",
+    "left": "I agree with Lena. (setuju dengan orang atau pendapat)",
+    "right": "I agree to the plan. (menyetujui usulan atau rencana)",
+    "note": "Agree with dipakai untuk orang dan pendapat, agree to untuk usulan, rencana, atau syarat. Tertukar keduanya adalah kesalahan umum."
+   },
+   {
+    "title": "However vs Although",
+    "left": "Online classes are flexible. However, discussion is harder. (dua kalimat)",
+    "right": "Although online classes are flexible, discussion is harder. (satu kalimat)",
+    "note": "However menghubungkan dua kalimat terpisah dan diikuti koma. Although membuka klausa bawahan dalam satu kalimat yang sama, jadi jangan menulis although di awal kalimat kedua yang berdiri sendiri tanpa klausa utama."
+   },
+   {
+    "title": "For example vs For instance",
+    "left": "For example, students save travel time. (contoh konkret)",
+    "right": "For instance, students save travel time. (makna sama, sedikit lebih formal)",
+    "note": "Keduanya benar dan bisa saling menggantikan. Yang penting contoh sesudahnya benar-benar contoh, bukan pengulangan klaim umum."
+   },
+   {
+    "title": "In my opinion vs I think that",
+    "left": "In my opinion, uniforms reduce pressure. (pendapat, formal)",
+    "right": "I think that uniforms reduce pressure. (pendapat, lebih santai)",
+    "note": "Keduanya menyatakan pendapat. In my opinion terasa lebih akademik, dan tidak perlu ditambah that sesudahnya."
+   }
   ]
+ },
+ "packages": [
+  {
+   "prompt": "Professor: Should universities keep some classes online after the pandemic?\nLena: Online classes save time and money for students who live far away.\nMarco: Face-to-face classes build stronger discussion and motivation.\nWrite your response. State your opinion, respond to Lena or Marco, and give a specific example. Write 110 to 140 words.",
+   "writeSec": 600,
+   "targetWords": 125,
+   "framework": [
+    "Pendapat sendiri dalam satu kalimat",
+    "Tanggapi Lena atau Marco dengan nama",
+    "Alasan + contoh spesifik",
+    "Kesimpulan singkat"
+   ],
+   "example": "In my opinion, universities should keep some classes online, especially large lectures. I agree with Lena that online classes save time and money, because many students travel more than an hour to campus. For example, my friend lives in a small town and can now attend morning lectures from home, so she no longer misses class when buses are late. However, Marco is also right that discussion is weaker online. Therefore, seminars and group work should stay face-to-face. Overall, a mixed system gives students flexibility without losing real interaction.",
+   "checklist": [
+    "Pendapat sendiri jelas di awal",
+    "Menanggapi pendapat teman dengan nama",
+    "Ada contoh spesifik, bukan klaim umum",
+    "Ada kata penghubung pertentangan yang benar",
+    "Kesimpulan menegaskan pendapat"
+   ],
+   "questions": [
+    {
+     "q": "Which sentence states an opinion most clearly?",
+     "options": [
+      "In my opinion, universities should keep some classes online.",
+      "Online classes are a topic today.",
+      "Lena and Marco have different ideas.",
+      "Many students use computers at home."
+     ],
+     "answer": 0,
+     "explain": "Kalimat ini menyatakan posisi penulis secara langsung dengan in my opinion. Pilihan lain hanya menyebut topik, merangkum teman, atau memberi fakta tanpa pendapat."
+    },
+    {
+     "q": "Choose the correct sentence for agreeing with a classmate.",
+     "options": [
+      "I am agree with Lena that online classes save time.",
+      "I agree to Lena that online classes save time.",
+      "I agree with Lena that online classes save time.",
+      "I agree with Lena online classes save time that."
+     ],
+     "answer": 2,
+     "explain": "Agree with dipakai untuk orang, dan agree adalah kata kerja sehingga tidak memakai am. Agree to dipakai untuk usulan atau rencana, bukan orang."
+    },
+    {
+     "q": "Which connector is used correctly?",
+     "options": [
+      "Online classes are flexible, however discussion is harder.",
+      "Online classes are flexible. However, discussion is harder.",
+      "However online classes are flexible, discussion is harder.",
+      "Online classes are flexible however, discussion is harder."
+     ],
+     "answer": 1,
+     "explain": "However menghubungkan dua kalimat terpisah dan diikuti koma. Menulisnya di tengah satu kalimat dengan koma saja membuat kalimat sambung yang salah tanda baca."
+    },
+    {
+     "q": "Which example best supports the idea that online classes save time?",
+     "options": [
+      "Many students like technology.",
+      "Online classes use the internet.",
+      "Universities have big campuses.",
+      "My friend no longer spends two hours on buses every morning."
+     ],
+     "answer": 3,
+     "explain": "Contoh ini konkret dan langsung membuktikan hemat waktu. Pilihan lain adalah klaim umum atau fakta yang tidak berhubungan dengan alasan yang didukung."
+    },
+    {
+     "q": "Choose the best concluding sentence.",
+     "options": [
+      "That is all I want to say.",
+      "Overall, a mixed system seems most practical for students.",
+      "Online classes are online classes.",
+      "Thank you for reading my opinion."
+     ],
+     "answer": 1,
+     "explain": "Overall menandai kesimpulan dan menegaskan pendapat dengan kata baru. Pilihan lain berhenti tiba-tiba, mengulang tanpa makna, atau terdengar seperti penutup surat."
+    }
+   ]
+  },
+  {
+   "prompt": "Professor: Should students be allowed to use AI tools for homework?\nSari: AI helps students understand difficult ideas faster.\nTom: Students may copy answers without learning.\nWrite your response. State your opinion, respond to Sari or Tom, and give a specific example. Write 110 to 140 words.",
+   "writeSec": 600,
+   "targetWords": 125,
+   "framework": [
+    "Pendapat sendiri + batasan yang jelas",
+    "Tanggapi Sari atau Tom dengan nama",
+    "Contoh pemakaian yang benar atau salah",
+    "Kesimpulan singkat"
+   ],
+   "example": "In my opinion, students should be allowed to use AI tools for homework, but only as a study aid, not as a replacement for their own work. I agree with Sari that AI can explain difficult ideas in simpler words. For example, when I did not understand a statistics formula, an AI tool gave me a step-by-step example, and then I solved the next questions myself. However, Tom's concern is valid, because copying a finished essay teaches nothing. Teachers should therefore ask students to explain their answers in class. Used honestly, AI can support learning instead of weakening it.",
+   "checklist": [
+    "Pendapat disertai batasan yang jelas",
+    "Menanggapi teman dengan nama",
+    "Contoh spesifik pemakaian AI",
+    "Mengakui sisi berlawanan dengan sopan",
+    "Kesimpulan tidak mengulang persis"
+   ],
+   "questions": [
+    {
+     "q": "Which sentence gives an opinion with a clear limit?",
+     "options": [
+      "AI is interesting for students.",
+      "Homework is sometimes difficult.",
+      "Sari and Tom disagree about AI.",
+      "Students should use AI only as a study aid, not to copy answers."
+     ],
+     "answer": 3,
+     "explain": "Kalimat ini menyatakan posisi sekaligus batasannya, sehingga pendapatnya matang. Pilihan lain tidak menyatakan sikap penulis terhadap pertanyaan profesor."
+    },
+    {
+     "q": "Choose the correct sentence about what AI can do.",
+     "options": [
+      "AI can explain difficult ideas in simpler words.",
+      "AI can explains difficult ideas in simpler words.",
+      "AI can to explain difficult ideas in simpler words.",
+      "AI cans explain difficult ideas in simpler words."
+     ],
+     "answer": 0,
+     "explain": "Sesudah modal can harus verb dasar explain tanpa s dan tanpa to. Cans bukan bentuk modal yang benar."
+    },
+    {
+     "q": "Which sentence disagrees politely?",
+     "options": [
+      "Tom is completely wrong about this.",
+      "Nobody should listen to Tom.",
+      "Tom's concern is valid, but copying is not the only way to use AI.",
+      "Tom does not understand students at all."
+     ],
+     "answer": 2,
+     "explain": "Kalimat ini mengakui kekhawatiran Tom lalu memberi sisi lain, jadi sanggahannya sopan dan akademik. Pilihan lain menyerang orangnya, bukan idenya."
+    },
+    {
+     "q": "Choose the sentence with correct parallel structure.",
+     "options": [
+      "AI can explain ideas, give examples, and check answers.",
+      "AI can explain ideas, giving examples, and checks answers.",
+      "AI can explain ideas, examples, and check answers.",
+      "AI can explaining ideas, give examples, and check answers."
+     ],
+     "answer": 0,
+     "explain": "Sesudah can, semua verb dalam daftar harus bentuk dasar: explain, give, check. Mencampur giving atau checks memutus kesejajaran."
+    },
+    {
+     "q": "Which example supports honest use of AI?",
+     "options": [
+      "A student copied an essay and got a high score.",
+      "AI answers are usually long.",
+      "I asked AI to explain a formula, then solved the next questions myself.",
+      "Many students have phones."
+     ],
+     "answer": 2,
+     "explain": "Contoh ini menunjukkan AI dipakai untuk memahami, lalu siswa bekerja sendiri. Contoh menyalin justru mendukung sisi berlawanan."
+    }
+   ]
+  },
+  {
+   "prompt": "Professor: Is it better for students to live in dormitories or at home with family?\nAna: Dormitories teach independence and social skills.\nBen: Living at home saves money and gives family support.\nWrite your response. State your opinion, respond to Ana or Ben, and give a specific example. Write 110 to 140 words.",
+   "writeSec": 600,
+   "targetWords": 125,
+   "framework": [
+    "Pendapat sendiri di awal",
+    "Tanggapi Ana atau Ben dengan nama",
+    "Alasan biaya, kemandirian, atau dukungan + contoh",
+    "Kesimpulan singkat"
+   ],
+   "example": "In my opinion, living in a dormitory is better for most university students, even though it costs more. I agree with Ana that dormitories teach independence, because students must manage their own time, money, and meals. For example, my older sister learned to cook and plan her budget after one semester in a dormitory. Ben is right that living at home saves money, and family support is valuable during stressful weeks. Still, university is a good time to practice adult life with friends nearby. For students who can afford it, dormitory life is a useful investment.",
+   "checklist": [
+    "Pendapat jelas sejak awal",
+    "Menanggapi teman dengan nama",
+    "Contoh spesifik tentang kemandirian atau biaya",
+    "Sisi berlawanan diakui dengan sopan",
+    "Kesimpulan sesuai pendapat awal"
+   ],
+   "questions": [
+    {
+     "q": "Which sentence best introduces the writer's opinion?",
+     "options": [
+      "Dormitories and homes are different places.",
+      "In my opinion, dormitory life is better for most students.",
+      "Ana and Ben talked about housing.",
+      "Students need a place to sleep."
+     ],
+     "answer": 1,
+     "explain": "Kalimat ini langsung menjawab pertanyaan profesor dengan posisi penulis. Pilihan lain hanya fakta umum atau ringkasan pendapat teman."
+    },
+    {
+     "q": "Choose the correct sentence about student responsibilities.",
+     "options": [
+      "Students must managing their own time and money.",
+      "Students must to manage their own time and money.",
+      "Students must manages their own time and money.",
+      "Students must manage their own time and money."
+     ],
+     "answer": 3,
+     "explain": "Sesudah modal must harus verb dasar manage. To manage, manages, dan managing semuanya salah sesudah must."
+    },
+    {
+     "q": "Which connector shows a concession correctly?",
+     "options": [
+      "Dormitories cost more, because they teach independence.",
+      "Dormitories cost more. Still, they teach independence.",
+      "Dormitories cost more, so they teach independence.",
+      "Dormitories cost more, unless they teach independence."
+     ],
+     "answer": 1,
+     "explain": "Still menunjukkan pengakuan atas sisi berlawanan lalu tetap pada pendapat. Because dan so mengubah hubungan menjadi sebab-akibat yang tidak masuk akal di sini."
+    },
+    {
+     "q": "Choose the correct comparative sentence.",
+     "options": [
+      "Dormitory life is more expensive that living at home.",
+      "Dormitory life is expensiver than living at home.",
+      "Dormitory life is most expensive than living at home.",
+      "Dormitory life is more expensive than living at home."
+     ],
+     "answer": 3,
+     "explain": "Kata sifat panjang expensive memakai more expensive than. Expensiver tidak baku, most untuk superlative, dan pasangannya than bukan that."
+    },
+    {
+     "q": "Which example best supports independence in dormitories?",
+     "options": [
+      "My sister learned to cook and plan her budget in one semester.",
+      "Dormitories are near the campus.",
+      "Many students like their families.",
+      "Rooms usually have two beds."
+     ],
+     "answer": 0,
+     "explain": "Contoh ini menunjukkan keterampilan mandiri yang nyata. Pilihan lain fakta tempat tinggal yang tidak membuktikan kemandirian."
+    }
+   ]
+  },
+  {
+   "prompt": "Professor: Should the school week be four days instead of five?\nMia: A longer weekend helps students rest and study better.\nLeo: Shorter weeks mean longer, more tiring school days.\nWrite your response. State your opinion, respond to Mia or Leo, and give a specific example. Write 110 to 140 words.",
+   "writeSec": 600,
+   "targetWords": 125,
+   "framework": [
+    "Pendapat sendiri di awal",
+    "Tanggapi Mia atau Leo dengan nama",
+    "Alasan istirahat, fokus, atau kelelahan + contoh",
+    "Kesimpulan singkat"
+   ],
+   "example": "In my opinion, a four-day school week could work well if schools plan it carefully. I agree with Mia that a longer weekend helps students rest, because many students now spend Saturday and Sunday only catching up on homework. For example, during a long holiday last year, I returned to class with more energy and finished my assignments faster. Leo's worry about longer days is reasonable, so schools should not simply add two hours to every day. Instead, they could reduce repeated activities. With smart planning, students can rest more without learning less.",
+   "checklist": [
+    "Pendapat disertai syarat yang masuk akal",
+    "Menanggapi teman dengan nama",
+    "Contoh spesifik dari pengalaman",
+    "Kekhawatiran lawan diakui",
+    "Kesimpulan menegaskan syarat pendapat"
+   ],
+   "questions": [
+    {
+     "q": "Which sentence states a conditional opinion correctly?",
+     "options": [
+      "A four-day week could work if schools will plan it carefully.",
+      "A four-day week could works if schools plan it carefully.",
+      "A four-day week could work if schools plan it carefully.",
+      "A four-day week could work if schools planning it carefully."
+     ],
+     "answer": 2,
+     "explain": "Sesudah could harus verb dasar work, dan klausa if memakai present simple plan. Will tidak dipakai dalam klausa if untuk syarat masa depan seperti ini."
+    },
+    {
+     "q": "Choose the correct sentence about a longer weekend.",
+     "options": [
+      "A longer weekend helps students rest.",
+      "A longer weekend help students rest.",
+      "A longer weekend helps students to resting.",
+      "A longer weekend helping students rest."
+     ],
+     "answer": 0,
+     "explain": "Subjek tunggal weekend memakai helps, dan help someone + verb dasar rest. Help tanpa s salah untuk subjek tunggal."
+    },
+    {
+     "q": "Which phrase politely acknowledges Leo's point?",
+     "options": [
+      "Leo clearly has not thought about this.",
+      "Leo is afraid of change, as usual.",
+      "Leo's worry is reasonable, so schools must plan carefully.",
+      "Nobody cares about longer days."
+     ],
+     "answer": 2,
+     "explain": "Kalimat ini mengakui kekhawatiran Leo sebagai masuk akal lalu menjawabnya dengan solusi. Pilihan lain meremehkan orangnya dan tidak akademik."
+    },
+    {
+     "q": "Choose the sentence with the correct comparative.",
+     "options": [
+      "Students returned with much energy than before.",
+      "Students returned with more energy than before.",
+      "Students returned with more energy that before.",
+      "Students returned with the more energy than before."
+     ],
+     "answer": 1,
+     "explain": "Perbandingan memakai more + kata benda + than. Much tidak dipakai dalam pola perbandingan ini, dan pasangannya than bukan that."
+    },
+    {
+     "q": "Which conclusion matches a conditional opinion?",
+     "options": [
+      "Therefore, schools must change immediately.",
+      "That is why five days is perfect.",
+      "Weekends are always good for everyone.",
+      "With smart planning, students can rest more without learning less."
+     ],
+     "answer": 3,
+     "explain": "Kesimpulan ini menjaga syarat pendapat awal, yaitu perencanaan yang baik. Pilihan lain terlalu mutlak atau berbalik dari pendapat penulis."
+    }
+   ]
+  },
+  {
+   "prompt": "Professor: Should every university student learn a second foreign language?\nNina: Languages open job opportunities in many countries.\nOmar: Students already have heavy workloads in their main subjects.\nWrite your response. State your opinion, respond to Nina or Omar, and give a specific example. Write 110 to 140 words.",
+   "writeSec": 600,
+   "targetWords": 125,
+   "framework": [
+    "Pendapat sendiri di awal",
+    "Tanggapi Nina atau Omar dengan nama",
+    "Alasan peluang kerja atau beban belajar + contoh",
+    "Kesimpulan singkat"
+   ],
+   "example": "In my opinion, every university student should learn at least one second foreign language, even at a basic level. I agree with Nina that languages open job opportunities, because many companies now work with partners in other countries. For example, my neighbor got a hotel job partly because she could speak basic Japanese with guests. Omar is right that workloads are heavy, so universities should offer flexible online courses instead of adding many classroom hours. A basic level is enough to start. In a connected world, one more language is a practical advantage, not a luxury.",
+   "checklist": [
+    "Pendapat jelas dan terukur",
+    "Menanggapi teman dengan nama",
+    "Contoh spesifik peluang kerja",
+    "Beban belajar lawan diakui + solusi",
+    "Kesimpulan menegaskan manfaat"
+   ],
+   "questions": [
+    {
+     "q": "Which sentence best states the writer's opinion?",
+     "options": [
+      "Languages are spoken in many countries.",
+      "Every student should learn at least one second foreign language.",
+      "Nina and Omar have different views.",
+      "University subjects can be heavy."
+     ],
+     "answer": 1,
+     "explain": "Should menunjukkan rekomendasi penulis secara langsung. Pilihan lain fakta umum atau ringkasan, bukan pendapat."
+    },
+    {
+     "q": "Choose the correct sentence about international companies.",
+     "options": [
+      "Many companies to work with partners in other countries.",
+      "Many companies works with partners in other countries.",
+      "Many companies working with partners in other countries.",
+      "Many companies work with partners in other countries."
+     ],
+     "answer": 3,
+     "explain": "Subjek jamak companies memakai verb dasar work. Works untuk subjek tunggal, dan working tanpa be tidak membentuk kalimat lengkap."
+    },
+    {
+     "q": "Which sentence gives a specific example?",
+     "options": [
+      "My neighbor got a hotel job because she could speak basic Japanese.",
+      "Languages are useful for jobs.",
+      "Jobs are important for graduates.",
+      "Hotels welcome many guests."
+     ],
+     "answer": 0,
+     "explain": "Contoh ini menyebut orang, pekerjaan, dan bahasa yang dipakai, jadi buktinya konkret. Pilihan lain klaim umum tanpa bukti."
+    },
+    {
+     "q": "Choose the correct sentence with instead of.",
+     "options": [
+      "Offer online courses instead to adding classroom hours.",
+      "Offer online courses instead of add classroom hours.",
+      "Offer online courses instead of adding classroom hours.",
+      "Offer online courses instead of adds classroom hours."
+     ],
+     "answer": 2,
+     "explain": "Sesudah instead of harus verb-ing adding. Instead to dan adds salah pola, karena instead of adalah preposisi frasa."
+    },
+    {
+     "q": "Which closing sentence is strongest?",
+     "options": [
+      "One more language is a practical advantage, not a luxury.",
+      "Languages are languages.",
+      "Thank you, Professor, for the question.",
+      "Students are busy every day."
+     ],
+     "answer": 0,
+     "explain": "Kalimat penutup ini menegaskan nilai pendapat dengan kontras yang jelas. Pilihan lain kosong, seperti penutup surat, atau hanya mengulang masalah."
+    }
+   ]
+  },
+  {
+   "prompt": "Professor: Should adults limit their recreational screen time?\nDina: Constant scrolling weakens attention and sleep.\nRafael: Phones keep people connected to family and work.\nWrite your response. State your opinion, respond to Dina or Rafael, and give a specific example. Write 110 to 140 words.",
+   "writeSec": 600,
+   "targetWords": 125,
+   "framework": [
+    "Pendapat sendiri tentang batas waktu layar",
+    "Tanggapi Dina atau Rafael dengan nama",
+    "Alasan perhatian atau koneksi + contoh spesifik",
+    "Kesimpulan singkat"
+   ],
+   "example": "In my opinion, adults should limit recreational screen time, especially before bed. I agree with Dina that constant scrolling weakens attention, because short videos train our brains to expect quick rewards. For example, when I stopped checking my phone after nine in the evening for two weeks, I read more pages and fell asleep faster. Rafael is right that phones keep us connected to family and work, so a total ban would be unrealistic. Instead, people can keep important notifications on and silence entertainment apps. This small change also made mornings calmer because I was not starting the day with stressful news and endless messages from group chats. Overall, clear limits protect both concentration and connection.",
+   "checklist": [
+    "Pendapat jelas sejak awal",
+    "Menanggapi teman dengan nama",
+    "Contoh spesifik perubahan kebiasaan",
+    "Kebutuhan koneksi diakui dengan sopan",
+    "Kesimpulan menegaskan keseimbangan"
+   ],
+   "questions": [
+    {
+     "q": "Which sentence best states an opinion about screen time?",
+     "options": [
+      "Phones are used by many adults every day.",
+      "In my opinion, adults should limit recreational screen time before bed.",
+      "Dina and Rafael discuss phones in class.",
+      "Screens can show videos and messages."
+     ],
+     "answer": 1,
+     "explain": "Kalimat ini menyatakan posisi penulis langsung dengan in my opinion dan should. Pilihan terdekat hanya fakta umum tentang pemakaian ponsel, bukan sikap penulis."
+    },
+    {
+     "q": "Choose the correct sentence about scrolling and attention.",
+     "options": [
+      "Constant scrolling weaken attention.",
+      "Constant scrolling weakening attention.",
+      "Constant scrolling is weaken attention.",
+      "Constant scrolling weakens attention."
+     ],
+     "answer": 3,
+     "explain": "Subjek gerund scrolling dianggap tunggal sehingga verb-nya weakens. Bentuk weaken tanpa s cocok untuk subjek jamak, bukan subjek tunggal ini."
+    },
+    {
+     "q": "Which connector shows contrast correctly in this discussion?",
+     "options": [
+      "Phones connect us. However, scrolling can harm sleep.",
+      "Phones connect us, however scrolling can harm sleep.",
+      "However phones connect us, scrolling can harm sleep.",
+      "Phones connect us however, scrolling can harm sleep."
+     ],
+     "answer": 0,
+     "explain": "However menghubungkan dua kalimat terpisah dan diikuti koma. Menaruhnya di tengah satu kalimat dengan koma saja membuat sambungan kalimat yang salah."
+    },
+    {
+     "q": "Which example best supports better sleep after limiting screens?",
+     "options": [
+      "Many adults enjoy short videos.",
+      "Phones have bright screens.",
+      "I stopped checking my phone after nine and fell asleep faster.",
+      "Rafael uses his phone for work."
+     ],
+     "answer": 2,
+     "explain": "Contoh ini menunjukkan perubahan kebiasaan dan hasil tidurnya secara konkret. Pilihan lain hanya fakta umum atau justru mendukung sisi koneksi."
+    },
+    {
+     "q": "Choose the best concluding sentence about screen limits.",
+     "options": [
+      "That is everything about phones.",
+      "Thank you for reading about screens.",
+      "Screens are screens for everyone.",
+      "Overall, clear limits protect both concentration and connection."
+     ],
+     "answer": 3,
+     "explain": "Overall menandai kesimpulan dan merangkum keseimbangan dua sisi. Pilihan lain berhenti tiba-tiba atau mengulang tanpa makna baru."
+    }
+   ]
+  },
+  {
+   "prompt": "Professor: Should cities ban single-use plastic bags in large stores?\nMaya: These bags create waste that lasts for many years.\nDaniel: Small sellers may face extra costs without plastic bags.\nWrite your response. State your opinion, respond to Maya or Daniel, and give a specific example. Write 110 to 140 words.",
+   "writeSec": 600,
+   "targetWords": 125,
+   "framework": [
+    "Pendapat sendiri tentang larangan kantong plastik",
+    "Tanggapi Maya atau Daniel dengan nama",
+    "Alasan sampah atau biaya + contoh spesifik",
+    "Kesimpulan singkat"
+   ],
+   "example": "In my opinion, cities should ban single-use plastic bags in large stores. I agree with Maya that these bags create waste that lasts for many years, even though people use them for only a few minutes. For example, after my local market started charging for plastic bags, my family began carrying cloth bags, and we now throw away far less plastic each week. Daniel is right that small sellers may face extra costs, so the city should give them time and affordable paper or cloth options. A gradual rule can protect the environment without punishing small businesses. Overall, banning these bags is a practical step toward cleaner streets and rivers for everyone.",
+   "checklist": [
+    "Pendapat jelas dan terbatas pada toko besar",
+    "Menanggapi teman dengan nama",
+    "Contoh spesifik perubahan keluarga",
+    "Biaya penjual kecil diakui + solusi",
+    "Kesimpulan sesuai pendapat awal"
+   ],
+   "questions": [
+    {
+     "q": "Which sentence gives the clearest opinion on plastic bags?",
+     "options": [
+      "Plastic bags are sold in many stores.",
+      "Maya and Daniel have different views.",
+      "Cities should ban single-use plastic bags in large stores.",
+      "Waste is a problem in modern cities."
+     ],
+     "answer": 2,
+     "explain": "Should menunjukkan rekomendasi penulis secara langsung tentang kebijakan itu. Pilihan terdekat hanya menyebut masalah sampah tanpa posisi yang jelas."
+    },
+    {
+     "q": "Choose the correct sentence about waste from plastic bags.",
+     "options": [
+      "These bags create waste that lasts for many years.",
+      "These bags creates waste that lasts for many years.",
+      "These bags creating waste that lasts for many years.",
+      "These bags to create waste that lasts for many years."
+     ],
+     "answer": 0,
+     "explain": "Subjek jamak bags memakai verb dasar create. Creates hanya untuk subjek tunggal, sedangkan creating tanpa be tidak membentuk kalimat lengkap."
+    },
+    {
+     "q": "Which phrase politely acknowledges Daniel's point?",
+     "options": [
+      "Daniel clearly does not care about nature.",
+      "Small sellers should simply pay more.",
+      "Nobody should listen to Daniel.",
+      "Daniel is right that small sellers may face extra costs."
+     ],
+     "answer": 3,
+     "explain": "Kalimat ini mengakui kekhawatiran Daniel sebelum memberi solusi. Pilihan lain menyerang orangnya atau menolak masalah biaya tanpa alasan."
+    },
+    {
+     "q": "Choose the correct sentence with without.",
+     "options": [
+      "Protect nature without punish small businesses.",
+      "Protect nature without punishing small businesses.",
+      "Protect nature without to punish small businesses.",
+      "Protect nature without punishes small businesses."
+     ],
+     "answer": 1,
+     "explain": "Sesudah preposisi without harus verb-ing punishing. Bentuk dasar punish dan punishes salah sesudah preposisi."
+    },
+    {
+     "q": "Which example best supports reducing plastic waste?",
+     "options": [
+      "Cloth bags come in many colors.",
+      "Stores sell food and drinks every day.",
+      "My family carries cloth bags and throws away far less plastic.",
+      "Rivers flow through many cities."
+     ],
+     "answer": 2,
+     "explain": "Contoh ini menunjukkan tindakan nyata dan hasil berkurangnya sampah. Pilihan lain fakta umum yang tidak membuktikan pengurangan sampah."
+    }
+   ]
+  },
+  {
+   "prompt": "Professor: Should secondary students choose some of their subjects?\nAisha: Choice increases motivation because students follow their interests.\nNoah: Basic subjects are important for every student.\nWrite your response. State your opinion, respond to Aisha or Noah, and give a specific example. Write 110 to 140 words.",
+   "writeSec": 600,
+   "targetWords": 125,
+   "framework": [
+    "Pendapat sendiri tentang pilihan mata pelajaran",
+    "Tanggapi Aisha atau Noah dengan nama",
+    "Alasan motivasi atau dasar + contoh spesifik",
+    "Kesimpulan singkat"
+   ],
+   "example": "In my opinion, secondary students should be allowed to choose some of their subjects in the final two years. I agree with Aisha that choice increases motivation, because students work harder when a subject connects to their future plans. For example, my cousin chose design and business instead of advanced chemistry, and she later used those skills to start a small online shop. Noah is right that basic subjects remain important, so mathematics, language, and science should still be required for everyone. This balance protects general knowledge while respecting different talents and interests. It also teaches responsibility because students must think carefully before making decisions. Overall, limited choice prepares students better for both university and work.",
+   "checklist": [
+    "Pendapat disertai batas waktu yang jelas",
+    "Menanggapi teman dengan nama",
+    "Contoh spesifik manfaat pilihan subjek",
+    "Pentingnya subjek dasar diakui",
+    "Kesimpulan menegaskan keseimbangan"
+   ],
+   "questions": [
+    {
+     "q": "Which sentence best introduces an opinion about choosing subjects?",
+     "options": [
+      "Subjects are taught at secondary schools.",
+      "Students have different interests at school.",
+      "Aisha and Noah discussed the timetable.",
+      "Students should be allowed to choose some subjects in the final two years."
+     ],
+     "answer": 3,
+     "explain": "Kalimat ini langsung menjawab pertanyaan profesor dengan posisi dan batasannya. Pilihan terdekat hanya menyebut minat siswa tanpa rekomendasi penulis."
+    },
+    {
+     "q": "Choose the correct sentence about motivation.",
+     "options": [
+      "Choice increase motivation for many students.",
+      "Choice increases motivation for many students.",
+      "Choice increasing motivation for many students.",
+      "Choice is increase motivation for many students."
+     ],
+     "answer": 1,
+     "explain": "Subjek tunggal choice memakai increases dalam present simple. Increase tanpa s dipakai untuk subjek jamak atau sesudah modal."
+    },
+    {
+     "q": "Which sentence uses instead of correctly?",
+     "options": [
+      "She chose design instead of study advanced chemistry.",
+      "She chose design instead to studying advanced chemistry.",
+      "She chose design instead of studying advanced chemistry.",
+      "She chose design instead of studies advanced chemistry."
+     ],
+     "answer": 2,
+     "explain": "Sesudah instead of harus verb-ing studying. Instead to dan studies tidak mengikuti pola preposisi frasa ini."
+    },
+    {
+     "q": "Which example best supports student choice?",
+     "options": [
+      "My cousin chose design and later started a small online shop.",
+      "Schools have many classrooms.",
+      "Mathematics is a basic subject.",
+      "Students usually carry heavy bags."
+     ],
+     "answer": 0,
+     "explain": "Contoh ini menghubungkan pilihan subjek dengan hasil nyata di masa depan. Pilihan lain fakta sekolah yang tidak membuktikan manfaat pilihan."
+    },
+    {
+     "q": "Choose the strongest closing sentence about subject choice.",
+     "options": [
+      "That is all about subjects.",
+      "Overall, limited choice prepares students for university and work.",
+      "Thank you, Professor, for the timetable.",
+      "Basic subjects are basic subjects."
+     ],
+     "answer": 1,
+     "explain": "Kesimpulan ini menegaskan pendapat terbatas penulis dengan kata overall. Pilihan lain kosong atau terdengar seperti penutup surat."
+    }
+   ]
+  },
+  {
+   "prompt": "Professor: Should companies offer flexible working hours?\nRina: Flexibility helps employees manage family duties and commutes.\nCarlos: Teams need shared hours for meetings and quick decisions.\nWrite your response. State your opinion, respond to Rina or Carlos, and give a specific example. Write 110 to 140 words.",
+   "writeSec": 600,
+   "targetWords": 125,
+   "framework": [
+    "Pendapat sendiri tentang jam kerja fleksibel",
+    "Tanggapi Rina atau Carlos dengan nama",
+    "Alasan keluarga atau tim + contoh spesifik",
+    "Kesimpulan singkat"
+   ],
+   "example": "In my opinion, companies should offer flexible working hours whenever the job allows it. I agree with Rina that flexibility helps employees manage family duties and long commutes without reducing their commitment. For example, my aunt starts work at ten after taking her children to school, and she still finishes her reports on time every week. Carlos is right that teams need shared hours for meetings, so companies can set core hours in the middle of the day. This system gives workers freedom while keeping communication clear and predictable for everyone involved. Managers should judge results and deadlines rather than the exact minute someone arrives at the office each morning. Overall, flexible hours can improve both productivity and employee loyalty.",
+   "checklist": [
+    "Pendapat disertai syarat jenis pekerjaan",
+    "Menanggapi teman dengan nama",
+    "Contoh spesifik karyawan dan keluarga",
+    "Kebutuhan jam bersama diakui + solusi",
+    "Kesimpulan menegaskan manfaat"
+   ],
+   "questions": [
+    {
+     "q": "Which sentence states a conditional opinion about flexible hours?",
+     "options": [
+      "Companies should offer flexible hours whenever the job allows it.",
+      "Working hours are part of every job.",
+      "Rina and Carlos work in offices.",
+      "Meetings happen during the day."
+     ],
+     "answer": 0,
+     "explain": "Kalimat ini memberi rekomendasi sekaligus syarat whenever the job allows it. Pilihan lain hanya fakta umum tanpa sikap penulis."
+    },
+    {
+     "q": "Choose the correct sentence about employees and flexibility.",
+     "options": [
+      "Flexibility help employees manage family duties.",
+      "Flexibility helps employees to managing family duties.",
+      "Flexibility helps employees manage family duties.",
+      "Flexibility helping employees manage family duties."
+     ],
+     "answer": 2,
+     "explain": "Subjek tunggal flexibility memakai helps dan pola help someone + verb dasar manage. Help tanpa s salah untuk subjek tunggal ini."
+    },
+    {
+     "q": "Which connector shows a solution after acknowledging Carlos?",
+     "options": [
+      "Carlos is right, because teams never meet.",
+      "Carlos is right, so companies can set core hours.",
+      "Carlos is right, unless companies set core hours.",
+      "Carlos is right, but companies must ignore meetings."
+     ],
+     "answer": 1,
+     "explain": "So menunjukkan akibat atau solusi logis dari kebutuhan jam bersama. Because membalik hubungan sebab, sedangkan unless memberi syarat yang tidak tepat."
+    },
+    {
+     "q": "Which example best supports flexible working hours?",
+     "options": [
+      "Offices usually open in the morning.",
+      "Teams sometimes hold long meetings.",
+      "Reports are important for managers.",
+      "My aunt starts at ten after school drop-off and still meets deadlines."
+     ],
+     "answer": 3,
+     "explain": "Contoh ini menunjukkan fleksibilitas keluarga tanpa menurunkan hasil kerja. Pilihan lain tidak menghubungkan jam fleksibel dengan manfaatnya."
+    },
+    {
+     "q": "Choose the correct sentence with rather than.",
+     "options": [
+      "Judge results rather than watch the clock.",
+      "Judge results rather than watching the clock.",
+      "Judge results rather than watches the clock.",
+      "Judge results rather than to watch the clock."
+     ],
+     "answer": 0,
+     "explain": "Rather than dalam pola ini sejajar dengan verb dasar judge sehingga watch yang tepat. Watching memutus kesejajaran dengan verb pertama."
+    }
+   ]
+  },
+  {
+   "prompt": "Professor: Should governments tax sugary drinks?\nLina: A higher price can encourage healthier choices.\nJames: A tax alone cannot solve obesity.\nWrite your response. State your opinion, respond to Lina or James, and give a specific example. Write 110 to 140 words.",
+   "writeSec": 600,
+   "targetWords": 125,
+   "framework": [
+    "Pendapat sendiri tentang pajak minuman manis",
+    "Tanggapi Lina atau James dengan nama",
+    "Alasan harga atau kesehatan + contoh spesifik",
+    "Kesimpulan singkat"
+   ],
+   "example": "In my opinion, governments should tax sugary drinks to encourage healthier choices. I agree with Lina that a higher price can make people think twice before buying soda every day. For example, after a cafe near my school raised the price of sweet tea, many students began choosing water or unsweetened tea during lunch breaks. James is right that a tax alone cannot solve obesity, because exercise and balanced meals also matter greatly. However, the money from the tax could fund school sports programs and free drinking water stations. It also sends a clear signal that daily sugar is not harmless for children or adults. Overall, a fair tax is one useful tool for protecting public health.",
+   "checklist": [
+    "Pendapat jelas sejak awal",
+    "Menanggapi teman dengan nama",
+    "Contoh spesifik perubahan pilihan minuman",
+    "Keterbatasan pajak diakui dengan sopan",
+    "Kesimpulan tidak berlebihan"
+   ],
+   "questions": [
+    {
+     "q": "Which sentence best states an opinion on a sugary drink tax?",
+     "options": [
+      "Sugary drinks are sold in cafes.",
+      "Governments should tax sugary drinks to encourage healthier choices.",
+      "Lina and James discussed health.",
+      "Obesity is a serious problem."
+     ],
+     "answer": 1,
+     "explain": "Should tax menunjukkan posisi penulis dan tujuannya secara langsung. Pilihan terdekat hanya menyebut masalah obesitas tanpa rekomendasi."
+    },
+    {
+     "q": "Choose the correct sentence about price and choices.",
+     "options": [
+      "A higher price can makes people think twice.",
+      "A higher price can to make people think twice.",
+      "A higher price can make people think twice.",
+      "A higher price cans make people think twice."
+     ],
+     "answer": 2,
+     "explain": "Sesudah modal can harus verb dasar make tanpa s dan tanpa to. Makes salah sesudah modal, dan cans bukan bentuk modal."
+    },
+    {
+     "q": "Which sentence acknowledges James politely?",
+     "options": [
+      "James does not understand health at all.",
+      "Nobody cares about obesity anyway.",
+      "James is right that a tax alone cannot solve obesity.",
+      "James is completely wrong about taxes."
+     ],
+     "answer": 2,
+     "explain": "Kalimat ini mengakui batas pajak sebelum penulis memberi manfaat lain. Pilihan lain menyerang James atau menolak masalahnya."
+    },
+    {
+     "q": "Which example best supports the effect of a higher price?",
+     "options": [
+      "Sweet tea tastes good to many students.",
+      "Cafes sell drinks at lunch.",
+      "Water is available in many places.",
+      "After sweet tea became pricier, students chose water more often."
+     ],
+     "answer": 3,
+     "explain": "Contoh ini menunjukkan perubahan perilaku sesudah harga naik. Pilihan lain fakta umum yang tidak membuktikan pengaruh harga."
+    },
+    {
+     "q": "Choose the best concluding sentence about the drink tax.",
+     "options": [
+      "Overall, a fair tax is one useful tool for public health.",
+      "That is all about sugar.",
+      "Thank you for reading about drinks.",
+      "Taxes are taxes in every country."
+     ],
+     "answer": 0,
+     "explain": "Kesimpulan ini terukur karena menyebut pajak sebagai salah satu alat, bukan solusi tunggal. Pilihan lain kosong atau berhenti tanpa penegasan."
+    }
+   ]
+  },
+  {
+   "prompt": "Professor: Should city centers limit private cars during busy hours?\nSinta: Fewer cars mean cleaner air and safer streets.\nLucas: Some workers need cars to reach their jobs.\nWrite your response. State your opinion, respond to Sinta or Lucas, and give a specific example. Write 110 to 140 words.",
+   "writeSec": 600,
+   "targetWords": 125,
+   "framework": [
+    "Pendapat sendiri tentang batas mobil pribadi",
+    "Tanggapi Sinta atau Lucas dengan nama",
+    "Alasan udara, keamanan, atau akses + contoh",
+    "Kesimpulan singkat"
+   ],
+   "example": "In my opinion, city centers should limit private cars during busy hours. I agree with Sinta that fewer cars mean cleaner air and safer streets for people who walk or cycle. For example, when my city closed one main road to cars on Sundays, families filled the space, small cafes gained customers, and the air felt noticeably fresher. Lucas is right that some workers need cars, so the city must first provide frequent buses and affordable parking near train stations. With good alternatives, a limit becomes fair rather than frustrating for most residents. Emergency vehicles and people with disabilities should always receive special access under any new traffic rule. Overall, streets should serve people, not only vehicles.",
+   "checklist": [
+    "Pendapat disertai batas waktu sibuk",
+    "Menanggapi teman dengan nama",
+    "Contoh spesifik jalan tanpa mobil",
+    "Kebutuhan pekerja diakui + alternatif",
+    "Kesimpulan menegaskan fungsi jalan"
+   ],
+   "questions": [
+    {
+     "q": "Which sentence gives the clearest opinion about city cars?",
+     "options": [
+      "City centers have many streets.",
+      "Cars are used during busy hours.",
+      "City centers should limit private cars during busy hours.",
+      "Sinta and Lucas travel to the city."
+     ],
+     "answer": 2,
+     "explain": "Should limit menyatakan rekomendasi penulis langsung menjawab pertanyaan profesor. Pilihan lain hanya fakta atau ringkasan tanpa posisi."
+    },
+    {
+     "q": "Choose the correct comparative sentence about cleaner city air.",
+     "options": [
+      "Fewer cars mean cleaner air than before.",
+      "Fewer cars mean more clean air that before.",
+      "Fewer cars mean cleanest air than before.",
+      "Fewer cars mean cleaner air that before."
+     ],
+     "answer": 0,
+     "explain": "Kata sifat pendek clean menjadi cleaner dan pasangannya than. Cleanest adalah superlative, sedangkan that bukan pasangan perbandingan."
+    },
+    {
+     "q": "Which phrase gives a fair condition for the limit?",
+     "options": [
+      "With good alternatives, a limit becomes fair.",
+      "Without buses, a limit is always fair.",
+      "Because workers need cars, buses are useless.",
+      "Unless streets are empty, people should walk."
+     ],
+     "answer": 0,
+     "explain": "Frasa with good alternatives menunjukkan syarat agar kebijakan adil. Pilihan lain menolak kebutuhan pekerja atau memberi syarat yang tidak masuk akal."
+    },
+    {
+     "q": "Which example best supports safer, livelier streets?",
+     "options": [
+      "Train stations are near parking areas.",
+      "When a road closed to cars, families and cafes filled the space.",
+      "Workers travel early in the morning.",
+      "Buses can carry many passengers."
+     ],
+     "answer": 1,
+     "explain": "Contoh ini menunjukkan ruang jalan dipakai orang dan usaha kecil. Pilihan lain fakta transportasi yang tidak membuktikan jalan lebih hidup."
+    },
+    {
+     "q": "Choose the strongest closing sentence about city streets.",
+     "options": [
+      "That is everything about traffic.",
+      "Thank you for reading about cars.",
+      "Overall, streets should serve people, not only vehicles.",
+      "Vehicles are vehicles in the city."
+     ],
+     "answer": 2,
+     "explain": "Kesimpulan ini menegaskan nilai di balik pendapat penulis dengan kontras yang jelas. Pilihan lain kosong atau seperti penutup surat."
+    }
+   ]
+  },
+  {
+   "prompt": "Professor: Should news outlets label images created by artificial intelligence?\nDewi: Readers deserve to know whether a picture is real.\nSam: Labels may not stop every false post online.\nWrite your response. State your opinion, respond to Dewi or Sam, and give a specific example. Write 110 to 140 words.",
+   "writeSec": 600,
+   "targetWords": 125,
+   "framework": [
+    "Pendapat sendiri tentang label gambar AI",
+    "Tanggapi Dewi atau Sam dengan nama",
+    "Alasan kepercayaan atau misinformasi + contoh",
+    "Kesimpulan singkat"
+   ],
+   "example": "In my opinion, news outlets should clearly label images created or changed by artificial intelligence. I agree with Dewi that readers deserve to know whether a picture shows a real event or an invented scene. For example, during a recent flood, an old photo from another country spread online and confused many people who were looking for safety information. Sam is right that labels may not stop every false post, but they give careful readers a reason to pause and check the source. Trust is difficult to rebuild once a news organization misleads its audience, even by accident. Overall, honest labels protect both readers and serious journalism in the long term for everyone.",
+   "checklist": [
+    "Pendapat jelas tentang kewajiban label",
+    "Menanggapi teman dengan nama",
+    "Contoh spesifik foto menyesatkan",
+    "Keterbatasan label diakui dengan sopan",
+    "Kesimpulan menegaskan kepercayaan"
+   ],
+   "questions": [
+    {
+     "q": "Which sentence best states an opinion about AI image labels?",
+     "options": [
+      "Images appear in online news every day.",
+      "Dewi and Sam read the news online.",
+      "Artificial intelligence can create pictures.",
+      "News outlets should clearly label AI-created images."
+     ],
+     "answer": 3,
+     "explain": "Should label menunjukkan kewajiban yang direkomendasikan penulis. Pilihan terdekat hanya fakta kemampuan AI tanpa sikap terhadap label."
+    },
+    {
+     "q": "Choose the correct sentence about readers and real pictures.",
+     "options": [
+      "Readers deserve to know whether a picture is real.",
+      "Readers deserves to know whether a picture is real.",
+      "Readers deserve know whether a picture is real.",
+      "Readers deserve to knowing whether a picture is real."
+     ],
+     "answer": 0,
+     "explain": "Subjek jamak readers memakai deserve dan pola deserve to + verb dasar know. Deserves hanya untuk subjek tunggal."
+    },
+    {
+     "q": "Which connector contrasts a limit with a benefit correctly?",
+     "options": [
+      "Labels may not stop every post, because readers pause.",
+      "Labels may not stop every post, so readers never check.",
+      "Labels may not stop every post, but they help readers pause.",
+      "Labels may not stop every post, unless readers pause."
+     ],
+     "answer": 2,
+     "explain": "But menghubungkan keterbatasan label dengan manfaatnya sebagai pertentangan. Because dan so mengubah hubungan menjadi sebab-akibat yang keliru."
+    },
+    {
+     "q": "Which example best supports the need for labels?",
+     "options": [
+      "News websites use many photographs.",
+      "An old flood photo from another country confused people seeking safety news.",
+      "Readers often share posts with friends.",
+      "Artificial intelligence is a new technology."
+     ],
+     "answer": 1,
+     "explain": "Contoh ini menunjukkan akibat nyata gambar menyesatkan saat darurat. Pilihan lain fakta umum tanpa bukti kebingungan pembaca."
+    },
+    {
+     "q": "Choose the best concluding sentence about image labels.",
+     "options": [
+      "That is all about images.",
+      "Thank you, Professor, for the news.",
+      "Pictures are pictures online.",
+      "Overall, honest labels protect readers and serious journalism."
+     ],
+     "answer": 3,
+     "explain": "Kesimpulan ini menegaskan manfaat label bagi dua pihak dengan overall. Pilihan lain kosong atau terdengar seperti penutup surat."
+    }
+   ]
+  },
+  {
+   "prompt": "Professor: Should young adults avoid credit cards?\nFarhan: Easy credit can turn small wishes into expensive debt.\nChloe: Credit cards are convenient and can build a credit history.\nWrite your response. State your opinion, respond to Farhan or Chloe, and give a specific example. Write 110 to 140 words.",
+   "writeSec": 600,
+   "targetWords": 125,
+   "framework": [
+    "Pendapat sendiri tentang kartu kredit anak muda",
+    "Tanggapi Farhan atau Chloe dengan nama",
+    "Alasan utang atau kemudahan + contoh spesifik",
+    "Kesimpulan singkat"
+   ],
+   "example": "In my opinion, young adults should avoid credit cards until they have a stable income and an emergency fund. I agree with Farhan that easy credit can turn small wishes into expensive debt, especially when interest grows every month. For example, my friend bought a phone with installments and later paid much more than the original price because he missed several payments. Chloe is right that cards can be convenient and can build a credit history, but a debit card offers similar convenience with less risk. Young people should first learn to save regularly and track their daily spending carefully. Overall, financial freedom begins with control, not with borrowed money or expensive habits.",
+   "checklist": [
+    "Pendapat disertai syarat kesiapan keuangan",
+    "Menanggapi teman dengan nama",
+    "Contoh spesifik utang cicilan",
+    "Kemudahan kartu diakui + alternatif debit",
+    "Kesimpulan menegaskan kendali keuangan"
+   ],
+   "questions": [
+    {
+     "q": "Which sentence states an opinion with a clear condition?",
+     "options": [
+      "Credit cards are used by young adults.",
+      "Debt is a financial topic.",
+      "Farhan and Chloe discussed money.",
+      "Young adults should avoid credit cards until they have stable income."
+     ],
+     "answer": 3,
+     "explain": "Kalimat ini memberi posisi sekaligus syarat until they have stable income. Pilihan terdekat hanya menyebut topik utang tanpa rekomendasi."
+    },
+    {
+     "q": "Choose the correct sentence about easy credit.",
+     "options": [
+      "Easy credit can turns wishes into debt.",
+      "Easy credit can turn wishes into debt.",
+      "Easy credit can to turn wishes into debt.",
+      "Easy credit cans turn wishes into debt."
+     ],
+     "answer": 1,
+     "explain": "Sesudah modal can harus verb dasar turn. Turns memakai s sehingga salah sesudah modal, dan cans bukan bentuk yang benar."
+    },
+    {
+     "q": "Which sentence responds to Chloe politely?",
+     "options": [
+      "Chloe is right about convenience, but debit cards carry less risk.",
+      "Chloe clearly loves debt and danger.",
+      "Nobody should listen to Chloe about money.",
+      "Chloe does not understand young adults at all."
+     ],
+     "answer": 0,
+     "explain": "Kalimat ini mengakui sisi benar Chloe lalu memberi alternatif yang lebih aman. Pilihan lain menyerang orangnya, bukan idenya."
+    },
+    {
+     "q": "Which example best supports the danger of easy credit?",
+     "options": [
+      "Phones are popular with young adults.",
+      "Debit cards are accepted in many stores.",
+      "My friend missed installments and paid far more than the phone price.",
+      "Banks send monthly statements."
+     ],
+     "answer": 2,
+     "explain": "Contoh ini menunjukkan biaya nyata dari cicilan yang terlambat. Pilihan lain fakta umum yang tidak membuktikan bahaya utang."
+    },
+    {
+     "q": "Choose the correct sentence with until.",
+     "options": [
+      "Avoid credit cards until you will have stable income.",
+      "Avoid credit cards until you having stable income.",
+      "Avoid credit cards until you has stable income.",
+      "Avoid credit cards until you have stable income."
+     ],
+     "answer": 3,
+     "explain": "Klausa until untuk syarat masa depan memakai present simple have. Will tidak dipakai dalam klausa waktu seperti ini, dan has salah untuk subjek you."
+    }
+   ]
+  },
+  {
+   "prompt": "Professor: Should every child play a team sport?\nBudi: Team sports teach cooperation and respect for rules.\nEmma: Some children prefer music, art, or individual sports.\nWrite your response. State your opinion, respond to Budi or Emma, and give a specific example. Write 110 to 140 words.",
+   "writeSec": 600,
+   "targetWords": 125,
+   "framework": [
+    "Pendapat sendiri tentang olahraga tim anak",
+    "Tanggapi Budi atau Emma dengan nama",
+    "Alasan kerja sama atau pilihan + contoh",
+    "Kesimpulan singkat"
+   ],
+   "example": "In my opinion, every child should have the chance to play a team sport, but no child should be forced into one. I agree with Budi that team sports teach cooperation, patience, and respect for rules in a natural way. For example, my younger brother became more confident after joining a school football team, because he learned to communicate and support his teammates during difficult matches. Emma is right that some children prefer music, art, or individual sports, and those choices deserve equal respect from parents and teachers. Schools should therefore offer several activities and let children discover what they truly enjoy. Overall, healthy movement matters more than one particular sport.",
+   "checklist": [
+    "Pendapat seimbang antara kesempatan dan paksaan",
+    "Menanggapi teman dengan nama",
+    "Contoh spesifik manfaat tim",
+    "Pilihan anak lain diakui setara",
+    "Kesimpulan menegaskan gerak sehat"
+   ],
+   "questions": [
+    {
+     "q": "Which sentence gives a balanced opinion about team sports?",
+     "options": [
+      "Every child should have the chance to play, but none should be forced.",
+      "Team sports are played at many schools.",
+      "Budi and Emma like different activities.",
+      "Children need exercise every week."
+     ],
+     "answer": 0,
+     "explain": "Kalimat ini menyatakan dukungan sekaligus batas paksaan sehingga pendapatnya seimbang. Pilihan terdekat hanya fakta kebutuhan olahraga tanpa posisi tentang tim."
+    },
+    {
+     "q": "Choose the correct sentence about what team sports teach.",
+     "options": [
+      "Team sports teaches cooperation and patience.",
+      "Team sports teach cooperation and patience.",
+      "Team sports teaching cooperation and patience.",
+      "Team sports to teach cooperation and patience."
+     ],
+     "answer": 1,
+     "explain": "Subjek jamak sports memakai verb dasar teach. Teaches hanya untuk subjek tunggal, sedangkan teaching tanpa be tidak lengkap."
+    },
+    {
+     "q": "Which phrase acknowledges Emma's point fairly?",
+     "options": [
+      "Emma simply dislikes all sports.",
+      "Those choices deserve equal respect.",
+      "Music and art are not real activities.",
+      "Parents should ignore children's preferences."
+     ],
+     "answer": 1,
+     "explain": "Kalimat ini mengakui pilihan lain setara sebelum kesimpulan penulis. Pilihan lain meremehkan pilihan anak dan tidak akademik."
+    },
+    {
+     "q": "Which example best supports the value of a team sport?",
+     "options": [
+      "Football teams wear matching uniforms.",
+      "Schools have fields and courts.",
+      "Music lessons happen after class.",
+      "My brother grew confident by supporting teammates in difficult matches."
+     ],
+     "answer": 3,
+     "explain": "Contoh ini menunjukkan perubahan percaya diri lewat kerja sama tim. Pilihan lain fakta fasilitas atau kegiatan tanpa bukti manfaat tim."
+    },
+    {
+     "q": "Choose the correct comparative sentence about healthy movement.",
+     "options": [
+      "Healthy movement matters more than one particular sport.",
+      "Healthy movement matters more that one particular sport.",
+      "Healthy movement matters most than one particular sport.",
+      "Healthy movement matters much than one particular sport."
+     ],
+     "answer": 0,
+     "explain": "Perbandingan memakai more than untuk menyatakan lebih penting. Most adalah superlative dan that bukan pasangan perbandingan."
+    }
+   ]
+  },
+  {
+   "prompt": "Professor: Should museums offer free admission to students?\nLaras: Art and history should not depend on family income.\nOliver: Museums need money for staff and maintenance.\nWrite your response. State your opinion, respond to Laras or Oliver, and give a specific example. Write 110 to 140 words.",
+   "writeSec": 600,
+   "targetWords": 125,
+   "framework": [
+    "Pendapat sendiri tentang museum gratis pelajar",
+    "Tanggapi Laras atau Oliver dengan nama",
+    "Alasan akses atau biaya + contoh spesifik",
+    "Kesimpulan singkat"
+   ],
+   "example": "In my opinion, museums should offer free admission to students on certain days each month. I agree with Laras that art and history should not be available only to families who can pay for tickets. For example, when our school visited a local museum for free, students who had never seen traditional paintings asked many questions and later created their own artwork in class. Oliver is right that museums need money for staff and maintenance, so free days should be planned carefully and supported by sponsors or the city. A limited program can welcome more young visitors without harming the museum. Overall, free student days are an investment in culture and curiosity.",
+   "checklist": [
+    "Pendapat disertai batas hari tertentu",
+    "Menanggapi teman dengan nama",
+    "Contoh spesifik kunjungan sekolah",
+    "Kebutuhan biaya museum diakui + dukungan",
+    "Kesimpulan menegaskan investasi budaya"
+   ],
+   "questions": [
+    {
+     "q": "Which sentence best states an opinion about museum admission?",
+     "options": [
+      "Museums display art and history.",
+      "Students sometimes visit museums with schools.",
+      "Museums should offer free admission to students on certain days.",
+      "Laras and Oliver discussed tickets."
+     ],
+     "answer": 2,
+     "explain": "Should offer menyatakan rekomendasi penulis dengan batas hari tertentu. Pilihan terdekat hanya fakta kunjungan tanpa sikap tentang gratis."
+    },
+    {
+     "q": "Choose the correct sentence about access to art.",
+     "options": [
+      "Art should not depends on family income.",
+      "Art should not depend on family income.",
+      "Art should not to depend on family income.",
+      "Art should not depending on family income."
+     ],
+     "answer": 1,
+     "explain": "Sesudah modal should harus verb dasar depend. Depends memakai s sehingga salah sesudah modal."
+    },
+    {
+     "q": "Which sentence acknowledges Oliver politely?",
+     "options": [
+      "Oliver only cares about money, as usual.",
+      "Nobody should fund museums at all.",
+      "Oliver is right that museums need money for staff and maintenance.",
+      "Oliver does not understand students."
+     ],
+     "answer": 2,
+     "explain": "Kalimat ini mengakui kebutuhan biaya museum sebelum memberi solusi dukungan. Pilihan lain menyerang Oliver atau menolak kebutuhan nyata museum."
+    },
+    {
+     "q": "Which example best supports free student admission?",
+     "options": [
+      "Museums have quiet rooms for paintings.",
+      "Tickets are sold at the entrance.",
+      "Sponsors sometimes support city programs.",
+      "Students who had never seen traditional paintings asked many questions."
+     ],
+     "answer": 3,
+     "explain": "Contoh ini menunjukkan akses baru memicu rasa ingin tahu siswa. Pilihan lain fakta museum yang tidak membuktikan manfaat gratis."
+    },
+    {
+     "q": "Choose the strongest closing sentence about free museum days.",
+     "options": [
+      "That is all about museums.",
+      "Overall, free student days invest in culture and curiosity.",
+      "Thank you for reading about art.",
+      "Students are students at school."
+     ],
+     "answer": 1,
+     "explain": "Kesimpulan ini menegaskan nilai jangka panjang pendapat penulis. Pilihan lain kosong atau terdengar seperti penutup surat."
+    }
+   ]
+  }
+ ]
 }

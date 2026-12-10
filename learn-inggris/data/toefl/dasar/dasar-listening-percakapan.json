@@ -108,6 +108,86 @@
       {
         "title": "Joining the Photography Club",
         "transcript": "Student: Excuse me, is this the table for the photography club? I saw your exhibition in the student union last week. Staff: Yes, welcome. Are you interested in joining, or do you want information about our workshops? Student: Both, actually. I own a camera, but I have only used automatic settings. Staff: Our beginner workshop meets on Tuesday evenings. Members can also borrow tripods and lenses from the club room. Student: Do I need to submit photographs before I can become a member? Staff: No. Membership is open to all students. Later, if you want your work in the spring exhibition, you submit three photographs for selection. Student: That sounds encouraging. I will sign up today and attend the first workshop next Tuesday."
+      },
+      {
+        "title": "Renewing a Merit Scholarship",
+        "transcript": "Student: Good morning. I received a merit scholarship this year, and I want to know what I must do to renew it for next year. Staff: You need to keep a grade point average of at least 3.2 and complete thirty credits during the academic year. Student: My average is 3.4 now, but I only completed fourteen credits last semester because I dropped one course. Staff: That is still fine if you complete sixteen credits this spring. You must also submit the renewal form by March 15. Student: Do I need another recommendation letter from a professor? Staff: No, a recommendation is not required for renewal, but your adviser must sign the form. Student: I am meeting my adviser on Thursday, so I can ask for the signature then. Staff: Good. Bring the signed form to this office, and we will send you a decision by April 10. Student: Thank you. I feel less worried now that I know the exact requirements."
+      },
+      {
+        "title": "Reserving a Microscope in the Science Lab",
+        "transcript": "Student: Excuse me, I need a microscope for my botany project. Can I reserve one for Friday afternoon? Staff: Friday is completely full because three classes have laboratory sessions. Thursday from one to three is still open in Room 305. Student: Thursday works. My slides of leaf cells are due on Monday, and I need about ninety minutes to finish my drawings. Staff: I will reserve microscope number six for you. Please bring your lab notebook and safety goggles, and arrive ten minutes early to check the lenses. Student: What if I need to cancel because of a class change? Staff: Cancel at least twenty-four hours before your reservation so another student can use the time. Student: That is reasonable. I will set a reminder for Wednesday afternoon. Staff: Good. Your reservation is confirmed for Thursday at one o'clock."
+      },
+      {
+        "title": "Applying for a Summer Internship",
+        "transcript": "Student: I am interested in the summer internship with the local environmental organization, but I am not sure I qualify. Advisor: The internship lasts twelve weeks and includes field surveys of river plants. You need a grade point average of at least 3.0 and one course in ecology. Student: My average is 3.3, and I finished ecology last fall. However, I do not have a car. Advisor: That is not a problem. The team meets at the campus gate, and the organization provides a van for field trips. Student: What materials must I submit by February 28? Advisor: A resume, a cover letter, and your transcript. There is also a stipend of fifteen hundred dollars for the summer. Student: I have a resume, but my cover letter is weak. Advisor: Draft it by Monday, and I will review it with you before you apply. Student: Thank you. I will request my transcript today and start the letter tonight."
+      },
+      {
+        "title": "Buying a Campus Parking Permit",
+        "transcript": "Student: I just bought a used car, and I need a parking permit before classes start next week. Staff: Do you live in a dormitory, or do you drive from home each day? Student: I live in West Hall, so I need overnight parking near my dormitory. Staff: Then Lot B is the right choice. It costs one hundred eighty dollars for the semester and is two minutes from West Hall. Lot A is only for faculty. Student: My car is in the visitor lot now, and that costs five dollars a day. Staff: You should move it soon. Register your license plate online today, pay by card, and pick up the permit sticker here on Friday. Student: Will the sticker be valid during the winter break? Staff: Yes, it is valid until the end of the spring semester, including breaks. Student: Perfect. I will register the plate this afternoon and move the car after I get the sticker."
+      },
+      {
+        "title": "Making an Appointment at the Campus Clinic",
+        "transcript": "Student: Hello, I have had a sore throat and a cough for three days, and I would like to see a nurse. Staff: Do you have a fever, or are you having trouble breathing? Student: I do not have a fever, and I can breathe normally, but my throat hurts when I swallow. Staff: We have an appointment today at four twenty with Nurse Patel. Please arrive fifteen minutes early and bring your student identification and insurance card. Student: I have a chemistry lab tomorrow morning. If I am still sick, can the clinic give me a note? Staff: Yes, after your visit we can provide a note for your professor. The nurse will decide whether you need medicine. Student: That helps. I was worried about missing the lab without an explanation. Staff: Your appointment is booked. Drink water, rest your voice, and come at four oh five. Student: Thank you. I will bring both cards and arrive early."
+      },
+      {
+        "title": "Replacing a Lost Bus Pass",
+        "transcript": "Student: I lost my bus pass yesterday on Route 7, and I need it to reach my internship on Tuesdays and Thursdays. Staff: I am sorry to hear that. We can deactivate the old pass so nobody else can use it. A replacement costs ten dollars. Student: There was still about twenty-three dollars of credit on the pass. Will I lose that money? Staff: No, we will transfer the remaining credit to your new pass. It will be ready tomorrow morning. Student: But I have my internship tomorrow at nine. How can I ride the bus? Staff: I will give you a temporary pass that works for three days. Please show your student identification when you use it. Student: Thank you. Our office visit today saved my week. Staff: We are open until six this evening, so you can pay now and pick up the new pass tomorrow. Student: I will pay by card right away."
+      },
+      {
+        "title": "Joining a Waitlist for a Full Course",
+        "transcript": "Student: I tried to register for Psychology 201, but the course is full. I need it before I can take advanced psychology next year. Advisor: You are fourth on the waitlist. Usually two or three students drop during the first week, but I cannot promise you a seat. Student: There is an online section, but it meets during my work shift on Wednesday evenings. Advisor: Then stay on the waitlist and also enroll in Sociology 150 as a backup. If a psychology seat opens before January 20, you can drop sociology without a fee. Student: Should I attend the first psychology lecture even without a seat? Advisor: Yes, attend and introduce yourself to the professor. Check your email every morning, because waitlist offers expire after twenty-four hours. Student: That plan makes sense. I will join the waitlist today and register for sociology as well. Advisor: Good. Come back on January 20 if you still have no seat, and we will adjust your plan."
+      },
+      {
+        "title": "Checking a Meal Plan Balance",
+        "transcript": "Student: Excuse me, my meal card was declined at lunch today. I thought my meal plan was unlimited. Staff: Let me check. You chose the flexible plan, so you have eighteen dollars left. A regular lunch costs nine dollars. Student: That means I only have enough for two lunches, but six weeks of classes remain. Staff: You can add money in blocks of fifty dollars. If you add one hundred dollars by Sunday, you receive a ten percent bonus. Student: I usually eat lunch on campus five days a week and cook in my dormitory on weekends. Staff: Then one hundred dollars plus the bonus should cover about twelve lunches. You may need one more block later. Student: I was surprised, but at least I understand the plan now. Staff: Your three guest passes are still unused, and added money remains valid until the end of spring. Student: I will add one hundred dollars today and keep the guest passes for my parents' visit."
+      },
+      {
+        "title": "Reserving a Court at the Sports Center",
+        "transcript": "Student: Hello, I would like to reserve a badminton court for Saturday morning. Three friends and I want to play together. Staff: Court 2 is available from ten to eleven. Courts 1 and 3 are booked by the university team. Student: Ten o'clock is perfect. We are beginners, so we do not own rackets. Can we rent equipment? Staff: Yes, racket rental is three dollars per person, and shuttlecocks are included. Please bring your student identification cards and arrive ten minutes early. Student: What if one friend cannot come? Staff: You can still play with three people. If you cancel the whole reservation, please do so at least two hours before ten. Student: That sounds fair. I was nervous about asking because we have never played here. Staff: Beginners are welcome. I will book Court 2 for Saturday at ten under your name. Student: Thank you. I will tell my friends to arrive at nine fifty."
+      },
+      {
+        "title": "Ordering a Graduation Gown",
+        "transcript": "Student: I need to order my graduation gown, but I am not sure which size to choose. Staff: How tall are you? The gowns are sized by height rather than by shirt size. Student: I am five feet six inches tall. I also need tickets for my family. Six people want to come. Staff: A medium gown will fit you. Each graduate receives four guest tickets. You can join the extra ticket list, and we will announce available tickets on April 25. Student: The ceremony is on May 18, correct? Staff: Yes. Pick up your gown and tickets at the student union on May 8. The forty-five dollar fee is already included in your graduation charge. Student: I hope my grandparents can attend, so the extra tickets matter to me. Staff: Many students return unused tickets, so your chance is good. Please return the gown within three days after the ceremony. Student: I will order the medium today and join the extra ticket list."
+      },
+      {
+        "title": "Requesting Help with a Noisy Roommate",
+        "transcript": "Student: I need some advice. My roommate plays online games with friends until two in the morning, and I have classes at eight. Staff: Have you spoken with your roommate about quiet hours? Student: Yes, twice. He apologized, but the noise started again after a few days. I am tired, although I do not want a big conflict. Staff: Dormitory quiet hours begin at eleven at night. I can arrange a mediation meeting with both of you on Thursday at seven. Student: Will mediation force us to change rooms? Staff: No. First we try to agree on a schedule. If the problem continues, you may request a room change, but single rooms are full this semester. Student: A schedule would be best. He could use headphones and finish voice chat by eleven. Staff: That is a reasonable proposal to bring on Thursday. I will invite your roommate today. Student: Thank you. I will write down my class times before the meeting."
+      },
+      {
+        "title": "Printing a Research Poster",
+        "transcript": "Student: I need to print a research poster for a conference next week. Can your center print large posters? Staff: Yes. The standard size is thirty-six by forty-eight inches. We need your file as a PDF by Wednesday at noon. Student: My poster is ready, but I am worried that the colors will look different when printed. Staff: We can print a small proof tomorrow morning so you can check the colors and text size. The full poster will be ready Friday at nine. Student: How much does it cost? My department gave me a payment code. Staff: The price is twenty-eight dollars, and we can charge it to your department with that code. Please make sure the fonts are embedded in the PDF. Student: I will check the fonts tonight and send the file before Wednesday. Staff: Good. After you approve the proof, we will print the final poster on thick paper. Student: Thank you. I will come tomorrow to look at the proof."
+      },
+      {
+        "title": "Getting Help at the Math Tutoring Center",
+        "transcript": "Student: Excuse me, I am struggling with derivatives in calculus, and we have a quiz next Monday. Staff: You came to the right place. Tutors are available Monday through Thursday from three to eight in the evening. Student: Do I need an appointment, or can I just walk in? Staff: Walk-ins are welcome. Each session lasts about thirty minutes. Please bring your homework and show the problems you already attempted. Student: I feel embarrassed because my classmates seem to understand faster than I do. Staff: Many students feel that way. A tutor will not simply give answers; she will ask questions so you can find each step yourself. Student: That sounds better than copying solutions. Can I come today at four? Staff: Yes. Bring your textbook and the three problems you marked as difficult. Student: I will come at four and try the problems again before the session."
+      },
+      {
+        "title": "Applying to Be a Research Assistant",
+        "transcript": "Student: Professor Nguyen, I saw your notice for a research assistant on the oral history project. I would like to apply. Professor: The assistant will transcribe interviews with retired teachers for about eight hours a week. Have you taken the research methods course? Student: Yes, I earned a B plus in methods last semester, and I type accurately. Professor: That meets our requirement. The position starts in February and pays twelve dollars an hour. Student: I have classes on Monday and Wednesday mornings, but I am free on Tuesday and Thursday afternoons. Professor: Those afternoons work well because our interview recordings arrive then. Please submit an application and a short writing sample by Friday. Student: Should the writing sample be from the methods course? Professor: Yes, choose a paper that shows careful use of evidence. Interviews will be held next week. Student: I will submit both documents on Thursday and prepare for the interview."
+      },
+      {
+        "title": "Replacing a Student ID Card",
+        "transcript": "Student: I lost my student identification card at the gym yesterday. I need it for my dormitory and meal plan. Staff: We can deactivate the lost card immediately so nobody else can use your meal plan. A replacement card costs fifteen dollars. Student: How long will the new card take? I have an early class tomorrow. Staff: The new card will be ready in one hour. Until then, I will give you a temporary card for the dormitory door. Student: Do I need any documents to prove who I am? Staff: Yes, please show a passport or driver's license. Our office closes at five today. Student: I have my driver's license with me. I was worried someone would spend my meal money. Staff: That is why deactivation is the first step. Pay at the counter, and return for the new card at three. Student: Thank you. I will pay now and keep the temporary card in my wallet."
+      },
+      {
+        "title": "Picking Up a Textbook Order",
+        "transcript": "Student: Hello, I ordered a chemistry textbook online last week. Is my order ready for pickup? Staff: Let me check your order number. The textbook is here, but the workbook that goes with it will arrive on Monday. Student: My chemistry class starts tomorrow. Can I take the textbook today and return for the workbook? Staff: Yes. Please show your student identification at the pickup counter, which closes at seven this evening. Student: What if I discover that I bought the wrong edition? Staff: You may return unopened books within fourteen days with your receipt. Opened workbooks cannot be returned. Student: I will keep the workbook wrapped until my professor confirms the edition. Staff: That is wise. I will note on your order that the workbook pickup is still pending. Student: Thank you. I will collect the textbook now and come back on Monday afternoon."
+      },
+      {
+        "title": "Booking a Room for a Club Event",
+        "transcript": "Student: I am organizing a debate club workshop and need a room for about forty students on Saturday, April 12. Staff: Room 204 in the student union seats fifty people and is available that day. A projector is included. Student: That size is perfect. Can we bring sandwiches for lunch? Staff: Food is allowed only in the lobby, not inside Room 204. You may set up thirty minutes before the workshop begins. Student: Our workshop starts at ten, so we will arrive at nine thirty. What form do I need? Staff: Submit the room request form by March 28 and list the projector as equipment. Student: I was worried the room would be too small for group practice. Staff: With fifty seats, you will have space for small groups along the walls. Student: Great. I will submit the form today and tell members that lunch will be in the lobby."
+      },
+      {
+        "title": "Asking About a Makeup Exam",
+        "transcript": "Student: Professor Garcia, I will present my research at a conference on Friday, the same day as our midterm exam. May I take a makeup exam? Professor: Thank you for telling me a week in advance. Students who notify me early may take the makeup on Monday at nine in my office. Student: Will the makeup cover the same material as Friday's exam? Professor: Yes, it covers the same chapters, but the questions will be in essay form rather than multiple choice. Student: I prefer essays, so that is fine. Do you need proof of the conference? Professor: Please bring your conference acceptance letter tomorrow. That keeps the policy fair for everyone. Student: I was nervous about asking, but I did not want to miss either opportunity. Professor: You handled it responsibly. Study the same chapters and arrive at nine on Monday. Student: Thank you. I will bring the letter tomorrow and prepare this weekend."
+      },
+      {
+        "title": "Registering a Bicycle on Campus",
+        "transcript": "Student: I brought a bicycle to campus this semester. Do I need to register it with the university? Staff: Registration is free and strongly recommended. We record the serial number and give you a sticker for the frame. Student: How does registration help if my bicycle is stolen? Staff: Campus police can identify the bicycle quickly if it is found. Registration is valid for two years. Student: I only have a thin cable lock. Is that safe enough near the library? Staff: A U-lock is much stronger. The campus bookstore sells one for twenty-five dollars. Please use the metal racks, not trees or railings. Student: I did not know about the rack rule. I will register today and buy a U-lock. Staff: Bring your student identification and the serial number, which is usually under the frame. Student: Thank you. I will check the number this afternoon and return with both items."
+      },
+      {
+        "title": "Reviewing a Resume Before the Career Fair",
+        "transcript": "Student: I am attending the career fair on Thursday, but I am nervous about speaking with employers. Advisor: Let us review your resume first. It should fit on one page, and your tutoring experience is a strong point. Student: Should I keep my high school activities? I graduated three years ago. Advisor: Remove them and describe your tutoring with numbers, for example how many students you helped each week. Student: I tutored twelve students in writing last semester. Advisor: Perfect. The fair runs from ten to two in the gymnasium, with sixty employers. Bring fifteen printed copies of your resume. Student: What should I say when I approach a table? Advisor: Prepare a thirty-second introduction about your major and the kind of internship you want. We can practice on Wednesday. Student: That would help my confidence. I will revise the resume tonight and bring it tomorrow. Advisor: Good. Then we will practice your introduction before Thursday."
       }
     ],
     "questions": [
@@ -710,6 +790,1206 @@
         "answer": 2,
         "explain": "Bukti: ia berkata will sign up today and attend the first workshop next Tuesday. Tiga foto adalah syarat pameran nanti, bukan pendaftaran.",
         "audio": 9
+      },
+      {
+        "q": "Why does the student visit the scholarship office?",
+        "options": [
+          "To learn how to renew her merit scholarship",
+          "To apply for a campus job",
+          "To complain about her grades",
+          "To ask for a recommendation letter"
+        ],
+        "answer": 0,
+        "explain": "Bukti: ia membuka percakapan dengan keinginan mengetahui syarat renew scholarship untuk tahun depan. Surat rekomendasi justru ia tanyakan sebagai syarat, bukan tujuan kunjungan, dan staf berkata surat itu tidak diperlukan.",
+        "audio": 10
+      },
+      {
+        "q": "What grade point average must the student maintain?",
+        "options": [
+          "At least 3.4",
+          "At least 3.2",
+          "Exactly 3.0",
+          "At least 2.8"
+        ],
+        "answer": 1,
+        "explain": "Bukti: staf menyebut average of at least 3.2 sebagai syarat perpanjangan. Angka 3.4 adalah rata-rata mahasiswa saat ini, bukan batas minimumnya.",
+        "audio": 10
+      },
+      {
+        "q": "How many credits must she complete this spring?",
+        "options": [
+          "Fourteen credits",
+          "Thirty credits",
+          "Sixteen credits",
+          "Ten credits"
+        ],
+        "answer": 2,
+        "explain": "Bukti: ia menyelesaikan empat belas kredit semester lalu, sehingga staf berkata ia perlu sixteen credits musim semi ini agar totalnya tiga puluh. Empat belas adalah capaian lama, bukan kebutuhan barunya.",
+        "audio": 10
+      },
+      {
+        "q": "How does the student feel at the end of the conversation?",
+        "options": [
+          "Angry because she dropped a course",
+          "Confused about the deadline",
+          "Certain that she has lost the scholarship",
+          "Relieved because the requirements are clear"
+        ],
+        "answer": 3,
+        "explain": "Sikap: ia berkata feel less worried setelah mengetahui syarat pastinya, jadi ia lega. Ia tidak marah; mata kuliah yang dibatalkan hanya menjelaskan jumlah kredit semester lalu.",
+        "audio": 10
+      },
+      {
+        "q": "What will the student ask her adviser to do on Thursday?",
+        "options": [
+          "Sign the renewal form",
+          "Write a recommendation letter",
+          "Change her spring courses",
+          "Send the decision by April 10"
+        ],
+        "answer": 0,
+        "explain": "Bukti: tanda tangan adviser wajib ada pada formulir dan ia bertemu adviser hari Kamis. Keputusan April 10 dikirim kantor beasiswa, bukan oleh adviser.",
+        "audio": 10
+      },
+      {
+        "q": "What does the student want to reserve?",
+        "options": [
+          "A room for a biology lecture",
+          "A microscope for a botany project",
+          "Safety goggles for a chemistry class",
+          "Slides for a history presentation"
+        ],
+        "answer": 1,
+        "explain": "Bukti: ia meminta microscope untuk proyek botani dan perlu menggambar sel daun. Kacamata keselamatan hanya barang yang harus dibawa, bukan yang dipesan.",
+        "audio": 11
+      },
+      {
+        "q": "Why can the student not use a microscope on Friday afternoon?",
+        "options": [
+          "Room 305 is closed for repairs",
+          "All microscopes are broken",
+          "The staff member is away on Friday",
+          "Three classes have laboratory sessions then"
+        ],
+        "answer": 3,
+        "explain": "Bukti: staf berkata Friday is completely full because three classes have laboratory sessions. Tidak ada keterangan alat rusak atau ruangan diperbaiki.",
+        "audio": 11
+      },
+      {
+        "q": "What can be inferred about the student's schedule?",
+        "options": [
+          "She can adjust her plan to Thursday",
+          "She must finish the project on Friday",
+          "She has no class on Monday",
+          "She needs the microscope all weekend"
+        ],
+        "answer": 0,
+        "explain": "Inferensi: ia langsung menerima Kamis pukul satu sampai tiga karena gambarnya baru due Senin. Jadi jadwalnya fleksibel, bukan terkunci pada Jumat.",
+        "audio": 11
+      },
+      {
+        "q": "What is the staff member's attitude toward the cancellation rule?",
+        "options": [
+          "Strict, because cancellations are never allowed",
+          "Uncertain, because the rule changes daily",
+          "Practical, because another student may need the time",
+          "Annoyed, because the student asked about cancelling"
+        ],
+        "answer": 2,
+        "explain": "Sikap: staf menjelaskan pembatalan 24 jam sebelumnya agar mahasiswa lain bisa memakai waktunya, jadi alasannya praktis. Ia tidak melarang pembatalan sama sekali.",
+        "audio": 11
+      },
+      {
+        "q": "What will the student do on Wednesday afternoon?",
+        "options": [
+          "Submit her leaf drawings",
+          "Check a reminder about the reservation",
+          "Return microscope number six",
+          "Attend a laboratory session"
+        ],
+        "answer": 1,
+        "explain": "Bukti: ia berkata akan memasang pengingat untuk Rabu sore, sehari sebelum reservasi Kamis. Gambar daun baru dikumpulkan Senin.",
+        "audio": 11
+      },
+      {
+        "q": "What kind of internship is the student considering?",
+        "options": [
+          "A teaching job at a local school",
+          "A research position in a hospital",
+          "A summer internship with an environmental organization",
+          "A part-time job in the campus cafe"
+        ],
+        "answer": 2,
+        "explain": "Bukti: magang itu di organisasi lingkungan lokal dengan survei lapangan tanaman sungai. Pekerjaan kafe kampus adalah tema lama dan tidak disebut di sini.",
+        "audio": 12
+      },
+      {
+        "q": "What qualification does the student already meet?",
+        "options": [
+          "She has completed an ecology course",
+          "She owns a car for field trips",
+          "She has worked for the organization before",
+          "She has written a strong cover letter"
+        ],
+        "answer": 0,
+        "explain": "Bukti: ia selesai ecology last fall dan rata-ratanya 3.3, di atas syarat 3.0. Ia justru mengaku tidak punya mobil dan surat lamarannya lemah.",
+        "audio": 12
+      },
+      {
+        "q": "How will the student travel to field survey sites?",
+        "options": [
+          "By bus from her apartment",
+          "In her own car",
+          "On foot from the campus gate",
+          "In a van provided by the organization"
+        ],
+        "answer": 3,
+        "explain": "Bukti: tim berkumpul di gerbang kampus dan organisasi menyediakan van. Gerbang kampus adalah titik kumpul, bukan berarti mereka berjalan kaki ke lokasi survei.",
+        "audio": 12
+      },
+      {
+        "q": "What can be inferred about the student?",
+        "options": [
+          "She does not want to work outdoors",
+          "She is interested but unsure about her application",
+          "She has already been accepted",
+          "She thinks the stipend is too small"
+        ],
+        "answer": 1,
+        "explain": "Inferensi: ia tertarik tetapi membuka dengan not sure I qualify dan mengaku surat lamarannya lemah. Ia belum diterima; ia baru akan melamar.",
+        "audio": 12
+      },
+      {
+        "q": "What will the advisor do on Monday?",
+        "options": [
+          "Submit the application for her",
+          "Order her transcript",
+          "Review the student's cover letter draft",
+          "Drive her to a field site"
+        ],
+        "answer": 2,
+        "explain": "Bukti: adviser berkata draft it by Monday, and I will review it with you. Transkrip diminta sendiri oleh mahasiswa hari ini.",
+        "audio": 12
+      },
+      {
+        "q": "Why does the student need a parking permit?",
+        "options": [
+          "He works as a faculty member",
+          "He lost his visitor pass",
+          "He drives visitors around campus",
+          "He bought a car and lives in a dormitory"
+        ],
+        "answer": 3,
+        "explain": "Bukti: ia baru membeli mobil bekas dan tinggal di West Hall sehingga butuh parkir malam. Lot A khusus fakultas, jadi ia bukan staf pengajar.",
+        "audio": 13
+      },
+      {
+        "q": "Which parking lot does the staff member recommend?",
+        "options": [
+          "Lot A near the faculty offices",
+          "The visitor lot",
+          "Lot B near West Hall",
+          "A lot outside the city"
+        ],
+        "answer": 2,
+        "explain": "Bukti: staf berkata Lot B is the right choice, dua menit dari West Hall. Lot pengunjung hanya tempat sementara berbayar lima dolar per hari.",
+        "audio": 13
+      },
+      {
+        "q": "How much does the recommended permit cost?",
+        "options": [
+          "Five dollars for the semester",
+          "One hundred eighty dollars for the semester",
+          "Eighty dollars per month",
+          "Two hundred dollars per week"
+        ],
+        "answer": 1,
+        "explain": "Bukti: harga Lot B disebut one hundred eighty dollars for the semester. Lima dolar adalah tarif harian lot pengunjung, pengecoh terdekatnya.",
+        "audio": 13
+      },
+      {
+        "q": "What can be inferred about the student's current parking situation?",
+        "options": [
+          "It is temporary and more expensive over time",
+          "It is free during the semester",
+          "It is reserved for dormitory students",
+          "It will remain valid all spring"
+        ],
+        "answer": 0,
+        "explain": "Inferensi: mobilnya di lot pengunjung seharga lima dolar per hari, sehingga staf menyuruh segera memindahkannya. Izin yang berlaku sampai akhir musim semi adalah stiker baru, bukan lot pengunjung.",
+        "audio": 13
+      },
+      {
+        "q": "What must the student do online today?",
+        "options": [
+          "Reserve a dormitory room",
+          "Pay a parking ticket",
+          "Choose a faculty lot",
+          "Register his license plate"
+        ],
+        "answer": 3,
+        "explain": "Bukti: staf menyuruh register your license plate online today lalu membayar dengan kartu. Stiker diambil Jumat di kantor, bukan secara daring.",
+        "audio": 13
+      },
+      {
+        "q": "Why does the student contact the campus clinic?",
+        "options": [
+          "She injured her leg in the gym",
+          "She has had a sore throat and cough for three days",
+          "She needs a vaccination for travel",
+          "She wants to change her insurance plan"
+        ],
+        "answer": 1,
+        "explain": "Bukti: ia menyebut sore throat and a cough for three days dan ingin bertemu perawat. Kartu asuransi hanya dokumen yang harus dibawa.",
+        "audio": 14
+      },
+      {
+        "q": "When is the student's appointment?",
+        "options": [
+          "Today at four twenty",
+          "Tomorrow morning before the lab",
+          "Today at four oh five",
+          "In three days"
+        ],
+        "answer": 0,
+        "explain": "Bukti: janji temu pukul four twenty dengan Nurse Patel. Pukul empat lewat lima adalah waktu ia harus tiba, lima belas menit lebih awal.",
+        "audio": 14
+      },
+      {
+        "q": "What can the clinic provide after the visit?",
+        "options": [
+          "A new chemistry lab partner",
+          "Medicine without an examination",
+          "A room to sleep in overnight",
+          "A note for her professor"
+        ],
+        "answer": 3,
+        "explain": "Bukti: staf berkata sesudah kunjungan klinik bisa memberi note for your professor. Obat diputuskan perawat sesudah pemeriksaan, bukan diberikan tanpa periksa.",
+        "audio": 14
+      },
+      {
+        "q": "What is the student worried about?",
+        "options": [
+          "Paying for the appointment",
+          "Breathing during the night",
+          "Missing her chemistry lab without an explanation",
+          "Losing her insurance card"
+        ],
+        "answer": 2,
+        "explain": "Sikap: ia berkata worried about missing the lab without an explanation. Ia justru menegaskan napasnya normal dan tidak demam.",
+        "audio": 14
+      },
+      {
+        "q": "What should the student bring to the clinic?",
+        "options": [
+          "Her student identification and insurance card",
+          "Her chemistry textbook and lab report",
+          "A note from her professor",
+          "Medicine from the pharmacy"
+        ],
+        "answer": 0,
+        "explain": "Bukti: staf meminta student identification and insurance card. Catatan untuk profesor diterbitkan klinik sesudah kunjungan, bukan dibawa dari awal.",
+        "audio": 14
+      },
+      {
+        "q": "What problem does the student report?",
+        "options": [
+          "Her internship was cancelled",
+          "The bus route changed its schedule",
+          "She lost her bus pass on Route 7",
+          "She cannot pay for a new pass"
+        ],
+        "answer": 2,
+        "explain": "Bukti: ia kehilangan bus pass kemarin di Route 7 padahal membutuhkannya untuk magang Selasa dan Kamis. Jadwal bus tidak dibahas.",
+        "audio": 15
+      },
+      {
+        "q": "How much does a replacement pass cost?",
+        "options": [
+          "Twenty-three dollars",
+          "Three dollars",
+          "Nothing, because it was lost",
+          "Ten dollars"
+        ],
+        "answer": 3,
+        "explain": "Bukti: staf menyebut replacement costs ten dollars. Dua puluh tiga dolar adalah sisa kredit yang akan dipindahkan, bukan harga kartu baru.",
+        "audio": 15
+      },
+      {
+        "q": "What will happen to the credit on the old pass?",
+        "options": [
+          "It will be kept by the bus company",
+          "It will be transferred to the new pass",
+          "It can only be used on Route 7",
+          "It will be returned in cash today"
+        ],
+        "answer": 1,
+        "explain": "Bukti: staf menegaskan we will transfer the remaining credit to your new pass. Jadi uangnya tidak hilang dan tidak dikembalikan tunai.",
+        "audio": 15
+      },
+      {
+        "q": "Why does the staff member give a temporary pass?",
+        "options": [
+          "The student must ride the bus before the new pass is ready",
+          "The new pass will take three weeks",
+          "The student has no identification",
+          "The internship starts next month"
+        ],
+        "answer": 0,
+        "explain": "Maksud: kartu baru siap besok pagi sedangkan magang besok pukul sembilan, jadi pass sementara tiga hari menjembatani kebutuhan itu. Ia tetap harus menunjukkan kartu mahasiswa.",
+        "audio": 15
+      },
+      {
+        "q": "What will the student do right away?",
+        "options": [
+          "Ride Route 7 to look for the pass",
+          "Pay for the replacement by card",
+          "Call her internship supervisor",
+          "Wait until six to visit the office"
+        ],
+        "answer": 1,
+        "explain": "Bukti: keputusan akhirnya I will pay by card right away. Pukul enam adalah jam tutup kantor, bukan waktu ia menunggu.",
+        "audio": 15
+      },
+      {
+        "q": "Why does the student want Psychology 201?",
+        "options": [
+          "It meets on Wednesday evenings",
+          "It is easier than sociology",
+          "The professor invited her to join",
+          "It is required before advanced psychology"
+        ],
+        "answer": 3,
+        "explain": "Bukti: ia membutuhkannya sebelum mengambil advanced psychology tahun depan. Seksi daring Rabu malam justru bentrok dengan shift kerjanya.",
+        "audio": 16
+      },
+      {
+        "q": "What is the student's position on the waitlist?",
+        "options": [
+          "First",
+          "Fourth",
+          "Second",
+          "Twentieth"
+        ],
+        "answer": 1,
+        "explain": "Bukti: adviser berkata you are fourth on the waitlist. Angka dua atau tiga adalah jumlah mahasiswa yang biasanya mengundurkan diri, bukan posisinya.",
+        "audio": 16
+      },
+      {
+        "q": "What backup plan does the advisor suggest?",
+        "options": [
+          "Enroll in Sociology 150 while waiting",
+          "Quit her Wednesday job",
+          "Take advanced psychology first",
+          "Wait until next year without courses"
+        ],
+        "answer": 0,
+        "explain": "Bukti: saran adviser adalah stay on the waitlist and also enroll in Sociology 150 as a backup. Ia tidak disuruh berhenti bekerja.",
+        "audio": 16
+      },
+      {
+        "q": "What can be inferred about the advisor's attitude?",
+        "options": [
+          "Certain that a seat will open",
+          "Unwilling to discuss alternatives",
+          "Helpful but honest about uncertainty",
+          "Angry about the work shift"
+        ],
+        "answer": 2,
+        "explain": "Sikap: adviser memberi rencana cadangan tetapi menegaskan cannot promise you a seat. Jadi ia membantu tanpa memberi janji palsu.",
+        "audio": 16
+      },
+      {
+        "q": "What must the student check every morning?",
+        "options": [
+          "The sociology classroom door",
+          "Her work schedule",
+          "Her email for a waitlist offer",
+          "The professor's office hours"
+        ],
+        "answer": 2,
+        "explain": "Bukti: tawaran waitlist kedaluwarsa sesudah dua puluh empat jam, sehingga email harus dicek tiap pagi. Memperkenalkan diri ke profesor dilakukan di kuliah pertama.",
+        "audio": 16
+      },
+      {
+        "q": "Why was the student's meal card declined?",
+        "options": [
+          "His flexible plan balance is almost used up",
+          "The dining hall was closed",
+          "His card expired last semester",
+          "Guest passes cannot be used at lunch"
+        ],
+        "answer": 0,
+        "explain": "Bukti: ia memilih flexible plan dan saldonya tinggal delapan belas dolar, bukan unlimited seperti kiraannya. Kantin jelas buka karena ia mencoba membayar makan siang.",
+        "audio": 17
+      },
+      {
+        "q": "How much money remains on the plan?",
+        "options": [
+          "Nine dollars",
+          "Fifty dollars",
+          "Eighteen dollars",
+          "One hundred dollars"
+        ],
+        "answer": 2,
+        "explain": "Bukti: staf berkata you have eighteen dollars left. Sembilan dolar adalah harga satu makan siang, sehingga saldonya cukup untuk dua kali makan.",
+        "audio": 17
+      },
+      {
+        "q": "What bonus is offered for adding one hundred dollars by Sunday?",
+        "options": [
+          "Three free guest passes",
+          "Free weekend meals",
+          "A new meal card",
+          "Ten percent extra credit"
+        ],
+        "answer": 3,
+        "explain": "Bukti: menambah seratus dolar sebelum Minggu memberi ten percent bonus. Tiga guest passes sudah ia miliki dan belum terpakai, bukan bonus baru.",
+        "audio": 17
+      },
+      {
+        "q": "How does the student usually eat on weekends?",
+        "options": [
+          "He eats five lunches on campus",
+          "He cooks in his dormitory",
+          "He uses guest passes every weekend",
+          "He skips lunch to save money"
+        ],
+        "answer": 1,
+        "explain": "Detail: ia makan siang di kampus lima hari seminggu dan cook in my dormitory on weekends. Guest passes disimpan untuk kunjungan orang tua.",
+        "audio": 17
+      },
+      {
+        "q": "What does the student decide to do?",
+        "options": [
+          "Change to an unlimited plan",
+          "Use all guest passes this week",
+          "Stop eating lunch on campus",
+          "Add one hundred dollars today"
+        ],
+        "answer": 3,
+        "explain": "Bukti: keputusan akhirnya I will add one hundred dollars today. Ia tidak mengganti jenis paket atau menghabiskan guest passes.",
+        "audio": 17
+      },
+      {
+        "q": "What does the student want to reserve?",
+        "options": [
+          "A gym for the university team",
+          "Rackets for the whole semester",
+          "A badminton court for Saturday morning",
+          "A court for Sunday evening"
+        ],
+        "answer": 2,
+        "explain": "Bukti: ia ingin memesan badminton court Sabtu pagi untuk bermain bersama tiga teman. Raket hanya disewa untuk sesi itu.",
+        "audio": 18
+      },
+      {
+        "q": "Which court is available from ten to eleven?",
+        "options": [
+          "Court 1",
+          "Court 2",
+          "Court 3",
+          "All three courts"
+        ],
+        "answer": 1,
+        "explain": "Bukti: staf berkata Court 2 is available from ten to eleven, sedangkan Court 1 dan 3 dipakai tim universitas.",
+        "audio": 18
+      },
+      {
+        "q": "How much is racket rental per person?",
+        "options": [
+          "Three dollars",
+          "Ten dollars",
+          "Two dollars",
+          "Free for beginners"
+        ],
+        "answer": 0,
+        "explain": "Bukti: racket rental is three dollars per person dan shuttlecocks termasuk. Angka dua jam adalah batas pembatalan, bukan harga sewa.",
+        "audio": 18
+      },
+      {
+        "q": "What can be inferred about the student and her friends?",
+        "options": [
+          "They play for the university team",
+          "They own professional equipment",
+          "They dislike playing in the morning",
+          "They are new to the sports center"
+        ],
+        "answer": 3,
+        "explain": "Inferensi: mereka beginners, tidak punya raket, dan belum pernah bermain di sana. Tim universitas adalah kelompok lain yang memesan lapangan sebelah.",
+        "audio": 18
+      },
+      {
+        "q": "What will the student tell her friends?",
+        "options": [
+          "To arrive at nine fifty",
+          "To bring their own shuttlecocks",
+          "To cancel two hours early",
+          "To meet at Court 1"
+        ],
+        "answer": 0,
+        "explain": "Bukti: mereka harus tiba sepuluh menit sebelum pukul sepuluh, jadi ia akan menyuruh teman-temannya datang pukul sembilan lima puluh. Lapangannya Court 2, bukan Court 1.",
+        "audio": 18
+      },
+      {
+        "q": "Why does the student visit the office?",
+        "options": [
+          "To change the ceremony date",
+          "To buy tickets for six guests immediately",
+          "To return a gown after the ceremony",
+          "To order a graduation gown and ask about tickets"
+        ],
+        "answer": 3,
+        "explain": "Bukti: ia perlu memesan gown dan menanyakan tiket keluarga. Tiket tambahan belum bisa dibeli langsung; ia harus masuk daftar tunggu.",
+        "audio": 19
+      },
+      {
+        "q": "How are the gowns sized?",
+        "options": [
+          "By the student's height",
+          "By shirt size",
+          "By degree subject",
+          "By shoe size"
+        ],
+        "answer": 0,
+        "explain": "Bukti: staf menegaskan gowns are sized by height rather than by shirt size. Tinggi lima kaki enam inci membuatnya mendapat ukuran medium.",
+        "audio": 19
+      },
+      {
+        "q": "How many guest tickets does each graduate receive?",
+        "options": [
+          "Six",
+          "Three",
+          "Four",
+          "Forty-five"
+        ],
+        "answer": 2,
+        "explain": "Bukti: each graduate receives four guest tickets. Enam adalah jumlah keluarga yang ingin datang, dan empat puluh lima adalah biaya dalam dolar.",
+        "audio": 19
+      },
+      {
+        "q": "What can be inferred about the student?",
+        "options": [
+          "She does not want her family at the ceremony",
+          "She especially wants her grandparents to attend",
+          "She already has six tickets",
+          "She plans to skip the ceremony"
+        ],
+        "answer": 1,
+        "explain": "Inferensi: ia berkata berharap kakek-neneknya bisa hadir sehingga tiket tambahan penting baginya. Ia belum memiliki enam tiket.",
+        "audio": 19
+      },
+      {
+        "q": "When can the student pick up the gown and tickets?",
+        "options": [
+          "On April 25 at the library",
+          "On May 8 at the student union",
+          "On May 18 before the ceremony",
+          "Three days after the ceremony"
+        ],
+        "answer": 1,
+        "explain": "Bukti: pengambilan dilakukan May 8 di student union. Tanggal 25 April adalah pengumuman tiket tambahan, dan tiga hari sesudah upacara adalah batas pengembalian gown.",
+        "audio": 19
+      },
+      {
+        "q": "What problem does the student describe?",
+        "options": [
+          "His roommate makes noise until two in the morning",
+          "His classes start too late",
+          "His roommate moved out without telling him",
+          "The dormitory has no quiet hours"
+        ],
+        "answer": 0,
+        "explain": "Bukti: teman sekamar bermain gim daring sampai pukul dua pagi padahal kelasnya pukul delapan. Jam tenang justru ada, mulai pukul sebelas malam.",
+        "audio": 20
+      },
+      {
+        "q": "What has the student already tried?",
+        "options": [
+          "Requesting a single room",
+          "Calling the campus police",
+          "Moving to another dormitory",
+          "Talking to his roommate twice"
+        ],
+        "answer": 3,
+        "explain": "Bukti: ia sudah berbicara dua kali dan teman sekamarnya meminta maaf, tetapi kebisingan terulang. Pindah kamar baru menjadi pilihan bila mediasi gagal.",
+        "audio": 20
+      },
+      {
+        "q": "When will the mediation meeting take place?",
+        "options": [
+          "Tonight at eleven",
+          "Thursday at seven",
+          "Friday at eight",
+          "Next semester"
+        ],
+        "answer": 1,
+        "explain": "Bukti: staf mengatur mediation meeting on Thursday at seven. Pukul sebelas adalah awal jam tenang, bukan waktu pertemuan.",
+        "audio": 20
+      },
+      {
+        "q": "What is the student's attitude toward his roommate?",
+        "options": [
+          "Angry and demanding punishment",
+          "Indifferent to the noise",
+          "Tired but hoping to avoid a big conflict",
+          "Certain that mediation will fail"
+        ],
+        "answer": 2,
+        "explain": "Sikap: ia berkata tired, although I do not want a big conflict dan mengusulkan jadwal yang masuk akal. Ia tidak menuntut hukuman.",
+        "audio": 20
+      },
+      {
+        "q": "What solution does the student propose?",
+        "options": [
+          "His roommate stops playing games forever",
+          "He changes all his morning classes",
+          "His roommate uses headphones and ends voice chat by eleven",
+          "They both move into single rooms"
+        ],
+        "answer": 2,
+        "explain": "Bukti: usulnya adalah headphones dan voice chat selesai pukul sebelas, sesuai jam tenang. Kamar single disebut penuh semester ini.",
+        "audio": 20
+      },
+      {
+        "q": "What does the student need to print?",
+        "options": [
+          "A thesis for her department",
+          "A research poster for a conference",
+          "Tickets for a conference",
+          "A photograph for an exhibition"
+        ],
+        "answer": 1,
+        "explain": "Bukti: ia perlu mencetak research poster untuk konferensi minggu depan. Kode pembayaran departemen hanya cara membayarnya.",
+        "audio": 21
+      },
+      {
+        "q": "By when must she submit the PDF file?",
+        "options": [
+          "Friday at nine",
+          "Tomorrow morning",
+          "Wednesday at noon",
+          "Next week after the conference"
+        ],
+        "answer": 2,
+        "explain": "Bukti: staf meminta file PDF by Wednesday at noon. Jumat pukul sembilan adalah waktu poster selesai dicetak.",
+        "audio": 21
+      },
+      {
+        "q": "Why does the staff member offer a small proof?",
+        "options": [
+          "So the student can check colors and text size",
+          "So the department can approve the price",
+          "Because the final paper is unavailable",
+          "Because posters cannot be printed in color"
+        ],
+        "answer": 0,
+        "explain": "Maksud: proof kecil memungkinkan mahasiswa memeriksa colors and text size sebelum cetak final, menjawab kekhawatirannya soal warna. Harga sudah jelas dua puluh delapan dolar.",
+        "audio": 21
+      },
+      {
+        "q": "What can be inferred about the student?",
+        "options": [
+          "She has not started the poster",
+          "She refuses to use a PDF file",
+          "She wants the cheapest paper available",
+          "She wants the poster to look correct at the conference"
+        ],
+        "answer": 3,
+        "explain": "Inferensi: posternya sudah siap tetapi ia khawatir warna berubah saat dicetak dan akan memeriksa proof. Ia tidak menolak format PDF.",
+        "audio": 21
+      },
+      {
+        "q": "What will the student check tonight?",
+        "options": [
+          "Whether the conference was cancelled",
+          "Whether her department changed the code",
+          "Whether thick paper is in stock",
+          "Whether the fonts are embedded"
+        ],
+        "answer": 3,
+        "explain": "Bukti: staf memintanya memastikan fonts are embedded in the PDF dan ia berjanji memeriksanya malam ini sebelum mengirim berkas.",
+        "audio": 21
+      },
+      {
+        "q": "Why does the student visit the tutoring center?",
+        "options": [
+          "She wants to become a calculus tutor",
+          "She missed the quiz last Monday",
+          "She needs a new textbook",
+          "She is struggling with derivatives before a quiz"
+        ],
+        "answer": 3,
+        "explain": "Bukti: ia kesulitan derivatives dan ada kuis Senin depan. Buku teks hanya barang yang harus dibawa ke sesi.",
+        "audio": 22
+      },
+      {
+        "q": "When are tutors available?",
+        "options": [
+          "Only on Monday mornings",
+          "Monday through Thursday from three to eight",
+          "Every day until midnight",
+          "Friday through Sunday"
+        ],
+        "answer": 1,
+        "explain": "Bukti: staf menyebut Monday through Thursday from three to eight in the evening. Senin adalah hari kuis, bukan satu-satunya hari tutor tersedia.",
+        "audio": 22
+      },
+      {
+        "q": "How long does each tutoring session last?",
+        "options": [
+          "Three hours",
+          "Until eight o'clock",
+          "About thirty minutes",
+          "One full evening"
+        ],
+        "answer": 2,
+        "explain": "Bukti: each session lasts about thirty minutes. Pukul tiga sampai delapan adalah jam layanan pusat tutor, bukan durasi satu sesi.",
+        "audio": 22
+      },
+      {
+        "q": "What is the staff member's approach to helping?",
+        "options": [
+          "Guiding students to find steps themselves",
+          "Giving complete answers to copy",
+          "Comparing students with classmates",
+          "Requiring appointments for every visit"
+        ],
+        "answer": 0,
+        "explain": "Sikap: tutor tidak sekadar memberi jawaban, melainkan bertanya agar mahasiswa menemukan langkahnya sendiri. Janji temu justru tidak diperlukan.",
+        "audio": 22
+      },
+      {
+        "q": "What will the student bring at four o'clock?",
+        "options": [
+          "Her textbook and three difficult problems",
+          "Her quiz answers from Monday",
+          "A list of classmates who understand calculus",
+          "An appointment form signed by a professor"
+        ],
+        "answer": 0,
+        "explain": "Bukti: staf menyuruh membawa textbook and the three problems you marked as difficult. Kuisnya belum terjadi, jadi belum ada jawaban kuis.",
+        "audio": 22
+      },
+      {
+        "q": "What position is the student applying for?",
+        "options": [
+          "Research assistant on an oral history project",
+          "Teaching assistant for research methods",
+          "Interviewer for retired teachers only",
+          "Assistant in the campus library"
+        ],
+        "answer": 0,
+        "explain": "Bukti: ia melamar research assistant pada proyek oral history untuk mentranskrip wawancara guru pensiunan. Mata kuliah metode adalah syaratnya, bukan posisinya.",
+        "audio": 23
+      },
+      {
+        "q": "How many hours a week will the assistant work?",
+        "options": [
+          "Twelve hours",
+          "Two hours",
+          "About eight hours",
+          "Twenty hours"
+        ],
+        "answer": 2,
+        "explain": "Bukti: profesor menyebut about eight hours a week. Dua belas adalah upah per jam dalam dolar, pengecoh angka yang terdekat.",
+        "audio": 23
+      },
+      {
+        "q": "What requirement has the student already met?",
+        "options": [
+          "She has transcribed interviews before",
+          "She earned a B plus in research methods",
+          "She is free every morning",
+          "She has worked for Professor Nguyen"
+        ],
+        "answer": 1,
+        "explain": "Bukti: nilai B plus di methods memenuhi syarat profesor. Ia justru sibuk Senin dan Rabu pagi, dan bebas Selasa serta Kamis sore.",
+        "audio": 23
+      },
+      {
+        "q": "What can be inferred about the student's schedule?",
+        "options": [
+          "It conflicts with the interview recordings",
+          "It prevents her from starting in February",
+          "It allows only Monday work",
+          "It fits the project's needs"
+        ],
+        "answer": 3,
+        "explain": "Inferensi: ia bebas Selasa dan Kamis sore, tepat saat rekaman wawancara tiba, sehingga profesor berkata jadwal itu cocok. Tidak ada bentrok yang disebutkan.",
+        "audio": 23
+      },
+      {
+        "q": "What must the student submit by Friday?",
+        "options": [
+          "A transcript and a recommendation",
+          "An application and a writing sample",
+          "Interview recordings",
+          "A paper about retired teachers"
+        ],
+        "answer": 1,
+        "explain": "Bukti: profesor meminta application and a short writing sample by Friday. Rekaman wawancara adalah bahan kerja sesudah diterima, bukan berkas lamaran.",
+        "audio": 23
+      },
+      {
+        "q": "Where did the student lose her identification card?",
+        "options": [
+          "In her dormitory room",
+          "At the gym",
+          "At the dining hall",
+          "In a classroom"
+        ],
+        "answer": 1,
+        "explain": "Bukti: ia berkata lost my student identification card at the gym yesterday. Asrama dan meal plan adalah fungsi kartu itu, bukan tempat hilangnya.",
+        "audio": 24
+      },
+      {
+        "q": "Why does the staff member deactivate the lost card first?",
+        "options": [
+          "So the new card costs less",
+          "Because the office closes at five",
+          "Because temporary cards are free",
+          "So nobody else can use her meal plan"
+        ],
+        "answer": 3,
+        "explain": "Maksud: deaktivasi segera mencegah orang lain memakai meal plan-nya, menjawab kekhawatiran mahasiswa. Biaya kartu baru tetap lima belas dolar.",
+        "audio": 24
+      },
+      {
+        "q": "How much does the replacement card cost?",
+        "options": [
+          "Five dollars",
+          "One dollar",
+          "Fifteen dollars",
+          "Nothing with a driver's license"
+        ],
+        "answer": 2,
+        "explain": "Bukti: staf menyebut replacement card costs fifteen dollars. Pukul lima adalah jam tutup kantor dan SIM hanya bukti identitas.",
+        "audio": 24
+      },
+      {
+        "q": "What can be inferred about the student?",
+        "options": [
+          "She is concerned about misuse of the lost card",
+          "She does not need the card for meals",
+          "She lost the card on purpose",
+          "She has no identification documents"
+        ],
+        "answer": 0,
+        "explain": "Inferensi: ia khawatir seseorang menghabiskan uang makannya dan membawa SIM sebagai bukti diri. Kartu itu jelas ia butuhkan untuk asrama dan makan.",
+        "audio": 24
+      },
+      {
+        "q": "When should the student return for the new card?",
+        "options": [
+          "Tomorrow before her early class",
+          "At five o'clock",
+          "At three o'clock",
+          "In fifteen minutes"
+        ],
+        "answer": 2,
+        "explain": "Bukti: kartu baru siap dalam satu jam dan staf menyuruh kembali at three. Pukul lima adalah jam tutup kantor.",
+        "audio": 24
+      },
+      {
+        "q": "What did the student order online?",
+        "options": [
+          "A chemistry laboratory kit",
+          "Books for a history class",
+          "A chemistry textbook and workbook",
+          "A receipt for returned books"
+        ],
+        "answer": 2,
+        "explain": "Bukti: ia memesan chemistry textbook dan workbook pendampingnya secara daring. Struk hanya syarat pengembalian buku.",
+        "audio": 25
+      },
+      {
+        "q": "What part of the order is not ready yet?",
+        "options": [
+          "The workbook",
+          "The textbook",
+          "The receipt",
+          "The order number"
+        ],
+        "answer": 0,
+        "explain": "Bukti: staf berkata textbook is here, but the workbook will arrive on Monday. Jadi yang tertunda adalah workbook, bukan buku utamanya.",
+        "audio": 25
+      },
+      {
+        "q": "When does the pickup counter close?",
+        "options": [
+          "On Monday afternoon",
+          "At seven in the evening",
+          "In fourteen days",
+          "Tomorrow before class"
+        ],
+        "answer": 1,
+        "explain": "Bukti: pickup counter closes at seven this evening. Empat belas hari adalah batas pengembalian buku yang belum dibuka.",
+        "audio": 25
+      },
+      {
+        "q": "Why will the student keep the workbook wrapped?",
+        "options": [
+          "Because opened workbooks cost more",
+          "Because the counter closes early",
+          "Because the textbook is the wrong edition",
+          "Until the professor confirms the edition"
+        ],
+        "answer": 3,
+        "explain": "Maksud: workbook yang sudah dibuka tidak bisa dikembalikan, jadi ia menunggu konfirmasi edisi dari profesor. Belum terbukti edisinya salah.",
+        "audio": 25
+      },
+      {
+        "q": "What will the student do on Monday afternoon?",
+        "options": [
+          "Return the textbook for a refund",
+          "Start her chemistry class",
+          "Order another edition online",
+          "Return to collect the workbook"
+        ],
+        "answer": 3,
+        "explain": "Bukti: rencana akhirnya collect the textbook now and come back on Monday afternoon untuk workbook. Kelas kimianya mulai besok, bukan Senin.",
+        "audio": 25
+      },
+      {
+        "q": "What event is the student organizing?",
+        "options": [
+          "A photography exhibition",
+          "A debate club workshop",
+          "A faculty meeting",
+          "A lunch in the student union"
+        ],
+        "answer": 1,
+        "explain": "Bukti: ia mengorganisasi debate club workshop untuk sekitar empat puluh mahasiswa. Makan siang hanya detail aturan ruangan.",
+        "audio": 26
+      },
+      {
+        "q": "How many people can Room 204 seat?",
+        "options": [
+          "Fifty people",
+          "Forty people",
+          "Thirty people",
+          "Twenty-four people"
+        ],
+        "answer": 0,
+        "explain": "Bukti: staf berkata Room 204 seats fifty people. Empat puluh adalah perkiraan peserta, dan tiga puluh menit adalah waktu persiapan.",
+        "audio": 26
+      },
+      {
+        "q": "Where may the club eat lunch?",
+        "options": [
+          "Inside Room 204",
+          "Along the classroom walls",
+          "In the lobby",
+          "In the projector room"
+        ],
+        "answer": 2,
+        "explain": "Bukti: aturan staf jelas, food is allowed only in the lobby, not inside Room 204. Dinding ruangan disebut untuk latihan kelompok kecil.",
+        "audio": 26
+      },
+      {
+        "q": "What was the student worried about?",
+        "options": [
+          "That no projector would be available",
+          "That forty students would not attend",
+          "That the form deadline had passed",
+          "That the room would be too small for group practice"
+        ],
+        "answer": 3,
+        "explain": "Sikap: ia berkata worried the room would be too small for group practice. Proyektor justru sudah termasuk dan batas formulir masih 28 Maret.",
+        "audio": 26
+      },
+      {
+        "q": "By when must the student submit the room request form?",
+        "options": [
+          "March 28",
+          "April 12",
+          "Saturday at nine thirty",
+          "Thirty minutes before the workshop"
+        ],
+        "answer": 0,
+        "explain": "Bukti: staf meminta formulir by March 28 dengan proyektor tercantum sebagai peralatan. Tanggal 12 April adalah hari acaranya.",
+        "audio": 26
+      },
+      {
+        "q": "Why does the student ask for a makeup exam?",
+        "options": [
+          "She feels unprepared for the midterm",
+          "She has another exam on Monday",
+          "She lost her conference letter",
+          "She will present research at a conference on exam day"
+        ],
+        "answer": 3,
+        "explain": "Bukti: presentasi konferensi jatuh pada Jumat yang sama dengan ujian tengah semester. Ia tidak mengaku belum siap; ia justru akan belajar akhir pekan.",
+        "audio": 27
+      },
+      {
+        "q": "When and where is the makeup exam?",
+        "options": [
+          "Friday at nine in the classroom",
+          "Tomorrow in the conference hall",
+          "Monday at nine in the professor's office",
+          "Next week during office hours"
+        ],
+        "answer": 2,
+        "explain": "Bukti: profesor menawarkan makeup on Monday at nine in my office bagi yang memberi tahu lebih awal. Jumat adalah hari ujian asli dan konferensi.",
+        "audio": 27
+      },
+      {
+        "q": "How will the makeup exam differ from the original?",
+        "options": [
+          "Its questions will be essays instead of multiple choice",
+          "It will cover different chapters",
+          "It will be shorter and easier",
+          "It will be taken online at home"
+        ],
+        "answer": 0,
+        "explain": "Bukti: materinya sama, tetapi questions will be in essay form rather than multiple choice. Tidak disebut lebih mudah atau daring.",
+        "audio": 27
+      },
+      {
+        "q": "What does Professor Garcia imply about the student's request?",
+        "options": [
+          "It is unfair to other students",
+          "It was responsible because she asked early",
+          "It should have been made after the exam",
+          "It shows she does not care about the course"
+        ],
+        "answer": 1,
+        "explain": "Maksud: profesor berterima kasih atas pemberitahuan seminggu sebelumnya dan menyebut tindakannya responsible. Surat penerimaan konferensi menjaga keadilan kebijakan.",
+        "audio": 27
+      },
+      {
+        "q": "What must the student bring tomorrow?",
+        "options": [
+          "Her completed makeup exam",
+          "Her conference acceptance letter",
+          "A letter from another professor",
+          "Her conference presentation slides"
+        ],
+        "answer": 1,
+        "explain": "Bukti: profesor meminta conference acceptance letter tomorrow sebagai bukti. Ujian susulan baru dikerjakan Senin.",
+        "audio": 27
+      },
+      {
+        "q": "Why does the student visit the office?",
+        "options": [
+          "To ask about registering his bicycle",
+          "To report a stolen bicycle",
+          "To buy a bicycle from the university",
+          "To complain about library racks"
+        ],
+        "answer": 0,
+        "explain": "Bukti: ia membawa sepeda semester ini dan bertanya apakah perlu mendaftarkannya. Sepedanya belum dicuri; pencurian hanya dibahas sebagai risiko.",
+        "audio": 28
+      },
+      {
+        "q": "What does the university record during registration?",
+        "options": [
+          "The student's class schedule",
+          "The bicycle's serial number",
+          "The price of the bicycle",
+          "The lock combination"
+        ],
+        "answer": 1,
+        "explain": "Bukti: staf mencatat serial number dan memberi stiker rangka. Nomor itu biasanya ada di bawah rangka sepeda.",
+        "audio": 28
+      },
+      {
+        "q": "How long is the registration valid?",
+        "options": [
+          "One semester",
+          "Twenty-five days",
+          "Until graduation only",
+          "Two years"
+        ],
+        "answer": 3,
+        "explain": "Bukti: staf berkata registration is valid for two years. Dua puluh lima adalah harga U-lock dalam dolar.",
+        "audio": 28
+      },
+      {
+        "q": "What advice does the staff member give about locking the bicycle?",
+        "options": [
+          "Use a thin cable lock on a tree",
+          "Leave it unlocked near the library",
+          "Use a U-lock and the metal racks",
+          "Lock it to railings outside classrooms"
+        ],
+        "answer": 2,
+        "explain": "Bukti: U-lock dinilai jauh lebih kuat dan sepeda harus memakai metal racks, not trees or railings. Kabel tipis miliknya justru kurang aman.",
+        "audio": 28
+      },
+      {
+        "q": "What will the student bring when he returns?",
+        "options": [
+          "A police report and a receipt",
+          "Twenty-five dollars for registration",
+          "His student identification and the serial number",
+          "A photograph of the library racks"
+        ],
+        "answer": 2,
+        "explain": "Bukti: staf meminta student identification and the serial number. Pendaftaran gratis, jadi dua puluh lima dolar adalah untuk membeli U-lock di toko buku.",
+        "audio": 28
+      },
+      {
+        "q": "Why does the student meet the advisor?",
+        "options": [
+          "To apply for a tutoring job",
+          "To change her major",
+          "To prepare for Thursday's career fair",
+          "To organize the gymnasium event"
+        ],
+        "answer": 2,
+        "explain": "Bukti: ia akan menghadiri career fair Kamis dan gugup berbicara dengan pemberi kerja. Pengalaman tutor adalah isi resume, bukan pekerjaan yang dilamar saat itu.",
+        "audio": 29
+      },
+      {
+        "q": "What does the advisor tell her to remove from the resume?",
+        "options": [
+          "Her tutoring experience",
+          "Her major",
+          "The number of students she helped",
+          "Her high school activities"
+        ],
+        "answer": 3,
+        "explain": "Bukti: adviser menyuruh remove high school activities karena ia lulus tiga tahun lalu. Pengalaman tutor justru diperkuat dengan angka dua belas mahasiswa.",
+        "audio": 29
+      },
+      {
+        "q": "How many employers will be at the fair?",
+        "options": [
+          "Sixty",
+          "Fifteen",
+          "Thirty",
+          "Twelve"
+        ],
+        "answer": 0,
+        "explain": "Bukti: fair dihadiri sixty employers di gymnasium pukul sepuluh sampai dua. Lima belas adalah jumlah salinan resume dan dua belas jumlah mahasiswa yang ia bimbing.",
+        "audio": 29
+      },
+      {
+        "q": "What can be inferred about the student?",
+        "options": [
+          "She has no experience to describe",
+          "She has useful experience but lacks confidence",
+          "She does not want an internship",
+          "She has attended many career fairs"
+        ],
+        "answer": 1,
+        "explain": "Inferensi: pengalaman tutornya kuat, tetapi ia mengaku nervous dan latihan perkenalan akan membantu kepercayaan dirinya. Ia jelas mengincar magang.",
+        "audio": 29
+      },
+      {
+        "q": "What will the student and advisor practice on Wednesday?",
+        "options": [
+          "Her tutoring lessons",
+          "Printing fifteen resumes",
+          "Removing high school activities",
+          "Her thirty-second introduction"
+        ],
+        "answer": 3,
+        "explain": "Bukti: adviser menawarkan latihan thirty-second introduction pada Rabu sebelum fair Kamis. Revisi resume dikerjakan mahasiswa malam ini.",
+        "audio": 29
       }
     ]
   }

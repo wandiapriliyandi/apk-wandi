@@ -893,6 +893,831 @@
         ],
         "answer": 1,
         "explain": "Even though memperkenalkan klausa konsesi terikat, sehingga kalimatnya complex. But pada pilihan pertama menghubungkan dua klausa mandiri dan menghasilkan compound."
+      },
+      {
+        "q": "'The garden behind the old house blooms every spring.' is a ___ sentence.",
+        "options": [
+          "simple",
+          "compound",
+          "complex",
+          "compound-complex"
+        ],
+        "answer": 0,
+        "explain": "Behind the old house hanyalah frasa preposisi yang menerangkan garden, sehingga hanya ada satu klausa mandiri. Kalimat menjadi complex bila frasa itu diganti klausa terikat seperti which is behind the old house."
+      },
+      {
+        "q": "Which sentence is compound?",
+        "options": [
+          "The crowded museum attracted many visitors.",
+          "Although the museum was crowded, we enjoyed the exhibition.",
+          "The museum was crowded, yet we enjoyed the exhibition.",
+          "We enjoyed the exhibition at the crowded museum."
+        ],
+        "answer": 2,
+        "explain": "Yet menghubungkan dua klausa mandiri yang berlawanan, jadi kalimatnya compound. Pilihan although menyampaikan pertentangan yang sama tetapi membuat klausa pertama terikat sehingga complex."
+      },
+      {
+        "q": "Which sentence is complex?",
+        "options": [
+          "The elevator was broken, so we used the stairs.",
+          "Since the elevator was broken, we used the stairs.",
+          "We used the stairs beside the broken elevator.",
+          "The broken elevator forced us to use the stairs."
+        ],
+        "answer": 1,
+        "explain": "Since di sini berarti karena dan membuka klausa sebab terikat, sehingga kalimatnya complex. Pengecoh terdekat memakai so di antara dua klausa mandiri, yang menghasilkan compound."
+      },
+      {
+        "q": "'Which book you choose does not matter to me.' The subject of the sentence is ___.",
+        "options": [
+          "which book",
+          "you",
+          "does not matter",
+          "which book you choose"
+        ],
+        "answer": 3,
+        "explain": "Seluruh noun clause which book you choose berfungsi sebagai subjek, jadi kalimatnya complex. Which book saja bukan subjek lengkap karena you choose masih bagian dari klausa itu."
+      },
+      {
+        "q": "Which is a fragment?",
+        "options": [
+          "The letter arrived this morning.",
+          "The letter that arrived this morning.",
+          "The letter that arrived this morning surprised me.",
+          "A letter arrived, and I opened it at once."
+        ],
+        "answer": 1,
+        "explain": "That arrived this morning menerangkan letter, tetapi tidak ada predikat utama untuk letter. Menambahkan surprised me melengkapinya menjadi kalimat complex, bukan sekadar frasa benda panjang."
+      },
+      {
+        "q": "Choose the correctly punctuated sentence.",
+        "options": [
+          "The road was icy, therefore, we drove slowly.",
+          "The road was icy; therefore we drove slowly.",
+          "The road was icy therefore; we drove slowly.",
+          "The road was icy; therefore, we drove slowly."
+        ],
+        "answer": 3,
+        "explain": "Therefore adalah conjunctive adverb, sehingga dua klausa mandiri dipisahkan titik koma dan therefore diikuti koma. Koma saja sebelum therefore menimbulkan comma splice."
+      },
+      {
+        "q": "'He whispered so that the baby would not wake up.' The clause 'so that the baby would not wake up' shows ___.",
+        "options": [
+          "purpose",
+          "result",
+          "contrast",
+          "condition"
+        ],
+        "answer": 0,
+        "explain": "So that memperkenalkan klausa tujuan yang menjelaskan maksud tindakan berbisik. Berbeda dari so saja yang menandai hasil, so that menjawab pertanyaan untuk apa."
+      },
+      {
+        "q": "Which sentence is simple?",
+        "options": [
+          "The twins play football, and their cousin watches.",
+          "The twins play football when their cousin visits.",
+          "The twins and their cousin play football every Sunday.",
+          "Their cousin, who visits on Sundays, plays football."
+        ],
+        "answer": 2,
+        "explain": "Subjek majemuk the twins and their cousin tetap berada dalam satu klausa mandiri. Kalimat baru menjadi compound bila ada klausa mandiri kedua dengan subjek dan predikat sendiri."
+      },
+      {
+        "q": "Which sentence is compound?",
+        "options": [
+          "You should rest now to feel better tomorrow.",
+          "If you do not rest now, you will feel worse tomorrow.",
+          "Resting now will help you feel better tomorrow.",
+          "You should rest now, or you will feel worse tomorrow."
+        ],
+        "answer": 3,
+        "explain": "Or menghubungkan dua klausa mandiri yang menawarkan alternatif akibat, jadi compound. Pilihan if menyampaikan peringatan serupa tetapi klausa syaratnya terikat sehingga complex."
+      },
+      {
+        "q": "Which sentence contains a relative clause?",
+        "options": [
+          "The award-winning scientist gave a speech.",
+          "The scientist whose research won an award gave a speech.",
+          "The scientist gave a speech and received an award.",
+          "Because her research won an award, the scientist gave a speech."
+        ],
+        "answer": 1,
+        "explain": "Whose research won an award adalah relative clause yang menunjukkan kepemilikan dan menerangkan scientist. Pilihan because juga complex, tetapi klausanya adverbial sebab, bukan relatif."
+      },
+      {
+        "q": "'Nobody knew where the key was hidden.' is ___ because 'where the key was hidden' is a noun clause.",
+        "options": [
+          "simple",
+          "compound",
+          "complex",
+          "fragment"
+        ],
+        "answer": 2,
+        "explain": "Where the key was hidden berfungsi sebagai objek knew, sehingga ada klausa terikat di dalam kalimat complex. Urutan katanya pernyataan biasa, bukan pertanyaan langsung where was the key hidden."
+      },
+      {
+        "q": "Choose the sentence without a comma splice.",
+        "options": [
+          "The soup needs more salt, but it is almost ready.",
+          "The soup needs more salt, it is almost ready.",
+          "The soup needs more salt it is almost ready.",
+          "The soup needs more salt, however it is almost ready."
+        ],
+        "answer": 0,
+        "explain": "Koma ditambah but menghubungkan dua klausa mandiri secara sah dalam kalimat compound. Koma saja atau however tanpa titik koma tidak cukup untuk memisahkan kedua klausa itu."
+      },
+      {
+        "q": "Which sentence is compound-complex?",
+        "options": [
+          "Although the hotel was expensive, we stayed there.",
+          "The hotel was expensive, but we stayed there.",
+          "Although the hotel was expensive, we stayed there, and we enjoyed the view.",
+          "We stayed at the expensive hotel and enjoyed the view."
+        ],
+        "answer": 2,
+        "explain": "Kalimat ini mempunyai klausa terikat although serta dua klausa mandiri yang dihubungkan and. Tanpa and we enjoyed the view, kalimatnya hanya complex biasa."
+      },
+      {
+        "q": "In 'She studies hard so that she can pass the exam', the dependent clause is ___.",
+        "options": [
+          "so that she can pass the exam",
+          "she studies hard",
+          "she can pass the exam",
+          "so that she studies hard"
+        ],
+        "answer": 0,
+        "explain": "So that she can pass the exam adalah klausa tujuan terikat yang lengkap dengan penghubungnya. She can pass the exam tanpa so that tampak mandiri, padahal dalam kalimat ini ia bergantung pada klausa utama."
+      },
+      {
+        "q": "Which sentence is simple?",
+        "options": [
+          "Children learn new words when they read aloud.",
+          "Reading aloud helps children, and teachers encourage it.",
+          "Teachers encourage reading because it helps children.",
+          "Reading aloud helps children learn new words."
+        ],
+        "answer": 3,
+        "explain": "Reading aloud adalah gerund phrase yang menjadi subjek satu klausa mandiri. Kalimat menjadi complex bila ditambah klausa when atau because, dan compound bila ada klausa mandiri kedua."
+      },
+      {
+        "q": "Which conjunction completes a compound sentence showing a negative addition? 'He does not smoke, ___ does he drink coffee.'",
+        "options": [
+          "or",
+          "nor",
+          "yet",
+          "for"
+        ],
+        "answer": 1,
+        "explain": "Nor dipakai sesudah klausa negatif dan memicu inversi does he drink pada klausa mandiri kedua. Or tanpa inversi cocok untuk pilihan, bukan penambahan negatif seperti ini."
+      },
+      {
+        "q": "Which sentence is complex?",
+        "options": [
+          "The man whom you met yesterday is my uncle.",
+          "You met my uncle yesterday.",
+          "You met a man yesterday, and he is my uncle.",
+          "My uncle met you yesterday at the station."
+        ],
+        "answer": 0,
+        "explain": "Whom you met yesterday adalah relative clause objek yang menerangkan man, sehingga kalimatnya complex. Pilihan dengan and menyampaikan isi mirip tetapi tersusun sebagai compound."
+      },
+      {
+        "q": "'Wait here until I come back.' is ___ sentence.",
+        "options": [
+          "simple",
+          "compound",
+          "fragment",
+          "complex"
+        ],
+        "answer": 3,
+        "explain": "Until I come back adalah klausa terikat waktu, sedangkan wait here adalah klausa utama imperatif. Karena ada satu klausa terikat, kalimat perintah ini tetap complex, bukan simple."
+      },
+      {
+        "q": "Which is NOT a complete sentence?",
+        "options": [
+          "Whatever you decide is fine with me.",
+          "You decide about the trip.",
+          "Whatever you decide about the trip.",
+          "Tell me whatever you decide about the trip."
+        ],
+        "answer": 2,
+        "explain": "Whatever you decide about the trip adalah noun clause yang berdiri sendiri tanpa predikat utama. Menambahkan is fine with me memberinya fungsi subjek dalam kalimat complex yang utuh."
+      },
+      {
+        "q": "Choose the correct sentence.",
+        "options": [
+          "Although she was nervous, but she spoke clearly.",
+          "Although she was nervous, she spoke clearly.",
+          "Although she was nervous she spoke, clearly.",
+          "She was nervous, although but she spoke clearly."
+        ],
+        "answer": 1,
+        "explain": "Although sudah menandai pertentangan, jadi but tidak boleh ditambahkan pada klausa utama. Bentuk compound yang setara adalah She was nervous, but she spoke clearly tanpa although."
+      },
+      {
+        "q": "Which sentence expresses a result with 'so ... that'?",
+        "options": [
+          "The box was heavy, so we could not lift it.",
+          "The box was so heavy that we could not lift it.",
+          "The box was too heavy for us to lift.",
+          "Because the box was heavy, we could not lift it."
+        ],
+        "answer": 1,
+        "explain": "Pola so heavy that membentuk klausa hasil terikat, sehingga kalimatnya complex. Pengecoh terdekat memakai so sebagai penghubung setara dan menghasilkan compound."
+      },
+      {
+        "q": "'The committee, which meets every Friday, approved the plan.' is ___ sentence.",
+        "options": [
+          "simple",
+          "compound",
+          "complex",
+          "compound-complex"
+        ],
+        "answer": 2,
+        "explain": "Which meets every Friday adalah relative clause nonrestriktif di antara koma, jadi kalimatnya complex. Koma di sini menandai keterangan tambahan, bukan pemisah dua klausa mandiri."
+      },
+      {
+        "q": "Which sentence is compound?",
+        "options": [
+          "The children were hungry because they had skipped lunch.",
+          "Skipping lunch made the children hungry.",
+          "The hungry children had skipped lunch.",
+          "The children were hungry, for they had skipped lunch."
+        ],
+        "answer": 3,
+        "explain": "For sebagai coordinating conjunction memberi alasan dan menghubungkan dua klausa mandiri. Because memberi alasan yang sama tetapi membuat klausa alasan terikat sehingga complex."
+      },
+      {
+        "q": "In 'If you heat ice, it melts', the dependent clause expresses ___.",
+        "options": [
+          "condition",
+          "time",
+          "reason",
+          "purpose"
+        ],
+        "answer": 0,
+        "explain": "If you heat ice adalah klausa syarat yang menjadi dasar terjadinya klausa utama. Berbeda dari when yang menekankan waktu pasti, if menekankan syarat yang mungkin terjadi."
+      },
+      {
+        "q": "Which sentence is simple?",
+        "options": [
+          "My brother bought a bicycle, and I bought a helmet.",
+          "My brother bought the bicycle that I wanted.",
+          "My brother bought a bicycle because his old one broke.",
+          "My brother bought a red bicycle and a helmet."
+        ],
+        "answer": 3,
+        "explain": "And menghubungkan dua objek, bicycle dan helmet, dalam satu klausa mandiri. Compound memerlukan and yang menghubungkan dua klausa penuh, bukan dua benda."
+      },
+      {
+        "q": "Choose the sentence with correct punctuation for a nonrestrictive clause.",
+        "options": [
+          "Mr. Lee, who teaches physics, lives near the school.",
+          "Mr. Lee who teaches physics, lives near the school.",
+          "Mr. Lee, who teaches physics lives near the school.",
+          "Mr. Lee who, teaches physics, lives near the school."
+        ],
+        "answer": 0,
+        "explain": "Relative clause nonrestriktif who teaches physics harus diapit sepasang koma karena hanya keterangan tambahan. Satu koma saja memisahkan subjek dari predikat lives secara keliru."
+      },
+      {
+        "q": "Which sentence is complex?",
+        "options": [
+          "Was the shop still open?",
+          "She asked whether the shop was still open.",
+          "She asked about the shop and its hours.",
+          "The shop was still open, so she went in."
+        ],
+        "answer": 1,
+        "explain": "Whether the shop was still open adalah noun clause objek sesudah asked, dengan urutan kata pernyataan. Pertanyaan langsung was the shop still open tidak mengandung klausa terikat."
+      },
+      {
+        "q": "'The more you practice, the better you become.' is ___ sentence.",
+        "options": [
+          "simple",
+          "compound",
+          "complex",
+          "fragment"
+        ],
+        "answer": 2,
+        "explain": "Pola the more, the better memuat klausa perbandingan terikat yang bergantung pada klausa utama. Meskipun tidak ada because atau when, hubungan bertingkatnya membuat kalimat ini complex."
+      },
+      {
+        "q": "Which is a run-on sentence?",
+        "options": [
+          "The movie ended, and we left the cinema immediately.",
+          "When the movie ended, we left the cinema immediately.",
+          "The movie ended we left the cinema immediately.",
+          "After the movie, we left the cinema immediately."
+        ],
+        "answer": 2,
+        "explain": "Dua klausa mandiri ditempel tanpa tanda baca atau penghubung, sehingga terjadi run-on. Menambah koma dan and memperbaikinya menjadi compound, sedangkan when membuatnya complex."
+      },
+      {
+        "q": "Which sentence is compound-complex?",
+        "options": [
+          "If the weather improves, we will hike.",
+          "The weather may improve, but we will bring raincoats.",
+          "We will hike with raincoats in good weather.",
+          "If the weather improves, we will hike, but we will bring raincoats."
+        ],
+        "answer": 3,
+        "explain": "Ada klausa syarat terikat if serta dua klausa mandiri yang dihubungkan but. Pilihan pertama hanya complex karena klausa mandirinya satu."
+      },
+      {
+        "q": "'To pass the test, you must review every chapter.' is ___ sentence.",
+        "options": [
+          "simple",
+          "complex",
+          "compound",
+          "fragment"
+        ],
+        "answer": 0,
+        "explain": "To pass the test adalah infinitive phrase tujuan, bukan klausa, sehingga hanya ada satu klausa mandiri. Bentuk so that you can pass the test akan mengubahnya menjadi complex."
+      },
+      {
+        "q": "Which word can introduce a dependent clause of concession?",
+        "options": [
+          "and yet",
+          "even though",
+          "therefore",
+          "otherwise"
+        ],
+        "answer": 1,
+        "explain": "Even though membuka klausa konsesi terikat yang mengakui keadaan berlawanan. And yet dan therefore menghubungkan klausa mandiri, bukan membuat klausa terikat."
+      },
+      {
+        "q": "In 'The students, tired after the long trip, went straight to bed', 'tired after the long trip' is ___.",
+        "options": [
+          "a phrase, so the sentence is simple",
+          "a dependent clause, so the sentence is complex",
+          "an independent clause, so the sentence is compound",
+          "a fragment that makes the sentence incomplete"
+        ],
+        "answer": 0,
+        "explain": "Tired after the long trip tidak mempunyai subjek dan kata kerja finite, jadi hanya frasa keterangan tambahan. Bentuk who were tired after the long trip barulah relative clause yang membuat complex."
+      },
+      {
+        "q": "Which sentence is complex?",
+        "options": [
+          "He owns the whole building and behaves proudly.",
+          "He behaves as if he owned the whole building.",
+          "His proud behavior annoyed everyone.",
+          "He behaves proudly, so everyone notices him."
+        ],
+        "answer": 1,
+        "explain": "As if he owned the whole building adalah klausa terikat cara yang menyatakan keadaan tidak nyata. Pilihan dengan so adalah compound hasil, bukan perbandingan cara."
+      },
+      {
+        "q": "Choose the compound sentence with correct punctuation.",
+        "options": [
+          "She finished her homework, then she watched television.",
+          "She finished her homework then; she watched television.",
+          "She finished her homework; then, she watched television yesterday night.",
+          "She finished her homework; then she watched television."
+        ],
+        "answer": 3,
+        "explain": "Then adalah kata keterangan penghubung, sehingga dua klausa mandiri dipisahkan titik koma. Koma sebelum then saja menimbulkan comma splice karena then bukan FANBOYS."
+      },
+      {
+        "q": "'What she said surprised everyone.' The dependent clause functions as ___.",
+        "options": [
+          "the object",
+          "an adverbial of time",
+          "the subject",
+          "a relative clause"
+        ],
+        "answer": 2,
+        "explain": "What she said adalah noun clause yang menjadi subjek surprised, sehingga kalimatnya complex. Ia bukan relative clause karena tidak menerangkan kata benda sebelumnya."
+      },
+      {
+        "q": "Which sentence is simple?",
+        "options": [
+          "The chef tasted the soup, and the waiter served it.",
+          "The chef tasted the soup, added salt, and served it.",
+          "After the chef tasted the soup, he served it.",
+          "The chef served the soup that he had tasted."
+        ],
+        "answer": 1,
+        "explain": "Satu subjek chef melakukan tiga tindakan dalam predikat majemuk, jadi kalimatnya simple. Compound baru terjadi bila tindakan terakhir mempunyai subjek klausa sendiri."
+      },
+      {
+        "q": "Which sentence is compound?",
+        "options": [
+          "I knocked twice, but nobody answered the door.",
+          "I knocked twice because nobody answered the door.",
+          "Knocking twice, I waited at the door.",
+          "Nobody answered the door that I knocked on."
+        ],
+        "answer": 0,
+        "explain": "But menghubungkan dua klausa mandiri yang hasilnya berlawanan dengan harapan. Because pada pengecoh mengubah hubungan menjadi sebab terikat sehingga complex."
+      },
+      {
+        "q": "Which sentence is complex?",
+        "options": [
+          "The questions became harder, and the room grew quieter.",
+          "Hard questions made the room quiet.",
+          "The harder the questions became, the quieter the room grew.",
+          "The room grew quieter during the hard questions."
+        ],
+        "answer": 2,
+        "explain": "Struktur the harder, the quieter adalah klausa perbandingan bertingkat, jadi complex. Versi dengan and menyampaikan urutan kejadian yang sama sebagai compound setara."
+      },
+      {
+        "q": "Which is a fragment?",
+        "options": [
+          "Because the library closes early, we left at noon.",
+          "The library closes early on Sundays.",
+          "We left early because the library closes at noon.",
+          "Because the library closes early on Sundays."
+        ],
+        "answer": 3,
+        "explain": "Because membuat klausa sebab terikat yang tidak dapat berdiri sendiri sebagai kalimat. Menambahkan klausa utama we left at noon melengkapinya menjadi complex."
+      },
+      {
+        "q": "Choose the correct sentence.",
+        "options": [
+          "Because he was late, so he missed the opening speech.",
+          "Because he was late he missed, the opening speech.",
+          "He was late, because so he missed the opening speech.",
+          "Because he was late, he missed the opening speech."
+        ],
+        "answer": 3,
+        "explain": "Because sudah menandai sebab, sehingga so tidak ditambahkan pada klausa utama. Alternatif compound yang benar adalah He was late, so he missed the opening speech tanpa because."
+      },
+      {
+        "q": "'The house where I grew up has been sold.' is ___ sentence.",
+        "options": [
+          "simple",
+          "compound",
+          "complex",
+          "fragment"
+        ],
+        "answer": 2,
+        "explain": "Where I grew up adalah relative clause yang menerangkan house, jadi kalimatnya complex. Frasa in my hometown pada posisi sama tidak akan membentuk klausa terikat."
+      },
+      {
+        "q": "Which sentence contains two independent clauses joined by a semicolon?",
+        "options": [
+          "The sun had set, the stars began to appear.",
+          "The sun had set; the stars began to appear.",
+          "After the sun had set, the stars began to appear.",
+          "The setting sun revealed the first stars."
+        ],
+        "answer": 1,
+        "explain": "Titik koma menghubungkan dua klausa mandiri yang berhubungan erat tanpa kata penghubung. Koma saja pada pengecoh terdekat menimbulkan comma splice."
+      },
+      {
+        "q": "In 'Unless you apologize, she will not forgive you', unless means ___.",
+        "options": [
+          "if you do not",
+          "because you do",
+          "although you do",
+          "when you do"
+        ],
+        "answer": 0,
+        "explain": "Unless berarti if not, sehingga syaratnya adalah kamu tidak meminta maaf. Maknanya berlawanan dengan if you apologize dan bukan konsesi although."
+      },
+      {
+        "q": "Which sentence is simple?",
+        "options": [
+          "The teacher was present, and the students were too.",
+          "The teacher and students who were present smiled.",
+          "Both the teacher and the students were present.",
+          "Both were present because the class was important."
+        ],
+        "answer": 2,
+        "explain": "Pasangan both dan and menggabungkan subjek dalam satu klausa mandiri dengan predikat were present. Kalimat menjadi compound hanya bila masing-masing subjek mempunyai klausa sendiri."
+      },
+      {
+        "q": "Which sentence is complex?",
+        "options": [
+          "I will call you from the station.",
+          "I will call you as soon as I arrive at the station.",
+          "I will arrive at the station, and I will call you.",
+          "Calling you from the station is my plan."
+        ],
+        "answer": 1,
+        "explain": "As soon as I arrive adalah klausa terikat waktu yang bergantung pada klausa utama. Pilihan dengan and menyatakan dua rencana setara sehingga compound."
+      },
+      {
+        "q": "Choose the sentence that is NOT complex.",
+        "options": [
+          "She opened the window to let in fresh air.",
+          "She opened the window because the room was hot.",
+          "She opened the window when the rain stopped.",
+          "The window that she opened faces the garden."
+        ],
+        "answer": 0,
+        "explain": "To let in fresh air adalah infinitive phrase, bukan klausa terikat, jadi kalimatnya simple. Because, when, dan that pada pilihan lain masing-masing membuka klausa terikat."
+      },
+      {
+        "q": "'Her voice was soft, yet everyone in the hall heard her clearly.' Yet shows ___.",
+        "options": [
+          "addition",
+          "choice",
+          "reason",
+          "contrast"
+        ],
+        "answer": 3,
+        "explain": "Yet menghubungkan dua klausa mandiri dan menekankan hasil yang berlawanan dengan dugaan. And hanya menambah informasi, sedangkan yet memberi tekanan pertentangan seperti but."
+      },
+      {
+        "q": "Which sentence is compound-complex?",
+        "options": [
+          "The book that you lent me was interesting, so I finished it in one day.",
+          "The book that you lent me was interesting.",
+          "The book was interesting, so I finished it in one day.",
+          "I finished the interesting book in one day."
+        ],
+        "answer": 0,
+        "explain": "Ada relative clause that you lent me serta dua klausa mandiri yang dihubungkan so. Tanpa klausa so, kalimatnya hanya complex; tanpa relative clause, hanya compound."
+      },
+      {
+        "q": "Which is a fragment?",
+        "options": [
+          "The students in the front row opened their notebooks.",
+          "Students in the front row, open your notebooks.",
+          "The students in the front row with their notebooks open.",
+          "The students sat in the front row with their notebooks open."
+        ],
+        "answer": 2,
+        "explain": "Rangkaian ini hanya frasa benda panjang tanpa kata kerja utama untuk students. Menambahkan opened atau sat memberi predikat sehingga menjadi kalimat utuh."
+      },
+      {
+        "q": "Choose the correctly punctuated complex sentence.",
+        "options": [
+          "If you need help call, the front desk.",
+          "If, you need help, call the front desk.",
+          "If you need help, call, the front desk.",
+          "If you need help, call the front desk."
+        ],
+        "answer": 3,
+        "explain": "Klausa syarat if di awal dipisahkan koma dari klausa utama perintah call the front desk. Koma tidak diletakkan sesudah if atau di antara call dan objeknya."
+      },
+      {
+        "q": "'Nobody knows why the machine stopped.' is ___ sentence.",
+        "options": [
+          "simple",
+          "complex",
+          "compound",
+          "fragment"
+        ],
+        "answer": 1,
+        "explain": "Why the machine stopped adalah noun clause objek knows, jadi kalimatnya complex. Urutannya pernyataan why the machine stopped, bukan pertanyaan langsung why did the machine stop."
+      },
+      {
+        "q": "Which sentence is simple?",
+        "options": [
+          "The old man walks slowly, and his son follows him.",
+          "The old man with a cane walks slowly.",
+          "The old man who carries a cane walks slowly.",
+          "The old man walks slowly because his leg hurts."
+        ],
+        "answer": 1,
+        "explain": "With a cane adalah frasa preposisi yang menerangkan man dalam satu klausa mandiri. Who carries a cane adalah relative clause yang akan membuatnya complex."
+      },
+      {
+        "q": "Which sentence is compound?",
+        "options": [
+          "Take an umbrella to stay dry.",
+          "If you do not take an umbrella, you will get wet.",
+          "Taking an umbrella will keep you dry.",
+          "Take an umbrella, or you will get wet."
+        ],
+        "answer": 3,
+        "explain": "Or menghubungkan klausa perintah mandiri dengan klausa akibat mandiri, jadi compound. Pilihan if menyampaikan peringatan yang sama dalam bentuk complex."
+      },
+      {
+        "q": "Which sentence is complex?",
+        "options": [
+          "The city where she was born is famous for its temples.",
+          "She was born in a famous temple city.",
+          "She was born in the city, and it is famous for its temples.",
+          "The famous city has many old temples."
+        ],
+        "answer": 0,
+        "explain": "Where she was born adalah relative clause tempat yang menerangkan city. Pilihan dengan and memecah informasi itu menjadi dua klausa mandiri sehingga compound."
+      },
+      {
+        "q": "In 'He ran faster than I did', the clause 'than I did' is ___.",
+        "options": [
+          "an independent clause",
+          "a noun clause",
+          "a dependent clause of comparison",
+          "a relative clause"
+        ],
+        "answer": 2,
+        "explain": "Than I did membandingkan kecepatan dan bergantung pada klausa utama, jadi klausa perbandingan terikat. Ia tidak menerangkan kata benda seperti relative clause."
+      },
+      {
+        "q": "Which sentence is simple?",
+        "options": [
+          "Please turn off the lights, and I will lock the door.",
+          "Please lock the door after you turn off the lights.",
+          "Please lock the door because it is getting late.",
+          "Please turn off the lights and lock the door."
+        ],
+        "answer": 3,
+        "explain": "Subjek tersirat you melakukan dua tindakan dalam satu klausa perintah, jadi simple. Adanya I will lock pada pengecoh menambah klausa mandiri kedua sehingga compound."
+      },
+      {
+        "q": "Choose the sentence with a dependent clause of place.",
+        "options": [
+          "Put the keys on the table near the door.",
+          "Put the keys where you can easily find them.",
+          "Put the keys down, and I will find them later.",
+          "Finding the keys easily is important."
+        ],
+        "answer": 1,
+        "explain": "Where you can easily find them adalah klausa terikat tempat yang mengikuti put the keys. Frasa on the table near the door hanya keterangan tempat berbentuk frasa."
+      },
+      {
+        "q": "'She is the teacher whose class won the competition.' Whose shows ___.",
+        "options": [
+          "place",
+          "time",
+          "possession",
+          "reason"
+        ],
+        "answer": 2,
+        "explain": "Whose menghubungkan class dengan teacher sebagai pemilik atau penanggung kelas itu. Berbeda dari who yang menjadi subjek, whose selalu diikuti kata benda yang dimiliki."
+      },
+      {
+        "q": "Which sentence is compound-complex?",
+        "options": [
+          "When the game ended, the fans cheered, and the players waved.",
+          "When the game ended, the fans cheered.",
+          "The game ended, and the fans cheered.",
+          "The fans cheered at the end of the game."
+        ],
+        "answer": 0,
+        "explain": "Klausa when adalah terikat, lalu ada dua klausa mandiri yang dihubungkan and. Kombinasi satu terikat dan dua mandiri adalah ciri compound-complex."
+      },
+      {
+        "q": "Which is NOT a fragment?",
+        "options": [
+          "After finishing his homework.",
+          "After Budi finished his homework.",
+          "After finishing his homework, Budi went to bed.",
+          "Finishing his homework before bed."
+        ],
+        "answer": 2,
+        "explain": "After finishing his homework adalah frasa, tetapi Budi went to bed adalah klausa utama yang melengkapinya. Pilihan lain berhenti sebelum ada subjek dan predikat utama."
+      },
+      {
+        "q": "Choose the correct compound sentence.",
+        "options": [
+          "She wanted to stay, but she had to leave early.",
+          "She wanted to stay, she had to leave early.",
+          "She wanted to stay but, she had to leave early.",
+          "She wanted to stay; but she had to leave early."
+        ],
+        "answer": 0,
+        "explain": "Koma sebelum but menghubungkan dua klausa mandiri secara benar. Titik koma tidak digabung langsung dengan but dalam pola baku ini, dan koma saja menimbulkan comma splice."
+      },
+      {
+        "q": "'The reason why he left is still unknown.' is ___ sentence.",
+        "options": [
+          "simple",
+          "complex",
+          "compound",
+          "fragment"
+        ],
+        "answer": 1,
+        "explain": "Why he left adalah klausa terikat yang menerangkan reason, sehingga kalimatnya complex. Predikat utamanya is still unknown, jadi rangkaian ini bukan fragment."
+      },
+      {
+        "q": "Which sentence is simple?",
+        "options": [
+          "The children laughed while they danced in the rain.",
+          "The children danced in the rain, and they laughed.",
+          "The children who danced in the rain laughed.",
+          "Dancing in the rain made the children laugh."
+        ],
+        "answer": 3,
+        "explain": "Dancing in the rain adalah gerund phrase subjek dalam satu klausa mandiri. While they danced adalah klausa terikat yang mengubah kalimat menjadi complex."
+      },
+      {
+        "q": "Which sentence is complex?",
+        "options": [
+          "Although the test was short, it covered every chapter.",
+          "The test was short, but it covered every chapter.",
+          "The short test covered every chapter.",
+          "The test covered every chapter in a short time."
+        ],
+        "answer": 0,
+        "explain": "Although membuka klausa konsesi terikat, jadi kalimatnya complex. But pada pengecoh terdekat menyatakan pertentangan yang sama dalam bentuk compound."
+      },
+      {
+        "q": "In 'You may leave when you finish', when you finish is ___.",
+        "options": [
+          "an independent clause",
+          "a prepositional phrase",
+          "the main clause",
+          "a dependent clause"
+        ],
+        "answer": 3,
+        "explain": "When you finish memberi syarat waktu dan tidak lengkap sebagai kalimat mandiri dalam konteks ini. Klausa utamanya adalah you may leave."
+      },
+      {
+        "q": "Which sentence is compound?",
+        "options": [
+          "We waited because the soup was hot.",
+          "The soup was hot, so we waited before eating.",
+          "We waited for the hot soup to cool.",
+          "The hot soup made us wait."
+        ],
+        "answer": 1,
+        "explain": "So menghubungkan klausa sebab dan klausa hasil yang sama-sama mandiri. Because membalik susunannya menjadi klausa sebab terikat sehingga complex."
+      },
+      {
+        "q": "Choose the sentence that correctly combines: 'He was ill. He went to work.' with concession.",
+        "options": [
+          "He was ill, so he went to work.",
+          "He went to work because he was ill.",
+          "Even though he was ill, he went to work.",
+          "If he was ill, he went to work."
+        ],
+        "answer": 2,
+        "explain": "Even though menandai konsesi, yaitu ia tetap bekerja meskipun sakit. So dan because justru menyatakan sakit sebagai sebab ia bekerja, sehingga maknanya salah."
+      },
+      {
+        "q": "'I wonder if the meeting has started.' Here if means ___.",
+        "options": [
+          "on condition that",
+          "whether",
+          "although",
+          "because"
+        ],
+        "answer": 1,
+        "explain": "If sesudah wonder memperkenalkan noun clause ketidakpastian yang setara whether. Ini berbeda dari if syarat pada kalimat seperti If it rains, we stay home."
+      },
+      {
+        "q": "Which sentence is simple?",
+        "options": [
+          "The report needs your signature, and it is on the desk.",
+          "The report that is on the desk needs your signature.",
+          "The report on the desk needs your signature.",
+          "Sign the report because it is on the desk."
+        ],
+        "answer": 2,
+        "explain": "On the desk adalah frasa preposisi dalam satu klausa mandiri. That is on the desk adalah relative clause yang membuatnya complex."
+      },
+      {
+        "q": "Which sentence is compound-complex?",
+        "options": [
+          "Because the library was full, we studied at home, and we finished early.",
+          "Because the library was full, we studied at home.",
+          "The library was full, so we studied at home.",
+          "We studied at home and finished early."
+        ],
+        "answer": 0,
+        "explain": "Ada klausa sebab terikat because serta dua klausa mandiri yang dihubungkan and. Pilihan pertama hanya complex karena klausa mandirinya satu."
+      },
+      {
+        "q": "Which is a fragment?",
+        "options": [
+          "The woman by the gate is holding a red umbrella.",
+          "The woman standing by the gate waved at us.",
+          "A woman with a red umbrella stood by the gate.",
+          "The woman standing by the gate with a red umbrella."
+        ],
+        "answer": 3,
+        "explain": "Standing by the gate adalah frasa partisipel yang menerangkan woman, tetapi tidak ada predikat utama. Menambahkan waved at us melengkapinya menjadi kalimat simple."
+      },
+      {
+        "q": "Choose the correctly punctuated sentence.",
+        "options": [
+          "She did not answer, instead, she smiled.",
+          "She did not answer instead; she smiled.",
+          "She did not answer; instead she, smiled.",
+          "She did not answer; instead, she smiled."
+        ],
+        "answer": 3,
+        "explain": "Instead adalah conjunctive adverb, sehingga klausa mandiri dipisahkan titik koma dan instead diikuti koma. Koma saja sebelum instead menimbulkan comma splice."
+      },
+      {
+        "q": "'Whether we win or lose, we will celebrate together.' is ___ sentence.",
+        "options": [
+          "complex",
+          "compound",
+          "simple",
+          "fragment"
+        ],
+        "answer": 0,
+        "explain": "Whether we win or lose adalah klausa terikat konsesi yang bergantung pada klausa utama we will celebrate. Or di dalam klausa terikat itu tidak membuat kalimatnya compound."
+      },
+      {
+        "q": "Which sentence is compound?",
+        "options": [
+          "The mother picked up the crying baby.",
+          "Because the baby was crying, her mother picked her up.",
+          "The baby was crying, so her mother picked her up.",
+          "The crying baby was picked up by her mother."
+        ],
+        "answer": 2,
+        "explain": "So menghubungkan dua klausa mandiri, klausa keadaan dan klausa hasil, jadi kalimatnya compound. Because menyatakan hubungan yang sama tetapi membuat klausa sebab terikat sehingga complex."
       }
     ]
   }

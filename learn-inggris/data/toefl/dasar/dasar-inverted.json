@@ -893,6 +893,831 @@
         ],
         "answer": 0,
         "explain": "Only by chance di awal memicu inversi did + they + meet. They did meet adalah penekanan biasa, bukan pola inversi sesudah only by chance."
+      },
+      {
+        "q": "Never _____ a more generous host.",
+        "options": [
+          "I have met",
+          "have I met",
+          "met I have",
+          "have met I"
+        ],
+        "answer": 1,
+        "explain": "Never di awal kalimat adalah kata negatif yang memicu inversi have + I + met. Pilihan I have met adalah urutan biasa yang hanya tepat bila never berada di tengah, misalnya I have never met."
+      },
+      {
+        "q": "Rarely _____ the office before six in the evening.",
+        "options": [
+          "he does leave",
+          "does he leave",
+          "leaves he",
+          "does leave he"
+        ],
+        "answer": 1,
+        "explain": "Rarely di awal memicu inversi does + he + leave, dan kata kerja utama kembali ke bentuk dasar leave. Pilihan leaves he salah karena inversi memerlukan kata bantu does sebelum subjek, bukan kata kerja utama yang dibalik begitu saja."
+      },
+      {
+        "q": "Seldom _____ so quiet in the morning.",
+        "options": [
+          "the library is",
+          "is quiet the library",
+          "is the library",
+          "the library quiet is"
+        ],
+        "answer": 2,
+        "explain": "Seldom di awal memicu inversi is + the library sebelum frasa so quiet. Pilihan the library is adalah urutan biasa yang tidak tepat sesudah seldom di awal kalimat."
+      },
+      {
+        "q": "Little _____ about the surprise waiting for her.",
+        "options": [
+          "she did know",
+          "did she know",
+          "knew she did",
+          "did know she"
+        ],
+        "answer": 1,
+        "explain": "Little di awal bermakna hampir tidak, sehingga bersifat negatif dan memicu inversi did + she + know. Pilihan she did know justru menekankan bahwa ia memang tahu, berlawanan dengan makna little."
+      },
+      {
+        "q": "Nowhere _____ a warmer welcome than in that village.",
+        "options": [
+          "you will find",
+          "will you find",
+          "find you will",
+          "will find you"
+        ],
+        "answer": 1,
+        "explain": "Nowhere adalah kata negatif tempat di awal, jadi urutannya will + you + find. Pilihan you will find hanya benar dalam kalimat biasa tanpa nowhere di awal."
+      },
+      {
+        "q": "At no time _____ the building without permission.",
+        "options": [
+          "visitors did enter",
+          "did visitors enter",
+          "did enter visitors",
+          "visitors entered did"
+        ],
+        "answer": 1,
+        "explain": "At no time adalah ungkapan negatif di awal yang memicu inversi did + visitors + enter. Pilihan visitors did enter menghilangkan inversi yang wajib sesudah ungkapan tersebut."
+      },
+      {
+        "q": "Under no circumstances _____ the fire alarm.",
+        "options": [
+          "staff should ignore",
+          "should staff ignore",
+          "should ignore staff",
+          "ignore staff should"
+        ],
+        "answer": 1,
+        "explain": "Under no circumstances adalah larangan negatif di awal, sehingga urutannya should + staff + ignore. Pilihan staff should ignore adalah urutan biasa dan tidak menunjukkan inversi yang dituntut frasa itu."
+      },
+      {
+        "q": "In no way _____ the final result.",
+        "options": [
+          "this does affect",
+          "does affect this",
+          "does this affect",
+          "affects this does"
+        ],
+        "answer": 2,
+        "explain": "In no way di awal memicu inversi does + this + affect, dengan affect dalam bentuk dasar. Pilihan this does affect adalah urutan biasa dan melemahkan makna negatif in no way."
+      },
+      {
+        "q": "Not once _____ about quitting the team.",
+        "options": [
+          "he did complain",
+          "did complain he",
+          "did he complain",
+          "complained he did"
+        ],
+        "answer": 2,
+        "explain": "Not once di awal bersifat negatif dan memicu inversi did + he + complain. Pilihan he did complain berarti ia memang mengeluh, berlawanan dengan makna not once."
+      },
+      {
+        "q": "On no account _____ the documents unattended.",
+        "options": [
+          "you must leave",
+          "must leave you",
+          "leave you must",
+          "must you leave"
+        ],
+        "answer": 3,
+        "explain": "On no account adalah ungkapan larangan di awal, jadi urutannya must + you + leave. Pilihan you must leave adalah urutan biasa yang tidak tepat sesudah ungkapan negatif tersebut."
+      },
+      {
+        "q": "Only after lunch _____ the report together.",
+        "options": [
+          "we did finish",
+          "did we finish",
+          "did finish we",
+          "we finished did"
+        ],
+        "answer": 1,
+        "explain": "Only after di awal memicu inversi pada klausa utama did + we + finish. Pilihan we did finish adalah penekanan biasa, bukan inversi yang dituntut only after."
+      },
+      {
+        "q": "Only then _____ the real danger.",
+        "options": [
+          "did they realize",
+          "they did realize",
+          "did realize they",
+          "they realized did"
+        ],
+        "answer": 0,
+        "explain": "Only then di awal memicu inversi did + they + realize. Pilihan they did realize adalah urutan biasa dan menghilangkan pembalikan sesudah only then."
+      },
+      {
+        "q": "Only when the lights went out _____ the candles.",
+        "options": [
+          "we did light",
+          "did light we",
+          "we lit did",
+          "did we light"
+        ],
+        "answer": 3,
+        "explain": "Only when di awal memicu inversi pada klausa utama did + we + light, sedangkan klausa when tetap urutan biasa. Pilihan we did light tidak memenuhi pola inversi sesudah only when."
+      },
+      {
+        "q": "Only by saving regularly _____ a car of her own.",
+        "options": [
+          "she can afford",
+          "can afford she",
+          "afford she can",
+          "can she afford"
+        ],
+        "answer": 3,
+        "explain": "Only by di awal memicu inversi can + she + afford pada klausa utama. Pilihan she can afford hanya benar dalam kalimat biasa tanpa only by di awal."
+      },
+      {
+        "q": "Only in winter _____ in that mountain region.",
+        "options": [
+          "it does snow",
+          "does it snow",
+          "does snow it",
+          "snows it"
+        ],
+        "answer": 1,
+        "explain": "Only in winter di awal memicu inversi does + it + snow. Pilihan snows it salah karena inversi memerlukan kata bantu does sebelum subjek, bukan kata kerja utama bersufiks s yang dibalik."
+      },
+      {
+        "q": "Only if you practice daily _____ real fluency.",
+        "options": [
+          "you will gain",
+          "will gain you",
+          "will you gain",
+          "gain you will"
+        ],
+        "answer": 2,
+        "explain": "Only if di awal memicu inversi pada klausa hasil will + you + gain, sedangkan klausa if tetap urutan biasa you practice. Pilihan you will gain menghilangkan inversi yang wajib pada klausa utama."
+      },
+      {
+        "q": "Only after she moved abroad _____ truly independent.",
+        "options": [
+          "she did become",
+          "did become she",
+          "did she become",
+          "she became did"
+        ],
+        "answer": 2,
+        "explain": "Only after di awal memicu inversi did + she + become pada klausa utama. Pilihan she did become adalah urutan biasa, bukan pola inversi sesudah only after."
+      },
+      {
+        "q": "Only with your help _____ finish this project on time.",
+        "options": [
+          "can we",
+          "we can",
+          "can finish we",
+          "finish we can"
+        ],
+        "answer": 0,
+        "explain": "Only with your help di awal memicu inversi can + we, lalu finish mengikuti sesudah titik-titik. Pilihan we can adalah urutan biasa dan tidak tepat sesudah only with di awal."
+      },
+      {
+        "q": "Only at night _____ the owls hooting in the forest.",
+        "options": [
+          "we do hear",
+          "do hear we",
+          "do we hear",
+          "hear we do"
+        ],
+        "answer": 2,
+        "explain": "Only at night di awal memicu inversi do + we + hear. Pilihan we do hear adalah penekanan biasa, bukan inversi yang dituntut only at night."
+      },
+      {
+        "q": "Only later _____ the letter hidden in the drawer.",
+        "options": [
+          "I did find",
+          "did find I",
+          "I found did",
+          "did I find"
+        ],
+        "answer": 3,
+        "explain": "Only later di awal memicu inversi did + I + find. Pilihan I did find menghilangkan pembalikan subjek dan kata bantu sesudah only later."
+      },
+      {
+        "q": "Hardly had the film started _____ the power failed.",
+        "options": [
+          "when",
+          "than",
+          "then",
+          "that"
+        ],
+        "answer": 0,
+        "explain": "Hardly had berpasangan tetap dengan when untuk dua kejadian yang hampir bersamaan. Than adalah pasangan no sooner, sehingga tidak tepat sesudah hardly."
+      },
+      {
+        "q": "Scarcely had she hung up _____ the phone rang again.",
+        "options": [
+          "when",
+          "than",
+          "then",
+          "that"
+        ],
+        "answer": 0,
+        "explain": "Scarcely had berpasangan dengan when, sama seperti hardly had. Than hanya dipakai sesudah no sooner, bukan sesudah scarcely."
+      },
+      {
+        "q": "No sooner had the gates opened _____ the fans rushed in.",
+        "options": [
+          "when",
+          "then",
+          "that",
+          "than"
+        ],
+        "answer": 3,
+        "explain": "No sooner had berpasangan tetap dengan than dalam pola inversi ini. When berpasangan dengan hardly atau scarcely, sehingga salah sesudah no sooner."
+      },
+      {
+        "q": "Barely had we reached the station _____ the train departed.",
+        "options": [
+          "when",
+          "than",
+          "then",
+          "that"
+        ],
+        "answer": 0,
+        "explain": "Barely had berpasangan dengan when, sama seperti hardly dan scarcely. Than adalah pasangan khusus no sooner dan tidak dipakai sesudah barely."
+      },
+      {
+        "q": "Hardly _____ the hall when the speech began.",
+        "options": [
+          "she had entered",
+          "had entered she",
+          "entered she had",
+          "had she entered"
+        ],
+        "answer": 3,
+        "explain": "Hardly di awal memicu inversi had + she + entered sebelum klausa when. Pilihan she had entered adalah urutan biasa yang tidak tepat sesudah hardly di awal."
+      },
+      {
+        "q": "No sooner _____ the announcement than questions followed.",
+        "options": [
+          "had he made",
+          "he had made",
+          "had made he",
+          "made he had"
+        ],
+        "answer": 0,
+        "explain": "No sooner di awal memicu inversi had + he + made, lalu than mengikuti klausa berikutnya. Pilihan he had made menghilangkan inversi yang wajib sesudah no sooner."
+      },
+      {
+        "q": "Scarcely _____ his seat when the meeting started.",
+        "options": [
+          "he had taken",
+          "had taken he",
+          "taken he had",
+          "had he taken"
+        ],
+        "answer": 3,
+        "explain": "Scarcely di awal memicu inversi had + he + taken sebelum klausa when. Pilihan he had taken adalah urutan biasa dan tidak memenuhi pola scarcely di awal."
+      },
+      {
+        "q": "Barely had the rain stopped _____ the children ran outside.",
+        "options": [
+          "than",
+          "then",
+          "that",
+          "when"
+        ],
+        "answer": 3,
+        "explain": "Barely had berpasangan dengan when untuk kejadian kedua yang segera menyusul. Than hanya berpasangan dengan no sooner, jadi tidak tepat di sini."
+      },
+      {
+        "q": "So cold _____ that the lake froze overnight.",
+        "options": [
+          "was the night",
+          "the night was",
+          "was cold the night",
+          "the night cold was"
+        ],
+        "answer": 0,
+        "explain": "So cold di awal memicu inversi was + the night sebelum klausa that yang menyatakan akibat. Pilihan the night was adalah urutan biasa dalam kalimat the night was so cold."
+      },
+      {
+        "q": "So loudly _____ that the neighbors complained.",
+        "options": [
+          "she did sing",
+          "did sing she",
+          "she sang did",
+          "did she sing"
+        ],
+        "answer": 3,
+        "explain": "So loudly di awal memicu inversi did + she + sing sebelum klausa that. Pilihan she did sing adalah urutan biasa, bukan pola so diikuti that dengan inversi."
+      },
+      {
+        "q": "Such was his confidence _____ he applied for the top position.",
+        "options": [
+          "than",
+          "when",
+          "then",
+          "that"
+        ],
+        "answer": 3,
+        "explain": "Pola such was diikuti that menyatakan akibat dari besarnya rasa percaya diri itu. Than dipakai untuk perbandingan atau no sooner, bukan untuk pola such was."
+      },
+      {
+        "q": "Such a success was the event _____ the organizers planned another one.",
+        "options": [
+          "than",
+          "when",
+          "that",
+          "which"
+        ],
+        "answer": 2,
+        "explain": "Such a success was the event diikuti that adalah pola sebab dan akibat yang formal. Than tidak melengkapi pola such, karena than dipakai untuk perbandingan."
+      },
+      {
+        "q": "So great was the demand _____ the tickets sold out in an hour.",
+        "options": [
+          "than",
+          "that",
+          "when",
+          "as"
+        ],
+        "answer": 1,
+        "explain": "So great was the demand berpasangan dengan that untuk menyatakan akibat tingginya permintaan. Than adalah kata perbandingan dan tidak dipakai dalam pola so diikuti that."
+      },
+      {
+        "q": "So quickly did the news spread _____ everyone knew by noon.",
+        "options": [
+          "than",
+          "that",
+          "when",
+          "then"
+        ],
+        "answer": 1,
+        "explain": "So quickly did the news spread adalah inversi yang berpasangan dengan that untuk akibatnya. When menyatakan waktu dan tidak melengkapi pola so quickly diikuti that."
+      },
+      {
+        "q": "Such was the beauty of the valley _____ painters came from far away.",
+        "options": [
+          "than",
+          "when",
+          "that",
+          "then"
+        ],
+        "answer": 2,
+        "explain": "Such was the beauty diikuti that menyatakan akibat dari keindahan lembah tersebut. Than hanya dipakai untuk perbandingan atau sesudah no sooner."
+      },
+      {
+        "q": "So rare is this bird _____ few people have ever seen it.",
+        "options": [
+          "than",
+          "that",
+          "when",
+          "as"
+        ],
+        "answer": 1,
+        "explain": "So rare is this bird berpasangan dengan that untuk menyatakan akibat kelangkaan burung itu. Than dipakai sesudah kata perbandingan seperti rarer, bukan sesudah so rare."
+      },
+      {
+        "q": "Had you called earlier, we _____ you at the station.",
+        "options": [
+          "will help yesterday",
+          "would had helped",
+          "help would have",
+          "would have helped"
+        ],
+        "answer": 3,
+        "explain": "Had you called adalah inversi pengandaian lampau yang menggantikan if you had called, jadi hasilnya would have helped. Pilihan would had helped salah karena sesudah would harus have, bukan had."
+      },
+      {
+        "q": "Were he taller, he _____ basketball professionally.",
+        "options": [
+          "would play",
+          "will play",
+          "would had played",
+          "play would"
+        ],
+        "answer": 0,
+        "explain": "Were he taller adalah pengandaian masa kini yang tidak nyata, jadi klausa hasilnya would play. Will play menyatakan masa depan nyata dan tidak cocok dengan were dalam pola ini."
+      },
+      {
+        "q": "Should you arrive late, please _____ the reception desk.",
+        "options": [
+          "informs",
+          "informed",
+          "inform",
+          "would inform"
+        ],
+        "answer": 2,
+        "explain": "Should you arrive adalah inversi pengandaian formal yang berarti if you should arrive, dan sesudah please dipakai kata kerja dasar inform. Pilihan would inform tidak cocok karena kalimat ini adalah permintaan, bukan klausa hasil pengandaian."
+      },
+      {
+        "q": "Had it not rained, the picnic _____ as planned.",
+        "options": [
+          "would have continued",
+          "will continue yesterday",
+          "would had continued",
+          "continued would have"
+        ],
+        "answer": 0,
+        "explain": "Had it not rained adalah pengandaian lampau yang tidak terjadi, jadi hasilnya would have continued. Pilihan would had continued salah bentuk karena would harus diikuti have."
+      },
+      {
+        "q": "Were she to accept the offer, she _____ to London.",
+        "options": [
+          "will moved",
+          "would had moved",
+          "move would",
+          "would move"
+        ],
+        "answer": 3,
+        "explain": "Were she to accept adalah inversi pengandaian formal untuk kemungkinan di masa depan, jadi hasilnya would move. Pilihan will moved salah bentuk dan tidak cocok dengan pengandaian were to."
+      },
+      {
+        "q": "Should the weather improve, we _____ sailing tomorrow.",
+        "options": [
+          "will go",
+          "would had gone",
+          "goes will",
+          "went will"
+        ],
+        "answer": 0,
+        "explain": "Should the weather improve adalah syarat formal untuk kemungkinan besok, sehingga klausa hasilnya will go. Pilihan would had gone adalah bentuk pengandaian lampau dan bertentangan dengan tomorrow."
+      },
+      {
+        "q": "Had they saved more money, they _____ a house by now.",
+        "options": [
+          "could had bought",
+          "will bought",
+          "could have bought",
+          "bought could have"
+        ],
+        "answer": 2,
+        "explain": "Had they saved adalah pengandaian lampau, jadi hasilnya could have bought untuk kemungkinan yang tidak terjadi. Pilihan could had bought salah karena modal could harus diikuti have, bukan had."
+      },
+      {
+        "q": "Were I in your position, I _____ the offer at once.",
+        "options": [
+          "would accept",
+          "will accepts",
+          "would had accepted",
+          "accept would"
+        ],
+        "answer": 0,
+        "explain": "Were I in your position adalah pengandaian tidak nyata di masa kini, jadi hasilnya would accept. Pilihan will accepts salah bentuk dan menyatakan masa depan nyata, bukan pengandaian."
+      },
+      {
+        "q": "Should you require assistance, _____ this button.",
+        "options": [
+          "presses",
+          "press",
+          "pressed yesterday",
+          "would presses"
+        ],
+        "answer": 1,
+        "explain": "Should you require adalah inversi pengandaian formal yang berarti if you should require, dan kalimat perintahnya memakai kata kerja dasar press. Pilihan presses salah karena subjek perintah you tidak memakai akhiran s pada kata kerja."
+      },
+      {
+        "q": "Had the doctor arrived sooner, the patient _____ faster.",
+        "options": [
+          "might had recovered",
+          "will recovered yesterday",
+          "might have recovered",
+          "recovered might have"
+        ],
+        "answer": 2,
+        "explain": "Had the doctor arrived adalah pengandaian lampau, jadi hasilnya might have recovered untuk kemungkinan yang tidak terjadi. Pilihan might had recovered salah karena modal might harus diikuti have."
+      },
+      {
+        "q": "In the corner of the room _____.",
+        "options": [
+          "a tall lamp stood",
+          "stood a tall lamp",
+          "stood lamp a tall",
+          "a tall lamp stand"
+        ],
+        "answer": 1,
+        "explain": "Frasa tempat in the corner di awal memicu inversi penuh stood + a tall lamp, yaitu kata kerja sebelum subjek. Pilihan a tall lamp stood adalah urutan biasa tanpa penekanan tempat di awal."
+      },
+      {
+        "q": "Down the street _____.",
+        "options": [
+          "the soldiers marched",
+          "marched soldiers the",
+          "soldiers the marched",
+          "marched the soldiers"
+        ],
+        "answer": 3,
+        "explain": "Frasa arah down the street di awal memicu inversi penuh marched + the soldiers. Pilihan the soldiers marched adalah urutan biasa yang tidak memakai inversi arah."
+      },
+      {
+        "q": "On the table _____.",
+        "options": [
+          "lay an open book",
+          "an open book lay",
+          "lay book an open",
+          "an open book laid"
+        ],
+        "answer": 0,
+        "explain": "Frasa tempat on the table di awal memicu inversi lay + an open book, dengan lay sebagai bentuk lampau lie untuk benda. Pilihan an open book laid salah karena laid memerlukan objek yang diletakkan."
+      },
+      {
+        "q": "Here _____.",
+        "options": [
+          "the bus comes",
+          "comes the bus",
+          "comes bus the",
+          "bus the comes"
+        ],
+        "answer": 1,
+        "explain": "Here di awal diikuti inversi penuh comes + the bus bila subjeknya kata benda. Pilihan the bus comes adalah urutan biasa tanpa pola here di awal."
+      },
+      {
+        "q": "There _____.",
+        "options": [
+          "our last chance goes",
+          "goes chance our last",
+          "our last chance go",
+          "goes our last chance"
+        ],
+        "answer": 3,
+        "explain": "There di awal diikuti inversi goes + our last chance, dan goes cocok dengan subjek tunggal chance. Pilihan our last chance go salah kesesuaian subjek dan kata kerjanya."
+      },
+      {
+        "q": "Away _____.",
+        "options": [
+          "flew the birds",
+          "the birds flew",
+          "flew birds the",
+          "birds the flew"
+        ],
+        "answer": 0,
+        "explain": "Kata arah away di awal memicu inversi penuh flew + the birds. Pilihan the birds flew adalah urutan biasa tanpa inversi arah di awal."
+      },
+      {
+        "q": "Into the room _____.",
+        "options": [
+          "a stranger walked",
+          "walked stranger a",
+          "stranger a walked",
+          "walked a stranger"
+        ],
+        "answer": 3,
+        "explain": "Frasa arah into the room di awal memicu inversi walked + a stranger. Pilihan a stranger walked adalah urutan biasa dan tidak menunjukkan inversi sesudah frasa arah."
+      },
+      {
+        "q": "At the top of the stairs _____.",
+        "options": [
+          "an old man stood",
+          "stood man an old",
+          "stood an old man",
+          "an old man stand"
+        ],
+        "answer": 2,
+        "explain": "Frasa tempat at the top of the stairs di awal memicu inversi stood + an old man. Pilihan an old man stand salah bentuk lampau dan urutannya biasa."
+      },
+      {
+        "q": "Among the trees _____.",
+        "options": [
+          "a small cabin hid",
+          "hid a small cabin",
+          "hid cabin a small",
+          "a small cabin hide"
+        ],
+        "answer": 1,
+        "explain": "Frasa tempat among the trees di awal memicu inversi hid + a small cabin. Pilihan a small cabin hide salah karena hide adalah bentuk dasar, bukan lampau hid."
+      },
+      {
+        "q": "Here _____ with your keys.",
+        "options": [
+          "comes she",
+          "she come",
+          "she comes",
+          "comes her"
+        ],
+        "answer": 2,
+        "explain": "Sesudah here, subjek kata ganti she tidak dibalik, jadi urutannya she comes. Pilihan comes she hanya tepat bila subjeknya kata benda, misalnya here comes the bus."
+      },
+      {
+        "q": "She does not like coffee, and neither _____.",
+        "options": [
+          "do I",
+          "I do",
+          "do me",
+          "I does"
+        ],
+        "answer": 0,
+        "explain": "Neither untuk menyetujui kalimat negatif memicu inversi do + I, mengikuti kata bantu does pada kalimat pertama. Pilihan I do justru berarti saya suka, berlawanan dengan makna neither."
+      },
+      {
+        "q": "He cannot swim, nor _____ his brother.",
+        "options": [
+          "cannot",
+          "does",
+          "can",
+          "can to"
+        ],
+        "answer": 2,
+        "explain": "Nor untuk menambah kalimat negatif memicu inversi can + his brother, mengikuti modal can pada kalimat pertama. Pilihan cannot akan membuat negatif ganda dan urutannya tidak dibalik."
+      },
+      {
+        "q": "I have never visited Bali, and neither _____ my sister.",
+        "options": [
+          "has",
+          "have",
+          "does",
+          "is"
+        ],
+        "answer": 0,
+        "explain": "Neither memicu inversi has + my sister, mengikuti have pada kalimat pertama tetapi disesuaikan dengan subjek tunggal sister. Pilihan have salah kesesuaian karena subjeknya my sister yang tunggal."
+      },
+      {
+        "q": "They arrived early, and so _____ we.",
+        "options": [
+          "do",
+          "did",
+          "were",
+          "have"
+        ],
+        "answer": 1,
+        "explain": "So untuk menyetujui kalimat positif lampau memicu inversi did + we, mengikuti kata kerja lampau arrived. Pilihan do adalah masa kini dan tidak cocok dengan arrived."
+      },
+      {
+        "q": "She is happy, and so _____ her parents.",
+        "options": [
+          "is",
+          "do",
+          "are",
+          "be"
+        ],
+        "answer": 2,
+        "explain": "So memicu inversi are + her parents, mengikuti kata kerja be pada kalimat pertama dan disesuaikan dengan subjek jamak parents. Pilihan is salah karena subjeknya jamak."
+      },
+      {
+        "q": "He did not call, nor _____ a message.",
+        "options": [
+          "he did send",
+          "sent he did",
+          "did send he",
+          "did he send"
+        ],
+        "answer": 3,
+        "explain": "Nor untuk menambah kalimat negatif memicu inversi did + he + send. Pilihan he did send berarti ia memang mengirim, berlawanan dengan makna nor."
+      },
+      {
+        "q": "I am not ready, and neither _____ he.",
+        "options": [
+          "is",
+          "are",
+          "does",
+          "be"
+        ],
+        "answer": 0,
+        "explain": "Neither memicu inversi is + he, mengikuti kata kerja be pada kalimat pertama dan subjek tunggal he. Pilihan are salah kesesuaian karena subjeknya he yang tunggal."
+      },
+      {
+        "q": "She can speak Japanese, and so _____ her husband.",
+        "options": [
+          "can",
+          "does",
+          "is",
+          "speaks"
+        ],
+        "answer": 0,
+        "explain": "So memicu inversi can + her husband, mengikuti modal can pada kalimat pertama. Pilihan does salah karena kata bantu yang diulang harus modal can, bukan do."
+      },
+      {
+        "q": "Not a word _____ during the whole meeting.",
+        "options": [
+          "he did say",
+          "said he did",
+          "did he say",
+          "did say he"
+        ],
+        "answer": 2,
+        "explain": "Objek negatif not a word di awal memicu inversi did + he + say. Pilihan he did say berarti ia memang berkata, berlawanan dengan makna not a word."
+      },
+      {
+        "q": "No help _____ from the committee at all.",
+        "options": [
+          "they did receive",
+          "did they receive",
+          "did receive they",
+          "they received did"
+        ],
+        "answer": 1,
+        "explain": "Objek negatif no help di awal memicu inversi did + they + receive. Pilihan they did receive menghilangkan inversi dan melemahkan makna negatif no help."
+      },
+      {
+        "q": "Only Maria _____ the password to the safe.",
+        "options": [
+          "knows",
+          "know",
+          "does knows",
+          "knowing"
+        ],
+        "answer": 0,
+        "explain": "Only di sini menerangkan subjek Maria, bukan keterangan di awal, jadi tidak ada inversi dan kata kerjanya knows untuk subjek tunggal. Pilihan does knows salah karena does dan akhiran s tidak dipakai bersamaan."
+      },
+      {
+        "q": "Never _____ that kindness for the rest of my life.",
+        "options": [
+          "I will forget",
+          "will forget I",
+          "forget I will",
+          "will I forget"
+        ],
+        "answer": 3,
+        "explain": "Never di awal memicu inversi will + I + forget untuk tekad di masa depan. Pilihan I will forget adalah urutan biasa yang hanya tepat tanpa never di awal."
+      },
+      {
+        "q": "Rarely _____ for work, even in heavy traffic.",
+        "options": [
+          "he is late",
+          "is he late",
+          "is late he",
+          "does he late"
+        ],
+        "answer": 1,
+        "explain": "Rarely di awal memicu inversi is + he sebelum kata sifat late, tanpa kata bantu do karena kata kerjanya be. Pilihan does he late salah karena late adalah kata sifat, bukan kata kerja aksi."
+      },
+      {
+        "q": "Not until the final chapter _____.",
+        "options": [
+          "the secret is revealed",
+          "is revealed the secret",
+          "is the secret revealed",
+          "the secret revealed is"
+        ],
+        "answer": 2,
+        "explain": "Not until di awal memicu inversi pasif is + the secret + revealed pada klausa utama. Pilihan the secret is revealed adalah urutan biasa tanpa inversi sesudah not until."
+      },
+      {
+        "q": "Were it not for his support, she _____ last year.",
+        "options": [
+          "will give up yesterday",
+          "would had given up",
+          "given up would have",
+          "would have given up"
+        ],
+        "answer": 3,
+        "explain": "Were it not for adalah inversi pengandaian yang berarti if it were not for, dan last year menunjukkan hasil lampau would have given up. Pilihan would had given up salah karena would harus diikuti have."
+      },
+      {
+        "q": "Had she not reminded me, I _____ the appointment.",
+        "options": [
+          "would have missed",
+          "will miss yesterday",
+          "would had missed",
+          "missed would have"
+        ],
+        "answer": 0,
+        "explain": "Had she not reminded adalah pengandaian lampau negatif, jadi hasilnya would have missed. Pilihan would had missed salah bentuk karena sesudah would harus have."
+      },
+      {
+        "q": "Such a fuss _____ that everyone in the shop stared.",
+        "options": [
+          "she did make",
+          "did she make",
+          "made she did",
+          "did make she"
+        ],
+        "answer": 1,
+        "explain": "Such a fuss di awal memicu inversi did + she + make sebelum klausa that. Pilihan she did make adalah urutan biasa, bukan pola such dengan inversi."
+      },
+      {
+        "q": "So exhausted was he _____ he slept for twelve hours.",
+        "options": [
+          "than",
+          "when",
+          "that",
+          "then"
+        ],
+        "answer": 2,
+        "explain": "So exhausted was he berpasangan dengan that untuk menyatakan akibat kelelahannya. Than dipakai untuk perbandingan, bukan untuk pola so diikuti that."
+      },
+      {
+        "q": "Only after years of training _____ such skill.",
+        "options": [
+          "she did develop",
+          "did develop she",
+          "did she develop",
+          "she developed did"
+        ],
+        "answer": 2,
+        "explain": "Only after di awal memicu inversi did + she + develop pada klausa utama. Pilihan she did develop adalah penekanan biasa dan menghilangkan inversi sesudah only after."
       }
     ]
   }

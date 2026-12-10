@@ -170,8 +170,8 @@
       "title": "Simple, Compound & Complex Sentences",
       "subtitle": "Kalimat sederhana, majemuk setara, dan majemuk bertingkat",
       "kind": "mcq",
-      "questions": 75,
-      "packages": 8
+      "questions": 150,
+      "packages": 15
     },
     {
       "id": "dasar-compound-complex",
@@ -180,8 +180,8 @@
       "title": "Kalimat: Compound-Complex",
       "subtitle": "Dua klausa mandiri plus klausa terikat dalam satu kalimat",
       "kind": "mcq",
-      "questions": 75,
-      "packages": 8
+      "questions": 150,
+      "packages": 15
     },
     {
       "id": "dasar-relative-clause",
@@ -190,8 +190,8 @@
       "title": "Relative Clause",
       "subtitle": "Who, which, that, whose, whom, where, when menerangkan kata benda",
       "kind": "mcq",
-      "questions": 75,
-      "packages": 8
+      "questions": 150,
+      "packages": 15
     },
     {
       "id": "dasar-adverb-clause",
@@ -200,8 +200,8 @@
       "title": "Adverb Clause",
       "subtitle": "Keterangan sebab, pertentangan, waktu, syarat, tujuan, hasil",
       "kind": "mcq",
-      "questions": 75,
-      "packages": 8
+      "questions": 150,
+      "packages": 15
     },
     {
       "id": "dasar-noun-clause",
@@ -210,8 +210,8 @@
       "title": "Noun Clause",
       "subtitle": "Klausa benda subjek/objek: that, what, whether, kata tanya",
       "kind": "mcq",
-      "questions": 75,
-      "packages": 8
+      "questions": 150,
+      "packages": 15
     },
     {
       "id": "dasar-reduced-clause",
@@ -220,8 +220,8 @@
       "title": "Kalimat: Reduced Clauses",
       "subtitle": "Memendekkan klausa menjadi frasa -ing dan -ed",
       "kind": "mcq",
-      "questions": 75,
-      "packages": 8
+      "questions": 150,
+      "packages": 15
     },
     {
       "id": "dasar-inverted",
@@ -230,8 +230,8 @@
       "title": "Kalimat: Inverted Subject-Verb",
       "subtitle": "Pembalikan subjek dan kata kerja bantu sesudah kata negatif",
       "kind": "mcq",
-      "questions": 75,
-      "packages": 8
+      "questions": 150,
+      "packages": 15
     },
     {
       "id": "dasar-present-tenses",
@@ -240,8 +240,8 @@
       "title": "Present Tenses",
       "subtitle": "Simple, continuous, perfect: kebiasaan, sedang, hasil sekarang",
       "kind": "mcq",
-      "questions": 75,
-      "packages": 8
+      "questions": 150,
+      "packages": 15
     },
     {
       "id": "dasar-past-tenses",
@@ -250,8 +250,8 @@
       "title": "Past Tenses",
       "subtitle": "Simple, continuous, dan perfect di masa lampau",
       "kind": "mcq",
-      "questions": 75,
-      "packages": 8
+      "questions": 150,
+      "packages": 15
     },
     {
       "id": "dasar-future-tenses",
@@ -260,8 +260,8 @@
       "title": "Future Tenses",
       "subtitle": "Will, going to, dan bentuk future lainnya",
       "kind": "mcq",
-      "questions": 75,
-      "packages": 8
+      "questions": 150,
+      "packages": 15
     },
     {
       "id": "dasar-perfect-tenses",
@@ -270,8 +270,8 @@
       "title": "Perfect Tenses",
       "subtitle": "Present, past, dan future perfect serta durasi",
       "kind": "mcq",
-      "questions": 75,
-      "packages": 8
+      "questions": 150,
+      "packages": 15
     },
     {
       "id": "dasar-gerund-infinitive",
@@ -400,8 +400,8 @@
       "title": "Percakapan: Question-Response",
       "subtitle": "Memilih respons paling tepat untuk pertanyaan pendek",
       "kind": "listening",
-      "questions": 75,
-      "packages": 8
+      "questions": 150,
+      "packages": 15
     },
     {
       "id": "dasar-percakapan-kampus",
@@ -410,8 +410,8 @@
       "title": "Percakapan: Dialog Kampus",
       "subtitle": "Dialog mahasiswa di perpustakaan, kelas, dan layanan kampus",
       "kind": "listening",
-      "questions": 75,
-      "packages": 8
+      "questions": 150,
+      "packages": 15
     },
     {
       "id": "dasar-percakapan-kantor",
@@ -420,8 +420,8 @@
       "title": "Percakapan: Dialog Kantor",
       "subtitle": "Rapat, laporan, karyawan baru, dan usulan kerja",
       "kind": "listening",
-      "questions": 75,
-      "packages": 8
+      "questions": 150,
+      "packages": 15
     },
     {
       "id": "dasar-percakapan-layanan",
@@ -430,8 +430,8 @@
       "title": "Percakapan: Telepon & Layanan",
       "subtitle": "Pemesanan, janji temu, pengiriman, hotel, dan internet",
       "kind": "listening",
-      "questions": 75,
-      "packages": 8
+      "questions": 150,
+      "packages": 15
     },
     {
       "id": "dasar-paragraf-ide",
@@ -440,8 +440,8 @@
       "title": "Paragraf: Ide Pokok & Kalimat Topik",
       "subtitle": "Menemukan gagasan utama paragraf dan membedakannya dari detail pendukung",
       "kind": "mcq",
-      "questions": 75,
-      "packages": 8
+      "questions": 150,
+      "packages": 15
     },
     {
       "id": "dasar-paragraf-detail",
@@ -450,8 +450,8 @@
       "title": "Paragraf: Detail Pendukung",
       "subtitle": "Detail mayor dan minor, contoh, fakta vs opini, dan relevansi",
       "kind": "mcq",
-      "questions": 75,
-      "packages": 8
+      "questions": 150,
+      "packages": 15
     },
     {
       "id": "dasar-paragraf-transisi",
@@ -460,8 +460,8 @@
       "title": "Paragraf: Transisi & Koherensi",
       "subtitle": "Kata transisi, rujukan kata ganti, dan pengulangan kata kunci agar paragraf mengalir logis",
       "kind": "mcq",
-      "questions": 75,
-      "packages": 8
+      "questions": 150,
+      "packages": 15
     },
     {
       "id": "dasar-paragraf-susun",
@@ -470,8 +470,8 @@
       "title": "Paragraf: Menyusun Paragraf",
       "subtitle": "Urutan kalimat, kalimat pembuka dan penutup, kalimat yang dihapus, dan kalimat sisipan terbaik",
       "kind": "mcq",
-      "questions": 75,
-      "packages": 8
+      "questions": 150,
+      "packages": 15
     },
     {
       "id": "dasar-paragraf-ringkasan",
@@ -480,8 +480,8 @@
       "title": "Paragraf: Ringkasan & Kesimpulan",
       "subtitle": "Memilih ringkasan terbaik, memparafrase, menarik kesimpulan, dan membedakan ringkasan dari detail serta opini baru",
       "kind": "mcq",
-      "questions": 75,
-      "packages": 8
+      "questions": 150,
+      "packages": 15
     },
     {
       "id": "dasar-listening-percakapan",

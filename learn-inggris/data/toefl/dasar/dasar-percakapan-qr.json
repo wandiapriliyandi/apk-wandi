@@ -128,6 +128,66 @@
       {
         "title": "Pertanyaan Acara dan Tiket",
         "transcript": "Man: Who is performing at the concert tonight? Woman: How many people are expected at the workshop? Man: Where do we collect our name badges? Woman: Did you enjoy the school play last night? Man: Shall we buy tickets for the exhibition tomorrow? Woman: Visitors asked these questions while preparing for concerts, workshops, plays, and exhibitions in their town this month. The right response names a performer, gives an expected number, shows a collection place, shares an opinion, or accepts a ticket suggestion with a practical next step. Details like these help visitors plan their visit without any unnecessary confusion."
+      },
+      {
+        "title": "Pertanyaan Pendaftaran Kampus",
+        "transcript": "Woman: When does registration for spring courses open this year? Man: Who should I email about changing my major next semester? Woman: Why was the chemistry lecture cancelled this morning? Man: How many credits do I still need to graduate? Woman: Would you like to join our reading club on Friday afternoon? Man: Students asked these questions near the administration building during the first week of the new term. Each question asks for a different detail, so listen for the opening words and answer with a date, a person, a reason, a number, or a friendly reply to an invitation."
+      },
+      {
+        "title": "Pertanyaan Rapat Senin Pagi",
+        "transcript": "Man: What time does our team meeting start on Monday? Woman: Who is preparing the slides for the client update? Man: Why did the sales figures drop last month? Woman: How long should the budget presentation be? Man: Could you print ten copies of the agenda for everyone? Woman: Colleagues asked these questions while getting ready for a busy Monday morning meeting at their office. Notice that each answer must match its question exactly, giving a starting time, a named person, a clear reason, a length, or a willing reply to a practical request."
+      },
+      {
+        "title": "Pertanyaan Kantin Kampus",
+        "transcript": "Woman: What is today's special at the campus cafeteria? Man: How much does a bowl of chicken soup cost? Woman: Where can I get a vegetarian meal nearby? Man: Did you already pay for your lunch at the counter? Woman: Would you like some tea with your sandwich? Man: Hungry students asked these questions while standing in line at the busy campus cafeteria at noon. Listen carefully, because one question asks about a dish, another about a price, another about a place, another needs confirmation, and the last one is a polite offer of a drink."
+      },
+      {
+        "title": "Pertanyaan Transportasi Kota",
+        "transcript": "Man: Which bus should I take to reach the university hospital? Woman: How often do the city trains run on Sundays? Man: Why is traffic moving so slowly on the main bridge? Woman: Where is the nearest taxi stand from this office? Man: Have you topped up your travel card for this week? Woman: Commuters asked these questions at a crowded station during the morning rush hour in the city. Each question needs a different kind of answer, such as a bus number, a frequency, a reason for delay, a nearby location, or confirmation about a travel card."
+      },
+      {
+        "title": "Pertanyaan Beasiswa dan Layanan Kampus",
+        "transcript": "Woman: When is the deadline for the scholarship application this year? Man: Who can sign this form for my internship placement? Woman: How many recommendation letters do I need to submit? Man: Why was my student account blocked this morning? Woman: Could you help me fill in this application form, please? Man: Students asked these questions at the student services office while preparing applications for scholarships and internships. Listen for the deadline, the person who can sign, the number of letters, the reason for a blocked account, and a polite request for help with a form."
+      },
+      {
+        "title": "Pertanyaan Kerja Tim Kantor",
+        "transcript": "Man: Who is responsible for checking the final report tonight? Woman: When will the design team share the new logo options? Man: Why did the video call end so suddenly this afternoon? Woman: How many people joined the online training yesterday? Man: Shall we divide the remaining tasks among the four of us? Woman: Team members asked these questions after a long afternoon of meetings, calls, and training sessions online. A good response names the responsible person, gives a sharing time, explains the sudden ending, states a number, or agrees to a fair plan for sharing work."
+      },
+      {
+        "title": "Pertanyaan Rumah dan Tetangga",
+        "transcript": "Woman: Why is there a ladder against your house this morning? Man: How long will the renovation work next door last? Woman: Where should I put the recycling bins on collection day? Man: Did the plumber fix the leaking tap in your kitchen? Woman: Would you like me to water your plants while you travel? Man: Neighbors chatted over the fence while renovation noise echoed along their quiet street on Saturday morning. Listen for a reason, a duration, a place for the bins, confirmation about a repair, and a kind offer of help during a trip away from home."
+      },
+      {
+        "title": "Pertanyaan Kelas Bahasa",
+        "transcript": "Man: How do you pronounce this word in the textbook? Woman: When will we take the speaking test this month? Man: Why did the teacher move our class to a bigger room? Woman: How many new words should we learn every week? Man: Can you practice this dialogue with me after lunch? Woman: Language students asked these questions during a lively morning lesson with their teacher and classmates. Each answer should give a pronunciation guide, a test date, a reason for moving rooms, a weekly number, or a willing reply to a practice request from a classmate."
+      },
+      {
+        "title": "Pertanyaan Wawancara Kerja",
+        "transcript": "Woman: When will the company announce the interview results? Man: Who should I contact if I have questions about the position? Woman: Why do you want to work for this company? Man: How long have you worked in customer service before? Woman: Would you be available to start work next Monday? Man: A job candidate and an interviewer exchanged these questions during a formal interview at a growing technology company. Listen carefully, because the answers need a date, a contact person, a personal reason, a length of experience, and a clear reply about starting work soon."
+      },
+      {
+        "title": "Pertanyaan Olahraga Kampus",
+        "transcript": "Man: What time does the swimming pool open on weekdays? Woman: Who won the interfaculty football match yesterday afternoon? Man: Why was the tennis court closed this morning? Woman: How often does the running club train each week? Man: Shall we book the badminton court for Saturday morning? Woman: Students asked these questions at the campus sports center before their afternoon training sessions began together. Each question points to an opening time, a winning team, a reason for closure, a weekly frequency, or a suggestion for booking a court with friends."
+      },
+      {
+        "title": "Pertanyaan Pasar dan Belanja Harian",
+        "transcript": "Woman: How much are these oranges per kilogram today? Man: Where did you buy those fresh vegetables this morning? Woman: Are the eggs from a local farm near here? Man: Why are the prices higher than last week? Woman: Would you like me to carry that heavy bag for you? Man: Shoppers talked with sellers and friends at a busy morning market full of fruit and vegetables. Listen for a price per kilogram, a buying place, confirmation about the eggs, a reason for higher prices, and a kind offer to carry a heavy shopping bag."
+      },
+      {
+        "title": "Pertanyaan Teknologi Kantor",
+        "transcript": "Man: Why is the office printer not working this morning? Woman: How do I share this document with the whole team? Man: Is the new software ready for everyone to install? Woman: Where did you save the presentation file yesterday? Man: Can you help me connect to the meeting room screen? Woman: Employees asked these questions while preparing for presentations and deadlines at a busy modern office. A strong answer explains the printer problem, gives a sharing step, confirms the software, names the saving place, or agrees to help with the screen connection."
+      },
+      {
+        "title": "Pertanyaan Keluarga di Rumah",
+        "transcript": "Woman: Who is cooking dinner for the family tonight? Man: What time will Grandma arrive at our house? Woman: Why is the baby crying so loudly this evening? Man: How many chairs do we need for Sunday lunch? Woman: Shall we visit our cousins after breakfast tomorrow? Man: Family members asked these questions while preparing dinner and planning a relaxed weekend together at home. Listen for the cook, an arrival time, a reason for crying, a number of chairs, and a suggestion about visiting cousins after breakfast with the whole family."
+      },
+      {
+        "title": "Pertanyaan Perjalanan Dinas",
+        "transcript": "Man: When does our flight to Jakarta depart tomorrow morning? Woman: Who is meeting us at the airport when we arrive? Man: How long is the conference in Surabaya this year? Woman: Why was the hotel booking changed to another building? Man: Would you like me to arrange a taxi to the office? Woman: Colleagues prepared for a business trip while checking flights, hotels, meetings, and transport for the coming days. Each answer should give a departure time, name the person meeting them, state the conference length, explain the hotel change, or respond politely to a taxi offer."
+      },
+      {
+        "title": "Pertanyaan Relawan Kampus",
+        "transcript": "Woman: Who is organizing the campus clean-up this Saturday? Man: Where should volunteers gather before the event starts? Woman: How many students signed up for the charity run? Man: Why was the workshop moved to the main auditorium? Woman: Could you bring extra gloves for the volunteers, please? Man: Student volunteers asked these questions while preparing community events, charity activities, and workshops on their busy campus. Listen for an organizer, a gathering place, a number of students, a reason for moving rooms, and a practical request for extra gloves for everyone helping."
       }
     ],
     "questions": [
@@ -1030,6 +1090,906 @@
         "answer": 3,
         "explain": "Shall we adalah ajakan membeli tiket pameran besok, dan menyetujui sambil mengusulkan pesan daring adalah tanggapan langsung. Pengecoh terdekat memberi jam buka pameran, tetapi tidak menanggapi ajakan membeli tiket.",
         "audio": 14
+      },
+      {
+        "q": "What is the best response to the first question?",
+        "options": [
+          "It opens on Monday, January twelfth.",
+          "For spring courses only.",
+          "In the administration building.",
+          "Yes, I registered yesterday."
+        ],
+        "answer": 0,
+        "explain": "Kata when pada pertanyaan pertama meminta tanggal pendaftaran mata kuliah musim semi dibuka, jadi Senin, 12 Januari tepat. Pengecoh terdekat hanya mengulang mata kuliah musim semi, tanpa memberi tanggal yang ditanyakan.",
+        "audio": 15
+      },
+      {
+        "q": "What is the best response to the second question?",
+        "options": [
+          "Next semester.",
+          "Email your faculty adviser, Dr. Santos.",
+          "About changing majors.",
+          "In her office on Friday."
+        ],
+        "answer": 1,
+        "explain": "Kata who meminta orang yang harus dihubungi soal pindah jurusan, yaitu penasihat fakultas Dr. Santos. Pengecoh terdekat menyebut topik pindah jurusan, tetapi tidak menamai orang yang harus diemail.",
+        "audio": 15
+      },
+      {
+        "q": "What is the best response to the third question?",
+        "options": [
+          "This morning at eight.",
+          "In the chemistry building.",
+          "The lecturer was stuck in traffic after an accident.",
+          "Until next week."
+        ],
+        "answer": 2,
+        "explain": "Pertanyaan why meminta alasan kuliah kimia pagi ini dibatalkan, dan dosen yang terjebak macet sesudah kecelakaan adalah sebabnya. Pengecoh terdekat memberi jam delapan, yang menjawab kapan, bukan mengapa.",
+        "audio": 15
+      },
+      {
+        "q": "What is the best response to the fourth question?",
+        "options": [
+          "To graduate in June.",
+          "Four courses each term.",
+          "Yes, you have enough.",
+          "You still need eighteen credits."
+        ],
+        "answer": 3,
+        "explain": "How many credits menanyakan jumlah kredit yang masih dibutuhkan untuk lulus, jadi delapan belas kredit tepat. Pengecoh terdekat menyebut empat mata kuliah tiap semester, yang merupakan beban per semester, bukan total kredit tersisa.",
+        "audio": 15
+      },
+      {
+        "q": "What is the best response to the fifth question?",
+        "options": [
+          "On Friday afternoon.",
+          "I would love to. Where do you meet?",
+          "The reading club is popular.",
+          "Yes, I read it yesterday."
+        ],
+        "answer": 1,
+        "explain": "Would you like to join adalah ajakan bergabung klub membaca Jumat sore, dan menerima sambil menanyakan tempat bertemu menanggapinya langsung. Pengecoh terdekat hanya mengulang waktu Jumat sore, tanpa menyatakan mau bergabung.",
+        "audio": 15
+      },
+      {
+        "q": "What is the best response to the first question?",
+        "options": [
+          "On Monday morning.",
+          "In the main meeting room.",
+          "At nine o'clock sharp.",
+          "For about one hour."
+        ],
+        "answer": 2,
+        "explain": "What time menanyakan jam mulai rapat tim hari Senin, jadi pukul sembilan tepat. Pengecoh terdekat hanya mengulang hari Senin pagi, tanpa memberi jam yang diminta.",
+        "audio": 16
+      },
+      {
+        "q": "What is the best response to the second question?",
+        "options": [
+          "For the client update.",
+          "By Friday afternoon.",
+          "Ten slides in total.",
+          "Rina is preparing them."
+        ],
+        "answer": 3,
+        "explain": "Kata who meminta orang yang menyiapkan slide pembaruan klien, yaitu Rina. Pengecoh terdekat menyebut jumlah sepuluh slide, yang menjawab berapa banyak, bukan siapa yang menyiapkan.",
+        "audio": 16
+      },
+      {
+        "q": "What is the best response to the third question?",
+        "options": [
+          "A major client delayed its order.",
+          "Last month.",
+          "The figures are on page two.",
+          "Yes, they dropped sharply."
+        ],
+        "answer": 0,
+        "explain": "Pertanyaan why meminta alasan angka penjualan turun bulan lalu, dan klien besar yang menunda pesanan adalah sebabnya. Pengecoh terdekat mengonfirmasi penurunan itu tajam, tetapi tidak menjelaskan penyebabnya.",
+        "audio": 16
+      },
+      {
+        "q": "What is the best response to the fourth question?",
+        "options": [
+          "The budget is approved.",
+          "With clear charts.",
+          "About fifteen minutes.",
+          "On Monday after lunch."
+        ],
+        "answer": 2,
+        "explain": "How long menanyakan lama presentasi anggaran yang seharusnya, jadi sekitar lima belas menit tepat. Pengecoh terdekat menyebut presentasi dengan bagan jelas, yang memberi cara penyajian, bukan durasi.",
+        "audio": 16
+      },
+      {
+        "q": "What is the best response to the fifth question?",
+        "options": [
+          "Ten copies are ready.",
+          "The agenda is two pages.",
+          "For everyone in sales.",
+          "Sure, I will print them now."
+        ],
+        "answer": 3,
+        "explain": "Could you print adalah permintaan mencetak sepuluh salinan agenda, dan menyanggupi sambil berjanji mencetak sekarang adalah tanggapan langsung. Pengecoh terdekat mengatakan salinan sudah siap, padahal permintaan itu baru diajukan.",
+        "audio": 16
+      },
+      {
+        "q": "What is the best response to the first question?",
+        "options": [
+          "Grilled fish with rice.",
+          "At the campus cafeteria.",
+          "Yes, it is delicious.",
+          "For lunch today."
+        ],
+        "answer": 0,
+        "explain": "What is today's special menanyakan menu spesial kantin hari ini, yaitu ikan bakar dengan nasi. Pengecoh terdekat mengomentari rasanya enak, tetapi tidak menyebut hidangan spesialnya.",
+        "audio": 17
+      },
+      {
+        "q": "What is the best response to the second question?",
+        "options": [
+          "A bowl of chicken soup.",
+          "It costs three dollars fifty.",
+          "Yes, it is still hot.",
+          "At the counter."
+        ],
+        "answer": 1,
+        "explain": "How much menanyakan harga semangkuk sup ayam, jadi tiga dolar lima puluh sen tepat. Pengecoh terdekat menyebut sup masih panas, yang mengomentari suhu, bukan harga.",
+        "audio": 17
+      },
+      {
+        "q": "What is the best response to the third question?",
+        "options": [
+          "A vegetarian meal.",
+          "Yes, I eat there often.",
+          "For about five dollars.",
+          "At the green stall near the library."
+        ],
+        "answer": 3,
+        "explain": "Where can I get menanyakan tempat mendapatkan makanan vegetarian di dekat situ, yaitu kedai hijau dekat perpustakaan. Pengecoh terdekat memberi harga sekitar lima dolar, yang tidak menunjukkan lokasinya.",
+        "audio": 17
+      },
+      {
+        "q": "What is the best response to the fourth question?",
+        "options": [
+          "Yes, I paid by card.",
+          "At the counter.",
+          "Lunch was tasty.",
+          "Yes, I ordered soup."
+        ],
+        "answer": 0,
+        "explain": "Pertanyaan did you already pay adalah pertanyaan ya atau tidak tentang pembayaran makan siang di konter, jadi ya, sudah bayar dengan kartu tepat. Pengecoh terdekat mengonfirmasi memesan sup, tetapi tidak menjawab soal pembayaran.",
+        "audio": 17
+      },
+      {
+        "q": "What is the best response to the fifth question?",
+        "options": [
+          "With your sandwich.",
+          "Yes, please, without sugar.",
+          "Tea is on the menu.",
+          "At the cafeteria."
+        ],
+        "answer": 1,
+        "explain": "Would you like some tea adalah tawaran teh menemani roti lapis, dan menerima tanpa gula menanggapinya langsung. Pengecoh terdekat hanya mengatakan teh ada di menu, tanpa menerima atau menolak tawaran.",
+        "audio": 17
+      },
+      {
+        "q": "What is the best response to the first question?",
+        "options": [
+          "To the university hospital.",
+          "Every ten minutes.",
+          "Take bus number seven.",
+          "From the main station."
+        ],
+        "answer": 2,
+        "explain": "Which bus menanyakan bus mana yang menuju rumah sakit universitas, yaitu bus nomor tujuh. Pengecoh terdekat memberi frekuensi setiap sepuluh menit, padahal yang diminta nomor busnya.",
+        "audio": 18
+      },
+      {
+        "q": "What is the best response to the second question?",
+        "options": [
+          "Every twenty minutes.",
+          "On Sundays.",
+          "City trains are fast.",
+          "Yes, they run all day."
+        ],
+        "answer": 0,
+        "explain": "How often menanyakan frekuensi kereta kota pada hari Minggu, jadi setiap dua puluh menit tepat. Pengecoh terdekat mengonfirmasi kereta berjalan sepanjang hari, tetapi tidak memberi jarak antar kereta.",
+        "audio": 18
+      },
+      {
+        "q": "What is the best response to the third question?",
+        "options": [
+          "On the main bridge.",
+          "Roadworks have closed one lane.",
+          "Very slowly indeed.",
+          "Until Friday evening."
+        ],
+        "answer": 1,
+        "explain": "Pertanyaan why meminta alasan lalu lintas di jembatan utama bergerak lambat, dan pekerjaan jalan yang menutup satu lajur adalah sebabnya. Pengecoh terdekat memberi batas waktu sampai Jumat malam, bukan penyebab kelambatan.",
+        "audio": 18
+      },
+      {
+        "q": "What is the best response to the fourth question?",
+        "options": [
+          "From this office.",
+          "Taxis are expensive here.",
+          "Just around the corner, by the bank.",
+          "Yes, I called one."
+        ],
+        "answer": 2,
+        "explain": "Where is the nearest taxi stand menanyakan lokasi pangkalan taksi terdekat dari kantor, yaitu di tikungan dekat bank. Pengecoh terdekat mengomentari tarif taksi mahal, tanpa menunjukkan tempatnya.",
+        "audio": 18
+      },
+      {
+        "q": "What is the best response to the fifth question?",
+        "options": [
+          "For this week.",
+          "My travel card is blue.",
+          "At the station machine.",
+          "Yes, I added twenty dollars yesterday."
+        ],
+        "answer": 3,
+        "explain": "Have you topped up adalah pertanyaan ya atau tidak tentang mengisi kartu perjalanan minggu ini, jadi ya, sudah menambah dua puluh dolar kemarin tepat. Pengecoh terdekat menyebut tempat mengisi di mesin stasiun, tetapi tidak mengonfirmasi pengisian.",
+        "audio": 18
+      },
+      {
+        "q": "What is the best response to the first question?",
+        "options": [
+          "For the scholarship application.",
+          "The deadline is March fifteenth.",
+          "Yes, I applied last year.",
+          "In the services office."
+        ],
+        "answer": 1,
+        "explain": "When is the deadline menanyakan tenggat aplikasi beasiswa tahun ini, yaitu 15 Maret. Pengecoh terdekat mengonfirmasi pernah melamar tahun lalu, tetapi tidak memberi tenggat yang ditanyakan.",
+        "audio": 19
+      },
+      {
+        "q": "What is the best response to the second question?",
+        "options": [
+          "For your internship placement.",
+          "By the end of the week.",
+          "Your department head can sign it.",
+          "Yes, the form is complete."
+        ],
+        "answer": 2,
+        "explain": "Kata who meminta orang yang bisa menandatangani formulir penempatan magang, yaitu kepala departemen. Pengecoh terdekat mengatakan formulir sudah lengkap, yang tidak menamai penandatangannya.",
+        "audio": 19
+      },
+      {
+        "q": "What is the best response to the third question?",
+        "options": [
+          "To submit with the form.",
+          "From your lecturers.",
+          "Yes, they are ready.",
+          "You need two letters."
+        ],
+        "answer": 3,
+        "explain": "How many menanyakan jumlah surat rekomendasi yang harus diserahkan, jadi dua surat tepat. Pengecoh terdekat menyebut surat dari dosen, yang memberi sumber surat, bukan jumlahnya.",
+        "audio": 19
+      },
+      {
+        "q": "What is the best response to the fourth question?",
+        "options": [
+          "You entered the wrong password several times.",
+          "This morning.",
+          "At the services office.",
+          "Yes, it is blocked."
+        ],
+        "answer": 0,
+        "explain": "Pertanyaan why meminta alasan akun mahasiswa terblokir pagi ini, dan memasukkan kata sandi salah beberapa kali adalah sebabnya. Pengecoh terdekat hanya mengonfirmasi akun terblokir, tanpa menjelaskan penyebabnya.",
+        "audio": 19
+      },
+      {
+        "q": "What is the best response to the fifth question?",
+        "options": [
+          "This application form is long.",
+          "Yes, I filled it in yesterday.",
+          "Of course, let us start with your name.",
+          "At the front desk."
+        ],
+        "answer": 2,
+        "explain": "Could you help me fill in adalah permintaan bantuan mengisi formulir aplikasi, dan menyanggupi sambil mulai dari nama adalah tanggapan langsung. Pengecoh terdekat mengomentari formulirnya panjang, tanpa menawarkan bantuan.",
+        "audio": 19
+      },
+      {
+        "q": "What is the best response to the first question?",
+        "options": [
+          "The final report is ready.",
+          "Tonight after dinner.",
+          "Yes, it was checked.",
+          "Budi is responsible for it."
+        ],
+        "answer": 3,
+        "explain": "Kata who meminta orang yang bertanggung jawab memeriksa laporan akhir malam ini, yaitu Budi. Pengecoh terdekat mengatakan laporan sudah siap, tetapi tidak menamai penanggung jawab pemeriksaannya.",
+        "audio": 20
+      },
+      {
+        "q": "What is the best response to the second question?",
+        "options": [
+          "They will share them tomorrow morning.",
+          "The new logo options.",
+          "By the design team.",
+          "Yes, they look modern."
+        ],
+        "answer": 0,
+        "explain": "When menanyakan kapan tim desain membagikan pilihan logo baru, jadi besok pagi tepat. Pengecoh terdekat mengomentari logo terlihat modern, padahal yang diminta waktu pembagiannya.",
+        "audio": 20
+      },
+      {
+        "q": "What is the best response to the third question?",
+        "options": [
+          "This afternoon.",
+          "The internet connection in the office failed.",
+          "The call lasted an hour.",
+          "With the marketing team."
+        ],
+        "answer": 1,
+        "explain": "Pertanyaan why meminta alasan panggilan video sore ini berakhir mendadak, dan koneksi internet kantor yang gagal adalah sebabnya. Pengecoh terdekat memberi lama panggilan satu jam, yang menjawab durasi, bukan penyebab berakhirnya.",
+        "audio": 20
+      },
+      {
+        "q": "What is the best response to the fourth question?",
+        "options": [
+          "Yesterday afternoon.",
+          "The online training was useful.",
+          "For two hours.",
+          "Thirty-two people joined."
+        ],
+        "answer": 3,
+        "explain": "How many people menanyakan jumlah peserta pelatihan daring kemarin, jadi tiga puluh dua orang tepat. Pengecoh terdekat mengomentari pelatihan bermanfaat, tanpa memberi jumlah peserta.",
+        "audio": 20
+      },
+      {
+        "q": "What is the best response to the fifth question?",
+        "options": [
+          "Good idea. I will take the first two tasks.",
+          "Among the four of us.",
+          "The remaining tasks are easy.",
+          "Yes, we divided them yesterday."
+        ],
+        "answer": 0,
+        "explain": "Shall we adalah ajakan membagi tugas tersisa di antara empat orang, dan menyetujui sambil mengambil dua tugas pertama menanggapinya langsung. Pengecoh terdekat mengatakan tugas sudah dibagi kemarin, padahal pembagian itu baru diusulkan.",
+        "audio": 20
+      },
+      {
+        "q": "What is the best response to the first question?",
+        "options": [
+          "This morning.",
+          "Workers are cleaning the roof gutters.",
+          "Against the house.",
+          "Yes, it is a tall ladder."
+        ],
+        "answer": 1,
+        "explain": "Pertanyaan why meminta alasan ada tangga bersandar di rumah pagi ini, dan pekerja yang membersihkan talang atap adalah sebabnya. Pengecoh terdekat mengonfirmasi tangganya tinggi, tetapi tidak menjelaskan mengapa tangga itu ada.",
+        "audio": 21
+      },
+      {
+        "q": "What is the best response to the second question?",
+        "options": [
+          "Next door.",
+          "The renovation is noisy.",
+          "About three more weeks.",
+          "Yes, it started Monday."
+        ],
+        "answer": 2,
+        "explain": "How long menanyakan lama pekerjaan renovasi rumah sebelah, jadi sekitar tiga minggu lagi tepat. Pengecoh terdekat mengomentari renovasi berisik, yang tidak memberi durasi pekerjaan.",
+        "audio": 21
+      },
+      {
+        "q": "What is the best response to the third question?",
+        "options": [
+          "By the front gate, on the pavement.",
+          "On collection day.",
+          "The bins are green.",
+          "Yes, I put them out."
+        ],
+        "answer": 0,
+        "explain": "Where should I put menanyakan tempat meletakkan tong daur ulang pada hari pengambilan, yaitu dekat gerbang depan di trotoar. Pengecoh terdekat menyebut warna tong hijau, yang tidak menunjukkan lokasinya.",
+        "audio": 21
+      },
+      {
+        "q": "What is the best response to the fourth question?",
+        "options": [
+          "In your kitchen.",
+          "Yes, the tap no longer leaks.",
+          "The plumber came at noon.",
+          "Yes, he was friendly."
+        ],
+        "answer": 1,
+        "explain": "Pertanyaan did the plumber fix adalah pertanyaan ya atau tidak tentang perbaikan keran bocor di dapur, jadi ya, keran tidak bocor lagi tepat. Pengecoh terdekat memberi jam kedatangan tukang ledeng, tanpa mengonfirmasi hasil perbaikannya.",
+        "audio": 21
+      },
+      {
+        "q": "What is the best response to the fifth question?",
+        "options": [
+          "While you travel.",
+          "My plants need sunlight.",
+          "That would be lovely. I leave on Thursday.",
+          "Yes, I watered them today."
+        ],
+        "answer": 2,
+        "explain": "Would you like me to water adalah tawaran menyiram tanaman selama bepergian, dan menerima sambil menyebut berangkat Kamis menanggapinya langsung. Pengecoh terdekat mengatakan tanaman butuh sinar matahari, tanpa menerima tawaran bantuan itu.",
+        "audio": 21
+      },
+      {
+        "q": "What is the best response to the first question?",
+        "options": [
+          "In the textbook.",
+          "Yes, it is a long word.",
+          "The teacher wrote it.",
+          "It is pronounced with the stress on the first syllable."
+        ],
+        "answer": 3,
+        "explain": "How do you pronounce menanyakan cara melafalkan kata di buku teks, jadi memberi tekanan pada suku kata pertama adalah panduan yang tepat. Pengecoh terdekat mengomentari kata itu panjang, tanpa memberi cara pengucapannya.",
+        "audio": 22
+      },
+      {
+        "q": "What is the best response to the second question?",
+        "options": [
+          "The speaking test is difficult.",
+          "On the last Friday of this month.",
+          "In a bigger room.",
+          "For twenty minutes."
+        ],
+        "answer": 1,
+        "explain": "When menanyakan kapan tes berbicara bulan ini dilaksanakan, yaitu Jumat terakhir bulan ini. Pengecoh terdekat memberi durasi dua puluh menit, yang menjawab berapa lama, bukan kapan.",
+        "audio": 22
+      },
+      {
+        "q": "What is the best response to the third question?",
+        "options": [
+          "To a bigger room.",
+          "Our teacher is kind.",
+          "More students joined the class.",
+          "Last week."
+        ],
+        "answer": 2,
+        "explain": "Pertanyaan why meminta alasan guru memindah kelas ke ruangan lebih besar, dan bertambahnya siswa adalah sebabnya. Pengecoh terdekat mengomentari guru baik, yang tidak menjelaskan alasan perpindahan ruangan.",
+        "audio": 22
+      },
+      {
+        "q": "What is the best response to the fourth question?",
+        "options": [
+          "Every week.",
+          "In the textbook.",
+          "Yes, I learned them.",
+          "About twenty new words."
+        ],
+        "answer": 3,
+        "explain": "How many menanyakan jumlah kata baru yang harus dipelajari setiap minggu, jadi sekitar dua puluh kata tepat. Pengecoh terdekat hanya mengulang frasa setiap minggu, tanpa memberi jumlah kata.",
+        "audio": 22
+      },
+      {
+        "q": "What is the best response to the fifth question?",
+        "options": [
+          "Sure, let us meet at one o'clock.",
+          "After lunch.",
+          "This dialogue is funny.",
+          "Yes, I practiced yesterday."
+        ],
+        "answer": 0,
+        "explain": "Can you practice adalah permintaan berlatih dialog sesudah makan siang, dan menyanggupi sambil memberi jam satu adalah tanggapan langsung. Pengecoh terdekat mengatakan sudah berlatih kemarin, padahal permintaan itu untuk sesudah makan siang ini.",
+        "audio": 22
+      },
+      {
+        "q": "What is the best response to the first question?",
+        "options": [
+          "The interview results.",
+          "Yes, I passed the interview.",
+          "The results will be announced next week.",
+          "At the company office."
+        ],
+        "answer": 2,
+        "explain": "When menanyakan kapan perusahaan mengumumkan hasil wawancara, jadi minggu depan tepat. Pengecoh terdekat mengonfirmasi lulus wawancara, padahal hasil itu belum diumumkan.",
+        "audio": 23
+      },
+      {
+        "q": "What is the best response to the second question?",
+        "options": [
+          "About the position.",
+          "By email tomorrow.",
+          "Yes, I have questions.",
+          "Contact Ms. Hartono in human resources."
+        ],
+        "answer": 3,
+        "explain": "Kata who meminta orang yang dihubungi bila ada pertanyaan tentang posisi, yaitu Ms. Hartono di bagian sumber daya manusia. Pengecoh terdekat menyarankan lewat email besok, yang memberi cara dan waktu, bukan orangnya.",
+        "audio": 23
+      },
+      {
+        "q": "What is the best response to the third question?",
+        "options": [
+          "I admire your training programs for new staff.",
+          "For this company.",
+          "Yes, I want the job.",
+          "Since last year."
+        ],
+        "answer": 0,
+        "explain": "Pertanyaan why meminta alasan ingin bekerja di perusahaan ini, dan mengagumi program pelatihan staf baru adalah alasan pribadi yang jelas. Pengecoh terdekat hanya mengonfirmasi menginginkan pekerjaan itu, tanpa memberi alasannya.",
+        "audio": 23
+      },
+      {
+        "q": "What is the best response to the fourth question?",
+        "options": [
+          "In customer service.",
+          "I have worked there for four years.",
+          "Yes, I enjoyed the work.",
+          "At a hotel downtown."
+        ],
+        "answer": 1,
+        "explain": "How long menanyakan lama pengalaman bekerja di layanan pelanggan, jadi empat tahun tepat. Pengecoh terdekat mengomentari menikmati pekerjaan itu, yang tidak memberi lama pengalaman.",
+        "audio": 23
+      },
+      {
+        "q": "What is the best response to the fifth question?",
+        "options": [
+          "To start work soon.",
+          "The position is full time.",
+          "Yes, I am available today.",
+          "Yes, I can start next Monday."
+        ],
+        "answer": 3,
+        "explain": "Would you be available adalah pertanyaan kesediaan mulai bekerja Senin depan, dan ya, bisa mulai Senin depan menjawabnya langsung. Pengecoh terdekat menyatakan tersedia hari ini, yang tidak mengonfirmasi kesediaan pada Senin depan.",
+        "audio": 23
+      },
+      {
+        "q": "What is the best response to the first question?",
+        "options": [
+          "It opens at six in the morning.",
+          "On weekdays.",
+          "The swimming pool is large.",
+          "Yes, I swim there."
+        ],
+        "answer": 0,
+        "explain": "What time menanyakan jam buka kolam renang pada hari kerja, jadi pukul enam pagi tepat. Pengecoh terdekat mengomentari kolamnya besar, yang tidak memberi jam buka.",
+        "audio": 24
+      },
+      {
+        "q": "What is the best response to the second question?",
+        "options": [
+          "Yesterday afternoon.",
+          "The engineering faculty won.",
+          "The match was exciting.",
+          "By two goals."
+        ],
+        "answer": 1,
+        "explain": "Kata who meminta pemenang pertandingan sepak bola antarfakultas kemarin sore, yaitu fakultas teknik. Pengecoh terdekat memberi selisih dua gol, yang menjawab skor, bukan siapa pemenangnya.",
+        "audio": 24
+      },
+      {
+        "q": "What is the best response to the third question?",
+        "options": [
+          "This morning.",
+          "The tennis court is outdoors.",
+          "The surface was being repaired.",
+          "Until tomorrow."
+        ],
+        "answer": 2,
+        "explain": "Pertanyaan why meminta alasan lapangan tenis tutup pagi ini, dan permukaan yang sedang diperbaiki adalah sebabnya. Pengecoh terdekat memberi batas waktu sampai besok, bukan penyebab penutupan.",
+        "audio": 24
+      },
+      {
+        "q": "What is the best response to the fourth question?",
+        "options": [
+          "Three times a week.",
+          "Each week.",
+          "The running club is friendly.",
+          "Yes, I joined it."
+        ],
+        "answer": 0,
+        "explain": "How often menanyakan frekuensi latihan klub lari tiap minggu, jadi tiga kali seminggu tepat. Pengecoh terdekat hanya mengulang frasa tiap minggu, tanpa memberi frekuensinya.",
+        "audio": 24
+      },
+      {
+        "q": "What is the best response to the fifth question?",
+        "options": [
+          "For Saturday morning.",
+          "Good idea. Let us book court two.",
+          "Badminton is my favorite sport.",
+          "Yes, we booked it last week."
+        ],
+        "answer": 1,
+        "explain": "Shall we adalah ajakan memesan lapangan bulu tangkis Sabtu pagi, dan menyetujui sambil memilih lapangan dua menanggapinya langsung. Pengecoh terdekat mengatakan sudah memesan minggu lalu, padahal ajakan itu untuk Sabtu ini.",
+        "audio": 24
+      },
+      {
+        "q": "What is the best response to the first question?",
+        "options": [
+          "These oranges are sweet.",
+          "Today at the market.",
+          "They are four dollars per kilogram.",
+          "Yes, I bought some."
+        ],
+        "answer": 2,
+        "explain": "How much menanyakan harga jeruk per kilogram hari ini, jadi empat dolar per kilogram tepat. Pengecoh terdekat mengomentari jeruknya manis, yang tidak memberi harga.",
+        "audio": 25
+      },
+      {
+        "q": "What is the best response to the second question?",
+        "options": [
+          "Those fresh vegetables.",
+          "This morning at seven.",
+          "Yes, they are fresh.",
+          "At the stall near the market entrance."
+        ],
+        "answer": 3,
+        "explain": "Where did you buy menanyakan tempat membeli sayuran segar pagi ini, yaitu kedai dekat pintu masuk pasar. Pengecoh terdekat memberi jam tujuh pagi, yang menjawab kapan, bukan di mana.",
+        "audio": 25
+      },
+      {
+        "q": "What is the best response to the third question?",
+        "options": [
+          "Near here.",
+          "Yes, from a farm just outside town.",
+          "The eggs are large.",
+          "Yes, I like eggs."
+        ],
+        "answer": 1,
+        "explain": "Pertanyaan are the eggs from a local farm adalah pertanyaan ya atau tidak tentang asal telur, jadi ya, dari peternakan di luar kota tepat. Pengecoh terdekat mengomentari telur berukuran besar, tanpa mengonfirmasi asalnya.",
+        "audio": 25
+      },
+      {
+        "q": "What is the best response to the fourth question?",
+        "options": [
+          "Higher than last week.",
+          "The prices are on the sign.",
+          "Heavy rain reduced the harvest.",
+          "Yes, everything costs more."
+        ],
+        "answer": 2,
+        "explain": "Pertanyaan why meminta alasan harga lebih tinggi daripada minggu lalu, dan hujan lebat yang mengurangi panen adalah sebabnya. Pengecoh terdekat hanya mengonfirmasi semuanya lebih mahal, tanpa menjelaskan penyebab kenaikan.",
+        "audio": 25
+      },
+      {
+        "q": "What is the best response to the fifth question?",
+        "options": [
+          "That heavy bag.",
+          "Yes, I carried it home.",
+          "At the market entrance.",
+          "Thank you, that is very kind of you."
+        ],
+        "answer": 3,
+        "explain": "Would you like me to carry adalah tawaran membawakan tas berat, dan berterima kasih atas kebaikan itu menerima tawaran secara sopan. Pengecoh terdekat mengatakan sudah membawanya pulang, yang tidak menanggapi tawaran bantuan saat itu.",
+        "audio": 25
+      },
+      {
+        "q": "What is the best response to the first question?",
+        "options": [
+          "It has run out of paper.",
+          "This morning.",
+          "The office printer is new.",
+          "Yes, it is not working."
+        ],
+        "answer": 0,
+        "explain": "Pertanyaan why meminta alasan printer kantor tidak bekerja pagi ini, dan kehabisan kertas adalah sebabnya. Pengecoh terdekat hanya mengonfirmasi printer tidak bekerja, tanpa menjelaskan penyebabnya.",
+        "audio": 26
+      },
+      {
+        "q": "What is the best response to the second question?",
+        "options": [
+          "With the whole team.",
+          "Yes, the document is finished.",
+          "Click the share button and add their email addresses.",
+          "Yesterday afternoon."
+        ],
+        "answer": 2,
+        "explain": "How do I share menanyakan cara membagikan dokumen ke seluruh tim, jadi menekan tombol bagikan dan menambah alamat email adalah langkah yang tepat. Pengecoh terdekat mengonfirmasi dokumen selesai, tanpa memberi caranya.",
+        "audio": 26
+      },
+      {
+        "q": "What is the best response to the third question?",
+        "options": [
+          "For everyone.",
+          "The new software is fast.",
+          "From the company website.",
+          "Yes, it is ready to install today."
+        ],
+        "answer": 3,
+        "explain": "Pertanyaan is the new software ready adalah pertanyaan ya atau tidak tentang kesiapan perangkat lunak baru, jadi ya, siap dipasang hari ini tepat. Pengecoh terdekat mengomentari perangkat lunak cepat, tetapi tidak mengonfirmasi kesiapannya.",
+        "audio": 26
+      },
+      {
+        "q": "What is the best response to the fourth question?",
+        "options": [
+          "In the shared folder called Projects.",
+          "Yesterday evening.",
+          "The presentation file is large.",
+          "Yes, I saved it."
+        ],
+        "answer": 0,
+        "explain": "Where did you save menanyakan lokasi menyimpan berkas presentasi kemarin, yaitu folder bersama bernama Projects. Pengecoh terdekat mengonfirmasi sudah menyimpan, tetapi tidak menyebut tempat penyimpanannya.",
+        "audio": 26
+      },
+      {
+        "q": "What is the best response to the fifth question?",
+        "options": [
+          "To the meeting room screen.",
+          "Sure, let me check the cable first.",
+          "Yes, I connected yesterday.",
+          "The screen is very clear."
+        ],
+        "answer": 1,
+        "explain": "Can you help me connect adalah permintaan bantuan menghubungkan ke layar ruang rapat, dan menyanggupi sambil memeriksa kabel menanggapinya langsung. Pengecoh terdekat mengomentari layar sangat jernih, tanpa menawarkan bantuan menghubungkan.",
+        "audio": 26
+      },
+      {
+        "q": "What is the best response to the first question?",
+        "options": [
+          "Dinner for the family.",
+          "Yes, dinner is ready.",
+          "In the kitchen.",
+          "Mother is cooking tonight."
+        ],
+        "answer": 3,
+        "explain": "Kata who meminta orang yang memasak makan malam keluarga malam ini, yaitu Ibu. Pengecoh terdekat mengatakan makan malam sudah siap, tetapi tidak menamai siapa yang memasak.",
+        "audio": 27
+      },
+      {
+        "q": "What is the best response to the second question?",
+        "options": [
+          "She will arrive at five o'clock.",
+          "At our house.",
+          "Grandma is bringing cake.",
+          "Yes, she is coming."
+        ],
+        "answer": 0,
+        "explain": "What time menanyakan jam kedatangan Nenek di rumah, jadi pukul lima tepat. Pengecoh terdekat mengonfirmasi Nenek jadi datang, tanpa memberi jam kedatangannya.",
+        "audio": 27
+      },
+      {
+        "q": "What is the best response to the third question?",
+        "options": [
+          "This evening.",
+          "She is hungry and tired.",
+          "The baby is very loud.",
+          "In her bedroom."
+        ],
+        "answer": 1,
+        "explain": "Pertanyaan why meminta alasan bayi menangis keras malam ini, dan lapar serta lelah adalah sebabnya. Pengecoh terdekat hanya mengulang bahwa tangisannya keras, tanpa menjelaskan penyebabnya.",
+        "audio": 27
+      },
+      {
+        "q": "What is the best response to the fourth question?",
+        "options": [
+          "For Sunday lunch.",
+          "The chairs are wooden.",
+          "We need eight chairs.",
+          "Yes, we have enough."
+        ],
+        "answer": 2,
+        "explain": "How many menanyakan jumlah kursi yang dibutuhkan untuk makan siang Minggu, jadi delapan kursi tepat. Pengecoh terdekat mengonfirmasi kursi cukup, tetapi tidak memberi jumlah yang dibutuhkan.",
+        "audio": 27
+      },
+      {
+        "q": "What is the best response to the fifth question?",
+        "options": [
+          "Good idea. Let us leave at nine.",
+          "After breakfast tomorrow.",
+          "Our cousins live nearby.",
+          "Yes, we visited them last month."
+        ],
+        "answer": 0,
+        "explain": "Shall we adalah ajakan mengunjungi sepupu sesudah sarapan besok, dan menyetujui sambil memberi jam berangkat pukul sembilan menanggapinya langsung. Pengecoh terdekat mengatakan sudah mengunjungi bulan lalu, padahal ajakan itu untuk besok.",
+        "audio": 27
+      },
+      {
+        "q": "What is the best response to the first question?",
+        "options": [
+          "Tomorrow morning.",
+          "It departs at seven thirty.",
+          "To Jakarta.",
+          "Yes, the flight is booked."
+        ],
+        "answer": 1,
+        "explain": "When menanyakan waktu keberangkatan penerbangan ke Jakarta besok pagi, jadi pukul setengah delapan tepat. Pengecoh terdekat hanya mengulang besok pagi, tanpa memberi jam keberangkatan.",
+        "audio": 28
+      },
+      {
+        "q": "What is the best response to the second question?",
+        "options": [
+          "At the airport.",
+          "When we arrive.",
+          "Mr. Wijaya is meeting us.",
+          "Yes, someone is coming."
+        ],
+        "answer": 2,
+        "explain": "Kata who meminta orang yang menjemput di bandara saat tiba, yaitu Mr. Wijaya. Pengecoh terdekat mengonfirmasi ada yang datang, tetapi tidak menamai penjemputnya.",
+        "audio": 28
+      },
+      {
+        "q": "What is the best response to the third question?",
+        "options": [
+          "In Surabaya this year.",
+          "The conference is interesting.",
+          "Yes, I registered.",
+          "It lasts for three days."
+        ],
+        "answer": 3,
+        "explain": "How long menanyakan lama konferensi di Surabaya tahun ini, jadi tiga hari tepat. Pengecoh terdekat mengomentari konferensi menarik, yang tidak memberi durasinya.",
+        "audio": 28
+      },
+      {
+        "q": "What is the best response to the fourth question?",
+        "options": [
+          "To another building.",
+          "The first hotel was fully booked.",
+          "The hotel booking is confirmed.",
+          "Near the conference center."
+        ],
+        "answer": 1,
+        "explain": "Pertanyaan why meminta alasan pemesanan hotel diganti ke gedung lain, dan hotel pertama yang penuh adalah sebabnya. Pengecoh terdekat mengonfirmasi pemesanan hotel, tanpa menjelaskan alasan penggantian.",
+        "audio": 28
+      },
+      {
+        "q": "What is the best response to the fifth question?",
+        "options": [
+          "To the office.",
+          "Taxis are available outside.",
+          "Yes, please. For eight o'clock.",
+          "Yes, I arranged one yesterday."
+        ],
+        "answer": 2,
+        "explain": "Would you like me to arrange adalah tawaran mengatur taksi ke kantor, dan menerima sambil menyebut pukul delapan menanggapinya langsung. Pengecoh terdekat mengatakan taksi tersedia di luar, tanpa menerima tawaran mengaturkan.",
+        "audio": 28
+      },
+      {
+        "q": "What is the best response to the first question?",
+        "options": [
+          "This Saturday.",
+          "The campus clean-up is important.",
+          "Yes, I joined last year.",
+          "The student council is organizing it."
+        ],
+        "answer": 3,
+        "explain": "Kata who meminta pihak yang mengorganisasi bersih-bersih kampus Sabtu ini, yaitu dewan mahasiswa. Pengecoh terdekat mengomentari kegiatan itu penting, tetapi tidak menamai penyelenggaranya.",
+        "audio": 29
+      },
+      {
+        "q": "What is the best response to the second question?",
+        "options": [
+          "In front of the main gate.",
+          "Before the event starts.",
+          "Volunteers should wear hats.",
+          "Yes, they gathered yesterday."
+        ],
+        "answer": 0,
+        "explain": "Where should volunteers gather menanyakan tempat berkumpul relawan sebelum acara mulai, yaitu di depan gerbang utama. Pengecoh terdekat menyarankan memakai topi, yang berguna tetapi tidak menjawab tempat berkumpul.",
+        "audio": 29
+      },
+      {
+        "q": "What is the best response to the third question?",
+        "options": [
+          "For the charity run.",
+          "Yes, registration is open.",
+          "About eighty students signed up.",
+          "On Saturday morning."
+        ],
+        "answer": 2,
+        "explain": "How many menanyakan jumlah mahasiswa yang mendaftar lari amal, jadi sekitar delapan puluh mahasiswa tepat. Pengecoh terdekat mengonfirmasi pendaftaran terbuka, tanpa memberi jumlah pendaftar.",
+        "audio": 29
+      },
+      {
+        "q": "What is the best response to the fourth question?",
+        "options": [
+          "To the main auditorium.",
+          "The workshop is free.",
+          "Last Friday.",
+          "More people registered than expected."
+        ],
+        "answer": 3,
+        "explain": "Pertanyaan why meminta alasan lokakarya dipindah ke auditorium utama, dan pendaftar yang lebih banyak dari perkiraan adalah sebabnya. Pengecoh terdekat menyebut lokakarya gratis, yang tidak menjelaskan alasan perpindahan.",
+        "audio": 29
+      },
+      {
+        "q": "What is the best response to the fifth question?",
+        "options": [
+          "Sure, I will bring ten extra pairs.",
+          "For the volunteers.",
+          "Gloves are in the storeroom.",
+          "Yes, I brought some last week."
+        ],
+        "answer": 0,
+        "explain": "Could you bring adalah permintaan membawa sarung tangan ekstra untuk relawan, dan menyanggupi membawa sepuluh pasang tambahan menanggapinya langsung. Pengecoh terdekat menyebut sarung tangan di gudang, tanpa menyanggupi membawanya.",
+        "audio": 29
       }
     ]
   }

@@ -893,6 +893,831 @@
         ],
         "answer": 0,
         "explain": "Whether menunjukkan keraguan apakah toko masih buka. That menyatakan fakta pasti, sedangkan where menanyakan tempat."
+      },
+      {
+        "q": "The teacher announced ___ classes would end early on Friday.",
+        "options": [
+          "that",
+          "what",
+          "where",
+          "whether or"
+        ],
+        "answer": 0,
+        "explain": "That memperkenalkan noun clause berisi pengumuman bahwa kelas selesai lebih awal. What tidak tepat karena klausa sesudahnya sudah lengkap dan tidak ada objek yang hilang."
+      },
+      {
+        "q": "___ the bridge was closed surprised many drivers.",
+        "options": [
+          "What",
+          "Where",
+          "That",
+          "Whether or"
+        ],
+        "answer": 2,
+        "explain": "That the bridge was closed adalah noun clause subjek yang menyatakan fakta jembatan ditutup. What the bridge was closed tidak bermakna karena closed dalam klausa ini tidak membutuhkan objek."
+      },
+      {
+        "q": "We are pleased ___ you accepted our invitation.",
+        "options": [
+          "what",
+          "where",
+          "whether or",
+          "that"
+        ],
+        "answer": 3,
+        "explain": "That memperkenalkan noun clause sesudah pleased untuk menjelaskan alasan rasa senang. Whether akan mengubahnya menjadi keraguan, padahal kalimat menyatakan kegembiraan atas fakta."
+      },
+      {
+        "q": "It seems ___ the rain will stop soon.",
+        "options": [
+          "what",
+          "that",
+          "where",
+          "whether or"
+        ],
+        "answer": 1,
+        "explain": "Sesudah it seems, that memperkenalkan dugaan bahwa hujan akan segera berhenti. What dan where tidak sesuai karena klausa the rain will stop soon sudah lengkap."
+      },
+      {
+        "q": "The fact ___ he returned the money impressed everyone.",
+        "options": [
+          "what",
+          "that",
+          "where",
+          "whether or"
+        ],
+        "answer": 1,
+        "explain": "That memperkenalkan noun clause yang menjelaskan isi fakta, yaitu ia mengembalikan uang. What tidak dapat dipakai karena klausa sesudahnya sudah memiliki subjek, kata kerja, dan objek lengkap."
+      },
+      {
+        "q": "Her suggestion ___ we meet earlier was accepted.",
+        "options": [
+          "what",
+          "where",
+          "whether or",
+          "that"
+        ],
+        "answer": 3,
+        "explain": "That memperkenalkan noun clause yang menjelaskan isi saran untuk bertemu lebih awal. Whether akan menimbulkan makna apakah, padahal saran itu sudah jelas isinya."
+      },
+      {
+        "q": "He admitted ___ he had forgotten the appointment.",
+        "options": [
+          "that",
+          "what",
+          "where",
+          "whether or"
+        ],
+        "answer": 0,
+        "explain": "That memperkenalkan pengakuan bahwa ia lupa janji tersebut. What tidak tepat karena had forgotten sudah mempunyai objek the appointment."
+      },
+      {
+        "q": "It is clear ___ the plan needs more funding.",
+        "options": [
+          "what",
+          "where",
+          "that",
+          "whether or"
+        ],
+        "answer": 2,
+        "explain": "That memperkenalkan noun clause sesudah it is clear untuk menyatakan kesimpulan yang jelas. Whether bertentangan dengan kepastian yang ditunjukkan oleh clear."
+      },
+      {
+        "q": "My belief is ___ honesty builds trust.",
+        "options": [
+          "what",
+          "where",
+          "that",
+          "whether or"
+        ],
+        "answer": 2,
+        "explain": "That memperkenalkan noun clause sebagai pelengkap sesudah is yang menjelaskan isi keyakinan. What honesty builds trust tidak lengkap secara makna karena builds sudah mempunyai objek trust."
+      },
+      {
+        "q": "The requirement is ___ students submit the form online.",
+        "options": [
+          "that",
+          "what",
+          "where",
+          "whether or"
+        ],
+        "answer": 0,
+        "explain": "That memperkenalkan noun clause yang menjelaskan syarat bahwa siswa menyerahkan formulir secara daring. Where hanya menanyakan tempat dan tidak menjelaskan isi syarat."
+      },
+      {
+        "q": "She insisted ___ everyone be present at eight.",
+        "options": [
+          "what",
+          "that",
+          "where",
+          "whether or"
+        ],
+        "answer": 1,
+        "explain": "That memperkenalkan noun clause sesudah insisted, dan be adalah bentuk subjunctive untuk tuntutan. What tidak sesuai karena klausa everyone be present sudah lengkap."
+      },
+      {
+        "q": "It is essential ___ he arrive before the ceremony starts.",
+        "options": [
+          "what",
+          "where",
+          "whether or",
+          "that"
+        ],
+        "answer": 3,
+        "explain": "That memperkenalkan noun clause sesudah it is essential, dengan arrive sebagai bentuk dasar subjunctive. Whether akan mengubah keharusan menjadi pertanyaan apakah ia tiba."
+      },
+      {
+        "q": "The news ___ our team won the final spread quickly.",
+        "options": [
+          "that",
+          "what",
+          "where",
+          "whether or"
+        ],
+        "answer": 0,
+        "explain": "That memperkenalkan noun clause yang menjelaskan isi berita bahwa tim kami memenangkan final. What tidak tepat karena won sudah mempunyai objek the final."
+      },
+      {
+        "q": "I regret ___ I cannot attend your graduation.",
+        "options": [
+          "what",
+          "where",
+          "that",
+          "whether or"
+        ],
+        "answer": 2,
+        "explain": "That memperkenalkan noun clause yang menjelaskan hal yang disesali, yaitu ketidakhadiran saya. Where menanyakan tempat sehingga tidak menjelaskan isi penyesalan."
+      },
+      {
+        "q": "There is a possibility ___ prices will rise next month.",
+        "options": [
+          "what",
+          "where",
+          "whether or",
+          "that"
+        ],
+        "answer": 3,
+        "explain": "That memperkenalkan noun clause yang menjelaskan kemungkinan bahwa harga naik bulan depan. Whether or tidak membentuk pola yang benar sesudah possibility dalam kalimat ini."
+      },
+      {
+        "q": "I wonder ___ the train will arrive on time or not.",
+        "options": [
+          "that",
+          "whether",
+          "what",
+          "where"
+        ],
+        "answer": 1,
+        "explain": "Whether dipakai untuk keraguan apakah kereta tiba tepat waktu, terutama dengan or not. That menyatakan fakta pasti dan menghilangkan makna keraguan dari wonder."
+      },
+      {
+        "q": "She asked ___ I had seen her keys.",
+        "options": [
+          "that",
+          "if",
+          "what",
+          "where"
+        ],
+        "answer": 1,
+        "explain": "If mengubah pertanyaan ya atau tidak menjadi pertanyaan tidak langsung tentang apakah saya melihat kuncinya. Where akan menanyakan lokasi kunci, bukan apakah saya melihatnya."
+      },
+      {
+        "q": "He is not sure ___ to accept the job offer.",
+        "options": [
+          "if",
+          "that",
+          "what",
+          "whether"
+        ],
+        "answer": 3,
+        "explain": "Whether dapat diikuti infinitive to accept untuk menunjukkan pilihan menerima tawaran atau tidak. If to accept tidak berpola benar karena if tidak dipakai sebelum infinitive dalam konstruksi ini."
+      },
+      {
+        "q": "Our plan depends on ___ the venue is available.",
+        "options": [
+          "whether",
+          "if",
+          "that",
+          "what"
+        ],
+        "answer": 0,
+        "explain": "Sesudah preposisi on, whether memperkenalkan noun clause tentang apakah tempat tersedia. If tidak lazim dipakai langsung sesudah preposisi dalam pola baku ini."
+      },
+      {
+        "q": "The main question is ___ the project can finish this year or not.",
+        "options": [
+          "that",
+          "what",
+          "whether",
+          "where"
+        ],
+        "answer": 2,
+        "explain": "Whether memperkenalkan pertanyaan apakah proyek dapat selesai tahun ini, dipertegas oleh or not. That akan menyatakannya sebagai fakta, bukan pertanyaan."
+      },
+      {
+        "q": "We discussed ___ we should hire another assistant or not.",
+        "options": [
+          "that",
+          "what",
+          "whether",
+          "where"
+        ],
+        "answer": 2,
+        "explain": "Whether memperkenalkan bahan diskusi berupa pilihan merekrut asisten lain atau tidak. What tidak tepat karena klausa sesudahnya sudah lengkap dan bukan menanyakan hal."
+      },
+      {
+        "q": "He asked ___ I wanted tea or coffee.",
+        "options": [
+          "whether",
+          "that",
+          "what",
+          "where"
+        ],
+        "answer": 0,
+        "explain": "Whether cocok untuk pertanyaan tidak langsung dengan pilihan tea or coffee. What I wanted tea or coffee tidak berpola benar karena wanted sudah diikuti pilihan objeknya."
+      },
+      {
+        "q": "She cannot decide ___ to stay in the city or leave.",
+        "options": [
+          "if",
+          "whether",
+          "that",
+          "where"
+        ],
+        "answer": 1,
+        "explain": "Whether to stay menunjukkan pilihan antara tinggal atau pergi. If tidak dapat diikuti infinitive to stay dalam pola wh-infinitive seperti ini."
+      },
+      {
+        "q": "The result depends on ___ or not the experiment succeeds.",
+        "options": [
+          "if",
+          "that",
+          "what",
+          "whether"
+        ],
+        "answer": 3,
+        "explain": "Whether or not adalah pola baku untuk noun clause sesudah preposisi on. If or not tidak dipakai dalam posisi sesudah preposisi ini."
+      },
+      {
+        "q": "He asked me ___ I was hungry.",
+        "options": [
+          "if",
+          "that",
+          "what",
+          "where"
+        ],
+        "answer": 0,
+        "explain": "If memperkenalkan pertanyaan tidak langsung apakah saya lapar. That akan mengubahnya menjadi pernyataan bahwa saya lapar, bukan pertanyaan."
+      },
+      {
+        "q": "Do you know ___ she likes spicy food?",
+        "options": [
+          "that",
+          "what",
+          "whether",
+          "where"
+        ],
+        "answer": 2,
+        "explain": "Whether menanyakan apakah ia menyukai makanan pedas. That menyatakan fakta bahwa ia menyukainya, sehingga tidak lagi berupa pertanyaan tidak langsung."
+      },
+      {
+        "q": "I do not know ___ to trust his explanation.",
+        "options": [
+          "if",
+          "that",
+          "what",
+          "whether"
+        ],
+        "answer": 3,
+        "explain": "Whether to trust berarti apakah harus memercayai penjelasannya dan membentuk pola whether plus infinitive. If to trust tidak gramatikal dalam konstruksi ini."
+      },
+      {
+        "q": "The issue is ___ the cost can be reduced.",
+        "options": [
+          "that",
+          "whether",
+          "what",
+          "where"
+        ],
+        "answer": 1,
+        "explain": "Whether memperkenalkan noun clause pelengkap yang mempertanyakan apakah biaya dapat dikurangi. That menyatakan kepastian biaya dapat dikurangi, padahal issue menunjukkan hal yang belum diputuskan."
+      },
+      {
+        "q": "They asked ___ we could meet them after lunch.",
+        "options": [
+          "that",
+          "if",
+          "what",
+          "where"
+        ],
+        "answer": 1,
+        "explain": "If memperkenalkan pertanyaan tidak langsung apakah kami bisa bertemu mereka setelah makan siang. Where akan menanyakan tempat pertemuan, bukan kemungkinan bertemu."
+      },
+      {
+        "q": "She is concerned about ___ her application will be approved.",
+        "options": [
+          "if",
+          "that",
+          "what",
+          "whether"
+        ],
+        "answer": 3,
+        "explain": "Sesudah preposisi about, whether memperkenalkan keraguan apakah permohonannya disetujui. If tidak dipakai langsung sesudah preposisi dalam pola baku ini."
+      },
+      {
+        "q": "___ she cooked for dinner smelled delicious.",
+        "options": [
+          "What",
+          "That",
+          "Where",
+          "Whether"
+        ],
+        "answer": 0,
+        "explain": "What she cooked berarti hal yang ia masak dan menjadi subjek kalimat. That she cooked tidak lengkap karena cooked membutuhkan objek dalam makna ini."
+      },
+      {
+        "q": "I remember ___ he parked his motorcycle.",
+        "options": [
+          "that",
+          "what",
+          "where",
+          "whether or"
+        ],
+        "answer": 2,
+        "explain": "Where menanyakan atau menunjukkan tempat ia memarkir motornya. That hanya memperkenalkan fakta dan tidak menunjukkan lokasi parkir."
+      },
+      {
+        "q": "Please check ___ the pharmacy opens.",
+        "options": [
+          "that",
+          "what",
+          "when",
+          "whether or"
+        ],
+        "answer": 2,
+        "explain": "When menanyakan waktu apotek buka dalam noun clause. What menanyakan hal, bukan waktu, sehingga tidak menjawab kebutuhan informasi kalimat."
+      },
+      {
+        "q": "Nobody explained ___ the bus was delayed.",
+        "options": [
+          "why",
+          "that",
+          "what",
+          "whether or"
+        ],
+        "answer": 0,
+        "explain": "Why menanyakan alasan bus terlambat. That hanya menyatakan fakta keterlambatan tanpa memberikan alasan yang ditanyakan."
+      },
+      {
+        "q": "She showed me ___ she solved the puzzle.",
+        "options": [
+          "that",
+          "how",
+          "what",
+          "whether or"
+        ],
+        "answer": 1,
+        "explain": "How menunjukkan cara ia menyelesaikan teka-teki. What akan menanyakan hal yang diselesaikan, padahal fokus kalimat adalah caranya."
+      },
+      {
+        "q": "I do not know ___ called you this morning.",
+        "options": [
+          "whom",
+          "whose",
+          "which",
+          "who"
+        ],
+        "answer": 3,
+        "explain": "Who menjadi subjek called dalam noun clause karena penelpon belum diketahui. Whom adalah bentuk objek, sedangkan whose menunjukkan kepemilikan."
+      },
+      {
+        "q": "She asked ___ umbrella this was.",
+        "options": [
+          "whose",
+          "who",
+          "whom",
+          "which person"
+        ],
+        "answer": 0,
+        "explain": "Whose umbrella menanyakan payung milik siapa dalam pertanyaan tidak langsung. Who dan whom tidak dapat menunjukkan kepemilikan sebelum kata benda umbrella."
+      },
+      {
+        "q": "Tell me ___ route is faster to the airport.",
+        "options": [
+          "who",
+          "whose",
+          "which",
+          "whom"
+        ],
+        "answer": 2,
+        "explain": "Which route menanyakan pilihan rute tertentu yang lebih cepat. Whose menunjukkan kepemilikan, bukan pilihan di antara rute yang tersedia."
+      },
+      {
+        "q": "___ happened during the match shocked the fans.",
+        "options": [
+          "That",
+          "Where",
+          "Whether",
+          "What"
+        ],
+        "answer": 3,
+        "explain": "What happened berarti hal yang terjadi dan menjadi subjek shocked. That happened tidak membentuk subjek bermakna dalam kalimat ini."
+      },
+      {
+        "q": "You can take ___ you need from the shelf.",
+        "options": [
+          "whoever",
+          "whatever",
+          "whomever",
+          "wherever"
+        ],
+        "answer": 1,
+        "explain": "Whatever you need berarti apa pun yang kamu butuhkan dan menjadi objek take. Whoever dan whomever merujuk pada orang, sedangkan wherever merujuk pada tempat."
+      },
+      {
+        "q": "___ finishes the assignment first may leave early.",
+        "options": [
+          "Whomever",
+          "Whoever",
+          "Whatever",
+          "Wherever"
+        ],
+        "answer": 1,
+        "explain": "Whoever berarti siapa pun yang dan menjadi subjek finishes. Whomever adalah bentuk objek, sedangkan whatever untuk hal dan wherever untuk tempat."
+      },
+      {
+        "q": "Choose ___ seat you prefer near the window.",
+        "options": [
+          "whoever",
+          "whatever",
+          "wherever",
+          "whichever"
+        ],
+        "answer": 3,
+        "explain": "Whichever seat berarti kursi mana pun yang kamu pilih dari pilihan yang ada. Whatever tidak tepat sebelum seat untuk menunjukkan pilihan terbatas seperti ini."
+      },
+      {
+        "q": "Do you know ___ the concert ticket costs?",
+        "options": [
+          "how much",
+          "how many",
+          "how long",
+          "how often"
+        ],
+        "answer": 0,
+        "explain": "How much menanyakan harga tiket konser. How many dipakai untuk jumlah benda yang dapat dihitung, bukan harga."
+      },
+      {
+        "q": "The teacher asked ___ students had submitted the homework.",
+        "options": [
+          "how much",
+          "how long",
+          "how many",
+          "how often"
+        ],
+        "answer": 2,
+        "explain": "How many students menanyakan jumlah siswa yang sudah mengumpulkan pekerjaan rumah. How much tidak dipakai langsung sebelum kata benda jamak yang dapat dihitung seperti students."
+      },
+      {
+        "q": "I wonder ___ the journey to Bandung takes.",
+        "options": [
+          "how much",
+          "how many",
+          "how long",
+          "how often"
+        ],
+        "answer": 2,
+        "explain": "How long menanyakan durasi perjalanan ke Bandung. How often menanyakan frekuensi, bukan lamanya satu perjalanan."
+      },
+      {
+        "q": "Can you tell me ___ the buses run to the terminal?",
+        "options": [
+          "how often",
+          "how much",
+          "how many",
+          "how long"
+        ],
+        "answer": 0,
+        "explain": "How often menanyakan frekuensi bus menuju terminal. How long menanyakan durasi, sehingga tidak menanyakan seberapa sering bus berjalan."
+      },
+      {
+        "q": "She asked ___ time the meeting would end.",
+        "options": [
+          "which hour",
+          "what",
+          "how",
+          "whether or"
+        ],
+        "answer": 1,
+        "explain": "What time adalah pola baku untuk menanyakan pukul berapa rapat berakhir. How time tidak membentuk pertanyaan waktu yang benar."
+      },
+      {
+        "q": "I need to know ___ of these documents is the original.",
+        "options": [
+          "who",
+          "whose",
+          "whom",
+          "which"
+        ],
+        "answer": 3,
+        "explain": "Which of these documents menanyakan pilihan satu dokumen asli dari kelompok tertentu. Whose menunjukkan kepemilikan dan tidak memilih dokumen dari kelompok itu."
+      },
+      {
+        "q": "Please tell me ___ to contact about the refund.",
+        "options": [
+          "who",
+          "that",
+          "whether or",
+          "what person"
+        ],
+        "answer": 0,
+        "explain": "Who to contact berarti siapa yang harus dihubungi dan membentuk wh-infinitive clause. That tidak dapat diikuti infinitive to contact dalam pola ini."
+      },
+      {
+        "q": "We have not decided ___ to park the car.",
+        "options": [
+          "that",
+          "whether or",
+          "where",
+          "what place"
+        ],
+        "answer": 2,
+        "explain": "Where to park berarti di mana harus memarkir mobil. That tidak dapat membentuk wh-infinitive clause seperti where to park."
+      },
+      {
+        "q": "He asked ___ to leave for the station.",
+        "options": [
+          "that",
+          "whether or",
+          "what time to",
+          "when"
+        ],
+        "answer": 3,
+        "explain": "When to leave menanyakan waktu yang tepat untuk berangkat ke stasiun. That tidak dapat diikuti infinitive dalam pola pertanyaan tidak langsung ini."
+      },
+      {
+        "q": "She taught us ___ to pronounce the difficult word.",
+        "options": [
+          "that",
+          "how",
+          "whether or",
+          "what way"
+        ],
+        "answer": 1,
+        "explain": "How to pronounce berarti cara melafalkan kata sulit tersebut. What way to pronounce tidak berpola baku dibandingkan how to pronounce."
+      },
+      {
+        "q": "I am still thinking about ___ to bring to the picnic.",
+        "options": [
+          "that",
+          "what",
+          "whether or",
+          "where thing"
+        ],
+        "answer": 1,
+        "explain": "What to bring berarti apa yang harus dibawa dan menjadi objek preposisi about. That tidak dapat diikuti infinitive to bring dalam konstruksi ini."
+      },
+      {
+        "q": "What he told us ___ surprising to everyone.",
+        "options": [
+          "were",
+          "are",
+          "be",
+          "was"
+        ],
+        "answer": 3,
+        "explain": "Noun clause what he told us dianggap tunggal sebagai subjek, jadi kata kerjanya was. Were dan are berbentuk jamak sehingga tidak sesuai dengan subjek tunggal itu."
+      },
+      {
+        "q": "Whether the shop opens tomorrow ___ still unknown.",
+        "options": [
+          "is",
+          "are",
+          "were",
+          "be"
+        ],
+        "answer": 0,
+        "explain": "Noun clause whether the shop opens tomorrow dianggap tunggal sebagai subjek, jadi kata kerjanya is. Are dan were berbentuk jamak."
+      },
+      {
+        "q": "A visitor is looking for the museum. Choose the correct indirect question.",
+        "options": [
+          "Could you tell me where is the museum?",
+          "Could you tell me where does the museum is?",
+          "Could you tell me where the museum is?",
+          "Could you tell me where museum the is?"
+        ],
+        "answer": 2,
+        "explain": "Dalam noun clause, urutannya where plus subjek plus kata kerja, yaitu where the museum is. Inversi is the museum hanya dipakai pada pertanyaan langsung."
+      },
+      {
+        "q": "The flight is late and you want the reason. Choose the correct indirect question.",
+        "options": [
+          "Do you know why is the flight delayed?",
+          "Do you know why does the flight is delayed?",
+          "Do you know why the flight is delayed?",
+          "Do you know why delayed the flight is?"
+        ],
+        "answer": 2,
+        "explain": "Noun clause why the flight is delayed memakai urutan pernyataan. Inversi is the flight hanya untuk pertanyaan langsung tentang alasan keterlambatan."
+      },
+      {
+        "q": "You want to know the distance to the airport. Choose the correct indirect question.",
+        "options": [
+          "Can you tell me how far the airport is?",
+          "Can you tell me how far is the airport?",
+          "Can you tell me how far does the airport is?",
+          "Can you tell me far how the airport is?"
+        ],
+        "answer": 0,
+        "explain": "How far the airport is memakai urutan subjek lalu kata kerja dalam noun clause. Is the airport adalah inversi pertanyaan langsung."
+      },
+      {
+        "q": "You need the bank opening time. Choose the correct indirect question.",
+        "options": [
+          "Do you know when does the bank open?",
+          "Do you know when the bank opens?",
+          "Do you know when opens the bank?",
+          "Do you know when the bank does opens?"
+        ],
+        "answer": 1,
+        "explain": "Sesudah when, noun clause memakai subjek lalu kata kerja: the bank opens. Does the bank open adalah urutan pertanyaan langsung."
+      },
+      {
+        "q": "You want to identify the teacher. Choose the correct indirect question.",
+        "options": [
+          "Can you tell me who is the teacher?",
+          "Can you tell me who does the teacher is?",
+          "Can you tell me who teacher the is?",
+          "Can you tell me who the teacher is?"
+        ],
+        "answer": 3,
+        "explain": "Who the teacher is memakai urutan pernyataan dalam noun clause. Who is the teacher adalah pertanyaan langsung, bukan bentuk sesudah tell me."
+      },
+      {
+        "q": "You forgot her name. Choose the correct indirect question.",
+        "options": [
+          "Do you remember what her name is?",
+          "Do you remember what is her name?",
+          "Do you remember what does her name is?",
+          "Do you remember what name her is?"
+        ],
+        "answer": 0,
+        "explain": "What her name is memakai urutan subjek lalu kata kerja dalam noun clause. Is her name adalah inversi yang hanya tepat pada pertanyaan langsung."
+      },
+      {
+        "q": "You want to know the place of ticket purchase. Choose the correct indirect question.",
+        "options": [
+          "Do you know where did she buy the tickets?",
+          "Do you know where bought she the tickets?",
+          "Do you know where she bought the tickets?",
+          "Do you know where she did bought the tickets?"
+        ],
+        "answer": 2,
+        "explain": "Noun clause where she bought the tickets memakai urutan pernyataan tanpa did. Did she buy adalah urutan pertanyaan langsung."
+      },
+      {
+        "q": "You want the price of the room. Choose the correct indirect question.",
+        "options": [
+          "Could you tell me how much does the room cost?",
+          "Could you tell me how much costs the room?",
+          "Could you tell me how much the room does costs?",
+          "Could you tell me how much the room costs?"
+        ],
+        "answer": 3,
+        "explain": "How much the room costs memakai subjek lalu kata kerja dalam noun clause. Does the room cost adalah inversi pertanyaan langsung."
+      },
+      {
+        "q": "You are unsure about his swimming ability. Choose the correct indirect question.",
+        "options": [
+          "I wonder whether can he swim.",
+          "I wonder whether he can swim.",
+          "I wonder whether does he can swim.",
+          "I wonder whether swim he can."
+        ],
+        "answer": 1,
+        "explain": "Sesudah whether, urutannya subjek lalu kata kerja modal: he can swim. Can he swim adalah urutan pertanyaan langsung."
+      },
+      {
+        "q": "You want to know if her work is finished. Choose the correct indirect question.",
+        "options": [
+          "He asked if had she finished her work.",
+          "He asked if she had finished her work.",
+          "He asked if did she had finished her work.",
+          "He asked if she had finish did her work."
+        ],
+        "answer": 1,
+        "explain": "Sesudah if, noun clause memakai urutan pernyataan she had finished. Had she finished adalah inversi pertanyaan langsung."
+      },
+      {
+        "q": "You need the train departure time. Choose the correct indirect question.",
+        "options": [
+          "Can you tell me what time does the train leave?",
+          "Can you tell me what time leaves the train?",
+          "Can you tell me what time the train does leaves?",
+          "Can you tell me what time the train leaves?"
+        ],
+        "answer": 3,
+        "explain": "What time the train leaves memakai subjek lalu kata kerja dalam noun clause. Does the train leave hanya tepat sebagai pertanyaan langsung."
+      },
+      {
+        "q": "You want the reason for his anger. Choose the correct indirect question.",
+        "options": [
+          "She asked why he was angry.",
+          "She asked why was he angry.",
+          "She asked why did he was angry.",
+          "She asked why angry he was."
+        ],
+        "answer": 0,
+        "explain": "Why he was angry memakai urutan pernyataan dalam pertanyaan tidak langsung. Was he angry adalah inversi pertanyaan langsung."
+      },
+      {
+        "q": "You are looking for the office location. Choose the correct indirect question.",
+        "options": [
+          "Do you know where is the office located?",
+          "Do you know where does the office is located?",
+          "Do you know where the office is located?",
+          "Do you know where located the office is?"
+        ],
+        "answer": 2,
+        "explain": "Where the office is located memakai subjek lalu kata kerja dalam noun clause. Is the office located adalah urutan pertanyaan langsung."
+      },
+      {
+        "q": "You want to know about her health today. Choose the correct indirect question.",
+        "options": [
+          "Please tell me how does she feel today.",
+          "Please tell me how feels she today.",
+          "Please tell me how she feels today.",
+          "Please tell me how she does feels today."
+        ],
+        "answer": 2,
+        "explain": "How she feels memakai urutan pernyataan dalam noun clause. Does she feel adalah inversi pertanyaan langsung."
+      },
+      {
+        "q": "You want to identify the match winner. Choose the correct indirect question.",
+        "options": [
+          "Do you know who the winner was?",
+          "Do you know who was the winner?",
+          "Do you know who did the winner was?",
+          "Do you know who winner the was?"
+        ],
+        "answer": 0,
+        "explain": "Who the winner was memakai subjek lalu kata kerja dalam noun clause. Who was the winner adalah pertanyaan langsung, bukan bentuk sesudah know."
+      },
+      {
+        "q": "You need the course starting time. Choose the correct indirect question.",
+        "options": [
+          "She asked when would the course start.",
+          "She asked when the course would start.",
+          "She asked when did the course would start.",
+          "She asked when start the course would."
+        ],
+        "answer": 1,
+        "explain": "When the course would start memakai urutan pernyataan dalam pertanyaan tidak langsung. Would the course start adalah inversi pertanyaan langsung."
+      },
+      {
+        "q": "You want his lunch choice. Choose the correct indirect question.",
+        "options": [
+          "Ask him what does he want for lunch.",
+          "Ask him what wants he for lunch.",
+          "Ask him what he does wants for lunch.",
+          "Ask him what he wants for lunch."
+        ],
+        "answer": 3,
+        "explain": "What he wants memakai subjek lalu kata kerja dalam noun clause. Does he want adalah urutan pertanyaan langsung."
+      },
+      {
+        "q": "You are unsure whether the group is ready. Choose the correct indirect question.",
+        "options": [
+          "I wonder whether they are ready.",
+          "I wonder whether are they ready.",
+          "I wonder whether do they are ready.",
+          "I wonder whether ready they are."
+        ],
+        "answer": 0,
+        "explain": "Sesudah whether, urutannya subjek lalu kata kerja: they are ready. Are they ready adalah pertanyaan langsung."
+      },
+      {
+        "q": "You want the number of people in the hall. Choose the correct indirect question.",
+        "options": [
+          "Do you know how many people are there in the hall?",
+          "Do you know how many people does there are in the hall?",
+          "Do you know how many people there are in the hall?",
+          "Do you know how many people there does are in the hall?"
+        ],
+        "answer": 2,
+        "explain": "How many people there are memakai urutan pernyataan dalam noun clause. Are there adalah inversi yang dipakai pada pertanyaan langsung."
+      },
+      {
+        "q": "You want to know her destination. Choose the correct indirect question.",
+        "options": [
+          "Nobody knows where has she gone.",
+          "Nobody knows where did she has gone.",
+          "Nobody knows where she has go did.",
+          "Nobody knows where she has gone."
+        ],
+        "answer": 3,
+        "explain": "Where she has gone memakai subjek lalu kata kerja bantu dan past participle dalam noun clause. Has she gone adalah inversi pertanyaan langsung."
       }
     ]
   }
