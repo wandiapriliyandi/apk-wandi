@@ -1,5 +1,5 @@
 {
-  "version": "1.16.12",
-  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/learn-inggris/LearnEnglish-v1.16.12.apk",
-  "notes": "Isi soal kini diperbarui dari Git tanpa update APK. Level Kata dan Frase tuntas 150 soal per topik. Total 5950 soal."
+  "version": "1.17.12",
+  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/learn-inggris/LearnEnglish-v1.17.12.apk",
+  "notes": "Menu baru: Dashboard jadi pintu masuk ke tes, ada Leaderboard dan Profil tersendiri. Tombol back kini mundur selayar."
 }
