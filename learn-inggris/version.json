@@ -1,5 +1,5 @@
 {
-  "version": "1.7.12",
-  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/learn-inggris/LearnInggris-v1.7.12.apk",
-  "notes": "Baru: TOEFL 29 materi lengkap (Reading, Listening, Speaking, Writing, Structure/Grammar ITP, Kosakata Akademik), tiap materi ada tesnya sendiri, total 250 soal. Skor terbaik dan progres TOEFL tersimpan di aplikasi."
+  "version": "1.8.12",
+  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/learn-inggris/LearnInggris-v1.8.12.apk",
+  "notes": "Baru: Tes Simulasi Gabungan TOEFL, satu tes menghasilkan dua skor estimasi sekaligus, ITP (310-677) dan iBT (1-6). Standar dijaga tinggi, penskoran tidak dimurah-murahkan."
 }
