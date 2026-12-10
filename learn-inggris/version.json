@@ -1,5 +1,5 @@
 {
-  "version": "1.20.12",
-  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/learn-inggris/LearnEnglish-v1.20.12.apk",
-  "notes": "Aplikasi dibuka di halaman utama. Dashboard lewat menu. Target harian di Profil."
+  "version": "1.21.12",
+  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/learn-inggris/LearnEnglish-v1.21.12.apk",
+  "notes": "Tombol back diperbaiki sungguhan (plugin App resmi). Mundur sampai Dashboard, back 2x di Dashboard untuk keluar."
 }
