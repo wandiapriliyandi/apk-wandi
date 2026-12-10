@@ -1,5 +1,5 @@
 {
-  "version": "0.1.0",
-  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/juragan-toko/JuraganToko-v0.1.0.apk",
-  "notes": "Fase 1: Level 1 Warung Rumahan & Level 2 Toko Kelontong bisa dimainkan penuh. Waktu nyata, pinjam modal via iklan, kedaluwarsa & skandal grup WA, naik/turun level."
+  "version": "0.2.0",
+  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/juragan-toko/JuraganToko-v0.2.0.apk",
+  "notes": "Suara sintetis (bel pembeli, kasir, jingle naik level) + tombol bisu, waktu pelayanan pembeli dengan bar kesabaran & tip pelayanan cepat, adegan toko beranimasi karakter. Data usaha lama tetap utuh."
 }
