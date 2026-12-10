@@ -1,5 +1,5 @@
 {
-  "version": "1.14.12",
-  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/learn-inggris/LearnEnglish-v1.14.12.apk",
-  "notes": "Papan 10 Tertinggi hadir! Simpan nama panggilanmu di Dashboard, history belajar tersinkron antar perangkat dengan kode konfirmasi. Total 4750 soal."
+  "version": "1.15.12",
+  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/learn-inggris/LearnEnglish-v1.15.12.apk",
+  "notes": "Perbaikan tombol back: kini mundur selayar, tidak lagi menutup aplikasi. Progres soal tersimpan bisa dilanjut."
 }
