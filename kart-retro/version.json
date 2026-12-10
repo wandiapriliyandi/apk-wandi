@@ -1,5 +1,5 @@
 {
-  "version": "0.1.1",
-  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/kart-retro/KartRetroGP-v0.1.1.apk",
-  "notes": "Game balap kart retro gaya PS1: sirkuit oval + tikungan S, 3 lawan AI, drift untuk boost, balapan 3 lap. Ada kartu produk katalog sesudah balapan (maks 3x sehari). Catatan: versi perdana, uji di HP asli masih berjalan."
+  "version": "0.2.1",
+  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/kart-retro/KartRetroGP-v0.2.1.apk",
+  "notes": "Perbaikan setir: panah kanan/kiri tidak tertukar lagi (sentuh & keyboard). Visual dirombak: render resolusi penuh, tekstur aspal & rumput, garis tepi + marka tengah, bayangan kart, pohon & gunung & awan lebih detail. Tampilan kini memenuhi layar, HUD utuh tidak terpotong."
 }
