@@ -1,5 +1,5 @@
 {
-  "version": "0.2.4",
-  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/kart-retro/KartRetroGP-v0.2.4.apk",
-  "notes": "Tombol sentuh diperbesar & dijauhkan dari pinggir layar (margin aman, jarak antar tombol lega). Gerakan diperhalus: render dioptimalkan (seluruh pemandangan jadi 1 gambar gabungan, kart tanpa alokasi per frame) + kamera kini mengikuti dengan redaman halus — fps terukur naik ~2x di uji desktop. Tampilan tetap resolusi penuh seperti 0.2.1+."
+  "version": "0.2.5",
+  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/kart-retro/KartRetroGP-v0.2.5.apk",
+  "notes": "Tombol jauh lebih besar & lebih ke dalam dari pinggir. Ada panah oranye berdenyut di atas kart kamu supaya tidak ketuker saat start. Jalan kini melengkung mulus (kurva spline) — tikungan S tidak patah/zigzag lagi."
 }
