@@ -1,5 +1,5 @@
 {
-  "version": "0.2.5",
-  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/kart-retro/KartRetroGP-v0.2.5.apk",
-  "notes": "Tombol jauh lebih besar & lebih ke dalam dari pinggir. Ada panah oranye berdenyut di atas kart kamu supaya tidak ketuker saat start. Jalan kini melengkung mulus (kurva spline) — tikungan S tidak patah/zigzag lagi."
+  "version": "0.2.6",
+  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/kart-retro/KartRetroGP-v0.2.6.apk",
+  "notes": "Suara diperbaiki total: mesin kini 4 lapis nada yang naik mengikuti kecepatan (idle sampai ngebut), ada suara drift, beep hitung mundur + GO, boost, tabrakan, jingle finish — semua jauh lebih keras & jernih di speaker HP. Isi 0.2.5 (tombol besar, panah pemain, jalan mulus) tetap."
 }
