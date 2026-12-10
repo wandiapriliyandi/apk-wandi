@@ -1,0 +1,445 @@
+{
+  "id": "dasar-writing-email",
+  "section": "Writing Dasar",
+  "title": "Writing: Email Singkat",
+  "subtitle": "Email kampus dan kerja yang jelas, sopan, dan langsung ke tujuan",
+  "minutes": 20,
+  "lesson": {
+    "intro": "Email yang baik menyebut tujuan di awal, memberi detail yang perlu, lalu menutup dengan permintaan atau langkah berikut yang jelas.",
+    "points": [
+      {
+        "h": "Tujuan di kalimat pertama",
+        "body": "Pembaca sibuk, jadi sebut alasan menulis sejak awal. Jangan membuka dengan cerita panjang sebelum permintaanmu muncul.",
+        "example": "I am writing to request a two-day extension for the history essay."
+      },
+      {
+        "h": "Sopan tanpa bertele-tele",
+        "body": "Gunakan could you, would it be possible, dan thank you for your time. Hindari perintah langsung seperti give me atau send it now kepada dosen atau atasan.",
+        "example": "Could you please let me know if this is possible?"
+      },
+      {
+        "h": "Detail secukupnya",
+        "body": "Sebut nama mata kuliah, tanggal, dan alasan singkat. Detail membuat permintaan mudah dinilai, tetapi alasan yang terlalu pribadi tidak perlu diceritakan.",
+        "example": "The essay for History 201 is due on Friday, June 12."
+      },
+      {
+        "h": "Penutup yang jelas",
+        "body": "Tutup dengan terima kasih dan nama lengkap. Penutup resmi seperti Best regards atau Sincerely cocok untuk dosen dan kantor.",
+        "example": "Thank you for your understanding. Best regards, Dina Prasetyo"
+      }
+    ],
+    "tips": [
+      "Baca ulang nama penerima dan tanggal sebelum mengirim.",
+      "Satu email satu tujuan utama.",
+      "Kalimat pendek lebih aman daripada kalimat sangat panjang."
+    ],
+    "comparisons": [
+      {
+        "title": "Permintaan sopan vs perintah",
+        "left": "Could you please send me the form? (permintaan sopan)",
+        "right": "Send me the form. (perintah, kasar untuk dosen)",
+        "note": "Could you please melembutkan permintaan. Bentuk perintah langsung hanya cocok untuk instruksi ke bawahan atau teman dekat dalam situasi santai."
+      },
+      {
+        "title": "I am writing to vs I want to",
+        "left": "I am writing to ask about the schedule. (tujuan email, resmi)",
+        "right": "I want to ask about the schedule. (keinginan pribadi, kurang resmi)",
+        "note": "I am writing to adalah pola baku pembuka email resmi. I want terdengar menuntut, terutama bila diikuti permintaan."
+      },
+      {
+        "title": "Best regards vs See you",
+        "left": "Best regards, Andi (penutup resmi dan aman)",
+        "right": "See you, Andi (santai, untuk teman)",
+        "note": "Penutup harus cocok dengan hubunganmu dengan penerima. Untuk dosen, kantor, dan orang yang belum akrab, pakai Best regards atau Sincerely."
+      },
+      {
+        "title": "Since vs Because di awal kalimat",
+        "left": "Since the library closes early, I need the book today. (alasan yang sudah diketahui)",
+        "right": "Because the library closes early, I need the book today. (alasan yang ditekankan)",
+        "note": "Keduanya benar secara grammar. Since terasa lebih halus untuk alasan yang dianggap sudah jelas, because memberi tekanan lebih kuat pada sebabnya."
+      }
+    ]
+  },
+  "packages": [
+    {
+      "prompt": "Write an email to your professor. You need a two-day extension for an essay because you were sick. Mention the course name, the original due date, and the new date you propose. Write 80 to 110 words.",
+      "writeSec": 420,
+      "targetWords": 95,
+      "framework": [
+        "Salam + tujuan: I am writing to request...",
+        "Detail: mata kuliah, tenggat awal, alasan singkat",
+        "Usulan tanggal baru yang spesifik",
+        "Terima kasih + penutup resmi + nama lengkap"
+      ],
+      "example": "Dear Professor Hartono,\n\nI am writing to request a two-day extension for the essay in History 201, which is due on Friday, June 12. I was sick this week and missed two days of classes, so my draft is not finished yet. Would it be possible for me to submit the essay on Sunday, June 14 instead? I will make sure the quality of my work does not suffer.\n\nThank you very much for your understanding.\n\nBest regards,\nDina Prasetyo",
+      "checklist": [
+        "Tujuan email jelas di kalimat pertama",
+        "Ada nama mata kuliah dan tanggal tenggat",
+        "Alasan singkat, tidak bertele-tele",
+        "Tanggal usulan baru spesifik",
+        "Penutup resmi dan nama lengkap"
+      ],
+      "questions": [
+        {
+          "q": "Which opening sentence is the most polite and clear for this email?",
+          "options": [
+            "I am writing to request a two-day extension for my essay.",
+            "I want more time for my essay.",
+            "Give me two more days, please.",
+            "My essay is late because I was sick yesterday and also the day before."
+          ],
+          "answer": 0,
+          "explain": "I am writing to request langsung menyebut tujuan dengan nada resmi. I want dan give me terdengar menuntut, sedangkan pilihan terakhir hanya bercerita tanpa menyampaikan permintaan."
+        },
+        {
+          "q": "Choose the correct sentence for making a request.",
+          "options": [
+            "Would it be possible me to submit it on Sunday?",
+            "Would it possible for me submit it on Sunday?",
+            "Would it be possible for me to submit it on Sunday?",
+            "Would it be possibly for me to submitting it on Sunday?"
+          ],
+          "answer": 2,
+          "explain": "Pola yang benar adalah Would it be possible for me to + verb dasar. Possible adalah kata sifat sesudah be, dan sesudah to harus kata kerja dasar submit, bukan submitting."
+        },
+        {
+          "q": "Which closing is best for an email to a professor?",
+          "options": [
+            "See you soon, Dina",
+            "Best regards, Dina Prasetyo",
+            "Bye, Dina",
+            "Thanks a lot!!! Dina"
+          ],
+          "answer": 1,
+          "explain": "Best regards adalah penutup resmi yang aman untuk dosen, dan nama lengkap membantu dosen mengenali pengirim. See you dan bye terlalu santai, tanda seru berlebihan tidak resmi."
+        },
+        {
+          "q": "Choose the sentence with the correct word order.",
+          "options": [
+            "I this week missed two days classes of.",
+            "I missed classes two days of this week.",
+            "Two days I missed of classes this week.",
+            "I missed two days of classes this week."
+          ],
+          "answer": 3,
+          "explain": "Urutan baku Inggris adalah subjek + verb + objek + keterangan waktu: I missed two days of classes this week. Pilihan lain mengacak objek dan keterangan sehingga tidak gramatikal."
+        },
+        {
+          "q": "Which sentence adds a reason politely without too much personal detail?",
+          "options": [
+            "My whole family was sick and my house was a mess all week.",
+            "I was unwell this week and could not finish the draft on time.",
+            "You know how it is when people get sick, right?",
+            "I had a terrible week, so you should understand."
+          ],
+          "answer": 1,
+          "explain": "Kalimat ini memberi alasan yang cukup dan tetap profesional. Pilihan lain terlalu pribadi, terlalu santai, atau terdengar memaksa pembaca untuk maklum."
+        }
+      ]
+    },
+    {
+      "prompt": "Write an email to a professor thanking her for a helpful consultation and asking one follow-up question about your project topic. Write 80 to 110 words.",
+      "writeSec": 420,
+      "targetWords": 95,
+      "framework": [
+        "Salam + terima kasih atas konsultasi",
+        "Sebut satu hal spesifik yang membantumu",
+        "Satu pertanyaan lanjutan yang jelas",
+        "Penutup sopan + nama lengkap"
+      ],
+      "example": "Dear Professor Lim,\n\nThank you very much for meeting me yesterday to discuss my project topic. Your suggestion to narrow the focus to urban parks was very helpful, and I have already revised my outline. I have one follow-up question: should I compare two parks in the same city, or is one park enough for this project? I would be grateful for your advice when you have a moment.\n\nThank you again for your time.\n\nBest regards,\nAndi Saputra",
+      "checklist": [
+        "Terima kasih disebut di awal",
+        "Ada hal spesifik yang dibantu",
+        "Hanya satu pertanyaan lanjutan yang jelas",
+        "Tidak menuntut jawaban segera",
+        "Penutup resmi dan nama lengkap"
+      ],
+      "questions": [
+        {
+          "q": "Which sentence thanks the professor most appropriately?",
+          "options": [
+            "Thanks for yesterday, it was great.",
+            "I am thankful you finally met me.",
+            "You helped me a lot, thanks.",
+            "Thank you very much for meeting me yesterday."
+          ],
+          "answer": 3,
+          "explain": "Thank you very much for + verb-ing adalah pola terima kasih resmi yang benar. Thanks saja terlalu santai untuk dosen, dan finally memberi kesan menyalahkan karena lama menunggu."
+        },
+        {
+          "q": "Choose the correct follow-up question.",
+          "options": [
+            "Should I compare two parks, or is one park enough?",
+            "Should I comparing two parks, or one park is enough?",
+            "I should compare two parks, or is one park enough?",
+            "Should me compare two parks, or is one park enough?"
+          ],
+          "answer": 0,
+          "explain": "Pertanyaan modal dimulai Should I + verb dasar. Pilihan lain salah bentuk verb, berupa kalimat berita, atau memakai me sebagai subjek yang seharusnya I."
+        },
+        {
+          "q": "Which connector best joins these ideas: 'Your advice was helpful. I revised my outline.'",
+          "options": [
+            "Your advice was helpful, although I revised my outline.",
+            "Your advice was helpful, but I revised my outline.",
+            "Your advice was helpful, so I revised my outline.",
+            "Your advice was helpful, unless I revised my outline."
+          ],
+          "answer": 2,
+          "explain": "So menunjukkan akibat: saran membantu, akibatnya outline direvisi. But dan although menunjukkan pertentangan, unless berarti kecuali, semuanya mengubah makna."
+        },
+        {
+          "q": "Choose the correct sentence for thanking someone in advance.",
+          "options": [
+            "I would be grateful for your advice.",
+            "I would be gratefully for your advice.",
+            "I would grateful for your advice.",
+            "I would be gratitude for your advice."
+          ],
+          "answer": 0,
+          "explain": "Sesudah be harus kata sifat grateful, bukan kata keterangan gratefully atau kata benda gratitude. Would be grateful adalah pola sopan untuk meminta bantuan."
+        },
+        {
+          "q": "Which ending is polite and does not pressure the professor?",
+          "options": [
+            "Please reply today.",
+            "I need your answer as soon as possible.",
+            "I would appreciate your advice when you have a moment.",
+            "Answer me when you can, okay?"
+          ],
+          "answer": 2,
+          "explain": "When you have a moment memberi kelonggaran waktu sehingga tidak menekan. Please reply today dan as soon as possible terdengar mendesak untuk pertanyaan yang tidak darurat."
+        }
+      ]
+    },
+    {
+      "prompt": "Write an email to the campus facilities office. The projector in your classroom is broken. Describe the problem, say when it started, and ask for a repair before your presentation next week. Write 80 to 110 words.",
+      "writeSec": 420,
+      "targetWords": 95,
+      "framework": [
+        "Salam + tujuan melaporkan kerusakan",
+        "Lokasi ruang + masalah spesifik + sejak kapan",
+        "Dampaknya: presentasi minggu depan",
+        "Permintaan perbaikan + terima kasih"
+      ],
+      "example": "Dear Facilities Team,\n\nI am writing to report a problem with the projector in Room B204. Since Monday, the image has been very dark, and yesterday it stopped working completely during our class. My group will give a presentation in this room next Tuesday, so we really need a working projector. Could you please send a technician to repair it before then? If repair is not possible, a replacement projector would also help.\n\nThank you for your assistance.\n\nBest regards,\nRina Amelia",
+      "checklist": [
+        "Tujuan melaporkan jelas di awal",
+        "Ada lokasi ruang yang spesifik",
+        "Sejak kapan masalah terjadi disebut",
+        "Alasan kebutuhan mendesak jelas",
+        "Permintaan sopan dan ada alternatif"
+      ],
+      "questions": [
+        {
+          "q": "Which sentence describes the problem most clearly?",
+          "options": [
+            "The projector is bad.",
+            "The projector in Room B204 has stopped working.",
+            "There is something wrong in our room.",
+            "Our class has a problem with technology."
+          ],
+          "answer": 1,
+          "explain": "Kalimat ini menyebut benda, lokasi, dan masalahnya secara spesifik sehingga petugas bisa bertindak. Pilihan lain terlalu umum dan tidak memberi informasi yang bisa ditindaklanjuti."
+        },
+        {
+          "q": "Choose the correct sentence with since.",
+          "options": [
+            "The image was dark since Monday until now is.",
+            "The image is dark since Monday.",
+            "The image has been dark for Monday.",
+            "The image has been dark since Monday."
+          ],
+          "answer": 3,
+          "explain": "Since + titik waktu (Monday) dipakai dengan present perfect has been. For dipakai untuk durasi seperti for three days, bukan nama hari."
+        },
+        {
+          "q": "Which request is the most polite?",
+          "options": [
+            "Fix the projector before Tuesday.",
+            "Could you please send a technician to repair it?",
+            "You must repair it this week.",
+            "I hope you will not forget to repair it."
+          ],
+          "answer": 1,
+          "explain": "Could you please + verb dasar adalah permintaan sopan baku. Fix dan you must adalah perintah, sedangkan pilihan terakhir terdengar menyindir."
+        },
+        {
+          "q": "Choose the correct conditional sentence for offering an alternative.",
+          "options": [
+            "If repair is not possibly, a replacement would help.",
+            "If repair is not possible, a replacement will helps.",
+            "If repair not possible, a replacement would help.",
+            "If repair is not possible, a replacement would help."
+          ],
+          "answer": 3,
+          "explain": "Pola if + present simple, would + verb dasar adalah conditional untuk kemungkinan yang sopan. Possible adalah kata sifat; possibly kata keterangan dan tidak cocok sesudah be di sini."
+        },
+        {
+          "q": "Which connector shows contrast correctly: 'The room is large, ___ the projector is broken.'",
+          "options": [
+            "but",
+            "so",
+            "because",
+            "therefore"
+          ],
+          "answer": 0,
+          "explain": "But menghubungkan dua hal yang bertolak belakang: ruangan bagus tetapi proyektor rusak. So dan therefore menunjukkan akibat, because menunjukkan sebab."
+        }
+      ]
+    },
+    {
+      "prompt": "Write an email applying for a part-time job at the university library. Mention your study program, one relevant skill, and your available hours. Write 80 to 110 words.",
+      "writeSec": 420,
+      "targetWords": 95,
+      "framework": [
+        "Salam + posisi yang dilamar",
+        "Program studi + satu keterampilan relevan",
+        "Jam tersedia yang spesifik",
+        "Kesediaan wawancara + penutup resmi"
+      ],
+      "example": "Dear Library Manager,\n\nI am writing to apply for the part-time assistant position at the university library. I am a second-year student in the English Education program, and I have experience organizing books and helping visitors at my school library. I am available on weekday afternoons and Saturday mornings. I am careful, friendly, and comfortable using computers. I would welcome the chance to discuss this position in an interview.\n\nThank you for your consideration.\n\nSincerely,\nBima Nugraha",
+      "checklist": [
+        "Posisi yang dilamar jelas di awal",
+        "Program studi disebut",
+        "Keterampilan relevan dengan pekerjaan",
+        "Jam tersedia spesifik",
+        "Penutup resmi dan nama lengkap"
+      ],
+      "questions": [
+        {
+          "q": "Which opening is best for a job application email?",
+          "options": [
+            "I want the library job.",
+            "Give me a chance to work at the library.",
+            "I am writing to apply for the part-time assistant position.",
+            "Hello, I need money for my studies."
+          ],
+          "answer": 2,
+          "explain": "I am writing to apply for langsung menyebut posisi secara resmi. I want dan give me terdengar menuntut, alasan butuh uang tidak relevan bagi pemberi kerja."
+        },
+        {
+          "q": "Choose the correct sentence about availability.",
+          "options": [
+            "I am available on weekday afternoons.",
+            "I am availability on weekday afternoons.",
+            "I available on weekday afternoons.",
+            "I am availably on weekday afternoons."
+          ],
+          "answer": 0,
+          "explain": "Sesudah be harus kata sifat available. Availability adalah kata benda dan availably bukan bentuk yang benar dalam pola ini."
+        },
+        {
+          "q": "Which sentence lists qualities with correct parallel structure?",
+          "options": [
+            "I am careful, friendliness, and comfortable using computers.",
+            "I am careful, friendly, and I like computers.",
+            "I am careful, friendly, and comfortable using computers.",
+            "I am carefully, friendly, and comfortable using computers."
+          ],
+          "answer": 2,
+          "explain": "Daftar sesudah I am harus sejajar bentuknya: kata sifat, kata sifat, kata sifat. Pilihan lain mencampur kata benda, kata keterangan, atau klausa baru yang memutus kesejajaran."
+        },
+        {
+          "q": "Choose the correct sentence about work experience.",
+          "options": [
+            "I have experience to organizing books.",
+            "I have experience organizing books.",
+            "I have experiences organize books.",
+            "I am experience organizing books."
+          ],
+          "answer": 1,
+          "explain": "Pola have experience + verb-ing dipakai untuk pengalaman melakukan sesuatu. To organizing salah karena sesudah to harus verb dasar, dan experience di sini tidak dihitung jamak."
+        },
+        {
+          "q": "Which closing sentence is most professional?",
+          "options": [
+            "Please hire me, I really need this job.",
+            "I hope you choose me and not other students.",
+            "Call me anytime, I am always free.",
+            "I would welcome the chance to discuss this position in an interview."
+          ],
+          "answer": 3,
+          "explain": "Kalimat ini menunjukkan minat tanpa memaksa dan mengarah ke langkah berikut yang wajar, yaitu wawancara. Pilihan lain terdengar mendesak atau tidak profesional."
+        }
+      ]
+    },
+    {
+      "prompt": "Write an email to your study group leader. You cannot attend tomorrow's meeting because of a family event. Apologize, ask what you will miss, and offer to do your part of the work tonight. Write 80 to 110 words.",
+      "writeSec": 420,
+      "targetWords": 95,
+      "framework": [
+        "Salam + minta maaf tidak bisa hadir",
+        "Alasan singkat + waktu pertemuan",
+        "Tanya materi yang akan terlewat",
+        "Tawarkan mengerjakan bagianmu malam ini"
+      ],
+      "example": "Hi Sarah,\n\nI am sorry, but I cannot attend our study group meeting tomorrow afternoon because of a family event. I know we planned to divide the presentation slides, so please let me know which part is mine. I can finish my slides tonight and send them to you before the meeting. If the group makes any important decisions, could you please share the notes with me afterward?\n\nThank you for understanding.\n\nBest,\nKevin Hartanto",
+      "checklist": [
+        "Minta maaf jelas di awal",
+        "Alasan singkat dan masuk akal",
+        "Bertanya bagian tugasnya",
+        "Menawarkan solusi konkret",
+        "Nada ramah untuk teman kelompok"
+      ],
+      "questions": [
+        {
+          "q": "Which apology is most natural here?",
+          "options": [
+            "Sorry me cannot attend meeting tomorrow.",
+            "I am sorry, but I cannot attend tomorrow's meeting.",
+            "I apologize you for not attend tomorrow.",
+            "Forgive me, meeting tomorrow no."
+          ],
+          "answer": 1,
+          "explain": "I am sorry, but I cannot attend adalah pola minta maaf yang benar dan natural. Pilihan lain salah grammar: apologize to someone for + verb-ing, bukan apologize you for not attend."
+        },
+        {
+          "q": "Choose the correct sentence for asking about your task.",
+          "options": [
+            "Please let me know which part mine is it.",
+            "Please let me know which part is my.",
+            "Please let me to know which part is mine.",
+            "Please let me know which part is mine."
+          ],
+          "answer": 3,
+          "explain": "Mine adalah kata ganti kepemilikan yang berdiri sendiri, sedangkan my harus diikuti kata benda. Let me know tanpa to, karena let diikuti objek + verb dasar."
+        },
+        {
+          "q": "Which offer is clearest?",
+          "options": [
+            "I can finish my slides tonight and send them before the meeting.",
+            "Maybe I can do something later.",
+            "My slides will maybe be done sometime.",
+            "Someone else can do my part, I think."
+          ],
+          "answer": 0,
+          "explain": "Tawaran ini spesifik: apa yang dikerjakan, kapan, dan bagaimana dikirim. Pilihan lain kabur atau melempar tanggung jawab ke orang lain."
+        },
+        {
+          "q": "Choose the correct conditional sentence for asking for meeting notes.",
+          "options": [
+            "If the group makes decisions, could you shares the notes?",
+            "If the group will make decisions, could you share the notes?",
+            "If the group makes decisions, could you share the notes?",
+            "If the group make decisions, could you share the notes?"
+          ],
+          "answer": 2,
+          "explain": "Dalam klausa if untuk masa depan dipakai present simple makes, bukan will make. Sesudah could you harus verb dasar share, dan subjek group tunggal memakai makes."
+        },
+        {
+          "q": "Which closing fits an email to a classmate?",
+          "options": [
+            "Best, Kevin",
+            "Sincerely yours, Kevin Hartanto, Student ID 12345",
+            "With deepest respect, Kevin",
+            "Yours faithfully, Kevin"
+          ],
+          "answer": 0,
+          "explain": "Untuk teman sekelas, penutup singkat Best sudah sopan dan natural. Sincerely yours dan with deepest respect terlalu resmi untuk hubungan setara."
+        }
+      ]
+    }
+  ]
+}

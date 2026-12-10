@@ -1,0 +1,178 @@
+{
+  "id": "listening-attitude",
+  "lesson": {
+    "intro": "Soal attitude menanyakan perasaan atau pendapat pembicara, sedangkan purpose menanyakan mengapa ia mengatakan sesuatu. Nada, kata sifat, dan konteks sangat penting.",
+    "points": [
+      {
+        "body": "Kata seperti helpful, disappointing, impressive, atau confusing menunjukkan sikap secara langsung.",
+        "example": "The new system is surprisingly helpful. Artinya: Sistem baru ternyata sangat membantu.",
+        "h": "Tangkap kata penilai"
+      },
+      {
+        "body": "Pembicara dapat menekankan kata tertentu untuk menunjukkan heran, kesal, atau senang. Dalam transkrip latihan, konteks kalimat membantu.",
+        "example": "That was really not what I expected. Artinya: Itu benar-benar bukan yang saya harapkan.",
+        "h": "Dengarkan penekanan"
+      },
+      {
+        "body": "Jika pembicara memberi langkah dan tenggat, tujuannya mungkin memberi instruksi. Jika ia menyebut masalah, tujuannya mungkin meminta bantuan.",
+        "example": "Could you check this form today? Artinya: Bisakah Anda memeriksa formulir ini hari ini?",
+        "h": "Tujuan terlihat dari tindakan yang diminta"
+      },
+      {
+        "body": "Seseorang dapat kecewa pada jadwal tetapi tetap menghargai petugas yang membantu. Baca sasaran sikapnya.",
+        "example": "I appreciate your help, but the delay is frustrating. Artinya: Saya menghargai bantuan Anda, tetapi penundaan ini menjengkelkan.",
+        "h": "Bedakan sikap terhadap topik dan orang"
+      },
+      {
+        "body": "Sikap awal dapat berubah setelah penjelasan. Soal mungkin menanyakan sikap akhir pembicara.",
+        "example": "At first I worried, but now it makes sense. Artinya: Awalnya saya khawatir, tetapi sekarang masuk akal.",
+        "h": "Perhatikan perubahan sikap"
+      }
+    ],
+    "tips": [
+      "Catat kata sifat yang dipakai pembicara.",
+      "Tanyakan apa yang ingin dicapai pembicara.",
+      "Jangan menyimpulkan marah hanya karena ada masalah."
+    ]
+  },
+  "minutes": 15,
+  "section": "Listening",
+  "subtitle": "Membaca sikap dan tujuan pembicara",
+  "test": {
+    "audios": [
+      {
+        "title": "A Helpful Writing Tutor",
+        "transcript": "Man: I almost cancelled my writing appointment today. I thought the tutor would simply correct my grammar and send me away. Woman: What happened instead? Man: She asked what I wanted readers to understand. Then we moved two paragraphs, cut a repeated example, and wrote a clearer topic sentence together. She never made me feel embarrassed about the draft. Woman: So you will go back? Man: Definitely. I still need to revise the conclusion, but now I know what to do. I only wish I had booked an appointment before my first essay instead of waiting until the middle of the term. Woman: That sounds like a much better use of an hour. Man: It was, and I left with a plan instead of a page full of red marks."
+      },
+      {
+        "title": "Why the Museum Changed Its Labels",
+        "transcript": "Professor: Museums once placed long labels beside objects, assuming visitors wanted every known fact. In practice, many people read the first line and moved on. Our museum therefore tested shorter labels that begin with a question. For example, beside a clay pot, the label asks who might have carried water in it. A second panel gives details for visitors who want more. Some curators worried that shorter labels would make the exhibition less serious. The results were encouraging: visitors stayed longer, talked more with each other, and remembered more objects afterward. The goal was not to remove knowledge. It was to invite curiosity first and then offer depth. Visitors who want technical terms can still find them, but they are no longer forced to begin with a dense paragraph before they have a reason to care."
+      }
+    ],
+    "instructions": "Dengarkan audio dan jawab soal tentang sikap, perasaan, dan tujuan pembicara.",
+    "kind": "listening",
+    "questions": [
+      {
+        "answer": 1,
+        "audio": 0,
+        "explain": "Ia hampir membatalkan karena mengira tutor hanya akan membetulkan tata bahasa.",
+        "options": [
+          "Confident about his essay",
+          "Unsure it would be useful",
+          "Angry at the tutor",
+          "Excited to revise"
+        ],
+        "q": "How did the man feel before the appointment?"
+      },
+      {
+        "answer": 0,
+        "audio": 0,
+        "explain": "Ia memuji cara tutor membantu tanpa membuatnya malu.",
+        "options": [
+          "Appreciative",
+          "Disappointed",
+          "Suspicious",
+          "Indifferent"
+        ],
+        "q": "What is the man's attitude toward the tutor?"
+      },
+      {
+        "answer": 1,
+        "audio": 0,
+        "explain": "Pertanyaan itu memeriksa apakah pengalaman baik membuatnya ingin kembali.",
+        "options": [
+          "To criticize his draft",
+          "To check his future intention",
+          "To offer an appointment",
+          "To change the topic"
+        ],
+        "q": "Why does the woman ask, So you will go back?"
+      },
+      {
+        "answer": 2,
+        "audio": 0,
+        "explain": "Ia berharap sudah membuat janji sebelum esai pertama.",
+        "options": [
+          "Writing a conclusion",
+          "Meeting the tutor",
+          "Waiting to book an appointment",
+          "Cutting an example"
+        ],
+        "q": "What does the man regret?"
+      },
+      {
+        "answer": 0,
+        "audio": 0,
+        "explain": "Ia masih harus merevisi kesimpulan, tetapi sekarang tahu langkahnya.",
+        "options": [
+          "He knows how to proceed",
+          "He wants to abandon the essay",
+          "He is embarrassed",
+          "He thinks grammar is the only problem"
+        ],
+        "q": "How does the man feel about revising now?"
+      },
+      {
+        "answer": 2,
+        "audio": 1,
+        "explain": "Banyak pengunjung hanya membaca baris pertama label panjang lalu pergi.",
+        "options": [
+          "Visitors disliked all objects",
+          "Long labels were too expensive",
+          "Many visitors stopped reading long labels",
+          "Curators wanted fewer panels"
+        ],
+        "q": "Why did the museum test shorter labels?"
+      },
+      {
+        "answer": 1,
+        "audio": 1,
+        "explain": "Pertanyaan dimaksudkan untuk membangkitkan rasa ingin tahu.",
+        "options": [
+          "To test visitors",
+          "To invite curiosity",
+          "To hide missing facts",
+          "To shorten visits"
+        ],
+        "q": "What was the purpose of beginning with a question?"
+      },
+      {
+        "answer": 0,
+        "audio": 1,
+        "explain": "Sebagian kurator khawatir label pendek membuat pameran terasa kurang serius.",
+        "options": [
+          "Worried about seriousness",
+          "Certain it would fail",
+          "Angry at visitors",
+          "Uninterested in labels"
+        ],
+        "q": "How did some curators feel at first?"
+      },
+      {
+        "answer": 2,
+        "audio": 1,
+        "explain": "Hasilnya menggembirakan karena pengunjung tinggal lebih lama dan mengingat lebih banyak.",
+        "options": [
+          "Disappointing",
+          "Unclear",
+          "Encouraging",
+          "Expected by everyone"
+        ],
+        "q": "How does the professor describe the results?"
+      },
+      {
+        "answer": 1,
+        "audio": 1,
+        "explain": "Ia menjelaskan perubahan label, alasannya, dan tujuan mengundang rasa ingin tahu sebelum memberi kedalaman.",
+        "options": [
+          "To argue against museum knowledge",
+          "To explain a label redesign and its goal",
+          "To describe how clay pots were made",
+          "To criticize museum visitors"
+        ],
+        "q": "What is the professor's main purpose?"
+      }
+    ]
+  },
+  "title": "Attitude & Purpose"
+}

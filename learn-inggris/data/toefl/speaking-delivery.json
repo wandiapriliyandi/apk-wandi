@@ -1,0 +1,123 @@
+{
+ "id": "speaking-delivery",
+ "lesson": {
+  "intro": "Delivery adalah cara kamu menyampaikan jawaban: kelancaran, kejelasan pengucapan, dan ketepatan tata bahasa. Isi yang bagus bisa kehilangan nilai bila disampaikan dengan jeda panjang, kata yang sulit dipahami, atau kalimat yang berantakan. Materi ini melatih ketiganya sekaligus.",
+  "points": [
+   {
+    "body": "Penilai lebih menghargai bicara yang terus mengalir daripada kalimat sempurna yang tersendat. Bila lupa satu kata, pakai kata lain yang lebih sederhana dan lanjutkan. Jeda singkat di antara gagasan itu wajar, jeda di tengah frasa yang mengganggu.",
+    "example": "I mean, the place where students sleep, the dormitory, is very quiet.",
+    "h": "Kelancaran berarti terus bergerak"
+   },
+   {
+    "body": "Bahasa Inggris menekankan kata benda, kata kerja utama, dan kata sifat penting. Kata kecil seperti the, of, dan to diucapkan ringan dan cepat. Pola tekanan ini membuat ucapanmu jauh lebih mudah dipahami.",
+    "example": "I PREfer studying in the LIbrary because it is QUIet.",
+    "h": "Tekankan kata kunci, bukan semua kata"
+   },
+   {
+    "body": "Bunyi akhir seperti -s, -ed, dan -t sering hilang pada penutur Indonesia, padahal bunyi itu menandai jamak dan waktu lampau. Ucapkan bunyi akhir dengan jelas tanpa menambah suku kata baru. Latih pasangan kata seperti book dan books.",
+    "example": "She watched two movies and finished her homework.",
+    "h": "Jaga bunyi akhir kata"
+   },
+   {
+    "body": "Kalimat sederhana yang benar lebih baik daripada kalimat rumit yang salah. Kuasai pola aman seperti because, so, dan when untuk menghubungkan gagasan. Variasikan sedikit demi sedikit, bukan sekaligus.",
+    "example": "When I have free time, I read novels because they relax me.",
+    "h": "Pakai tata bahasa yang kamu kuasai"
+   },
+   {
+    "body": "Berbicara terlalu cepat membuat pengucapan kabur, terlalu lambat terdengar ragu. Kecepatan sedang dengan volume stabil adalah targetnya. Tarik napas pada tanda koma alami, bukan di tengah frasa.",
+    "example": "First, I enjoy group study. It helps me understand difficult ideas.",
+    "h": "Atur kecepatan dan volume"
+   }
+  ],
+  "tips": [
+   "Rekam jawaban 45 detik setiap hari dan hitung jeda lebih dari dua detik.",
+   "Latih membaca keras 5 menit sehari dengan menekankan kata kunci.",
+   "Buat daftar kata yang sering salah kamu ucapkan dan latih bunyi akhirnya."
+  ]
+ },
+ "minutes": 15,
+ "section": "Speaking",
+ "subtitle": "Berbicara lancar, jelas, dan dengan tata bahasa yang aman",
+ "test": {
+  "instructions": "Jawab pertanyaan dengan fokus pada delivery: bicara terus, tekankan kata kunci, dan jaga bunyi akhir kata. Siapkan 15 detik, berbicara 45 detik, lalu jawab kuis 5 soal.",
+  "kind": "speaking",
+  "questions": [
+   {
+    "answer": 3,
+    "explain": "Menjelaskan dengan kata sederhana menjaga kelancaran, yang lebih dinilai daripada satu kata yang tepat.",
+    "options": [
+     "Stop and stay silent until you remember it",
+     "Repeat the previous sentence three times",
+     "Switch to your first language for that word",
+     "Describe it with simple words and keep going"
+    ],
+    "q": "You forget the word dormitory while speaking. What is the best move?"
+   },
+   {
+    "answer": 1,
+    "explain": "Kata bermakna utama ditekan, kata kecil diucapkan ringan; pola ini membuat ucapan mudah dipahami.",
+    "options": [
+     "Articles like the and a",
+     "Nouns, main verbs, and key adjectives",
+     "Prepositions like of and to",
+     "Every word equally"
+    ],
+    "q": "In English, which words usually receive the strongest stress?"
+   },
+   {
+    "answer": 2,
+    "explain": "Bunyi akhir menandai jamak dan waktu lampau, jadi menghilangkannya bisa mengubah makna.",
+    "options": [
+     "They make words sound longer and smarter.",
+     "They are only important in writing.",
+     "They mark plurals and past tense for the listener.",
+     "They replace the need for correct word order."
+    ],
+    "q": "Why are final sounds like -s and -ed important?"
+   },
+   {
+    "answer": 0,
+    "explain": "Kalimat itu memakai pola when dan because dengan benar dan jelas.",
+    "options": [
+     "When I have free time, I read novels because they relax me.",
+     "Me and my friend goes to library yesterday night.",
+     "Studying is what I am always doing it every day.",
+     "Because tired, so I sleep early last night was."
+    ],
+    "q": "Which sentence shows safe, controlled grammar?"
+   },
+   {
+    "answer": 1,
+    "explain": "Kecepatan sedang dan stabil menjaga kejelasan pengucapan dan kesan percaya diri.",
+    "options": [
+     "As fast as possible to say more words",
+     "A steady, moderate speed with natural pauses",
+     "Very slow, with a pause after every word",
+     "Fast at the start, then silent at the end"
+    ],
+    "q": "What speaking speed is best for this test?"
+   }
+  ],
+  "task": {
+   "checklist": [
+    "Aku berbicara terus tanpa jeda panjang di tengah frasa.",
+    "Kata kunci kuucapkan dengan tekanan yang jelas.",
+    "Bunyi akhir kata seperti -s dan -ed terdengar.",
+    "Kalimatku sederhana tetapi benar secara tata bahasa.",
+    "Kecepatanku sedang, tidak terburu-buru dan tidak terlalu lambat.",
+    "Volume suaraku stabil sampai kalimat terakhir."
+   ],
+   "example": "My favorite hobby is playing badminton, and I play it twice a week with my friends. First, it keeps my body healthy because I run, jump, and move quickly during every game. After playing, I always feel fresh and full of energy. In addition, badminton helps me relax after studying. When I am on the court, I forget my homework for a while and simply enjoy the game. I also meet new friends there, and we often talk and laugh together. That is why badminton is an important part of my life.",
+   "framework": [
+    "Pembuka: My favorite hobby is ... and I do it every ...",
+    "Alasan pertama dengan contoh kegiatan nyata.",
+    "Alasan kedua: manfaatnya bagi kesehatan, pikiran, atau pertemanan.",
+    "Penutup singkat yang menegaskan kembali hobimu."
+   ],
+   "prepSec": 15,
+   "prompt": "Describe a hobby you enjoy. Explain why you enjoy it and how often you do it. Speak clearly and keep going for the full 45 seconds.",
+   "speakSec": 45
+  }
+ },
+ "title": "Delivery: Fluency, Pronunciation & Grammar"
+}

@@ -1,0 +1,1724 @@
+{
+  "id": "dasar-parallel",
+  "section": "Grammar Dasar",
+  "title": "Parallel Structure",
+  "subtitle": "Bentuk sejajar dalam rangkaian",
+  "minutes": 20,
+  "lesson": {
+    "intro": "Unsur yang dirangkai dengan and, or, but harus sebentuk. Kesejajaran membuat kalimat jelas dan akademik.",
+    "points": [
+      {
+        "h": "Rangkaian sejajar",
+        "body": "Gerund dengan gerund, infinitive dengan infinitive, kata sifat dengan kata sifat.",
+        "example": "reading, writing, and speaking"
+      },
+      {
+        "h": "Kata kerja modal",
+        "body": "Sesudah should/can/must semua kata kerja bentuk dasar.",
+        "example": "Students should read, write, and speak."
+      },
+      {
+        "h": "Pasangan penghubung",
+        "body": "Both...and, either...or, neither...nor, not only...but also mengapit bentuk sama.",
+        "example": "both useful and interesting"
+      },
+      {
+        "h": "Daftar benda dan sifat",
+        "body": "Jangan mencampur kata benda, sifat, dan keterangan dalam satu daftar.",
+        "example": "useful, interesting, and practical"
+      },
+      {
+        "h": "Uji kesejajaran",
+        "body": "Baca tiap unsur sendiri dengan kata pengantarnya; semua harus masuk akal.",
+        "example": "She enjoys reading, enjoys writing, enjoys speaking."
+      }
+    ],
+    "tips": [
+      "Samakan bentuk semua unsur.",
+      "Periksa pasangan both/either/neither/not only.",
+      "Baca ulang tiap unsur sendiri."
+    ],
+    "comparisons": [
+      {
+        "title": "Parallel vs tidak parallel",
+        "left": "reading, writing, and speaking",
+        "right": "reading, writing, and to speak (tidak sejajar)",
+        "note": "Semua unsur sejajar harus sebentuk. Mencampur gerund dan infinitive merusak kesejajaran."
+      },
+      {
+        "title": "both...and",
+        "left": "both useful and interesting",
+        "right": "both useful and interest (salah)",
+        "note": "Sesudah both dan and bentuknya harus sama, di sini sama-sama kata sifat."
+      },
+      {
+        "title": "either...or",
+        "left": "either stay or leave",
+        "right": "either staying or leave (salah)",
+        "note": "Either dan or mengapit bentuk yang sama."
+      },
+      {
+        "title": "not only...but also",
+        "left": "not only smart but also diligent",
+        "right": "not only smart but also diligence (salah)",
+        "note": "Unsur sesudah not only dan but also harus sejajar bentuk dan fungsinya."
+      }
+    ]
+  },
+  "test": {
+    "kind": "mcq",
+    "instructions": "Pilih jawaban yang paling tepat. Soal tersusun dalam paket 10 soal bertingkat dari mudah ke sulit; kunci dan penjelasan tampil sesudah menjawab.",
+    "questions": [
+      {
+        "q": "She enjoys reading, writing, and ___.",
+        "options": [
+          "to speak",
+          "speaking",
+          "speak",
+          "speakings"
+        ],
+        "answer": 1,
+        "explain": "Rangkaian gerund reading, writing, dan speaking harus sejajar; bentuk lain mencampur pola. Bedanya, bentuk parallel menyamakan bentuk semua unsur yang sejajar, sedangkan pengecoh terdekat mencampur bentuk seperti gerund dengan infinitive sehingga rangkaiannya tidak sejajar."
+      },
+      {
+        "q": "She enjoys swimming, running, and ___.",
+        "options": [
+          "to cycl",
+          "cycl",
+          "cycling",
+          "cyclings"
+        ],
+        "answer": 2,
+        "explain": "Rangkaian gerund swimming, running, dan cycling harus sejajar; bentuk lain mencampur pola. Bedanya, bentuk parallel menyamakan bentuk semua unsur yang sejajar, sedangkan pengecoh terdekat mencampur bentuk seperti gerund dengan infinitive sehingga rangkaiannya tidak sejajar."
+      },
+      {
+        "q": "She enjoys cooking, cleaning, and ___.",
+        "options": [
+          "shopping",
+          "to shopp",
+          "shopp",
+          "shoppings"
+        ],
+        "answer": 0,
+        "explain": "Rangkaian gerund cooking, cleaning, dan shopping harus sejajar; bentuk lain mencampur pola. Bedanya, bentuk parallel menyamakan bentuk semua unsur yang sejajar, sedangkan pengecoh terdekat mencampur bentuk seperti gerund dengan infinitive sehingga rangkaiannya tidak sejajar."
+      },
+      {
+        "q": "She enjoys listening, speaking, and ___.",
+        "options": [
+          "to read",
+          "read",
+          "readings",
+          "reading"
+        ],
+        "answer": 3,
+        "explain": "Rangkaian gerund listening, speaking, dan reading harus sejajar; bentuk lain mencampur pola. Bedanya, bentuk parallel menyamakan bentuk semua unsur yang sejajar, sedangkan pengecoh terdekat mencampur bentuk seperti gerund dengan infinitive sehingga rangkaiannya tidak sejajar."
+      },
+      {
+        "q": "She enjoys drawing, painting, and ___.",
+        "options": [
+          "to sing",
+          "sing",
+          "singing",
+          "singings"
+        ],
+        "answer": 2,
+        "explain": "Rangkaian gerund drawing, painting, dan singing harus sejajar; bentuk lain mencampur pola. Bedanya, bentuk parallel menyamakan bentuk semua unsur yang sejajar, sedangkan pengecoh terdekat mencampur bentuk seperti gerund dengan infinitive sehingga rangkaiannya tidak sejajar."
+      },
+      {
+        "q": "She enjoys studying, practicing, and ___.",
+        "options": [
+          "to review",
+          "reviewing",
+          "review",
+          "reviewings"
+        ],
+        "answer": 1,
+        "explain": "Rangkaian gerund studying, practicing, dan reviewing harus sejajar; bentuk lain mencampur pola. Bedanya, bentuk parallel menyamakan bentuk semua unsur yang sejajar, sedangkan pengecoh terdekat mencampur bentuk seperti gerund dengan infinitive sehingga rangkaiannya tidak sejajar."
+      },
+      {
+        "q": "She enjoys walking, jogging, and ___.",
+        "options": [
+          "to stretch",
+          "stretch",
+          "stretchings",
+          "stretching"
+        ],
+        "answer": 3,
+        "explain": "Rangkaian gerund walking, jogging, dan stretching harus sejajar; bentuk lain mencampur pola. Bedanya, bentuk parallel menyamakan bentuk semua unsur yang sejajar, sedangkan pengecoh terdekat mencampur bentuk seperti gerund dengan infinitive sehingga rangkaiannya tidak sejajar."
+      },
+      {
+        "q": "She enjoys planning, writing, and ___.",
+        "options": [
+          "editing",
+          "to edit",
+          "edit",
+          "editings"
+        ],
+        "answer": 0,
+        "explain": "Rangkaian gerund planning, writing, dan editing harus sejajar; bentuk lain mencampur pola. Bedanya, bentuk parallel menyamakan bentuk semua unsur yang sejajar, sedangkan pengecoh terdekat mencampur bentuk seperti gerund dengan infinitive sehingga rangkaiannya tidak sejajar."
+      },
+      {
+        "q": "She enjoys teaching, mentoring, and ___.",
+        "options": [
+          "to guid",
+          "guid",
+          "guidings",
+          "guiding"
+        ],
+        "answer": 3,
+        "explain": "Rangkaian gerund teaching, mentoring, dan guiding harus sejajar; bentuk lain mencampur pola. Bedanya, bentuk parallel menyamakan bentuk semua unsur yang sejajar, sedangkan pengecoh terdekat mencampur bentuk seperti gerund dengan infinitive sehingga rangkaiannya tidak sejajar."
+      },
+      {
+        "q": "She enjoys observing, recording, and ___.",
+        "options": [
+          "to analyz",
+          "analyzing",
+          "analyz",
+          "analyzings"
+        ],
+        "answer": 1,
+        "explain": "Rangkaian gerund observing, recording, dan analyzing harus sejajar; bentuk lain mencampur pola. Bedanya, bentuk parallel menyamakan bentuk semua unsur yang sejajar, sedangkan pengecoh terdekat mencampur bentuk seperti gerund dengan infinitive sehingga rangkaiannya tidak sejajar."
+      },
+      {
+        "q": "Students should read, write, and ___.",
+        "options": [
+          "speaking",
+          "speak",
+          "speaks",
+          "to speaking"
+        ],
+        "answer": 1,
+        "explain": "Sesudah should semua kata kerja bentuk dasar: read, write, speak; bentuk -ing atau -s merusak kesejajaran. Bedanya, bentuk parallel menyamakan bentuk semua unsur yang sejajar, sedangkan pengecoh terdekat mencampur bentuk seperti gerund dengan infinitive sehingga rangkaiannya tidak sejajar."
+      },
+      {
+        "q": "Students should plan, prepare, and ___.",
+        "options": [
+          "presenting",
+          "presents",
+          "present",
+          "to presenting"
+        ],
+        "answer": 2,
+        "explain": "Sesudah should semua kata kerja bentuk dasar: plan, prepare, present; bentuk -ing atau -s merusak kesejajaran. Bedanya, bentuk parallel menyamakan bentuk semua unsur yang sejajar, sedangkan pengecoh terdekat mencampur bentuk seperti gerund dengan infinitive sehingga rangkaiannya tidak sejajar."
+      },
+      {
+        "q": "Students should listen, think, and ___.",
+        "options": [
+          "respond",
+          "responding",
+          "responds",
+          "to responding"
+        ],
+        "answer": 0,
+        "explain": "Sesudah should semua kata kerja bentuk dasar: listen, think, respond; bentuk -ing atau -s merusak kesejajaran. Bedanya, bentuk parallel menyamakan bentuk semua unsur yang sejajar, sedangkan pengecoh terdekat mencampur bentuk seperti gerund dengan infinitive sehingga rangkaiannya tidak sejajar."
+      },
+      {
+        "q": "Students should collect, analyze, and ___.",
+        "options": [
+          "reporting",
+          "reports",
+          "to reporting",
+          "report"
+        ],
+        "answer": 3,
+        "explain": "Sesudah should semua kata kerja bentuk dasar: collect, analyze, report; bentuk -ing atau -s merusak kesejajaran. Bedanya, bentuk parallel menyamakan bentuk semua unsur yang sejajar, sedangkan pengecoh terdekat mencampur bentuk seperti gerund dengan infinitive sehingga rangkaiannya tidak sejajar."
+      },
+      {
+        "q": "Students should open, read, and ___.",
+        "options": [
+          "closeing",
+          "closes",
+          "close",
+          "to closeing"
+        ],
+        "answer": 2,
+        "explain": "Sesudah should semua kata kerja bentuk dasar: open, read, close; bentuk -ing atau -s merusak kesejajaran. Bedanya, bentuk parallel menyamakan bentuk semua unsur yang sejajar, sedangkan pengecoh terdekat mencampur bentuk seperti gerund dengan infinitive sehingga rangkaiannya tidak sejajar."
+      },
+      {
+        "q": "Students should ask, answer, and ___.",
+        "options": [
+          "discussing",
+          "discuss",
+          "discusss",
+          "to discussing"
+        ],
+        "answer": 1,
+        "explain": "Sesudah should semua kata kerja bentuk dasar: ask, answer, discuss; bentuk -ing atau -s merusak kesejajaran. Bedanya, bentuk parallel menyamakan bentuk semua unsur yang sejajar, sedangkan pengecoh terdekat mencampur bentuk seperti gerund dengan infinitive sehingga rangkaiannya tidak sejajar."
+      },
+      {
+        "q": "Students should study, practice, and ___.",
+        "options": [
+          "improveing",
+          "improves",
+          "to improveing",
+          "improve"
+        ],
+        "answer": 3,
+        "explain": "Sesudah should semua kata kerja bentuk dasar: study, practice, improve; bentuk -ing atau -s merusak kesejajaran. Bedanya, bentuk parallel menyamakan bentuk semua unsur yang sejajar, sedangkan pengecoh terdekat mencampur bentuk seperti gerund dengan infinitive sehingga rangkaiannya tidak sejajar."
+      },
+      {
+        "q": "Students should check, correct, and ___.",
+        "options": [
+          "submit",
+          "submiting",
+          "submits",
+          "to submiting"
+        ],
+        "answer": 0,
+        "explain": "Sesudah should semua kata kerja bentuk dasar: check, correct, submit; bentuk -ing atau -s merusak kesejajaran. Bedanya, bentuk parallel menyamakan bentuk semua unsur yang sejajar, sedangkan pengecoh terdekat mencampur bentuk seperti gerund dengan infinitive sehingga rangkaiannya tidak sejajar."
+      },
+      {
+        "q": "Students should design, build, and ___.",
+        "options": [
+          "testing",
+          "tests",
+          "to testing",
+          "test"
+        ],
+        "answer": 3,
+        "explain": "Sesudah should semua kata kerja bentuk dasar: design, build, test; bentuk -ing atau -s merusak kesejajaran. Bedanya, bentuk parallel menyamakan bentuk semua unsur yang sejajar, sedangkan pengecoh terdekat mencampur bentuk seperti gerund dengan infinitive sehingga rangkaiannya tidak sejajar."
+      },
+      {
+        "q": "Students should observe, record, and ___.",
+        "options": [
+          "concludeing",
+          "conclude",
+          "concludes",
+          "to concludeing"
+        ],
+        "answer": 1,
+        "explain": "Sesudah should semua kata kerja bentuk dasar: observe, record, conclude; bentuk -ing atau -s merusak kesejajaran. Bedanya, bentuk parallel menyamakan bentuk semua unsur yang sejajar, sedangkan pengecoh terdekat mencampur bentuk seperti gerund dengan infinitive sehingga rangkaiannya tidak sejajar."
+      },
+      {
+        "q": "The course is useful, interesting, and ___.",
+        "options": [
+          "practice",
+          "practical",
+          "practically",
+          "to practice"
+        ],
+        "answer": 1,
+        "explain": "Tiga kata sifat sejajar. Bedanya, bentuk parallel menyamakan bentuk semua unsur yang sejajar, sedangkan pengecoh terdekat mencampur bentuk seperti gerund dengan infinitive sehingga rangkaiannya tidak sejajar."
+      },
+      {
+        "q": "He is kind, patient, and ___.",
+        "options": [
+          "honesty",
+          "honestly",
+          "honest",
+          "to be honest person"
+        ],
+        "answer": 2,
+        "explain": "Kata sifat sejajar dengan kind dan patient. Bedanya, bentuk parallel menyamakan bentuk semua unsur yang sejajar, sedangkan pengecoh terdekat mencampur bentuk seperti gerund dengan infinitive sehingga rangkaiannya tidak sejajar."
+      },
+      {
+        "q": "The method is simple, clear, and ___.",
+        "options": [
+          "effective",
+          "effectively",
+          "effect",
+          "to effect"
+        ],
+        "answer": 0,
+        "explain": "Kata sifat sejajar. Bedanya, bentuk parallel menyamakan bentuk semua unsur yang sejajar, sedangkan pengecoh terdekat mencampur bentuk seperti gerund dengan infinitive sehingga rangkaiannya tidak sejajar."
+      },
+      {
+        "q": "She bought books, pens, and ___.",
+        "options": [
+          "to write",
+          "writing",
+          "notebook is",
+          "notebooks"
+        ],
+        "answer": 3,
+        "explain": "Kata benda jamak sejajar. Bedanya, bentuk parallel menyamakan bentuk semua unsur yang sejajar, sedangkan pengecoh terdekat mencampur bentuk seperti gerund dengan infinitive sehingga rangkaiannya tidak sejajar."
+      },
+      {
+        "q": "He likes tea, coffee, and ___.",
+        "options": [
+          "to drink milk",
+          "drinking",
+          "milk",
+          "milky"
+        ],
+        "answer": 2,
+        "explain": "Kata benda sejajar. Bedanya, bentuk parallel menyamakan bentuk semua unsur yang sejajar, sedangkan pengecoh terdekat mencampur bentuk seperti gerund dengan infinitive sehingga rangkaiannya tidak sejajar."
+      },
+      {
+        "q": "The job requires patience, skill, and ___.",
+        "options": [
+          "experienced",
+          "experience",
+          "experiencing",
+          "to experience"
+        ],
+        "answer": 1,
+        "explain": "Kata benda sejajar. Bedanya, bentuk parallel menyamakan bentuk semua unsur yang sejajar, sedangkan pengecoh terdekat mencampur bentuk seperti gerund dengan infinitive sehingga rangkaiannya tidak sejajar."
+      },
+      {
+        "q": "She spoke clearly, confidently, and ___.",
+        "options": [
+          "polite",
+          "politeness",
+          "to be polite",
+          "politely"
+        ],
+        "answer": 3,
+        "explain": "Kata keterangan sejajar. Bedanya, bentuk parallel menyamakan bentuk semua unsur yang sejajar, sedangkan pengecoh terdekat mencampur bentuk seperti gerund dengan infinitive sehingga rangkaiannya tidak sejajar."
+      },
+      {
+        "q": "He worked quickly, carefully, and ___.",
+        "options": [
+          "quietly",
+          "quiet",
+          "quietness",
+          "to be quiet"
+        ],
+        "answer": 0,
+        "explain": "Kata keterangan sejajar. Bedanya, bentuk parallel menyamakan bentuk semua unsur yang sejajar, sedangkan pengecoh terdekat mencampur bentuk seperti gerund dengan infinitive sehingga rangkaiannya tidak sejajar."
+      },
+      {
+        "q": "The room is clean, bright, and ___.",
+        "options": [
+          "comfort",
+          "comfortably",
+          "to comfort",
+          "comfortable"
+        ],
+        "answer": 3,
+        "explain": "Kata sifat sejajar. Bedanya, bentuk parallel menyamakan bentuk semua unsur yang sejajar, sedangkan pengecoh terdekat mencampur bentuk seperti gerund dengan infinitive sehingga rangkaiannya tidak sejajar."
+      },
+      {
+        "q": "They need food, water, and ___.",
+        "options": [
+          "sheltering",
+          "shelter",
+          "sheltered",
+          "to shelter them"
+        ],
+        "answer": 1,
+        "explain": "Kata benda sejajar. Bedanya, bentuk parallel menyamakan bentuk semua unsur yang sejajar, sedangkan pengecoh terdekat mencampur bentuk seperti gerund dengan infinitive sehingga rangkaiannya tidak sejajar."
+      },
+      {
+        "q": "She is both smart and ___.",
+        "options": [
+          "diligence",
+          "diligent",
+          "diligently",
+          "to be diligent person"
+        ],
+        "answer": 1,
+        "explain": "Both...and mengapit kata sifat yang sama."
+      },
+      {
+        "q": "He can either stay or ___.",
+        "options": [
+          "leaving",
+          "leaves",
+          "leave",
+          "left yesterday"
+        ],
+        "answer": 2,
+        "explain": "Either...or mengapit kata kerja dasar."
+      },
+      {
+        "q": "Neither the teacher nor the students ___ late.",
+        "options": [
+          "were",
+          "was",
+          "is",
+          "be"
+        ],
+        "answer": 0,
+        "explain": "Subjek terdekat students jamak, were. Bedanya, bentuk parallel menyamakan bentuk semua unsur yang sejajar, sedangkan pengecoh terdekat mencampur bentuk seperti gerund dengan infinitive sehingga rangkaiannya tidak sejajar."
+      },
+      {
+        "q": "Not only useful but also ___.",
+        "options": [
+          "interest",
+          "interestingly",
+          "to interest",
+          "interesting"
+        ],
+        "answer": 3,
+        "explain": "Not only...but also sejajar kata sifat."
+      },
+      {
+        "q": "She wants to learn, to practice, and to ___.",
+        "options": [
+          "improving",
+          "improves",
+          "improve",
+          "improvement"
+        ],
+        "answer": 2,
+        "explain": "Rangkaian to infinitive sejajar. Bedanya, bentuk parallel menyamakan bentuk semua unsur yang sejajar, sedangkan pengecoh terdekat mencampur bentuk seperti gerund dengan infinitive sehingga rangkaiannya tidak sejajar."
+      },
+      {
+        "q": "He decided to plan, to write, and to ___.",
+        "options": [
+          "revising",
+          "revise",
+          "revises",
+          "revision"
+        ],
+        "answer": 1,
+        "explain": "To infinitive sejajar. Bedanya, bentuk parallel menyamakan bentuk semua unsur yang sejajar, sedangkan pengecoh terdekat mencampur bentuk seperti gerund dengan infinitive sehingga rangkaiannya tidak sejajar."
+      },
+      {
+        "q": "Both reading and ___ help vocabulary.",
+        "options": [
+          "to write",
+          "write",
+          "written",
+          "writing"
+        ],
+        "answer": 3,
+        "explain": "Both...and gerund sejajar."
+      },
+      {
+        "q": "Either by bus or by ___.",
+        "options": [
+          "train",
+          "training",
+          "to train",
+          "trains go"
+        ],
+        "answer": 0,
+        "explain": "By bus sejajar by train. Bedanya, bentuk parallel menyamakan bentuk semua unsur yang sejajar, sedangkan pengecoh terdekat mencampur bentuk seperti gerund dengan infinitive sehingga rangkaiannya tidak sejajar."
+      },
+      {
+        "q": "She is not only a teacher but also a ___.",
+        "options": [
+          "writing",
+          "write",
+          "written",
+          "writer"
+        ],
+        "answer": 3,
+        "explain": "A teacher sejajar a writer. Bedanya, bentuk parallel menyamakan bentuk semua unsur yang sejajar, sedangkan pengecoh terdekat mencampur bentuk seperti gerund dengan infinitive sehingga rangkaiannya tidak sejajar."
+      },
+      {
+        "q": "He neither smokes nor ___ .",
+        "options": [
+          "drink",
+          "drinks",
+          "drinking",
+          "drank yesterday"
+        ],
+        "answer": 1,
+        "explain": "Neither...nor kata kerja sejajar; he drinks."
+      },
+      {
+        "q": "To read carefully is to ___ deeply.",
+        "options": [
+          "understanding",
+          "understand",
+          "understands",
+          "understood"
+        ],
+        "answer": 1,
+        "explain": "To read sejajar to understand. Bedanya, bentuk parallel menyamakan bentuk semua unsur yang sejajar, sedangkan pengecoh terdekat mencampur bentuk seperti gerund dengan infinitive sehingga rangkaiannya tidak sejajar."
+      },
+      {
+        "q": "She prefers walking to ___.",
+        "options": [
+          "run",
+          "runs",
+          "running",
+          "ran"
+        ],
+        "answer": 2,
+        "explain": "Prefer walking to running, gerund sejajar. Bedanya, bentuk parallel menyamakan bentuk semua unsur yang sejajar, sedangkan pengecoh terdekat mencampur bentuk seperti gerund dengan infinitive sehingga rangkaiannya tidak sejajar."
+      },
+      {
+        "q": "He is interested in science and ___.",
+        "options": [
+          "technology",
+          "technological",
+          "technologically",
+          "to technology"
+        ],
+        "answer": 0,
+        "explain": "Kata benda sejajar sesudah in. Bedanya, bentuk parallel menyamakan bentuk semua unsur yang sejajar, sedangkan pengecoh terdekat mencampur bentuk seperti gerund dengan infinitive sehingga rangkaiannya tidak sejajar."
+      },
+      {
+        "q": "The report is long, detailed, and ___.",
+        "options": [
+          "accuracy",
+          "accurately",
+          "to be accurate report",
+          "accurate"
+        ],
+        "answer": 3,
+        "explain": "Kata sifat sejajar. Bedanya, bentuk parallel menyamakan bentuk semua unsur yang sejajar, sedangkan pengecoh terdekat mencampur bentuk seperti gerund dengan infinitive sehingga rangkaiannya tidak sejajar."
+      },
+      {
+        "q": "Students must attend, participate, and ___.",
+        "options": [
+          "submitting homework",
+          "submits homework",
+          "submit homework",
+          "homework submission"
+        ],
+        "answer": 2,
+        "explain": "Kata kerja dasar sejajar sesudah must. Bedanya, bentuk parallel menyamakan bentuk semua unsur yang sejajar, sedangkan pengecoh terdekat mencampur bentuk seperti gerund dengan infinitive sehingga rangkaiannya tidak sejajar."
+      },
+      {
+        "q": "She can sing, dance, and ___.",
+        "options": [
+          "acting",
+          "act",
+          "acts",
+          "acted"
+        ],
+        "answer": 1,
+        "explain": "Can diikuti kata kerja dasar sejajar. Bedanya, bentuk parallel menyamakan bentuk semua unsur yang sejajar, sedangkan pengecoh terdekat mencampur bentuk seperti gerund dengan infinitive sehingga rangkaiannya tidak sejajar."
+      },
+      {
+        "q": "He likes to swim, to run, and to ___.",
+        "options": [
+          "cycling",
+          "cycles",
+          "cycled",
+          "cycle"
+        ],
+        "answer": 3,
+        "explain": "To infinitive sejajar. Bedanya, bentuk parallel menyamakan bentuk semua unsur yang sejajar, sedangkan pengecoh terdekat mencampur bentuk seperti gerund dengan infinitive sehingga rangkaiannya tidak sejajar."
+      },
+      {
+        "q": "The skills are listening, speaking, and ___.",
+        "options": [
+          "reading",
+          "to read",
+          "read",
+          "reads"
+        ],
+        "answer": 0,
+        "explain": "Gerund sejajar. Bedanya, bentuk parallel menyamakan bentuk semua unsur yang sejajar, sedangkan pengecoh terdekat mencampur bentuk seperti gerund dengan infinitive sehingga rangkaiannya tidak sejajar."
+      },
+      {
+        "q": "She was tired, hungry, and ___.",
+        "options": [
+          "thirst",
+          "thirstily",
+          "to thirst",
+          "thirsty"
+        ],
+        "answer": 3,
+        "explain": "Kata sifat sejajar. Bedanya, bentuk parallel menyamakan bentuk semua unsur yang sejajar, sedangkan pengecoh terdekat mencampur bentuk seperti gerund dengan infinitive sehingga rangkaiannya tidak sejajar."
+      },
+      {
+        "q": "He bought a pen, a notebook, and ___ ruler.",
+        "options": [
+          "an",
+          "a",
+          "the ruler is",
+          "rulers"
+        ],
+        "answer": 1,
+        "explain": "Artikel a sejajar untuk tiap benda tunggal. Bedanya, bentuk parallel menyamakan bentuk semua unsur yang sejajar, sedangkan pengecoh terdekat mencampur bentuk seperti gerund dengan infinitive sehingga rangkaiannya tidak sejajar."
+      },
+      {
+        "q": "The library offers quiet rooms, fast internet, and ___ for group work.",
+        "options": [
+          "large tables",
+          "studying in groups",
+          "very comfortable",
+          "to sit comfortably"
+        ],
+        "answer": 0,
+        "explain": "Ketiga unsur sejajar sebagai frasa benda: quiet rooms, fast internet, dan large tables. Bentuk to sit atau studying adalah frasa kerja, sedangkan very comfortable adalah frasa sifat, jadi ketiganya merusak kesejajaran."
+      },
+      {
+        "q": "A good presentation should be clear, brief, and ___.",
+        "options": [
+          "with conviction",
+          "to convince people",
+          "convince the audience",
+          "convincing"
+        ],
+        "answer": 3,
+        "explain": "Dua kata sifat pertama, clear dan brief, menuntut kata sifat ketiga, yaitu convincing. Pilihan lain berubah bentuk menjadi frasa infinitive, kata kerja dasar, atau frasa preposisi."
+      },
+      {
+        "q": "She explained the plan slowly, patiently, and ___.",
+        "options": [
+          "careful",
+          "to be careful",
+          "carefully",
+          "with care"
+        ],
+        "answer": 2,
+        "explain": "Slowly dan patiently adalah adverb yang menerangkan explained, jadi unsur ketiga juga adverb: carefully. Careful adalah adjective, sedangkan with care dan to be careful mengubah bentuk unsur."
+      },
+      {
+        "q": "He promised to arrive early, to bring the documents, and to ___ the meeting.",
+        "options": [
+          "leads",
+          "leading",
+          "led",
+          "lead"
+        ],
+        "answer": 3,
+        "explain": "Sesudah to pada dua unsur pertama, unsur ketiga memakai kata kerja dasar lead. Bentuk -ing, -s, dan lampau tidak sejajar dengan pola to + kata kerja dasar."
+      },
+      {
+        "q": "The job involves answering emails, attending meetings, and ___ reports.",
+        "options": [
+          "to write",
+          "write",
+          "writing",
+          "writes"
+        ],
+        "answer": 2,
+        "explain": "Involves diikuti gerund, dan dua unsur pertama berbentuk -ing, jadi writing yang sejajar. To write, write, dan writes mengganti bentuk di tengah daftar."
+      },
+      {
+        "q": "They decided not to cancel the trip but to ___ it.",
+        "options": [
+          "postpone",
+          "postpones",
+          "postponed",
+          "postponing"
+        ],
+        "answer": 0,
+        "explain": "Pola not to cancel but to ... menuntut kata kerja dasar sesudah to kedua, yaitu postpone. Bentuk -ing, lampau, dan -s tidak sejajar dengan cancel."
+      },
+      {
+        "q": "The course teaches students how to plan, how to write, and how to ___.",
+        "options": [
+          "revised",
+          "revision",
+          "revising",
+          "revise"
+        ],
+        "answer": 3,
+        "explain": "Tiga unsur memakai pola how to + kata kerja dasar, jadi revise. Revising dan revised mengubah bentuk kata kerja, sedangkan revision adalah kata benda."
+      },
+      {
+        "q": "She is interested in music, in art, and in ___.",
+        "options": [
+          "history",
+          "to study history",
+          "historical",
+          "studying history"
+        ],
+        "answer": 0,
+        "explain": "Preposisi in diulang pada tiap unsur dan diikuti kata benda, jadi history. Pilihan lain berupa infinitive, adjective, atau gerund sehingga tidak sejajar dengan music dan art."
+      },
+      {
+        "q": "He spoke about the causes, the effects, and the ___ of the problem.",
+        "options": [
+          "solutions",
+          "solvable",
+          "solving",
+          "to solve it"
+        ],
+        "answer": 0,
+        "explain": "Causes dan effects adalah kata benda jamak, jadi solutions yang sejajar. To solve dan solving adalah bentuk kerja, solvable adalah adjective."
+      },
+      {
+        "q": "The new policy is fairer, simpler, and ___ than the old one.",
+        "options": [
+          "effective",
+          "more effective",
+          "most effective",
+          "effectively"
+        ],
+        "answer": 1,
+        "explain": "Fairer dan simpler adalah bentuk comparative, jadi unsur ketiga juga comparative: more effective. Effective dan most effective beda tingkat perbandingan, effectively adalah adverb."
+      },
+      {
+        "q": "She would rather read at home than ___ to a noisy cafe.",
+        "options": [
+          "to go",
+          "going",
+          "go",
+          "goes"
+        ],
+        "answer": 2,
+        "explain": "Pola would rather + kata kerja dasar ... than + kata kerja dasar, jadi go. Going, to go, dan goes tidak sejajar dengan read."
+      },
+      {
+        "q": "He prefers tea to coffee and juice to ___.",
+        "options": [
+          "to drink soda",
+          "drinking soda",
+          "soda",
+          "sweet"
+        ],
+        "answer": 2,
+        "explain": "Prefer X to Y membandingkan dua kata benda, jadi soda sejajar dengan tea, coffee, dan juice. Pilihan lain adalah frasa kerja atau adjective."
+      },
+      {
+        "q": "The manager asked the team to check the data, to update the file, and ___ the client.",
+        "options": [
+          "informed",
+          "informs",
+          "to inform",
+          "informing"
+        ],
+        "answer": 2,
+        "explain": "Dua unsur pertama memakai to + kata kerja, jadi unsur ketiga to inform. Bentuk -ing, -s, dan lampau memutus pola infinitive yang sejajar."
+      },
+      {
+        "q": "Good writing is not only correct but also ___.",
+        "options": [
+          "clear",
+          "clearly",
+          "to be clear",
+          "clarity"
+        ],
+        "answer": 0,
+        "explain": "Sesudah is, not only correct (adjective) harus diimbangi but also clear (adjective). Clarity kata benda dan clearly adverb, jadi tidak sejajar."
+      },
+      {
+        "q": "She not only teaches English but also ___ novels.",
+        "options": [
+          "writes",
+          "to write",
+          "writing",
+          "writer"
+        ],
+        "answer": 0,
+        "explain": "Not only teaches adalah kata kerja bentuk -s, jadi but also writes yang sejajar. Writing dan to write mengubah bentuk, writer adalah kata benda."
+      },
+      {
+        "q": "He is both a talented singer and a ___.",
+        "options": [
+          "dancing well",
+          "very skilled at dancing",
+          "skilled dancer",
+          "dance skillfully"
+        ],
+        "answer": 2,
+        "explain": "Both a talented singer menuntut frasa benda kedua dengan a, yaitu a skilled dancer. Pilihan lain berupa frasa kerja atau adjective sehingga tidak sejajar."
+      },
+      {
+        "q": "The program is designed both to inform and to ___ the public.",
+        "options": [
+          "educating",
+          "education",
+          "educated",
+          "educate"
+        ],
+        "answer": 3,
+        "explain": "Both to inform and to ... menuntut kata kerja dasar educate. Educating dan educated beda bentuk, education adalah kata benda."
+      },
+      {
+        "q": "You can either submit the form online or ___ it by mail.",
+        "options": [
+          "send",
+          "sending",
+          "sent",
+          "to send"
+        ],
+        "answer": 0,
+        "explain": "Either submit ... or ... memakai kata kerja dasar sesudah can, jadi send. Sending, to send, dan sent tidak sejajar dengan submit."
+      },
+      {
+        "q": "She will either call you tonight or ___ you tomorrow.",
+        "options": [
+          "messaging",
+          "message",
+          "messages",
+          "to message"
+        ],
+        "answer": 1,
+        "explain": "Sesudah will, kedua pilihan memakai kata kerja dasar: call dan message. Bentuk -ing, to, dan -s merusak kesejajaran either-or."
+      },
+      {
+        "q": "Neither the rain nor the wind ___ the ceremony.",
+        "options": [
+          "stopping",
+          "to stop",
+          "stop",
+          "stopped"
+        ],
+        "answer": 3,
+        "explain": "Kalimat lampau ini butuh kata kerja lampau stopped sebagai predikat tunggal. Stopping dan to stop bukan predikat lengkap, stop adalah bentuk dasar yang tidak cocok dengan waktu lampau."
+      },
+      {
+        "q": "He neither apologized nor ___ his mistake.",
+        "options": [
+          "admits",
+          "to admit",
+          "admitting",
+          "admitted"
+        ],
+        "answer": 3,
+        "explain": "Neither apologized (lampau) diimbangi nor admitted (lampau). Bentuk -ing, infinitive, dan -s tidak sejajar dengan apologized."
+      },
+      {
+        "q": "The museum is open on weekdays, on Saturdays, and on ___.",
+        "options": [
+          "Sunday morning opening",
+          "to visit on Sunday",
+          "Sundays",
+          "open Sunday"
+        ],
+        "answer": 2,
+        "explain": "Preposisi on diulang dan diikuti nama hari jamak, jadi Sundays. Pilihan lain berupa frasa kerja atau susunan yang tidak sejajar."
+      },
+      {
+        "q": "She travelled by train, by bus, and by ___.",
+        "options": [
+          "to sail",
+          "boat",
+          "sailing",
+          "on the sea"
+        ],
+        "answer": 1,
+        "explain": "By train dan by bus menuntut by + alat transport, jadi by boat. To sail dan sailing adalah bentuk kerja, on the sea mengganti preposisi."
+      },
+      {
+        "q": "The report discusses what happened, why it happened, and ___ next.",
+        "options": [
+          "the next happening",
+          "happening next",
+          "to happen next",
+          "what should happen"
+        ],
+        "answer": 3,
+        "explain": "Dua unsur pertama adalah klausa tanya what happened dan why it happened, jadi klausa what should happen yang sejajar. Pilihan lain adalah frasa, bukan klausa."
+      },
+      {
+        "q": "Tell me where you live, where you work, and ___.",
+        "options": [
+          "your study place",
+          "to study where",
+          "studying where",
+          "where you study"
+        ],
+        "answer": 3,
+        "explain": "Tiga unsur harus sama-sama klausa where + subjek + kata kerja, jadi where you study. Pilihan lain mengubah klausa menjadi frasa benda atau infinitive."
+      },
+      {
+        "q": "He said that he was tired, that he was hungry, and that he ___ rest.",
+        "options": [
+          "need",
+          "to need",
+          "needed",
+          "needing"
+        ],
+        "answer": 2,
+        "explain": "Klausa that he was ... diulang, jadi klausa ketiga that he needed dengan kata kerja lampau. Needing dan to need bukan predikat, need tidak cocok dengan subjek he dan waktu lampau."
+      },
+      {
+        "q": "The teacher wants students who listen carefully, who ask questions, and who ___ regularly.",
+        "options": [
+          "practicing",
+          "practice",
+          "to practice",
+          "practiced"
+        ],
+        "answer": 1,
+        "explain": "Klausa relatif who + kata kerja diulang tiga kali, jadi who practice. Bentuk -ing dan infinitive tidak bisa jadi predikat klausa relatif di sini."
+      },
+      {
+        "q": "She cleaned the kitchen, washed the dishes, and ___ the floor.",
+        "options": [
+          "mops",
+          "mopped",
+          "to mop",
+          "mopping"
+        ],
+        "answer": 1,
+        "explain": "Tiga kata kerja lampau sejajar: cleaned, washed, mopped. Mopping, to mop, dan mops mengganti bentuk dan waktu."
+      },
+      {
+        "q": "He has lived in Jakarta, worked in Surabaya, and ___ in Bandung.",
+        "options": [
+          "studied",
+          "to study",
+          "studies",
+          "studying"
+        ],
+        "answer": 0,
+        "explain": "Sesudah has, tiga past participle sejajar: lived, worked, studied. Studying, to study, dan studies tidak bisa mengikuti has."
+      },
+      {
+        "q": "The children were laughing, shouting, and ___ around the yard.",
+        "options": [
+          "to run",
+          "running",
+          "ran",
+          "run"
+        ],
+        "answer": 1,
+        "explain": "Sesudah were, tiga bentuk -ing sejajar: laughing, shouting, running. Run, to run, dan ran beda bentuk dari dua unsur pertama."
+      },
+      {
+        "q": "She can speak English, write reports, and ___ presentations.",
+        "options": [
+          "give",
+          "gives",
+          "giving",
+          "to give"
+        ],
+        "answer": 0,
+        "explain": "Sesudah can, semua kata kerja dasar: speak, write, give. Giving, to give, dan gives tidak sejajar sesudah modal can."
+      },
+      {
+        "q": "The recipe requires flour, sugar, eggs, and ___.",
+        "options": [
+          "to add butter",
+          "buttery",
+          "adding butter",
+          "butter"
+        ],
+        "answer": 3,
+        "explain": "Daftar bahan semuanya kata benda, jadi butter. To add dan adding adalah bentuk kerja, buttery adalah adjective."
+      },
+      {
+        "q": "His voice was calm, steady, and ___.",
+        "options": [
+          "confident",
+          "confidently",
+          "to be confident",
+          "confidence"
+        ],
+        "answer": 0,
+        "explain": "Calm dan steady adalah adjective sesudah was, jadi confident. Confidence kata benda dan confidently adverb, keduanya tidak sejajar."
+      },
+      {
+        "q": "She answered the questions quickly, accurately, and ___.",
+        "options": [
+          "to be polite",
+          "polite",
+          "politely",
+          "with politeness"
+        ],
+        "answer": 2,
+        "explain": "Quickly dan accurately adalah adverb, jadi politely. Polite adalah adjective, dua pilihan lain mengubah bentuk unsur."
+      },
+      {
+        "q": "The workshop covers planning, budgeting, and ___ management.",
+        "options": [
+          "managing",
+          "to manage time",
+          "timely",
+          "time"
+        ],
+        "answer": 3,
+        "explain": "Planning dan budgeting adalah gerund yang jadi topik, dan time management adalah frasa benda topik ketiga yang sejajar. Pilihan lain mengubahnya jadi infinitive, gerund tunggal yang janggal, atau adjective."
+      },
+      {
+        "q": "He enjoys not only football but also ___.",
+        "options": [
+          "to play basketball",
+          "basketball",
+          "basketball player",
+          "playing basketball"
+        ],
+        "answer": 1,
+        "explain": "Enjoys not only football (kata benda) diimbangi but also basketball (kata benda). Playing dan to play mengubah unsur jadi frasa kerja, basketball player mengubah makna jadi orang."
+      },
+      {
+        "q": "The city is known for its parks, its museums, and its ___.",
+        "options": [
+          "shopping there",
+          "to shop",
+          "markets",
+          "marketable"
+        ],
+        "answer": 2,
+        "explain": "Its parks dan its museums menuntut its + kata benda jamak, jadi its markets. Pilihan lain berupa infinitive, gerund, dan adjective."
+      },
+      {
+        "q": "She wrote the letter, sealed the envelope, and ___ the stamp.",
+        "options": [
+          "attaches",
+          "attached",
+          "attaching",
+          "to attach"
+        ],
+        "answer": 1,
+        "explain": "Tiga tindakan lampau berurutan memakai kata kerja lampau: wrote, sealed, attached. Bentuk lain memutus urutan waktu yang sejajar."
+      },
+      {
+        "q": "Learning a language requires listening, speaking, reading, and ___.",
+        "options": [
+          "writing",
+          "write",
+          "written",
+          "to write"
+        ],
+        "answer": 0,
+        "explain": "Empat keterampilan sejajar sebagai gerund: listening, speaking, reading, writing. To write, write, dan written beda bentuk."
+      },
+      {
+        "q": "The job is challenging, rewarding, and ___.",
+        "options": [
+          "excitement",
+          "exciting",
+          "excitedly",
+          "to excite"
+        ],
+        "answer": 1,
+        "explain": "Challenging dan rewarding adalah adjective berakhiran -ing, jadi exciting. Excitement kata benda, excitedly adverb, to excite infinitive."
+      },
+      {
+        "q": "He felt tired, stressed, and ___.",
+        "options": [
+          "overwhelming",
+          "overwhelmed",
+          "overwhelmingly",
+          "overwhelm"
+        ],
+        "answer": 1,
+        "explain": "Tired dan stressed adalah adjective perasaan berakhiran -ed, jadi overwhelmed. Overwhelming menggambarkan penyebab perasaan, bukan perasaan orangnya."
+      },
+      {
+        "q": "The instructions were clear, detailed, and easy to ___.",
+        "options": [
+          "following",
+          "followed",
+          "follows",
+          "follow"
+        ],
+        "answer": 3,
+        "explain": "Pola easy to + kata kerja dasar, jadi follow. Following, followed, dan follows tidak bisa mengikuti to di sini."
+      },
+      {
+        "q": "She is good at planning, at organizing, and at ___.",
+        "options": [
+          "lead",
+          "leader",
+          "leading",
+          "to lead"
+        ],
+        "answer": 2,
+        "explain": "Good at diikuti gerund, dan at diulang, jadi at leading. To lead dan lead beda pola, leader adalah kata benda orang."
+      },
+      {
+        "q": "He apologized for being late, for forgetting the file, and for ___ the meeting.",
+        "options": [
+          "miss",
+          "to miss",
+          "missing",
+          "missed"
+        ],
+        "answer": 2,
+        "explain": "For diikuti gerund pada tiga unsur, jadi for missing. To miss, miss, dan missed tidak sejajar sesudah for."
+      },
+      {
+        "q": "The course is more practical than theoretical and more useful than ___.",
+        "options": [
+          "entertaining",
+          "to entertain",
+          "entertainment",
+          "entertain"
+        ],
+        "answer": 0,
+        "explain": "More practical than theoretical membandingkan dua adjective, jadi more useful than entertaining juga adjective. Entertainment kata benda, dua lain bentuk kerja."
+      },
+      {
+        "q": "She speaks English more fluently than ___ French.",
+        "options": [
+          "to speak",
+          "speaking",
+          "her speaking",
+          "she speaks"
+        ],
+        "answer": 3,
+        "explain": "Perbandingan than menuntut klausa sejajar she speaks French, mengimbangi she speaks English. Pilihan frasa membuat perbandingannya timpang."
+      },
+      {
+        "q": "As a teacher, she is patient; as a writer, she is ___.",
+        "options": [
+          "creating",
+          "creative",
+          "to create",
+          "creativity"
+        ],
+        "answer": 1,
+        "explain": "Struktur as a teacher, she is patient diimbangi as a writer, she is creative, sama-sama adjective. Creativity kata benda, creating dan to create bentuk kerja."
+      },
+      {
+        "q": "The plan failed because it was rushed, because it was unclear, and because it ___ support.",
+        "options": [
+          "lack",
+          "lacked",
+          "to lack",
+          "lacking"
+        ],
+        "answer": 1,
+        "explain": "Tiga klausa because it + kata kerja lampau sejajar: was rushed, was unclear, lacked. Lacking dan to lack bukan predikat, lack tidak cocok dengan it."
+      },
+      {
+        "q": "Students who study regularly, who sleep well, and who ___ questions usually succeed.",
+        "options": [
+          "asked",
+          "ask",
+          "asking",
+          "to ask"
+        ],
+        "answer": 1,
+        "explain": "Klausa relatif who + kata kerja present sejajar tiga kali, jadi who ask. Asking dan to ask bukan predikat, asked mengubah waktu."
+      },
+      {
+        "q": "He bought a shirt, a jacket, and a pair of ___.",
+        "options": [
+          "shoes",
+          "shoeless",
+          "shoe shopping",
+          "to wear shoes"
+        ],
+        "answer": 0,
+        "explain": "A shirt dan a jacket adalah benda yang dibeli, jadi a pair of shoes yang sejajar. Pilihan lain berupa infinitive, gerund, dan adjective."
+      },
+      {
+        "q": "The workshop helps participants identify problems, compare options, and ___ practical solutions.",
+        "options": [
+          "developing",
+          "develop",
+          "to develop",
+          "develops"
+        ],
+        "answer": 1,
+        "explain": "Sesudah helps participants, identify dan compare berbentuk kata kerja dasar, jadi unsur ketiga juga develop. Developing dan to develop mencampur pola, sedangkan develops adalah bentuk orang ketiga tunggal."
+      },
+      {
+        "q": "She is responsible for planning the event, inviting guests, and ___ the budget.",
+        "options": [
+          "manage",
+          "to manage",
+          "managing",
+          "manages"
+        ],
+        "answer": 2,
+        "explain": "Planning dan inviting adalah gerund sesudah for, sehingga managing yang sejajar. Manage dan to manage tidak mengikuti pola gerund dalam rangkaian itu."
+      },
+      {
+        "q": "The new software is faster, safer, and ___ than the previous version.",
+        "options": [
+          "easier to use",
+          "more easy to use",
+          "easiest to use",
+          "easily to use"
+        ],
+        "answer": 0,
+        "explain": "Faster dan safer adalah comparative, jadi bentuk sejajarnya easier to use. Easiest adalah superlative, sedangkan easily adalah adverb dan tidak sejajar dengan kata sifat pembanding."
+      },
+      {
+        "q": "He spoke to the manager, to the clients, and to ___.",
+        "options": [
+          "suppliers were",
+          "supplying",
+          "to supply",
+          "the suppliers"
+        ],
+        "answer": 3,
+        "explain": "Pola to diulang sebelum frasa benda, jadi to the suppliers yang sejajar. Supplying dan to supply mengubah unsur terakhir menjadi bentuk kerja yang tidak sejajar."
+      },
+      {
+        "q": "The course covers how to listen actively, how to take notes, and ___.",
+        "options": [
+          "summarizing",
+          "how to summarize",
+          "how summarize",
+          "to summarizing"
+        ],
+        "answer": 1,
+        "explain": "Dua unsur pertama memakai pola how to + kata kerja dasar, jadi how to summarize yang benar. Summarizing menghilangkan pola how to, sedangkan how summarize tidak gramatikal."
+      },
+      {
+        "q": "She neither called the office nor ___ an email.",
+        "options": [
+          "send",
+          "sending",
+          "sent",
+          "to send"
+        ],
+        "answer": 2,
+        "explain": "Called berbentuk past tense, jadi sesudah nor harus sent yang juga past tense. Send adalah bentuk dasar dan sending adalah gerund, keduanya tidak sejajar dengan called."
+      },
+      {
+        "q": "You may either pay in cash or ___ by card.",
+        "options": [
+          "pay",
+          "paying",
+          "to pay",
+          "pays"
+        ],
+        "answer": 0,
+        "explain": "Sesudah modal may, pay berbentuk dasar, jadi unsur sesudah or juga pay. Paying dan to pay tidak dapat langsung mengikuti modal dalam pola either ... or ini."
+      },
+      {
+        "q": "The manager not only approved the proposal but also ___ extra funding.",
+        "options": [
+          "provide",
+          "providing",
+          "to provide",
+          "provided"
+        ],
+        "answer": 3,
+        "explain": "Approved adalah past tense, sehingga provided yang sejajar sesudah but also. Provide adalah bentuk dasar dan providing adalah bentuk -ing, jadi keduanya memutus kesejajaran."
+      },
+      {
+        "q": "The program aims to reduce waste, to save energy, and ___.",
+        "options": [
+          "protecting water",
+          "to protect water",
+          "protect water",
+          "to protecting water"
+        ],
+        "answer": 1,
+        "explain": "Rangkaian tujuan memakai to reduce dan to save, jadi to protect water yang sejajar. Protecting dan protect tanpa to tidak mengikuti pola infinitive yang diulang."
+      },
+      {
+        "q": "He enjoys hiking in the mountains, swimming in lakes, and ___ under the stars.",
+        "options": [
+          "camp",
+          "to camp",
+          "camping",
+          "camps"
+        ],
+        "answer": 2,
+        "explain": "Hiking dan swimming adalah gerund sebagai objek enjoys, jadi camping yang benar. Camp dan to camp mencampur bentuk dasar atau infinitive ke dalam rangkaian gerund."
+      },
+      {
+        "q": "The report was written clearly, organized logically, and ___ with useful examples.",
+        "options": [
+          "supported",
+          "supporting",
+          "to support",
+          "supports"
+        ],
+        "answer": 0,
+        "explain": "Written dan organized adalah past participle pasif, jadi supported yang sejajar. Supporting memberi makna aktif dan supports adalah kata kerja finite, sehingga keduanya tidak cocok."
+      },
+      {
+        "q": "Students are encouraged to ask questions, to share ideas, and ___.",
+        "options": [
+          "helping classmates",
+          "help classmates",
+          "to helping classmates",
+          "to help classmates"
+        ],
+        "answer": 3,
+        "explain": "Pola to ask dan to share menuntut to help classmates. Helping adalah gerund dan help tanpa to tidak sejajar dengan infinitive yang diulang."
+      },
+      {
+        "q": "The city offers parks for families, libraries for students, and ___ for athletes.",
+        "options": [
+          "exercising",
+          "sports centers",
+          "to exercise",
+          "sporty"
+        ],
+        "answer": 1,
+        "explain": "Parks dan libraries adalah frasa benda, jadi sports centers yang sejajar sebelum for athletes. Exercising dan to exercise adalah bentuk kerja, sedangkan sporty adalah kata sifat."
+      },
+      {
+        "q": "She answered politely, listened attentively, and ___ every instruction.",
+        "options": [
+          "follow",
+          "following",
+          "followed",
+          "to follow"
+        ],
+        "answer": 2,
+        "explain": "Answered dan listened adalah past tense, jadi followed yang sejajar. Follow adalah bentuk dasar dan following adalah bentuk -ing, sehingga tidak setara dalam rangkaian lampau itu."
+      },
+      {
+        "q": "The job requires attention to detail, ability to work independently, and ___.",
+        "options": [
+          "skill in solving problems",
+          "skillfully solving problems",
+          "to solve problems skillfully",
+          "skillful solving"
+        ],
+        "answer": 0,
+        "explain": "Attention dan ability adalah kata benda, jadi skill in solving problems yang sejajar. Pilihan lain berbentuk frasa adverbial atau infinitive sehingga tidak setara sebagai objek requires."
+      },
+      {
+        "q": "He is interested in history, in geography, and ___.",
+        "options": [
+          "economics",
+          "to economics",
+          "economic",
+          "in economics"
+        ],
+        "answer": 3,
+        "explain": "Preposisi in diulang sebelum setiap bidang, jadi in economics yang sejajar. Economics tanpa in memutus pengulangan pola, sedangkan economic adalah kata sifat."
+      },
+      {
+        "q": "The plan is ambitious but realistic, detailed but flexible, and ___.",
+        "options": [
+          "challenge but achieve",
+          "challenging but achievable",
+          "challenging but achieve",
+          "to challenge but achievable"
+        ],
+        "answer": 1,
+        "explain": "Dua pasangan pertama berbentuk kata sifat but kata sifat, jadi challenging but achievable yang sejajar. Achieve adalah kata kerja dasar dan tidak setara dengan achievable."
+      },
+      {
+        "q": "She prefers drinking tea in the morning to ___ coffee at night.",
+        "options": [
+          "drink",
+          "to drink",
+          "drinking",
+          "drinks"
+        ],
+        "answer": 2,
+        "explain": "Dalam prefer ... to ..., to adalah preposisi, jadi kedua kegiatan berbentuk gerund: drinking ... to drinking. Drink dan to drink salah karena to di sini bukan penanda infinitive."
+      },
+      {
+        "q": "They decided to postpone the meeting rather than ___ it.",
+        "options": [
+          "cancel",
+          "cancelling",
+          "to cancel",
+          "cancelled"
+        ],
+        "answer": 0,
+        "explain": "Sesudah rather than dalam pola ini dipakai kata kerja dasar cancel yang sejajar dengan postpone. Cancelling dan cancelled mengubah bentuk, sedangkan to cancel tidak mengikuti pola rather than."
+      },
+      {
+        "q": "The teacher asked us to read the passage, underline key words, and ___ the main idea.",
+        "options": [
+          "identifying",
+          "identifies",
+          "to identifying",
+          "identify"
+        ],
+        "answer": 3,
+        "explain": "Satu to di awal berlaku untuk read, underline, dan identify, jadi identify berbentuk dasar. Identifying dan identifies tidak sejajar dengan dua kata kerja dasar sebelumnya."
+      },
+      {
+        "q": "Good leaders listen carefully, decide fairly, and ___ clearly.",
+        "options": [
+          "communicates",
+          "communicate",
+          "communicating",
+          "to communicate"
+        ],
+        "answer": 1,
+        "explain": "Listen dan decide adalah kata kerja dasar untuk subjek jamak, jadi communicate yang sejajar. Communicates berbentuk tunggal dan communicating tidak setara dalam rangkaian present simple."
+      },
+      {
+        "q": "The museum displays paintings from Europe, sculptures from Asia, and ___ from Africa.",
+        "options": [
+          "masking",
+          "to mask",
+          "masks",
+          "masked"
+        ],
+        "answer": 2,
+        "explain": "Paintings dan sculptures adalah kata benda jamak, jadi masks yang sejajar. Masking dan to mask adalah bentuk kerja, sedangkan masked adalah participle atau kata sifat."
+      },
+      {
+        "q": "She was praised for her patience, her honesty, and ___.",
+        "options": [
+          "her dedication",
+          "dedicated",
+          "to dedicate",
+          "dedicating"
+        ],
+        "answer": 0,
+        "explain": "Her patience dan her honesty adalah frasa benda, jadi her dedication yang sejajar. Dedicated adalah kata sifat dan dedicating adalah gerund tanpa her, sehingga polanya berbeda."
+      },
+      {
+        "q": "The instructions tell users to open the app, select an account, and ___ the password.",
+        "options": [
+          "confirming",
+          "confirms",
+          "to confirming",
+          "confirm"
+        ],
+        "answer": 3,
+        "explain": "To open berlaku juga untuk select dan confirm, jadi confirm berbentuk dasar. Confirming dan confirms tidak sejajar dengan rangkaian infinitive yang berbagi satu to."
+      },
+      {
+        "q": "He works as a designer during the week and as ___ on weekends.",
+        "options": [
+          "photographing",
+          "a photographer",
+          "to photograph",
+          "photography"
+        ],
+        "answer": 1,
+        "explain": "As a designer adalah frasa peran, jadi as a photographer yang sejajar. Photography adalah bidang kegiatan, bukan peran orang, sedangkan photographing adalah bentuk kerja."
+      },
+      {
+        "q": "The soup tastes rich, smells fragrant, and ___ fresh.",
+        "options": [
+          "look",
+          "looking",
+          "looks",
+          "to look"
+        ],
+        "answer": 2,
+        "explain": "Tastes dan smells adalah kata kerja penghubung berbentuk orang ketiga tunggal, jadi looks yang sejajar. Look tidak cocok dengan subjek tunggal, sedangkan looking dan to look mengubah pola kalimat."
+      },
+      {
+        "q": "She can play the piano, compose songs, and ___ a choir.",
+        "options": [
+          "conduct",
+          "conducts",
+          "conducting",
+          "to conduct"
+        ],
+        "answer": 0,
+        "explain": "Sesudah modal can, play dan compose berbentuk dasar, jadi conduct juga dasar. Conducts dan conducting tidak dapat mengikuti can dalam rangkaian ini."
+      },
+      {
+        "q": "The committee discussed the budget, reviewed the schedule, and ___ a final decision.",
+        "options": [
+          "make",
+          "making",
+          "to make",
+          "made"
+        ],
+        "answer": 3,
+        "explain": "Discussed dan reviewed adalah past tense, jadi made yang sejajar. Make adalah bentuk dasar dan making adalah bentuk -ing, sehingga keduanya memutus rangkaian lampau."
+      },
+      {
+        "q": "Applicants must submit a form, provide references, and ___ an interview.",
+        "options": [
+          "attending",
+          "attend",
+          "to attend",
+          "attends"
+        ],
+        "answer": 1,
+        "explain": "Sesudah must, submit dan provide berbentuk dasar, jadi attend yang benar. Attending dan to attend tidak langsung mengikuti modal, sedangkan attends berbentuk tunggal."
+      },
+      {
+        "q": "The novel is moving, thought-provoking, and ___.",
+        "options": [
+          "beautiful writing",
+          "writes beautifully",
+          "beautifully written",
+          "to write beautifully"
+        ],
+        "answer": 2,
+        "explain": "Moving dan thought-provoking berfungsi sebagai kata sifat, jadi beautifully written yang sejajar sebagai frasa sifat. Writes beautifully adalah klausa kerja dan beautiful writing adalah frasa benda."
+      },
+      {
+        "q": "He apologized for arriving late, for speaking sharply, and for ___.",
+        "options": [
+          "forgetting the appointment",
+          "forget the appointment",
+          "to forget the appointment",
+          "forgot the appointment"
+        ],
+        "answer": 0,
+        "explain": "For arriving dan for speaking memakai gerund, jadi for forgetting yang sejajar. Forget dan forgot tidak dapat langsung sesudah preposisi for dalam pola ini."
+      },
+      {
+        "q": "The policy applies to full-time employees, to part-time employees, and to ___.",
+        "options": [
+          "temporarily working",
+          "to work temporarily",
+          "work temporary",
+          "temporary workers"
+        ],
+        "answer": 3,
+        "explain": "Dua unsur pertama adalah frasa benda sesudah to, jadi temporary workers yang sejajar. Pilihan lain berbentuk frasa kerja atau adverb sehingga tidak setara."
+      },
+      {
+        "q": "She learned to type quickly, to organize files, and ___.",
+        "options": [
+          "managing schedules",
+          "to manage schedules",
+          "manage schedules",
+          "to managing schedules"
+        ],
+        "answer": 1,
+        "explain": "Rangkaian infinitive to type dan to organize menuntut to manage schedules. Managing adalah gerund dan manage tanpa to tidak mengikuti pengulangan infinitive."
+      },
+      {
+        "q": "The festival includes music performances, food stalls, and ___.",
+        "options": [
+          "dancing traditionally",
+          "to dance traditionally",
+          "traditional dances",
+          "traditionally dance"
+        ],
+        "answer": 2,
+        "explain": "Music performances dan food stalls adalah frasa benda, jadi traditional dances yang sejajar. Pilihan lain adalah frasa kerja sehingga tidak setara sebagai objek includes."
+      },
+      {
+        "q": "He is both an experienced teacher and ___.",
+        "options": [
+          "a published author",
+          "publishing books",
+          "to publish books",
+          "author published"
+        ],
+        "answer": 0,
+        "explain": "Both an experienced teacher menuntut pasangan frasa benda a published author. Publishing books dan to publish books adalah frasa kerja, jadi tidak sejajar sesudah both."
+      },
+      {
+        "q": "The task is to collect samples, to label them, and ___.",
+        "options": [
+          "storing them safely",
+          "store them safely",
+          "to storing them safely",
+          "to store them safely"
+        ],
+        "answer": 3,
+        "explain": "To collect dan to label adalah infinitive, jadi to store them safely yang sejajar. Storing adalah gerund dan store tanpa to memutus pola infinitive yang diulang."
+      },
+      {
+        "q": "She speaks softly, moves gracefully, and ___ confidently.",
+        "options": [
+          "smile",
+          "smiles",
+          "smiling",
+          "to smile"
+        ],
+        "answer": 1,
+        "explain": "Speaks dan moves adalah present simple orang ketiga tunggal, jadi smiles yang sejajar. Smile tidak cocok dengan subjek she, sedangkan smiling dan to smile mengubah bentuk rangkaian."
+      },
+      {
+        "q": "The company plans to open a new branch, hire more staff, and ___ an online service.",
+        "options": [
+          "launching",
+          "to launching",
+          "launch",
+          "launches"
+        ],
+        "answer": 2,
+        "explain": "Plans to open berlaku untuk hire dan launch, jadi launch berbentuk dasar. Launching dan launches tidak sejajar dengan kata kerja dasar dalam rangkaian infinitive itu."
+      },
+      {
+        "q": "Students should review notes daily, practice questions weekly, and ___ their progress monthly.",
+        "options": [
+          "check",
+          "checking",
+          "checks",
+          "to check"
+        ],
+        "answer": 0,
+        "explain": "Sesudah should, review dan practice berbentuk dasar, jadi check yang benar. Checking dan to check tidak langsung mengikuti modal dalam rangkaian ini."
+      },
+      {
+        "q": "The garden is full of roses, tulips, and ___.",
+        "options": [
+          "flowering",
+          "to flower",
+          "sunflowering",
+          "sunflowers"
+        ],
+        "answer": 3,
+        "explain": "Roses dan tulips adalah kata benda jamak, jadi sunflowers yang sejajar. Flowering dan to flower adalah bentuk kerja, bukan nama bunga dalam daftar itu."
+      },
+      {
+        "q": "He neither enjoys crowds nor ___ loud music.",
+        "options": [
+          "like",
+          "likes",
+          "liking",
+          "to like"
+        ],
+        "answer": 1,
+        "explain": "Enjoys adalah present simple orang ketiga tunggal, jadi likes yang sejajar sesudah nor. Like tidak cocok dengan he, sedangkan liking dan to like mengubah pola kata kerja."
+      },
+      {
+        "q": "The workshop teaches participants to plan budgets, to manage time, and ___.",
+        "options": [
+          "leading teams",
+          "lead teams",
+          "to lead teams",
+          "to leading teams"
+        ],
+        "answer": 2,
+        "explain": "To plan dan to manage adalah infinitive, jadi to lead teams yang sejajar. Leading adalah gerund dan lead tanpa to tidak mengikuti pola yang diulang."
+      },
+      {
+        "q": "She is known for writing novels, for directing films, and for ___.",
+        "options": [
+          "producing plays",
+          "produce plays",
+          "to produce plays",
+          "produced plays"
+        ],
+        "answer": 0,
+        "explain": "For writing dan for directing memakai gerund, jadi for producing plays yang benar. Produce dan produced tidak dapat langsung mengikuti preposisi for dalam pola ini."
+      },
+      {
+        "q": "The answer should be brief, accurate, and ___ to the question.",
+        "options": [
+          "relevance",
+          "relevantly",
+          "relate",
+          "relevant"
+        ],
+        "answer": 3,
+        "explain": "Brief dan accurate adalah kata sifat sesudah be, jadi relevant yang sejajar. Relevance adalah kata benda dan relevantly adalah adverb, sehingga tidak setara."
+      },
+      {
+        "q": "They travelled to learn about culture, to meet local people, and ___.",
+        "options": [
+          "tasting regional food",
+          "to taste regional food",
+          "taste regional food",
+          "to tasting regional food"
+        ],
+        "answer": 1,
+        "explain": "Tujuan perjalanan dinyatakan dengan to learn dan to meet, jadi to taste regional food yang sejajar. Tasting adalah gerund dan taste tanpa to memutus rangkaian infinitive."
+      },
+      {
+        "q": "The manager wants a report that is complete, that is accurate, and that ___ on time.",
+        "options": [
+          "submit",
+          "submitting",
+          "is submitted",
+          "to submit"
+        ],
+        "answer": 2,
+        "explain": "That is complete dan that is accurate adalah klausa relatif lengkap, jadi that is submitted yang sejajar. Submit dan submitting tidak membentuk klausa lengkap sesudah that."
+      },
+      {
+        "q": "He explained why prices rose, why demand fell, and why ___ changed.",
+        "options": [
+          "the market",
+          "marketing",
+          "to market",
+          "marketed"
+        ],
+        "answer": 0,
+        "explain": "Why prices rose dan why demand fell memakai subjek benda plus kata kerja, jadi why the market changed yang sejajar. Marketing dan to market tidak memberi subjek yang jelas dalam klausa itu."
+      },
+      {
+        "q": "She asked where the station was, where tickets were sold, and where ___.",
+        "options": [
+          "departing trains",
+          "to depart trains",
+          "trains departing",
+          "trains departed"
+        ],
+        "answer": 3,
+        "explain": "Dua klausa where pertama mempunyai subjek dan kata kerja lengkap, jadi where trains departed yang sejajar. Trains departing tidak mempunyai kata kerja finite, sehingga klausanya tidak lengkap."
+      },
+      {
+        "q": "The course helps learners build vocabulary, improve grammar, and ___ confidence.",
+        "options": [
+          "gaining",
+          "gain",
+          "to gain",
+          "gains"
+        ],
+        "answer": 1,
+        "explain": "Sesudah helps learners, build dan improve berbentuk dasar, jadi gain yang sejajar. Gaining dan to gain mencampur pola, sedangkan gains berbentuk orang ketiga tunggal."
+      },
+      {
+        "q": "A healthy routine includes sleeping well, eating balanced meals, and ___ regularly.",
+        "options": [
+          "exercise",
+          "to exercise",
+          "exercising",
+          "exercises"
+        ],
+        "answer": 2,
+        "explain": "Sleeping dan eating adalah gerund sebagai unsur routine, jadi exercising yang sejajar. Exercise dan to exercise mencampur bentuk dasar atau infinitive ke dalam rangkaian gerund."
+      }
+    ]
+  }
+}

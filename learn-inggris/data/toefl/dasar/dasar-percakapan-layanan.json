@@ -1,0 +1,1036 @@
+{
+  "id": "dasar-percakapan-layanan",
+  "section": "Percakapan",
+  "title": "Percakapan: Telepon & Layanan",
+  "subtitle": "Pemesanan, janji temu, pengiriman, hotel, dan internet",
+  "minutes": 15,
+  "lesson": {
+    "intro": "Percakapan telepon dan layanan melatih menangkap nomor, jadwal baru, masalah, dan solusi yang ditawarkan petugas.",
+    "points": [
+      {
+        "h": "Tangkap nomor dengan teliti",
+        "body": "Nomor pesanan, kamar, dan alamat sering menjadi kunci; bedakan twelve dan twenty-one.",
+        "example": "Number twelve, not twenty-one."
+      },
+      {
+        "h": "Bedakan jadwal lama dan baru",
+        "body": "Janji awal dan janji pengganti sama-sama disebut dalam satu percakapan.",
+        "example": "Tomorrow at ten, moved to Friday at three."
+      },
+      {
+        "h": "Ikuti masalah lalu solusi",
+        "body": "Petugas biasanya memeriksa penyebab dulu, lalu menawarkan tindakan berikutnya.",
+        "example": "The address was wrong. We corrected it."
+      },
+      {
+        "h": "Perhatikan syarat cadangan",
+        "body": "Kata if menandai rencana cadangan bila solusi pertama gagal.",
+        "example": "If it cannot be fixed, we will move you."
+      },
+      {
+        "h": "Bandingkan paket dan harga",
+        "body": "Kecepatan, harga, dan fasilitas gratis harus dicocokkan dengan paket yang benar.",
+        "example": "Premium: 200 megabits, fifty dollars."
+      }
+    ],
+    "tips": [
+      "Tulis angka yang terdengar sebelum melihat pilihan.",
+      "Tandai kata but, if, dan instead sebagai penanda perubahan rencana.",
+      "Pilih jawaban yang sesuai urutan kejadian, bukan yang paling umum."
+    ],
+    "comparisons": [
+      {
+        "title": "Alamat benar vs alamat salah",
+        "left": "Jalan Merdeka number twelve",
+        "right": "not twenty-one",
+        "note": "Kata not menandai angka yang keliru dan harus ditolak."
+      },
+      {
+        "title": "Harga vs kecepatan",
+        "left": "fifty dollars a month",
+        "right": "two hundred megabits",
+        "note": "Dolar adalah harga; megabit adalah kecepatan internet."
+      },
+      {
+        "title": "Solusi pertama vs cadangan",
+        "left": "send a technician first",
+        "right": "move rooms if needed",
+        "note": "Teknisi diperiksa dulu; pindah kamar hanya bila perbaikan gagal."
+      },
+      {
+        "title": "Keinginan awal vs kesepakatan",
+        "left": "around seven",
+        "right": "booked at seven fifteen",
+        "note": "Waktu keinginan dan waktu yang akhirnya dipesan bisa berbeda sedikit."
+      }
+    ]
+  },
+  "test": {
+    "kind": "listening",
+    "instructions": "Dengarkan percakapan teleponnya, lalu langsung jawab berdasarkan detail yang disebutkan.",
+    "audios": [
+      {
+        "title": "Memesan Meja Restoran",
+        "transcript": "Man: Good evening, Green Leaf Restaurant. How may I help you? Woman: I would like to book a table for four people this Saturday. Man: What time would you prefer? Woman: Around seven, if possible. One of us uses a wheelchair, so we need a table near the entrance. Man: We have a table by the window at seven fifteen. Is that acceptable? Woman: Yes, that is fine. Could we also order a birthday cake for dessert? Man: Certainly. I will note a chocolate cake for your table. May I have your name, please? Woman: It is Ratna Wijaya."
+      },
+      {
+        "title": "Menjadwalkan Ulang Janji Dokter",
+        "transcript": "Woman: City Clinic, good morning. Man: Hello, I have an appointment with Dr. Sari tomorrow at ten, but I must attend a work meeting then. Can I move it to Friday? Woman: Dr. Sari is fully booked on Friday morning, but she is available at three in the afternoon. Man: Three is fine. Do I need to bring anything? Woman: Please bring your insurance card and your previous test results. Man: I have both. Will I receive a reminder? Woman: Yes, we will send a text message the day before your appointment."
+      },
+      {
+        "title": "Paket Belum Sampai",
+        "transcript": "Woman: Hello, I ordered a pair of shoes last Monday, but the package has not arrived yet. Man: I am sorry about that. May I have your order number? Woman: It is eight four two one. The website said delivery would take three days. Man: Let me check. Your package left our warehouse on Wednesday, but the courier had a problem with your address. Woman: My address is Jalan Merdeka number twelve, not twenty-one. Man: Thank you, I have corrected it. The courier will deliver it tomorrow between nine and twelve."
+      },
+      {
+        "title": "Kamar Hotel Bermasalah",
+        "transcript": "Man: Front desk, how may I help you? Woman: I am in room five oh six. The air conditioner is making a loud noise, and the room is very warm. Man: I apologize for the inconvenience. I will send a technician right away. Woman: Thank you. If it cannot be fixed tonight, can we move to another room? Man: Yes, we have a quiet room on the same floor. The technician will check first, and if needed, we will move your luggage for you. Woman: That sounds good. We have a baby, so a quiet room is important."
+      },
+      {
+        "title": "Berlangganan Internet",
+        "transcript": "Man: I would like to install home internet in my new apartment. Woman: Our basic package costs thirty dollars a month with speeds up to fifty megabits. Man: I work with large video files, so I need something faster. Woman: The premium package offers two hundred megabits for fifty dollars a month, and installation is free this week. Man: That sounds better. When can a technician come? Woman: Tomorrow afternoon between one and four. Please make sure someone is at home. Man: I will be there. Do I need to buy a router? Woman: No, the router is included in the package."
+      },
+      {
+        "title": "Memesan Tiket Kereta Api",
+        "transcript": "Woman: Hello, I would like two train tickets from Jakarta to Bandung this Friday morning. Man: The seven o'clock train is full, but seats are available at eight thirty and ten fifteen. Woman: Eight thirty is better because we have a family lunch at noon. Can we sit near a window? Man: Yes, seats twelve A and twelve B are beside a window in car three. Woman: How much are they altogether? Man: Two hundred forty thousand rupiah. Please pay online within one hour, or the seats will be released. Woman: I will pay now. Must we print the tickets? Man: No, just show the booking code at the station and arrive thirty minutes early."
+      },
+      {
+        "title": "Memeriksa Bunyi Mobil di Bengkel",
+        "transcript": "Man: Hello, my car has made a clicking noise since Monday whenever I turn left. Woman: Does it also shake when you drive straight? Man: No, it feels normal on straight roads, and the brakes work well. Woman: We should inspect the front wheel and steering parts. Can you leave the car here tomorrow at eight? Man: Yes, but I need it for a family trip on Saturday. Woman: The inspection takes about one hour. If a part must be replaced and costs over five hundred thousand rupiah, we will call you before doing the work. Man: That is good. I do not want a surprise bill."
+      },
+      {
+        "title": "Kartu ATM Terblokir",
+        "transcript": "Woman: Hello, my ATM card was blocked this morning after I entered the wrong PIN three times. Man: Do not worry, your account is safe, and the card does not need to be replaced. Woman: Can you unlock it by phone? Man: No, for security you must come to any branch with your identity card and the blocked card. Woman: I can visit the branch near my office during lunch. How long will it take? Man: About fifteen minutes. We will verify your identity, unlock the card, and ask you to choose a new PIN. Woman: Thank you. I will bring both cards."
+      },
+      {
+        "title": "Janji Potong dan Warnai Rambut",
+        "transcript": "Man: Hello, I need a haircut and hair coloring before my sister's wedding on Saturday. Woman: Your usual stylist, Dina, is fully booked on Friday, but Rina is available at five in the afternoon. Man: Five is fine. My scalp is sensitive, so can Rina use ammonia-free dye? Woman: Yes, we have that option, although it costs fifty thousand rupiah more. The haircut and coloring will take about two hours. Man: That still leaves me enough time before Saturday. Do I need to pay a deposit? Woman: Yes, please transfer one hundred thousand rupiah today to confirm the appointment. Man: I will send it now."
+      },
+      {
+        "title": "Menyewa Mobil Keluarga",
+        "transcript": "Woman: Hello, I want to rent an automatic car with seven seats for a family trip to Bogor. Man: We have one available from Saturday at seven in the morning until Sunday at eight in the evening. Woman: That schedule works. I will drive, and my husband may also drive on the return trip. Man: Please bring both driving licenses and your identity card so we can register him as an extra driver at no charge. Woman: What about fuel and the deposit? Man: The tank will be full, so return it full. The refundable deposit is one million rupiah. Woman: Good, please reserve the car for us."
+      },
+      {
+        "title": "Klaim Asuransi Perjalanan",
+        "transcript": "Man: Hello, I bought travel insurance, but I had to cancel my flight because I was ill. Can I claim the ticket cost? Woman: Possibly. Your policy covers cancellation for a serious illness, but we must review the documents first. Man: What should I submit? Woman: Send the ticket receipt, the cancellation notice from the airline, and a medical certificate from your doctor. Man: Is there a deadline? Woman: Yes, submit everything within thirty days of the cancelled flight. After we receive complete documents, processing usually takes ten working days. Man: Will I receive the full amount? Woman: Not always. The airline refund, if any, will be deducted from your claim."
+      },
+      {
+        "title": "Pesanan Makanan yang Keliru",
+        "transcript": "Woman: Hello, my food delivery arrived, but there are two problems with the order. Man: I am sorry. What is wrong? Woman: The vegetable soup is missing, and the grilled chicken is extra spicy although I ordered mild for my child. Man: Let me check the receipt. Yes, you are right. We can send a mild replacement chicken and the soup within forty minutes. Woman: Please do that. Must I return the spicy chicken? Man: No, you may keep it. We will also add a free pudding because of the mistake. Woman: Thank you. The address is still Jalan Kenanga number eight. Man: Confirmed. The courier will call when he arrives."
+      },
+      {
+        "title": "Menebus Obat di Apotek",
+        "transcript": "Man: Good afternoon, this is Sehat Pharmacy. How may I help you? Woman: I need a refill of my allergy medicine, but your application says the usual brand is out of stock. Man: We have a generic version with the same active ingredient and dosage. It costs less, but the tablet shape is different. Woman: Is it safe to switch? Man: For most patients, yes. Take one tablet twice a day after meals, and avoid driving if it makes you sleepy. Woman: Can you deliver it tonight? Man: Yes, delivery is free within five kilometers. If you develop a rash, stop taking it and contact your doctor."
+      },
+      {
+        "title": "Pipa Dapur Bocor",
+        "transcript": "Woman: Hello, water is leaking from the pipe under my kitchen sink, and the cabinet floor is wet. Man: Have you turned off the water valve under the sink? Woman: Yes, the leaking has slowed, and I placed a bucket below the pipe. Man: I can come tonight, but there is an emergency fee. Tomorrow at nine would be cheaper. Woman: Tomorrow is fine because the bucket is catching the remaining drops. Man: Please send me a photo of the pipe so I can bring the right seal and replacement parts. Woman: I will send it now. Please call me when you are on your way."
+      },
+      {
+        "title": "Uji Coba Keanggotaan Gym",
+        "transcript": "Man: Hello, I am interested in joining your gym, but I mainly exercise before work. Woman: We open at five thirty every morning, and the weight area is usually quiet before seven. Man: Can I try the facilities before choosing a membership? Woman: Yes, you can book a free trial this Saturday at six thirty. A trainer will also give you a basic fitness assessment. Man: I travel for work sometimes. Can I pause a monthly membership? Woman: Yes, you may freeze it once for up to one month each year. Man: That suits me. What should I bring for the trial? Woman: Workout shoes, a towel, and a water bottle."
+      }
+    ],
+    "questions": [
+      {
+        "q": "How many people is the table for?",
+        "options": [
+          "Four.",
+          "Two.",
+          "Three.",
+          "Six."
+        ],
+        "answer": 0,
+        "explain": "Perempuan memesan meja untuk empat orang pada Sabtu ini. Angka lain tidak disebutkan sebagai jumlah tamu.",
+        "audio": 0
+      },
+      {
+        "q": "What special need does the group have?",
+        "options": [
+          "A birthday cake only.",
+          "A private room.",
+          "A table near the entrance for a wheelchair user.",
+          "A table outside."
+        ],
+        "answer": 2,
+        "explain": "Salah satu tamu memakai kursi roda sehingga meja dekat pintu masuk dibutuhkan. Kue ulang tahun adalah permintaan tambahan, bukan kebutuhan akses.",
+        "audio": 0
+      },
+      {
+        "q": "What time is the table booked for?",
+        "options": [
+          "Seven exactly.",
+          "Seven fifteen.",
+          "Eight.",
+          "Saturday morning."
+        ],
+        "answer": 1,
+        "explain": "Meja dekat jendela tersedia pukul tujuh lewat lima belas dan diterima pemesan. Pukul tujuh adalah waktu yang awalnya diinginkan.",
+        "audio": 0
+      },
+      {
+        "q": "What dessert does she order?",
+        "options": [
+          "Fruit salad.",
+          "Ice cream.",
+          "Cheesecake.",
+          "Chocolate cake."
+        ],
+        "answer": 3,
+        "explain": "Ia memesan kue ulang tahun dan petugas mencatat kue cokelat untuk mejanya. Makanan penutup lain tidak disebutkan.",
+        "audio": 0
+      },
+      {
+        "q": "Under what name is the booking made?",
+        "options": [
+          "Green Leaf.",
+          "Dr. Sari.",
+          "Ratna Wijaya.",
+          "Jalan Merdeka."
+        ],
+        "answer": 2,
+        "explain": "Nama pemesan yang diberikan di akhir percakapan adalah Ratna Wijaya. Green Leaf adalah nama restoran, bukan nama pemesan.",
+        "audio": 0
+      },
+      {
+        "q": "Why does the man want to move his appointment?",
+        "options": [
+          "He has a work meeting.",
+          "He is feeling better.",
+          "The doctor is away.",
+          "He lost his insurance card."
+        ],
+        "answer": 0,
+        "explain": "Janji besok pukul sepuluh bertabrakan dengan rapat kerja, jadi ia meminta pindah. Ia tidak mengatakan sudah sembuh atau dokter pergi.",
+        "audio": 1
+      },
+      {
+        "q": "When is the new appointment?",
+        "options": [
+          "Friday morning.",
+          "Tomorrow at ten.",
+          "Monday afternoon.",
+          "Friday at three."
+        ],
+        "answer": 3,
+        "explain": "Jumat pagi penuh, tetapi dokter tersedia Jumat pukul tiga sore dan waktu itu diterima. Besok pukul sepuluh adalah jadwal lama.",
+        "audio": 1
+      },
+      {
+        "q": "Who is the doctor?",
+        "options": [
+          "Dr. Ratna.",
+          "Dr. Sari.",
+          "Dr. Wijaya.",
+          "Dr. Hart."
+        ],
+        "answer": 1,
+        "explain": "Janji temu adalah dengan Dr. Sari. Nama lain berasal dari dialog berbeda dan tidak disebut di klinik ini.",
+        "audio": 1
+      },
+      {
+        "q": "What must he bring?",
+        "options": [
+          "Cash and a passport.",
+          "A work letter.",
+          "His medicine bottles only.",
+          "His insurance card and previous test results."
+        ],
+        "answer": 3,
+        "explain": "Petugas meminta kartu asuransi dan hasil tes sebelumnya, dan keduanya ia miliki. Paspor dan surat kerja tidak diminta.",
+        "audio": 1
+      },
+      {
+        "q": "How will he be reminded?",
+        "options": [
+          "By phone call.",
+          "By text message the day before.",
+          "By email.",
+          "By letter."
+        ],
+        "answer": 1,
+        "explain": "Pengingat dikirim lewat pesan teks sehari sebelum janji. Telepon dan email adalah cara lain yang tidak dijanjikan petugas.",
+        "audio": 1
+      },
+      {
+        "q": "What did the woman order?",
+        "options": [
+          "A pair of shoes.",
+          "A jacket.",
+          "A laptop.",
+          "A birthday cake."
+        ],
+        "answer": 0,
+        "explain": "Paket yang belum sampai berisi sepasang sepatu yang dipesan Senin lalu. Barang lain adalah topik dialog layanan berbeda.",
+        "audio": 2
+      },
+      {
+        "q": "What is her order number?",
+        "options": [
+          "8124.",
+          "4218.",
+          "8421.",
+          "1284."
+        ],
+        "answer": 2,
+        "explain": "Nomor pesanan yang ia sebutkan adalah delapan empat dua satu, yaitu 8421. Urutan angka lain adalah pengecoh pendengaran.",
+        "audio": 2
+      },
+      {
+        "q": "Why was the package delayed?",
+        "options": [
+          "It left the warehouse late.",
+          "The courier had a problem with her address.",
+          "She was not at home.",
+          "The shoes were out of stock."
+        ],
+        "answer": 1,
+        "explain": "Paket sudah keluar gudang Rabu, tetapi kurir bermasalah dengan alamatnya. Jadi keterlambatan bukan karena stok habis atau gudang terlambat.",
+        "audio": 2
+      },
+      {
+        "q": "What is her correct address?",
+        "options": [
+          "Jalan Merdeka number twenty-one.",
+          "Room five oh six.",
+          "Green Leaf Restaurant.",
+          "Jalan Merdeka number twelve."
+        ],
+        "answer": 3,
+        "explain": "Alamat benar Jalan Merdeka nomor dua belas, bukan dua puluh satu. Membedakan twelve dan twenty-one adalah inti soal angka ini.",
+        "audio": 2
+      },
+      {
+        "q": "When will the courier deliver the package?",
+        "options": [
+          "Today before nine.",
+          "In three days.",
+          "Tomorrow between nine and twelve.",
+          "Next Monday."
+        ],
+        "answer": 2,
+        "explain": "Sesudah alamat diperbaiki, kurir akan mengantar besok antara pukul sembilan dan dua belas. Tiga hari adalah janji pengiriman awal di situs.",
+        "audio": 2
+      },
+      {
+        "q": "Which room is the woman calling from?",
+        "options": [
+          "Room 506.",
+          "Room 560.",
+          "Room 605.",
+          "Room 650."
+        ],
+        "answer": 0,
+        "explain": "Ia menyebut kamar five oh six, yaitu 506. Urutan angka lain menguji ketelitian mendengar nomor kamar.",
+        "audio": 3
+      },
+      {
+        "q": "What is the problem in the room?",
+        "options": [
+          "A loud, warm air conditioner.",
+          "No hot water.",
+          "A broken door.",
+          "No towels."
+        ],
+        "answer": 0,
+        "explain": "Pendingin ruangan berisik keras dan kamar terasa hangat. Masalah lain tidak dilaporkan kepada meja depan.",
+        "audio": 3
+      },
+      {
+        "q": "What will the hotel send first?",
+        "options": [
+          "A new key.",
+          "Housekeeping.",
+          "A taxi.",
+          "A technician."
+        ],
+        "answer": 3,
+        "explain": "Langkah pertama hotel mengirim teknisi untuk memeriksa pendingin. Pindah kamar baru dilakukan bila tidak bisa diperbaiki malam itu.",
+        "audio": 3
+      },
+      {
+        "q": "Where is the alternative room?",
+        "options": [
+          "On another floor.",
+          "On the same floor.",
+          "Near the entrance.",
+          "Next to the restaurant."
+        ],
+        "answer": 1,
+        "explain": "Kamar tenang pengganti berada di lantai yang sama. Hotel juga akan membantu memindahkan bagasi bila perlu.",
+        "audio": 3
+      },
+      {
+        "q": "Why is a quiet room important to her?",
+        "options": [
+          "She must work all night.",
+          "She is ill.",
+          "She has a baby.",
+          "She arrived late."
+        ],
+        "answer": 2,
+        "explain": "Ia mempunyai bayi sehingga kamar tenang penting. Alasan kerja dan sakit tidak disebutkan dalam keluhannya.",
+        "audio": 3
+      },
+      {
+        "q": "Why does the man need faster internet?",
+        "options": [
+          "He plays games.",
+          "His children study online.",
+          "He works with large video files.",
+          "The basic package is sold out."
+        ],
+        "answer": 2,
+        "explain": "Ia bekerja dengan berkas video besar sehingga paket dasar lima puluh megabit kurang cepat. Alasan lain tidak ia sebutkan.",
+        "audio": 4
+      },
+      {
+        "q": "How fast is the premium package?",
+        "options": [
+          "Fifty megabits.",
+          "Two hundred megabits.",
+          "One hundred megabits.",
+          "Thirty megabits."
+        ],
+        "answer": 1,
+        "explain": "Paket premium menawarkan dua ratus megabit seharga lima puluh dolar per bulan. Lima puluh megabit adalah kecepatan paket dasar.",
+        "audio": 4
+      },
+      {
+        "q": "How much does the premium package cost monthly?",
+        "options": [
+          "Thirty dollars.",
+          "Free.",
+          "Two hundred dollars.",
+          "Fifty dollars."
+        ],
+        "answer": 3,
+        "explain": "Harga premium lima puluh dolar per bulan. Tiga puluh dolar adalah paket dasar dan dua ratus adalah kecepatan, bukan harga.",
+        "audio": 4
+      },
+      {
+        "q": "When will the technician come?",
+        "options": [
+          "Tomorrow between one and four.",
+          "Tomorrow morning.",
+          "This evening.",
+          "Next week."
+        ],
+        "answer": 0,
+        "explain": "Teknisi datang besok siang antara pukul satu dan empat, dan seseorang harus berada di rumah. Pemasangan gratis minggu ini adalah keuntungan tambahan.",
+        "audio": 4
+      },
+      {
+        "q": "What is included in the package?",
+        "options": [
+          "A computer.",
+          "A router.",
+          "A television.",
+          "Free installation only, no equipment."
+        ],
+        "answer": 1,
+        "explain": "Router termasuk dalam paket sehingga ia tidak perlu membelinya. Pemasangan juga gratis minggu ini, tetapi peralatan yang ditanyakan adalah router.",
+        "audio": 4
+      },
+      {
+        "q": "What is the woman mainly trying to do?",
+        "options": [
+          "Change a lunch reservation.",
+          "Buy two train tickets to Bandung.",
+          "Ask about a delayed train.",
+          "Book a hotel near the station."
+        ],
+        "answer": 1,
+        "explain": "Ia membuka percakapan dengan meminta dua tiket kereta dari Jakarta ke Bandung untuk Jumat pagi. Makan siang keluarga hanya alasan memilih jam, bukan hal yang ia pesan.",
+        "audio": 5
+      },
+      {
+        "q": "Why does she choose the eight thirty train?",
+        "options": [
+          "It is cheaper than the other trains.",
+          "The seven o'clock train goes to another city.",
+          "She has a family lunch at noon.",
+          "She wants to arrive after lunch."
+        ],
+        "answer": 2,
+        "explain": "Ia memilih pukul delapan tiga puluh karena ada makan siang keluarga pukul dua belas. Kereta pukul tujuh memang penuh, tetapi alasan memilih delapan tiga puluh dibanding sepuluh lima belas adalah jadwal makan siang itu.",
+        "audio": 5
+      },
+      {
+        "q": "Which seats are reserved for them?",
+        "options": [
+          "Seats 12A and 12B in car three.",
+          "Seats 12A and 12B in car seven.",
+          "Seats 21A and 21B in car three.",
+          "Two aisle seats in car ten."
+        ],
+        "answer": 0,
+        "explain": "Petugas menyebut kursi dua belas A dan dua belas B di gerbong tiga, di samping jendela. Angka tujuh dan sepuluh adalah jam kereta, bukan nomor gerbong atau kursi.",
+        "audio": 5
+      },
+      {
+        "q": "What will happen if she does not pay within one hour?",
+        "options": [
+          "The price will double.",
+          "She must print the tickets at home.",
+          "The train will leave without her.",
+          "The seats will be released."
+        ],
+        "answer": 3,
+        "explain": "Petugas memperingatkan kursi akan dilepas bila pembayaran daring tidak dilakukan dalam satu jam. Mencetak tiket justru dikatakan tidak perlu, cukup menunjukkan kode pemesanan.",
+        "audio": 5
+      },
+      {
+        "q": "What should they do at the station?",
+        "options": [
+          "Collect printed tickets one day early.",
+          "Show the booking code and arrive thirty minutes early.",
+          "Pay the remaining fare in cash.",
+          "Wait beside car seven."
+        ],
+        "answer": 1,
+        "explain": "Langkah berikutnya adalah menunjukkan kode pemesanan di stasiun dan datang tiga puluh menit lebih awal. Pembayaran dilakukan sekarang secara daring, bukan tunai di stasiun.",
+        "audio": 5
+      },
+      {
+        "q": "What is the main purpose of the call?",
+        "options": [
+          "To sell a used car.",
+          "To complain about a repair bill.",
+          "To arrange an inspection for a noisy car.",
+          "To rent a car for Saturday."
+        ],
+        "answer": 2,
+        "explain": "Pria itu melaporkan bunyi klik saat mobil berbelok kiri dan menyetujui pemeriksaan besok pukul delapan. Perjalanan Sabtu adalah batas waktunya, bukan tujuan menyewa mobil.",
+        "audio": 6
+      },
+      {
+        "q": "When does the clicking noise happen?",
+        "options": [
+          "When he brakes suddenly.",
+          "When the car is parked.",
+          "When he drives on a highway.",
+          "Whenever he turns left."
+        ],
+        "answer": 3,
+        "explain": "Bunyi klik terdengar sejak Senin setiap kali ia berbelok ke kiri. Ia menegaskan mobil terasa normal di jalan lurus dan rem bekerja baik, jadi dua pilihan itu bertentangan dengan bukti.",
+        "audio": 6
+      },
+      {
+        "q": "Which parts will the workshop inspect?",
+        "options": [
+          "The battery and headlights.",
+          "The front wheel and steering parts.",
+          "The air conditioner and seats.",
+          "The exhaust pipe only."
+        ],
+        "answer": 1,
+        "explain": "Petugas mengatakan roda depan dan bagian kemudi perlu diperiksa karena bunyi muncul saat berbelok. Bagian lain tidak disebut sebagai sumber masalah.",
+        "audio": 6
+      },
+      {
+        "q": "Why does the man mention Saturday?",
+        "options": [
+          "He needs the car for a family trip then.",
+          "The workshop is closed on Saturday.",
+          "He bought the car last Saturday.",
+          "He wants the inspection moved to Saturday."
+        ],
+        "answer": 0,
+        "explain": "Ia membutuhkan mobil untuk perjalanan keluarga pada Sabtu, sehingga pemeriksaan besok harus selesai sebelum itu. Ia tidak meminta pemeriksaan dipindah ke Sabtu.",
+        "audio": 6
+      },
+      {
+        "q": "What will the workshop do before an expensive repair?",
+        "options": [
+          "Replace the part immediately.",
+          "Ask him to buy his own part.",
+          "Call him if the part costs over five hundred thousand rupiah.",
+          "Charge him an emergency fee."
+        ],
+        "answer": 2,
+        "explain": "Bengkel berjanji menelepon dulu bila suku cadang pengganti berharga lebih dari lima ratus ribu rupiah, dan ia menyambutnya karena tidak ingin tagihan mengejutkan. Jadi penggantian tidak dilakukan langsung tanpa persetujuan.",
+        "audio": 6
+      },
+      {
+        "q": "What problem does the woman report?",
+        "options": [
+          "Her account has been closed.",
+          "She lost her identity card.",
+          "A branch charged her twice.",
+          "Her ATM card was blocked."
+        ],
+        "answer": 3,
+        "explain": "Kartu ATM-nya terblokir pagi itu setelah PIN salah dimasukkan. Petugas menenangkan bahwa rekeningnya aman dan kartu tidak perlu diganti, jadi masalahnya bukan rekening ditutup.",
+        "audio": 7
+      },
+      {
+        "q": "Why was the card blocked?",
+        "options": [
+          "She used it in another city.",
+          "She entered the wrong PIN three times.",
+          "The card had expired.",
+          "Someone reported it stolen."
+        ],
+        "answer": 1,
+        "explain": "Penyebabnya jelas: PIN yang salah dimasukkan tiga kali. Tidak ada keterangan kartu kedaluwarsa atau dilaporkan hilang.",
+        "audio": 7
+      },
+      {
+        "q": "What must she bring to a branch?",
+        "options": [
+          "Her passport and a bank statement.",
+          "A new ATM card and cash.",
+          "Her identity card and the blocked card.",
+          "A letter from her office."
+        ],
+        "answer": 2,
+        "explain": "Untuk keamanan ia harus datang sendiri membawa kartu identitas dan kartu yang terblokir. Membuka blokir lewat telepon ditolak petugas, sehingga dokumen itu wajib dibawa.",
+        "audio": 7
+      },
+      {
+        "q": "What can be inferred about the process?",
+        "options": [
+          "It should take about fifteen minutes.",
+          "It can only be done at her home branch.",
+          "She will receive a completely new account.",
+          "She must wait thirty days."
+        ],
+        "answer": 0,
+        "explain": "Petugas memperkirakan prosesnya sekitar lima belas menit di cabang mana pun, bukan hanya cabang asal. Rekening dan kartunya tetap sama, hanya blokir dibuka dan PIN baru dipilih.",
+        "audio": 7
+      },
+      {
+        "q": "What will happen after her identity is verified?",
+        "options": [
+          "The bank will mail a new card.",
+          "She will close the account.",
+          "The card will stay blocked for a week.",
+          "The card will be unlocked and she will choose a new PIN."
+        ],
+        "answer": 3,
+        "explain": "Urutan langkahnya: identitas diverifikasi, kartu dibuka blokirnya, lalu ia memilih PIN baru. Kartu baru lewat pos tidak diperlukan karena kartu lama masih bisa dipakai.",
+        "audio": 7
+      },
+      {
+        "q": "Why does the man need salon services?",
+        "options": [
+          "His sister is getting married on Saturday.",
+          "He starts a new job on Friday.",
+          "His usual stylist invited him.",
+          "He wants to change his hair color every week."
+        ],
+        "answer": 0,
+        "explain": "Ia memerlukan potong rambut dan pewarnaan sebelum pernikahan saudara perempuannya pada Sabtu. Jumat adalah hari janji temu, bukan hari mulai kerja.",
+        "audio": 8
+      },
+      {
+        "q": "Who will serve him, and when?",
+        "options": [
+          "Dina, on Friday at five.",
+          "Rina, on Saturday morning.",
+          "Rina, on Friday at five in the afternoon.",
+          "Dina, on Saturday at five."
+        ],
+        "answer": 2,
+        "explain": "Dina, penata rambut biasanya, sudah penuh pada Jumat, jadi Rina yang melayani Jumat pukul lima sore. Memilih Dina adalah pengecoh terdekat karena namanya disebut lebih dulu.",
+        "audio": 8
+      },
+      {
+        "q": "Why does he ask for ammonia-free dye?",
+        "options": [
+          "It is cheaper than regular dye.",
+          "It makes the coloring faster.",
+          "Rina recommended it first.",
+          "His scalp is sensitive."
+        ],
+        "answer": 3,
+        "explain": "Alasannya kulit kepalanya sensitif. Pewarna tanpa amonia justru lima puluh ribu rupiah lebih mahal, bukan lebih murah, dan ia tetap menerimanya.",
+        "audio": 8
+      },
+      {
+        "q": "How long will the appointment take?",
+        "options": [
+          "About thirty minutes.",
+          "About two hours.",
+          "About five hours.",
+          "The whole day."
+        ],
+        "answer": 1,
+        "explain": "Potong rambut dan pewarnaan bersama-sama memakan waktu sekitar dua jam. Angka lima pada percakapan adalah jam janji temu, bukan lama pengerjaan.",
+        "audio": 8
+      },
+      {
+        "q": "What must he do today to confirm the appointment?",
+        "options": [
+          "Transfer a deposit of one hundred thousand rupiah.",
+          "Buy his own hair dye.",
+          "Visit the salon for a consultation.",
+          "Pay the full price in cash."
+        ],
+        "answer": 0,
+        "explain": "Ia harus mentransfer deposit seratus ribu rupiah hari ini untuk mengonfirmasi janji, dan ia berjanji mengirimnya sekarang. Jumlah itu deposit, bukan pembayaran penuh tunai.",
+        "audio": 8
+      },
+      {
+        "q": "What kind of car does the woman want?",
+        "options": [
+          "A small manual car for two people.",
+          "An automatic car with seven seats.",
+          "A pickup truck for moving furniture.",
+          "An electric car with a driver."
+        ],
+        "answer": 1,
+        "explain": "Ia meminta mobil otomatis tujuh kursi untuk perjalanan keluarga ke Bogor. Pengemudi tidak termasuk karena ia dan suaminya yang akan menyetir.",
+        "audio": 9
+      },
+      {
+        "q": "When will they use the car?",
+        "options": [
+          "From Friday evening to Saturday noon.",
+          "Only on Sunday afternoon.",
+          "For one month starting Saturday.",
+          "From Saturday at seven in the morning to Sunday at eight in the evening."
+        ],
+        "answer": 3,
+        "explain": "Mobil tersedia Sabtu pukul tujuh pagi sampai Minggu pukul delapan malam, dan jadwal itu ia terima. Pilihan lain menggeser hari atau jam yang disebutkan petugas.",
+        "audio": 9
+      },
+      {
+        "q": "Why must they bring both driving licenses?",
+        "options": [
+          "So her husband can be registered as an extra driver.",
+          "So the company can keep one license as a deposit.",
+          "Because her own license has expired.",
+          "Because each driver must rent a separate car."
+        ],
+        "answer": 0,
+        "explain": "Suaminya mungkin menyetir pada perjalanan pulang, jadi kedua SIM diperlukan untuk mendaftarkannya sebagai pengemudi tambahan tanpa biaya. SIM tidak ditahan sebagai deposit.",
+        "audio": 9
+      },
+      {
+        "q": "What is the rule about fuel?",
+        "options": [
+          "Fuel is free for the whole trip.",
+          "They must return the car with an empty tank.",
+          "They must return it with a full tank.",
+          "They must buy fuel from the rental office."
+        ],
+        "answer": 2,
+        "explain": "Tangki diserahkan penuh dan harus dikembalikan penuh juga. Aturan tangki kosong adalah kebalikan dari yang dikatakan petugas.",
+        "audio": 9
+      },
+      {
+        "q": "How much is the refundable deposit?",
+        "options": [
+          "One hundred thousand rupiah.",
+          "One million rupiah.",
+          "Seven hundred thousand rupiah.",
+          "No deposit is required."
+        ],
+        "answer": 1,
+        "explain": "Deposit yang dapat dikembalikan adalah satu juta rupiah. Angka tujuh berasal dari jumlah kursi, bukan jumlah deposit.",
+        "audio": 9
+      },
+      {
+        "q": "What is the man asking about?",
+        "options": [
+          "Buying a new travel policy.",
+          "Changing his flight date.",
+          "Claiming the cost of a cancelled flight.",
+          "Booking a medical appointment."
+        ],
+        "answer": 2,
+        "explain": "Ia sudah membeli asuransi perjalanan dan menanyakan klaim biaya tiket yang dibatalkan karena sakit. Ia tidak sedang membeli polis baru atau mengganti tanggal penerbangan.",
+        "audio": 10
+      },
+      {
+        "q": "Why did he cancel his flight?",
+        "options": [
+          "He was ill.",
+          "The airline cancelled the route.",
+          "His meeting was postponed.",
+          "He lost his passport."
+        ],
+        "answer": 0,
+        "explain": "Ia membatalkan penerbangan karena sakit, dan polisnya menanggung pembatalan akibat penyakit serius. Pemberitahuan pembatalan dari maskapai adalah dokumen pendukung, bukan penyebab pembatalan.",
+        "audio": 10
+      },
+      {
+        "q": "Which documents must he submit?",
+        "options": [
+          "His passport, hotel bill, and boarding pass.",
+          "The ticket receipt, airline cancellation notice, and medical certificate.",
+          "Only a letter from his employer.",
+          "His insurance card and driving license."
+        ],
+        "answer": 1,
+        "explain": "Tiga dokumen yang diminta adalah bukti pembayaran tiket, pemberitahuan pembatalan maskapai, dan surat keterangan dokter. Paspor dan tagihan hotel tidak disebutkan petugas.",
+        "audio": 10
+      },
+      {
+        "q": "What can be inferred about the claim amount?",
+        "options": [
+          "It is always paid in full.",
+          "It will be paid within one day.",
+          "The airline will pay all of it.",
+          "It may be reduced by any airline refund."
+        ],
+        "answer": 3,
+        "explain": "Petugas menegaskan jumlah penuh tidak selalu diterima karena pengembalian dana dari maskapai, bila ada, dikurangkan dari klaim. Jadi klaim tidak otomatis dibayar penuh.",
+        "audio": 10
+      },
+      {
+        "q": "What is the deadline and processing time?",
+        "options": [
+          "Submit within ten days; processing takes thirty working days.",
+          "Submit within a year; processing takes one week.",
+          "Submit within thirty days; processing usually takes ten working days.",
+          "There is no deadline or processing estimate."
+        ],
+        "answer": 2,
+        "explain": "Dokumen harus diserahkan dalam tiga puluh hari sejak penerbangan dibatalkan, lalu pemrosesan biasanya sepuluh hari kerja setelah dokumen lengkap. Pilihan pertama menukar kedua angka itu.",
+        "audio": 10
+      },
+      {
+        "q": "What is the main problem with the delivery?",
+        "options": [
+          "It arrived one day late.",
+          "The courier went to the wrong address.",
+          "The food was completely cold.",
+          "The soup was missing and the chicken was too spicy."
+        ],
+        "answer": 3,
+        "explain": "Ada dua masalah: sup sayur tidak ada dan ayam bakar terlalu pedas padahal dipesan tidak pedas untuk anaknya. Alamatnya benar, terbukti ia hanya mengonfirmasi alamat yang sama.",
+        "audio": 11
+      },
+      {
+        "q": "Why did she order mild chicken?",
+        "options": [
+          "She cannot eat spicy food herself.",
+          "The restaurant had no chili.",
+          "The chicken was for her child.",
+          "Mild chicken was cheaper."
+        ],
+        "answer": 2,
+        "explain": "Ayam tidak pedas dipesan untuk anaknya, sehingga ayam ekstra pedas yang datang tidak sesuai. Alasan harga atau persediaan cabai tidak disebutkan.",
+        "audio": 11
+      },
+      {
+        "q": "What will the restaurant send?",
+        "options": [
+          "A mild replacement chicken, the soup, and a free pudding.",
+          "Only a refund voucher.",
+          "A new order the next day.",
+          "Extra chili sauce and rice."
+        ],
+        "answer": 0,
+        "explain": "Restoran akan mengirim ayam pengganti yang tidak pedas dan supnya dalam empat puluh menit, ditambah puding gratis sebagai permintaan maaf. Jadi bukan hanya voucher pengembalian.",
+        "audio": 11
+      },
+      {
+        "q": "What should she do with the spicy chicken?",
+        "options": [
+          "Return it to the courier.",
+          "Keep it.",
+          "Throw it away immediately.",
+          "Bring it to the restaurant."
+        ],
+        "answer": 1,
+        "explain": "Petugas mengatakan ia boleh menyimpan ayam pedas itu dan tidak perlu mengembalikannya. Pilihan mengembalikan adalah kebalikan dari instruksi petugas.",
+        "audio": 11
+      },
+      {
+        "q": "What will the courier do on arrival?",
+        "options": [
+          "Leave the food at the gate.",
+          "Ask for extra payment.",
+          "Collect the old chicken.",
+          "Call her when he arrives."
+        ],
+        "answer": 3,
+        "explain": "Kurir akan menelepon saat tiba di Jalan Kenanga nomor delapan. Ia tidak akan mengambil ayam lama atau meminta bayaran tambahan.",
+        "audio": 11
+      },
+      {
+        "q": "Why does the woman call the pharmacy?",
+        "options": [
+          "The usual brand of her allergy medicine is out of stock.",
+          "She wants to return some tablets.",
+          "Her doctor changed her dosage.",
+          "She needs medicine for a rash."
+        ],
+        "answer": 0,
+        "explain": "Ia memerlukan isi ulang obat alergi, tetapi aplikasi menunjukkan merek biasanya habis. Ruam hanya disebut sebagai tanda bahaya yang harus diwaspadai, bukan keluhannya sekarang.",
+        "audio": 12
+      },
+      {
+        "q": "How is the generic version different?",
+        "options": [
+          "It has a stronger dosage.",
+          "It has the same ingredient and dosage but a different tablet shape.",
+          "It must be taken once a week.",
+          "It costs more than the usual brand."
+        ],
+        "answer": 1,
+        "explain": "Versi generik mengandung bahan aktif dan dosis yang sama, harganya lebih murah, hanya bentuk tabletnya berbeda. Dosis lebih kuat adalah pengecoh yang bertentangan dengan penjelasan apoteker.",
+        "audio": 12
+      },
+      {
+        "q": "How should she take the medicine?",
+        "options": [
+          "One tablet every morning before meals.",
+          "Three tablets at night.",
+          "One tablet only when she drives.",
+          "One tablet twice a day after meals."
+        ],
+        "answer": 3,
+        "explain": "Aturannya satu tablet dua kali sehari sesudah makan. Ia juga diminta menghindari menyetir bila obat membuatnya mengantuk, jadi pilihan menyetir jelas keliru.",
+        "audio": 12
+      },
+      {
+        "q": "What can be inferred about delivery?",
+        "options": [
+          "Delivery is only available tomorrow.",
+          "She must pay a high delivery fee.",
+          "Delivery tonight is free if she lives within five kilometers.",
+          "The pharmacy never delivers medicine."
+        ],
+        "answer": 2,
+        "explain": "Pengiriman malam ini bisa dilakukan dan gratis dalam radius lima kilometer. Apoteker tidak mengatakan pengiriman tidak tersedia atau berbayar mahal.",
+        "audio": 12
+      },
+      {
+        "q": "What should she do if she develops a rash?",
+        "options": [
+          "Stop taking it and contact her doctor.",
+          "Take a double dose.",
+          "Switch back without telling anyone.",
+          "Wait one month before reacting."
+        ],
+        "answer": 0,
+        "explain": "Bila timbul ruam, ia harus berhenti minum obat dan menghubungi dokter. Menggandakan dosis justru berbahaya dan tidak pernah disarankan apoteker.",
+        "audio": 12
+      },
+      {
+        "q": "What is the woman's problem?",
+        "options": [
+          "Her kitchen faucet has no water at all.",
+          "A pipe under her kitchen sink is leaking.",
+          "Her bathroom floor is flooded.",
+          "The water heater is making noise."
+        ],
+        "answer": 1,
+        "explain": "Pipa di bawah wastafel dapur bocor dan lantai kabinet basah. Air masih menetes sehingga ia menampungnya dengan ember, bukan berhenti total.",
+        "audio": 13
+      },
+      {
+        "q": "What has she already done?",
+        "options": [
+          "Turned off the water valve and placed a bucket under the pipe.",
+          "Replaced the pipe herself.",
+          "Called another plumber for tonight.",
+          "Removed the kitchen cabinet."
+        ],
+        "answer": 0,
+        "explain": "Ia sudah menutup katup air di bawah wastafel sehingga kebocoran melambat, lalu meletakkan ember di bawah pipa. Penggantian pipa adalah pekerjaan tukang ledeng besok.",
+        "audio": 13
+      },
+      {
+        "q": "Why does she choose tomorrow at nine?",
+        "options": [
+          "The plumber is unavailable tonight.",
+          "She will be away tonight.",
+          "Tomorrow is cheaper and the bucket catches the drops.",
+          "The leak has completely stopped."
+        ],
+        "answer": 2,
+        "explain": "Kunjungan malam ini dikenai biaya darurat, sedangkan besok pukul sembilan lebih murah dan ember masih menampung tetesan. Tukang ledeng sebenarnya bisa datang malam ini, jadi bukan karena ia tidak tersedia.",
+        "audio": 13
+      },
+      {
+        "q": "Why does the plumber ask for a photo?",
+        "options": [
+          "To post it on his website.",
+          "To prove the cabinet is wet.",
+          "To send it to the water company.",
+          "To bring the right seal and replacement parts."
+        ],
+        "answer": 3,
+        "explain": "Foto pipa membantunya membawa segel dan suku cadang pengganti yang tepat. Tujuannya persiapan perbaikan, bukan bukti untuk perusahaan air.",
+        "audio": 13
+      },
+      {
+        "q": "What will the plumber do tomorrow?",
+        "options": [
+          "Call her when he is on his way.",
+          "Arrive without any tools.",
+          "Ask her to buy a new sink.",
+          "Turn the water back on from his office."
+        ],
+        "answer": 0,
+        "explain": "Ia diminta menelepon saat dalam perjalanan, dan perempuan itu menyetujuinya sambil berjanji mengirim foto sekarang. Membeli wastafel baru tidak pernah dibahas.",
+        "audio": 13
+      },
+      {
+        "q": "What is the man's main concern about joining the gym?",
+        "options": [
+          "Whether it has a swimming pool.",
+          "Whether parking is free.",
+          "Whether he can exercise before work.",
+          "Whether children can join."
+        ],
+        "answer": 2,
+        "explain": "Ia terutama berolahraga sebelum bekerja, jadi jam buka pagi menjadi pertimbangan utamanya. Kolam renang dan parkir tidak ia tanyakan.",
+        "audio": 14
+      },
+      {
+        "q": "When is the weight area usually quiet?",
+        "options": [
+          "After eight in the evening.",
+          "At noon.",
+          "On Sunday afternoon.",
+          "Before seven in the morning."
+        ],
+        "answer": 3,
+        "explain": "Gym buka pukul lima tiga puluh dan area beban biasanya sepi sebelum pukul tujuh pagi. Jam lain tidak disebut petugas.",
+        "audio": 14
+      },
+      {
+        "q": "What does the free trial include?",
+        "options": [
+          "A free month of membership.",
+          "A basic fitness assessment by a trainer.",
+          "Free workout clothes.",
+          "A personal trainer for one year."
+        ],
+        "answer": 1,
+        "explain": "Uji coba gratis Sabtu pukul enam tiga puluh disertai penilaian kebugaran dasar oleh pelatih. Itu bukan keanggotaan gratis sebulan atau pelatih pribadi setahun.",
+        "audio": 14
+      },
+      {
+        "q": "How does the membership handle his work travel?",
+        "options": [
+          "It can be frozen once for up to one month each year.",
+          "It is cancelled whenever he travels.",
+          "He must pay double while away.",
+          "He can transfer it to a coworker."
+        ],
+        "answer": 0,
+        "explain": "Keanggotaan bulanan dapat dibekukan sekali hingga satu bulan setiap tahun, yang cocok dengan perjalanan kerjanya. Keanggotaan tidak dibatalkan atau dialihkan.",
+        "audio": 14
+      },
+      {
+        "q": "What should he bring for the trial?",
+        "options": [
+          "A swimming suit and goggles.",
+          "His identity card only.",
+          "Workout shoes, a towel, and a water bottle.",
+          "His own weights."
+        ],
+        "answer": 2,
+        "explain": "Petugas memintanya membawa sepatu olahraga, handuk, dan botol air. Perlengkapan renang tidak disebutkan karena uji cobanya untuk fasilitas latihan umum.",
+        "audio": 14
+      }
+    ]
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "id": "listening-inference",
+  "lesson": {
+    "intro": "Soal inference meminta kesimpulan yang didukung bukti audio. Jawaban tidak selalu diucapkan dengan kata yang sama, tetapi harus masuk akal dan tidak melompat terlalu jauh.",
+    "points": [
+      {
+        "body": "Satu kalimat mungkin belum cukup. Gabungkan tindakan, alasan, dan reaksi pembicara untuk menyimpulkan maksudnya.",
+        "example": "He checks the price twice and sighs. Artinya: Ia memeriksa harga dua kali dan menghela napas, mungkin harga terasa mahal.",
+        "h": "Gabungkan dua petunjuk"
+      },
+      {
+        "body": "Kata seperti unfortunately, luckily, surprisingly, dan actually memberi petunjuk perasaan atau perubahan harapan.",
+        "example": "Actually, the shorter route is closed. Artinya: Sebenarnya rute pendek ditutup, ada koreksi dari dugaan awal.",
+        "h": "Perhatikan nada dan pilihan kata"
+      },
+      {
+        "body": "Kata always, never, all, dan impossible membuat pilihan sering terlalu kuat. Pilih kesimpulan yang lebih hati-hati.",
+        "example": "She may need more time. Artinya: Ia mungkin butuh waktu lebih, bukan pasti gagal.",
+        "h": "Hindari kesimpulan berlebihan"
+      },
+      {
+        "body": "Jawaban singkat seperti I guess so dapat berarti setuju dengan ragu, tergantung pertanyaan sebelumnya.",
+        "example": "I guess so, but I am not sure. Artinya: Mungkin begitu, tetapi saya tidak yakin.",
+        "h": "Gunakan konteks percakapan"
+      },
+      {
+        "body": "Inference harus berdasar fakta audio. Jangan menambahkan motif atau kejadian yang tidak diberi petunjuk.",
+        "example": "The library is crowded, so she leaves. Artinya: Perpustakaan ramai sehingga ia pergi, bukan berarti ia membenci perpustakaan.",
+        "h": "Bedakan fakta dan dugaan"
+      }
+    ],
+    "tips": [
+      "Tanya pada diri sendiri bukti apa yang mendukung pilihan itu.",
+      "Tolak pilihan yang menambahkan informasi baru.",
+      "Perhatikan kata penanda sikap seperti probably dan unfortunately."
+    ]
+  },
+  "minutes": 15,
+  "section": "Listening",
+  "subtitle": "Menyimpulkan makna yang tidak dikatakan langsung",
+  "test": {
+    "audios": [
+      {
+        "title": "A Crowded Bus",
+        "transcript": "Woman: You look tired. Did you sleep badly? Man: Not exactly. I left home at seven, but the first bus was so crowded that I could not get on. The second bus came twenty minutes later and stopped at every corner. Woman: So you missed the beginning of the chemistry review? Man: Only the first ten minutes. A classmate shared her notes, so I understood most of it. Still, I think I will ride my bicycle tomorrow if the rain stops. Woman: That may be faster, but the hill near the science building is steep. Man: True. At least I can leave when I want instead of waiting and hoping there is space. He also decided to check the weather before setting his alarm, because wet roads would make the hill even harder."
+      },
+      {
+        "title": "Trees in Hot Cities",
+        "transcript": "Professor: City trees do more than make streets attractive. Their leaves shade pavements, so surfaces absorb less heat during the day. Trees also release water vapor, which can cool the surrounding air slightly. In one neighborhood study, streets with mature trees were several degrees cooler in the afternoon than nearby streets without trees. However, planting a young tree does not create instant shade. It needs water, space for roots, and protection from damage. City planners therefore have to think beyond a planting day. If trees are placed where people walk and wait for buses, and if they are cared for until mature, the cooling benefit becomes much greater. For that reason, a city map of tree cover can help planners find the hottest blocks first and decide where new planting will help residents most."
+      }
+    ],
+    "instructions": "Dengarkan audio dan pilih kesimpulan yang paling didukung oleh petunjuk pembicara.",
+    "kind": "listening",
+    "questions": [
+      {
+        "answer": 0,
+        "audio": 0,
+        "explain": "Bus pertama penuh dan bus kedua lambat, sehingga perjalanan lebih lama dari rencana.",
+        "options": [
+          "It took longer than he expected",
+          "He forgot his chemistry notes",
+          "He slept through his alarm",
+          "He rode a bicycle to campus"
+        ],
+        "q": "What can be inferred about the man's morning trip?"
+      },
+      {
+        "answer": 1,
+        "audio": 0,
+        "explain": "Ia tidak bisa naik karena bus pertama sangat penuh.",
+        "options": [
+          "It did not stop near his home",
+          "It was too crowded",
+          "It arrived too early",
+          "It went to the science building"
+        ],
+        "q": "Why could the man not take the first bus?"
+      },
+      {
+        "answer": 2,
+        "audio": 0,
+        "explain": "Teman sekelas membagikan catatan sehingga pria itu memahami sebagian besar materi.",
+        "options": [
+          "She taught the review session",
+          "She missed the session too",
+          "She helped the man catch up",
+          "She lent him a bicycle"
+        ],
+        "q": "What can be inferred about the classmate?"
+      },
+      {
+        "answer": 3,
+        "audio": 0,
+        "explain": "Ia ingin berangkat kapan saja tanpa menunggu bus yang mungkin penuh.",
+        "options": [
+          "He wants more exercise",
+          "The bus fare increased",
+          "His class moved to another building",
+          "He wants control over his departure time"
+        ],
+        "q": "Why does the man consider riding a bicycle?"
+      },
+      {
+        "answer": 0,
+        "audio": 0,
+        "explain": "Ia mengingatkan bukit curam dekat gedung sains.",
+        "options": [
+          "A steep hill",
+          "Heavy traffic",
+          "A broken bicycle",
+          "No parking place"
+        ],
+        "q": "What concern does the woman raise about cycling?"
+      },
+      {
+        "answer": 1,
+        "audio": 1,
+        "explain": "Jalan dengan pohon dewasa beberapa derajat lebih sejuk pada sore hari.",
+        "options": [
+          "Young trees cool streets immediately",
+          "Mature trees can noticeably cool streets",
+          "Pavements create water vapor",
+          "Buses make streets cooler"
+        ],
+        "q": "What can be inferred from the neighborhood study?"
+      },
+      {
+        "answer": 0,
+        "audio": 1,
+        "explain": "Uap air dari pohon adalah mekanisme pendinginan selain naungan daun.",
+        "options": [
+          "To explain another cooling effect",
+          "To describe rainfall",
+          "To warn about root damage",
+          "To compare tree species"
+        ],
+        "q": "Why does the professor mention water vapor?"
+      },
+      {
+        "answer": 2,
+        "audio": 1,
+        "explain": "Pohon muda perlu air, ruang akar, perlindungan, dan perawatan sampai dewasa.",
+        "options": [
+          "They should only plant young trees",
+          "They are unnecessary in cities",
+          "Planting alone is not enough",
+          "They work best without planning"
+        ],
+        "q": "What does the professor imply about planting programs?"
+      },
+      {
+        "answer": 1,
+        "audio": 1,
+        "explain": "Manfaat pendinginan lebih terasa di tempat orang berjalan dan menunggu bus.",
+        "options": [
+          "Inside parking garages",
+          "Where people walk and wait",
+          "Far from pavements",
+          "Only in private gardens"
+        ],
+        "q": "Where does the professor suggest trees are especially useful?"
+      },
+      {
+        "answer": 3,
+        "audio": 1,
+        "explain": "Kesimpulannya menekankan penempatan yang tepat dan perawatan hingga pohon dewasa.",
+        "options": [
+          "Trees are mainly decorative",
+          "Shade matters more than care",
+          "Cities should remove pavements",
+          "Well-planned and maintained trees cool cities best"
+        ],
+        "q": "What is the professor's overall conclusion?"
+      }
+    ]
+  },
+  "title": "Inference"
+}

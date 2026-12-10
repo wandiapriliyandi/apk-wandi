@@ -1,0 +1,1724 @@
+{
+ "id": "dasar-prepositional-phrase",
+ "section": "Phrases",
+ "title": "Prepositional Phrase",
+ "subtitle": "Frasa preposisi: preposisi + objeknya, penjelas tempat, waktu, dan cara",
+ "minutes": 15,
+ "lesson": {
+  "intro": "Prepositional phrase adalah preposisi diikuti objeknya (noun, pronoun, atau gerund). Frasa ini tidak punya subjek dan kata kerja utama, dan biasanya menjelaskan tempat, waktu, arah, atau cara.",
+  "points": [
+   {
+    "h": "Bentuk dasar: preposisi + objek",
+    "body": "Preposisi seperti in, on, at, with, for, about harus diikuti objek. Tanpa objek, frasanya belum lengkap.",
+    "example": "She waited in the library. (Dia menunggu di perpustakaan.)"
+   },
+   {
+    "h": "Menjelaskan noun",
+    "body": "Diletakkan sesudah noun, frasa ini menjawab pertanyaan yang mana: the book on the desk, bukan buku lain.",
+    "example": "The book on the desk is mine. (Buku di atas meja itu milikku.)"
+   },
+   {
+    "h": "Menjelaskan kata kerja",
+    "body": "Diletakkan sesudah kata kerja, frasa ini menjawab di mana, kapan, atau bagaimana tindakan terjadi.",
+    "example": "We met after the class. (Kami bertemu sesudah kelas.)"
+   },
+   {
+    "h": "Objek bisa gerund",
+    "body": "Sesudah preposisi, kata kerja harus bentuk -ing, bukan to infinitive: interested in learning, bukan in to learn.",
+    "example": "He is good at solving problems. (Dia pandai memecahkan masalah.)"
+   },
+   {
+    "h": "Bukan subjek kalimat",
+    "body": "Noun di dalam prepositional phrase tidak menentukan kata kerja. Kepala subjek di depan frasa yang menentukan.",
+    "example": "The quality of these products is high. (Kualitas produk-produk ini tinggi.)"
+   }
+  ],
+  "tips": [
+   "Cari preposisinya dulu, lalu temukan objeknya; frasa berakhir sebelum kata kerja utama berikutnya.",
+   "Sesudah preposisi, pilih gerund -ing, bukan infinitive.",
+   "Untuk subject-verb agreement, abaikan noun di dalam frasa preposisi dan lihat kepala subjeknya."
+  ],
+  "comparisons": [
+   {
+    "title": "in / on / at untuk waktu",
+    "left": "in June, in 2024, in the morning (periode panjang)",
+    "right": "on Monday, on 10 June (hari/tanggal) - at 7 o'clock, at night (titik waktu)",
+    "note": "Makin spesifik waktunya, makin kecil preposisinya: in untuk rentang, on untuk hari, at untuk jam."
+   },
+   {
+    "title": "in / on / at untuk tempat",
+    "left": "in Jakarta, in the room (di dalam wilayah/ruang)",
+    "right": "on the table, on the wall (di permukaan) - at the door, at school (titik lokasi)",
+    "note": "In menekankan di dalam, on menekankan menempel di permukaan, at menekankan titik atau fungsi tempat."
+   },
+   {
+    "title": "since vs for",
+    "left": "since 2020, since Monday (titik awal)",
+    "right": "for three years, for a week (lama durasi)",
+    "note": "Since diikuti titik mulai, for diikuti panjang waktu. Keduanya sering muncul dengan present perfect."
+   },
+   {
+    "title": "between vs among",
+    "left": "between two buildings (di antara dua hal yang jelas)",
+    "right": "among the trees, among friends (di tengah kelompok)",
+    "note": "Between untuk dua atau beberapa hal yang terpisah jelas, among untuk kelompok yang menyatu."
+   }
+  ]
+ },
+ "test": {
+  "kind": "mcq",
+  "instructions": "Langsung soal: pilih jawaban yang paling tepat tentang prepositional phrase. Penjelasan perbedaan tampil sesudah kamu menjawab.",
+  "questions": [
+   {
+    "q": "Which group of words is a prepositional phrase?",
+    "options": [
+     "under the bridge",
+     "bridge and road",
+     "the bridge is old",
+     "crossing the bridge"
+    ],
+    "answer": 0,
+    "explain": "Under the bridge terdiri dari preposisi under + objek the bridge, tanpa subjek dan kata kerja utama. Crossing the bridge adalah participial phrase, sedangkan the bridge is old adalah klausa lengkap."
+   },
+   {
+    "q": "The students ___ the classroom are taking a test.",
+    "options": [
+     "upon",
+     "in",
+     "onto",
+     "into"
+    ],
+    "answer": 1,
+    "explain": "In menunjukkan posisi di dalam ruangan, sesuai dengan are taking yang menggambarkan keadaan. Into dan onto menunjukkan gerakan masuk atau naik, yang tidak cocok di sini."
+   },
+   {
+    "q": "She is interested ___ learning new languages.",
+    "options": [
+     "in",
+     "at",
+     "on",
+     "for"
+    ],
+    "answer": 0,
+    "explain": "Pasangan tetapnya adalah interested in + gerund. Interested on/at/for bukan kolokasi yang benar dalam bahasa Inggris baku."
+   },
+   {
+    "q": "The quality of the new machines ___ improved a lot.",
+    "options": [
+     "are",
+     "were",
+     "have",
+     "has"
+    ],
+    "answer": 3,
+    "explain": "Subjeknya the quality yang tunggal; of the new machines hanya frasa preposisi penjelas. Karena itu kata kerjanya has, bukan have yang mengikuti machines."
+   },
+   {
+    "q": "We will meet ___ Monday morning.",
+    "options": [
+     "at",
+     "on",
+     "by",
+     "in"
+    ],
+    "answer": 1,
+    "explain": "Hari memakai on: on Monday, on Monday morning. In dipakai untuk bulan/tahun, at untuk jam seperti at seven."
+   },
+   {
+    "q": "He has lived here ___ 2019.",
+    "options": [
+     "from",
+     "for",
+     "during",
+     "since"
+    ],
+    "answer": 3,
+    "explain": "2019 adalah titik awal, jadi since. For dipakai untuk durasi seperti for six years, bukan titik tahun."
+   },
+   {
+    "q": "The cat is hiding ___ the sofa.",
+    "options": [
+     "through",
+     "among",
+     "between",
+     "behind"
+    ],
+    "answer": 3,
+    "explain": "Behind berarti di belakang sofa, masuk akal untuk bersembunyi. Between butuh dua benda, among butuh kelompok, through berarti menembus."
+   },
+   {
+    "q": "Please write your name ___ the top of the page.",
+    "options": [
+     "on",
+     "in",
+     "at",
+     "to"
+    ],
+    "answer": 2,
+    "explain": "At the top adalah ungkapan tetap untuk posisi titik teratas. On the top menekankan permukaan fisik di atasnya, kurang tepat untuk halaman kertas."
+   },
+   {
+    "q": "She succeeded ___ working hard every day.",
+    "options": [
+     "by",
+     "from",
+     "with",
+     "at"
+    ],
+    "answer": 0,
+    "explain": "By + gerund menunjukkan cara mencapai hasil: succeeded by working hard. With menunjukkan alat atau kebersamaan, bukan cara dalam pola ini."
+   },
+   {
+    "q": "The book ___ the shelf belongs to my sister.",
+    "options": [
+     "on",
+     "over",
+     "in",
+     "at"
+    ],
+    "answer": 0,
+    "explain": "Buku terletak di permukaan rak, jadi on the shelf. In akan berarti di dalam rak tertutup, over berarti melayang di atasnya."
+   },
+   {
+    "q": "They walked ___ the river until they reached the village.",
+    "options": [
+     "through",
+     "across",
+     "along",
+     "between"
+    ],
+    "answer": 2,
+    "explain": "Along berarti menyusuri tepi sungai sampai desa. Across berarti menyeberang ke sisi lain, through berarti menembus airnya."
+   },
+   {
+    "q": "I am afraid ___ making mistakes in public.",
+    "options": [
+     "from",
+     "of",
+     "with",
+     "about to"
+    ],
+    "answer": 1,
+    "explain": "Pasangan tetapnya afraid of + gerund/noun. About to harus diikuti kata kerja dasar dan berarti akan segera, bukan takut."
+   },
+   {
+    "q": "The train arrives ___ noon.",
+    "options": [
+     "on",
+     "by the",
+     "at",
+     "in"
+    ],
+    "answer": 2,
+    "explain": "Noon adalah titik waktu, jadi at noon, sama seperti at midnight. In the morning dan on Monday memakai preposisi berbeda karena rentangnya berbeda."
+   },
+   {
+    "q": "There is a small garden ___ the two houses.",
+    "options": [
+     "behind of",
+     "between",
+     "among",
+     "inside"
+    ],
+    "answer": 1,
+    "explain": "Dua rumah yang jelas memakai between. Among dipakai untuk kelompok banyak, dan behind of bukan bentuk yang benar."
+   },
+   {
+    "q": "She put the letter ___ an envelope.",
+    "options": [
+     "onto",
+     "in to",
+     "into",
+     "inside of"
+    ],
+    "answer": 2,
+    "explain": "Into menunjukkan gerakan masuk ke dalam amplop. Onto berarti ke permukaan atas, berlawanan dengan maksud memasukkan surat."
+   },
+   {
+    "q": "He is responsible ___ checking the final report.",
+    "options": [
+     "of",
+     "with",
+     "to",
+     "for"
+    ],
+    "answer": 3,
+    "explain": "Responsible for + gerund adalah pasangan tetap untuk tanggung jawab atas tugas. Responsible to dipakai untuk orang atasan, bukan tugasnya."
+   },
+   {
+    "q": "The meeting was held ___ Zoom last night.",
+    "options": [
+     "on",
+     "at",
+     "in",
+     "with"
+    ],
+    "answer": 0,
+    "explain": "Platform daring memakai on: on Zoom, on the phone, on television. In Zoom dan at Zoom tidak lazim untuk acara yang diselenggarakan lewat platform itu."
+   },
+   {
+    "q": "We stayed at home ___ the heavy rain.",
+    "options": [
+     "despite of",
+     "although",
+     "because of",
+     "because"
+    ],
+    "answer": 2,
+    "explain": "Because of diikuti noun phrase the heavy rain. Because harus diikuti klausa, dan despite tidak pernah memakai of."
+   },
+   {
+    "q": "She divided the cake ___ four equal parts.",
+    "options": [
+     "among",
+     "into",
+     "to",
+     "in"
+    ],
+    "answer": 1,
+    "explain": "Divide into menunjukkan hasil pembagian menjadi bagian. Among dipakai untuk membagi di antara orang, bukan membentuk potongan."
+   },
+   {
+    "q": "The results ___ the experiment were surprising.",
+    "options": [
+     "by of",
+     "of",
+     "from of",
+     "with"
+    ],
+    "answer": 1,
+    "explain": "Of menghubungkan hasil dengan eksperimennya sebagai frasa penjelas noun. From of dan by of adalah gabungan preposisi yang tidak gramatikal."
+   },
+   {
+    "q": "He apologized ___ arriving late.",
+    "options": [
+     "from",
+     "about to",
+     "for",
+     "with"
+    ],
+    "answer": 2,
+    "explain": "Apologize for + gerund adalah pola tetap untuk meminta maaf atas perbuatan. Apologize to dipakai untuk orang yang dimintai maaf."
+   },
+   {
+    "q": "The plane flew ___ the clouds.",
+    "options": [
+     "on top",
+     "up to",
+     "over of",
+     "above"
+    ],
+    "answer": 3,
+    "explain": "Above the clouds berarti di atas awan tanpa menyentuh. On top harus diikuti of bila ada objek, dan up to berarti sampai batas."
+   },
+   {
+    "q": "She has been absent ___ three days.",
+    "options": [
+     "since",
+     "during",
+     "from",
+     "for"
+    ],
+    "answer": 3,
+    "explain": "Three days adalah durasi, jadi for. Since harus diikuti titik awal seperti since Monday."
+   },
+   {
+    "q": "Look ___ the picture and describe it.",
+    "options": [
+     "to",
+     "at",
+     "for to",
+     "on"
+    ],
+    "answer": 1,
+    "explain": "Look at berarti memandang objeknya. Look for berarti mencari sesuatu yang hilang, berbeda maksudnya."
+   },
+   {
+    "q": "The man ___ the blue shirt is our teacher.",
+    "options": [
+     "with of",
+     "on",
+     "in",
+     "at"
+    ],
+    "answer": 2,
+    "explain": "In the blue shirt menjelaskan pakaian yang dikenakan orang itu. On the blue shirt akan terdengar seperti berdiri di atas kemeja."
+   },
+   {
+    "q": "The library opens ___ 8 a.m. every day.",
+    "options": [
+     "on",
+     "at",
+     "in",
+     "by"
+    ],
+    "answer": 1,
+    "explain": "Jam tertentu memakai at, seperti at 8 a.m. In dipakai untuk bulan atau tahun, sedangkan on untuk hari dan tanggal."
+   },
+   {
+    "q": "Our class will start ___ September.",
+    "options": [
+     "to",
+     "on",
+     "at",
+     "in"
+    ],
+    "answer": 3,
+    "explain": "Bulan memakai in, misalnya in September. On dipakai sebelum hari atau tanggal lengkap, bukan bulan saja."
+   },
+   {
+    "q": "The keys are ___ the drawer next to the desk.",
+    "options": [
+     "onto",
+     "across",
+     "among",
+     "inside"
+    ],
+    "answer": 3,
+    "explain": "Inside menunjukkan posisi di dalam laci. Onto berarti bergerak ke atas permukaan, sedangkan across berarti menyeberang."
+   },
+   {
+    "q": "She walked ___ the street to reach the bank.",
+    "options": [
+     "along",
+     "through",
+     "between",
+     "across"
+    ],
+    "answer": 3,
+    "explain": "Across the street berarti menyeberangi jalan dari satu sisi ke sisi lain. Along berarti menyusuri jalan, bukan menyeberanginya."
+   },
+   {
+    "q": "The children ran ___ the tunnel and came out laughing.",
+    "options": [
+     "through",
+     "between",
+     "over",
+     "onto"
+    ],
+    "answer": 0,
+    "explain": "Through dipakai untuk melewati ruang tertutup seperti terowongan. Over berarti di atasnya, bukan masuk dan keluar dari dalam."
+   },
+   {
+    "q": "He put the glasses ___ the table carefully.",
+    "options": [
+     "among",
+     "onto",
+     "into",
+     "through"
+    ],
+    "answer": 1,
+    "explain": "Onto menunjukkan gerakan menuju permukaan meja. Into menunjukkan gerakan masuk ke ruang tertutup, sehingga tidak cocok untuk permukaan meja."
+   },
+   {
+    "q": "The letter was written ___ a blue pen.",
+    "options": [
+     "from",
+     "at",
+     "with",
+     "by"
+    ],
+    "answer": 2,
+    "explain": "Alat yang dipakai dinyatakan dengan with, seperti with a pen. By biasanya menunjukkan pelaku dalam kalimat pasif."
+   },
+   {
+    "q": "This song was composed ___ a young musician.",
+    "options": [
+     "for to",
+     "by",
+     "with",
+     "in"
+    ],
+    "answer": 1,
+    "explain": "Dalam kalimat pasif, pelaku dinyatakan dengan by. With dipakai untuk alat, bukan orang yang melakukan tindakan."
+   },
+   {
+    "q": "We stayed indoors ___ the storm.",
+    "options": [
+     "since",
+     "during",
+     "until of",
+     "because"
+    ],
+    "answer": 1,
+    "explain": "During diikuti kata benda yang menunjukkan masa, seperti during the storm. Because harus diikuti klausa lengkap dengan subjek dan kata kerja."
+   },
+   {
+    "q": "She has worked here ___ five years.",
+    "options": [
+     "for",
+     "since",
+     "during",
+     "from"
+    ],
+    "answer": 0,
+    "explain": "For diikuti lama waktu, seperti for five years. Since diikuti titik awal waktu, misalnya since 2020."
+   },
+   {
+    "q": "The shop has been open ___ 2015.",
+    "options": [
+     "for",
+     "by",
+     "during",
+     "since"
+    ],
+    "answer": 3,
+    "explain": "Since menunjukkan titik awal, yaitu tahun 2015. For menunjukkan durasi, jadi harus diikuti jumlah waktu seperti ten years."
+   },
+   {
+    "q": "Please finish the report ___ Friday at the latest.",
+    "options": [
+     "during",
+     "by",
+     "since",
+     "until"
+    ],
+    "answer": 1,
+    "explain": "By Friday berarti paling lambat Jumat. Until menunjukkan kegiatan berlangsung terus sampai Jumat, bukan batas selesai."
+   },
+   {
+    "q": "The cat jumped ___ the fence into the garden.",
+    "options": [
+     "over",
+     "inside",
+     "through",
+     "among"
+    ],
+    "answer": 0,
+    "explain": "Over the fence berarti melompati pagar dari satu sisi ke sisi lain. Through berarti menembus bagian dalam sesuatu."
+   },
+   {
+    "q": "There is a bridge ___ the river near the village.",
+    "options": [
+     "into",
+     "among",
+     "behind of",
+     "over"
+    ],
+    "answer": 3,
+    "explain": "Bridge over the river berarti jembatan membentang di atas sungai. Into menunjukkan gerakan masuk ke air, bukan posisi jembatan."
+   },
+   {
+    "q": "The teacher divided the students ___ small groups.",
+    "options": [
+     "between",
+     "among",
+     "onto",
+     "into"
+    ],
+    "answer": 3,
+    "explain": "Divide into groups adalah pola tetap yang berarti membagi menjadi kelompok. Among dipakai untuk berada di tengah banyak orang, bukan hasil pembagian."
+   },
+   {
+    "q": "The money was shared ___ the three brothers.",
+    "options": [
+     "into",
+     "between",
+     "among",
+     "across"
+    ],
+    "answer": 2,
+    "explain": "Among dipakai bila pembagian melibatkan lebih dari dua pihak. Between umumnya untuk dua pihak atau hubungan yang jelas satu per satu."
+   },
+   {
+    "q": "She is good ___ mathematics and physics.",
+    "options": [
+     "on",
+     "in",
+     "at",
+     "for"
+    ],
+    "answer": 2,
+    "explain": "Pola tetapnya good at untuk kemampuan. Good in tidak dipakai untuk menyatakan mahir dalam suatu bidang."
+   },
+   {
+    "q": "He depends ___ his older sister for advice.",
+    "options": [
+     "on",
+     "from",
+     "with",
+     "to"
+    ],
+    "answer": 0,
+    "explain": "Depend selalu diikuti on, artinya bergantung pada. Depend to dan depend with bukan pola yang benar."
+   },
+   {
+    "q": "This bag is made ___ recycled plastic.",
+    "options": [
+     "from",
+     "by",
+     "with",
+     "of"
+    ],
+    "answer": 3,
+    "explain": "Made of dipakai bila bahan masih terlihat bentuk asalnya, seperti plastik daur ulang pada tas. Made from dipakai bila bahan berubah total, misalnya kertas dari kayu."
+   },
+   {
+    "q": "Paper is made ___ wood pulp.",
+    "options": [
+     "from",
+     "with",
+     "of",
+     "in"
+    ],
+    "answer": 0,
+    "explain": "Made from dipakai karena kayu berubah bentuk menjadi kertas. Made of dipakai bila bahan asal masih tampak jelas."
+   },
+   {
+    "q": "She is proud ___ her younger brother.",
+    "options": [
+     "for",
+     "with",
+     "at",
+     "of"
+    ],
+    "answer": 3,
+    "explain": "Proud of adalah pola tetap yang berarti bangga terhadap seseorang. Proud for tidak dipakai dalam pola ini."
+   },
+   {
+    "q": "The students were excited ___ the field trip.",
+    "options": [
+     "with of",
+     "at of",
+     "about",
+     "for to"
+    ],
+    "answer": 2,
+    "explain": "Excited about dipakai untuk antusias terhadap suatu acara. Excited for biasanya berarti ikut senang untuk orang lain, bukan acara yang akan diikuti."
+   },
+   {
+    "q": "He apologized to the teacher ___ his mistake.",
+    "options": [
+     "with",
+     "for",
+     "from",
+     "about to"
+    ],
+    "answer": 1,
+    "explain": "Apologize for diikuti hal yang disesali, seperti for his mistake. Apologize to diikuti orang yang menerima permintaan maaf."
+   },
+   {
+    "q": "The novel was translated ___ Indonesian last year.",
+    "options": [
+     "into",
+     "in to",
+     "inside",
+     "onto"
+    ],
+    "answer": 0,
+    "explain": "Translate into berarti menerjemahkan ke dalam bahasa lain. Onto berarti ke atas permukaan benda."
+   },
+   {
+    "q": "She turned the old shirt ___ a shopping bag.",
+    "options": [
+     "among",
+     "into",
+     "between",
+     "onto"
+    ],
+    "answer": 1,
+    "explain": "Turn into berarti mengubah menjadi bentuk lain. Onto hanya menunjukkan gerakan ke permukaan, bukan perubahan bentuk."
+   },
+   {
+    "q": "The plane landed ___ the airport safely.",
+    "options": [
+     "in",
+     "on",
+     "at",
+     "into"
+    ],
+    "answer": 2,
+    "explain": "At the airport dipakai untuk titik lokasi bandara. In the airport menekankan berada di dalam gedungnya, sedangkan pendaratan memakai at."
+   },
+   {
+    "q": "We arrived ___ Jakarta late at night.",
+    "options": [
+     "in",
+     "on",
+     "at",
+     "to"
+    ],
+    "answer": 0,
+    "explain": "Kota besar memakai in, seperti in Jakarta. At dipakai untuk titik kecil seperti at the station."
+   },
+   {
+    "q": "They arrived ___ the station just in time.",
+    "options": [
+     "at",
+     "in",
+     "to",
+     "on"
+    ],
+    "answer": 0,
+    "explain": "Stasiun sebagai titik tujuan memakai at. Arrive to tidak benar; arrive hanya diikuti in atau at."
+   },
+   {
+    "q": "The picture hangs ___ the wall above the sofa.",
+    "options": [
+     "into",
+     "at",
+     "on",
+     "in"
+    ],
+    "answer": 2,
+    "explain": "Benda yang menempel pada permukaan dinding memakai on the wall. In the wall berarti tertanam di dalam dinding."
+   },
+   {
+    "q": "There is a crack ___ the wall near the window.",
+    "options": [
+     "at",
+     "onto",
+     "in",
+     "on"
+    ],
+    "answer": 2,
+    "explain": "Retakan yang berada di dalam permukaan dinding dinyatakan in the wall. On the wall dipakai untuk benda yang digantung atau ditempel."
+   },
+   {
+    "q": "She sat ___ her mother and her father.",
+    "options": [
+     "among",
+     "through",
+     "between",
+     "across"
+    ],
+    "answer": 2,
+    "explain": "Between dipakai untuk posisi di antara dua orang. Among dipakai di tengah kelompok yang lebih dari dua."
+   },
+   {
+    "q": "The village is hidden ___ the mountains.",
+    "options": [
+     "among",
+     "between of",
+     "onto",
+     "across of"
+    ],
+    "answer": 0,
+    "explain": "Among the mountains berarti berada di tengah banyak gunung. Between hanya cocok untuk dua gunung tertentu."
+   },
+   {
+    "q": "He walked ___ the forest for two hours.",
+    "options": [
+     "through",
+     "across of",
+     "onto",
+     "between"
+    ],
+    "answer": 0,
+    "explain": "Through the forest berarti melewati bagian dalam hutan. Across lebih cocok untuk permukaan terbuka seperti lapangan atau jalan."
+   },
+   {
+    "q": "The river flows ___ the valley toward the sea.",
+    "options": [
+     "through",
+     "between of",
+     "onto",
+     "among"
+    ],
+    "answer": 0,
+    "explain": "Through the valley menunjukkan aliran melewati lembah. Onto berarti bergerak naik ke permukaan."
+   },
+   {
+    "q": "Please keep your phone ___ silent mode during class.",
+    "options": [
+     "into",
+     "in",
+     "at",
+     "on"
+    ],
+    "answer": 1,
+    "explain": "In silent mode adalah pola tetap untuk keadaan atau mode. On dipakai untuk permukaan atau hari, bukan mode."
+   },
+   {
+    "q": "The meeting is ___ progress, so please wait outside.",
+    "options": [
+     "at",
+     "in",
+     "by",
+     "on"
+    ],
+    "answer": 1,
+    "explain": "In progress berarti sedang berlangsung. On progress bukan ungkapan yang benar dalam bahasa Inggris."
+   },
+   {
+    "q": "She spoke ___ a soft voice so the baby would not wake.",
+    "options": [
+     "by",
+     "at",
+     "with",
+     "in"
+    ],
+    "answer": 3,
+    "explain": "In a soft voice adalah pola tetap untuk cara berbicara. With a soft voice terdengar tidak alami untuk keterangan cara ini."
+   },
+   {
+    "q": "He solved the problem ___ thinking carefully.",
+    "options": [
+     "from",
+     "with",
+     "by",
+     "at"
+    ],
+    "answer": 2,
+    "explain": "By diikuti gerund untuk menyatakan cara, seperti by thinking. With biasanya diikuti alat benda, bukan kegiatan."
+   },
+   {
+    "q": "The house was destroyed ___ fire last night.",
+    "options": [
+     "with",
+     "in",
+     "at",
+     "by"
+    ],
+    "answer": 3,
+    "explain": "By fire menunjukkan penyebab atau pelaku dalam kalimat pasif. With fire menekankan alat yang dipakai seseorang, bukan kejadian kebakaran."
+   },
+   {
+    "q": "We went to school ___ bus this morning.",
+    "options": [
+     "in a",
+     "by",
+     "with",
+     "on a"
+    ],
+    "answer": 1,
+    "explain": "Sarana transportasi umum tanpa artikel memakai by, seperti by bus. In a bus menekankan berada di dalam bus tertentu."
+   },
+   {
+    "q": "She traveled to Bali ___ plane.",
+    "options": [
+     "with",
+     "by",
+     "on a",
+     "in"
+    ],
+    "answer": 1,
+    "explain": "By plane adalah pola tetap untuk alat transportasi. On a plane bisa benar bila menyebut pesawat tertentu, tetapi pilihan on a saja tidak lengkap."
+   },
+   {
+    "q": "The children are playing ___ the yard.",
+    "options": [
+     "on",
+     "at",
+     "in",
+     "into"
+    ],
+    "answer": 2,
+    "explain": "In the yard berarti di dalam area halaman. Into menunjukkan gerakan masuk, bukan posisi bermain."
+   },
+   {
+    "q": "He threw the ball ___ the window and broke it.",
+    "options": [
+     "across",
+     "along",
+     "through",
+     "among"
+    ],
+    "answer": 2,
+    "explain": "Through the window berarti menembus jendela. Across the window tidak menunjukkan gerakan menembus kaca."
+   },
+   {
+    "q": "The cat is sleeping ___ the bed, so we cannot see it.",
+    "options": [
+     "under",
+     "onto",
+     "over",
+     "across"
+    ],
+    "answer": 0,
+    "explain": "Under the bed berarti di bawah tempat tidur sehingga tersembunyi. Over berarti di atasnya."
+   },
+   {
+    "q": "A lamp hangs ___ the dining table.",
+    "options": [
+     "into",
+     "below of",
+     "above",
+     "among"
+    ],
+    "answer": 2,
+    "explain": "Above menunjukkan posisi lebih tinggi tanpa menyentuh. Into menunjukkan gerakan masuk ke dalam meja, yang tidak masuk akal."
+   },
+   {
+    "q": "The temperature fell ___ zero last night.",
+    "options": [
+     "under of",
+     "among",
+     "across",
+     "below"
+    ],
+    "answer": 3,
+    "explain": "Below zero adalah ungkapan tetap untuk suhu di bawah nol. Under lebih sering untuk posisi fisik di bawah benda."
+   },
+   {
+    "q": "She is different ___ her twin sister.",
+    "options": [
+     "with",
+     "from",
+     "to of",
+     "than of"
+    ],
+    "answer": 1,
+    "explain": "Different from adalah pola baku. Different than terdengar informal dan different with tidak benar."
+   },
+   {
+    "q": "This phone is similar ___ the older model.",
+    "options": [
+     "as of",
+     "to",
+     "from",
+     "with"
+    ],
+    "answer": 1,
+    "explain": "Similar to adalah pasangan tetap yang berarti mirip dengan. Similar with dan similar from bukan pola yang benar."
+   },
+   {
+    "q": "The box ___ books on the floor is very heavy.",
+    "options": [
+     "by of",
+     "with of",
+     "from of",
+     "of"
+    ],
+    "answer": 3,
+    "explain": "Of books menjelaskan isi kotak, dan subjek utamanya the box yang tunggal. Frasa preposisi tidak mengubah subjek kalimat."
+   },
+   {
+    "q": "The students in the front row ___ very attentive today.",
+    "options": [
+     "are",
+     "has",
+     "is",
+     "was"
+    ],
+    "answer": 0,
+    "explain": "Subjeknya the students yang jamak, bukan row. Frasa in the front row hanya menjelaskan students, jadi kata kerjanya are."
+   },
+   {
+    "q": "In 'The garden behind the house is quiet', the phrase 'behind the house' functions as _____.",
+    "options": [
+     "an adverb phrase modifying 'quiet'",
+     "the subject of the sentence",
+     "the main verb phrase",
+     "an adjective phrase modifying 'garden'"
+    ],
+    "answer": 3,
+    "explain": "Frasa di belakang noun garden menjelaskan garden yang mana, jadi berfungsi sebagai adjektiva. Ia bukan subjek karena subjek utamanya adalah the garden."
+   },
+   {
+    "q": "In 'She spoke with great patience', the phrase 'with great patience' functions as _____.",
+    "options": [
+     "an adjective phrase modifying 'she'",
+     "the direct object of 'spoke'",
+     "the subject complement",
+     "an adverb phrase modifying 'spoke'"
+    ],
+    "answer": 3,
+    "explain": "Frasa with great patience menjawab bagaimana ia berbicara, jadi berfungsi sebagai adverbia cara. Frasa itu tidak menjelaskan she sebagai noun, melainkan kata kerja spoke."
+   },
+   {
+    "q": "In 'The woman in the corner smiled', what is the object of the preposition 'in'?",
+    "options": [
+     "the corner",
+     "the woman",
+     "smiled",
+     "quietly"
+    ],
+    "answer": 0,
+    "explain": "Objek preposisi adalah noun phrase sesudah in, yaitu the corner. The woman adalah subjek kalimat, bukan objek preposisi."
+   },
+   {
+    "q": "Which sentence contains a prepositional phrase that tells when something happens?",
+    "options": [
+     "The book on the table is new.",
+     "We will leave after breakfast.",
+     "The girl with the red bag is Ana.",
+     "The road to the village is narrow."
+    ],
+    "answer": 1,
+    "explain": "After breakfast menjelaskan kapan kami berangkat, jadi frasa adverbia waktu. Tiga pilihan lain frasanya menjelaskan noun, seperti book, girl, dan road."
+   },
+   {
+    "q": "In 'We left before sunrise', which word is the preposition?",
+    "options": [
+     "sunrise",
+     "left",
+     "before",
+     "we"
+    ],
+    "answer": 2,
+    "explain": "Before menghubungkan tindakan left dengan waktu sunrise dan diikuti objek sunrise. Sunrise adalah objeknya, sedangkan left adalah kata kerja utama."
+   },
+   {
+    "q": "Which group of words is NOT a prepositional phrase?",
+    "options": [
+     "during the break",
+     "with her friends",
+     "near the gate",
+     "because she was tired"
+    ],
+    "answer": 3,
+    "explain": "Because she was tired adalah klausa karena punya subjek she dan kata kerja was. Pilihan lain hanya preposisi plus objek tanpa kata kerja utama."
+   },
+   {
+    "q": "In 'The road to the village is narrow', the phrase 'to the village' modifies _____.",
+    "options": [
+     "the noun 'road'",
+     "the verb 'is'",
+     "the adjective 'narrow'",
+     "the whole clause as a time phrase"
+    ],
+    "answer": 0,
+    "explain": "To the village diletakkan sesudah road dan menunjukkan jalan yang mana. Karena menjelaskan noun, fungsinya adjektiva, bukan keterangan waktu."
+   },
+   {
+    "q": "In 'He arrived after lunch', the phrase 'after lunch' modifies _____.",
+    "options": [
+     "the verb 'arrived'",
+     "the noun 'lunch'",
+     "the pronoun 'he' as a noun modifier",
+     "the subject as its main noun"
+    ],
+    "answer": 0,
+    "explain": "After lunch menjawab kapan ia tiba, jadi menjelaskan kata kerja arrived. Lunch justru menjadi objek preposisi after."
+   },
+   {
+    "q": "In 'She was angry about the delay', what is the object of 'about'?",
+    "options": [
+     "she",
+     "the delay",
+     "angry",
+     "was"
+    ],
+    "answer": 1,
+    "explain": "Objek preposisi about adalah the delay yang terletak sesudahnya. Angry adalah kata sifat yang diikuti pola angry about."
+   },
+   {
+    "q": "Which phrase has a gerund as the object of a preposition?",
+    "options": [
+     "without saying a word",
+     "without to say a word",
+     "without say a word",
+     "without said a word"
+    ],
+    "answer": 0,
+    "explain": "Sesudah preposisi without, kata kerja harus gerund saying. Bentuk to say, say, dan said tidak dapat menjadi objek preposisi dalam pola ini."
+   },
+   {
+    "q": "In 'A cup of tea is on the tray', the phrase 'of tea' mainly explains _____.",
+    "options": [
+     "the verb 'is'",
+     "the noun 'tray'",
+     "when the action happens",
+     "the noun 'cup'"
+    ],
+    "answer": 3,
+    "explain": "Of tea menjelaskan isi cup, jadi frasa adjektiva sesudah noun. Frasa tempatnya adalah on the tray, bukan of tea."
+   },
+   {
+    "q": "In 'The shoes under the stairs are wet', which phrase tells where the shoes are?",
+    "options": [
+     "are wet",
+     "under the stairs",
+     "the shoes are",
+     "wet"
+    ],
+    "answer": 1,
+    "explain": "Under the stairs adalah preposisi under plus objek the stairs yang menunjukkan tempat. Are wet adalah predikat kalimat, bukan frasa preposisi."
+   },
+   {
+    "q": "She was born ___ May 2012.",
+    "options": [
+     "on",
+     "at",
+     "in",
+     "by"
+    ],
+    "answer": 2,
+    "explain": "Bulan dan tahun memakai in, seperti in May 2012. On dipakai untuk tanggal lengkap, sedangkan at untuk jam."
+   },
+   {
+    "q": "Our appointment is ___ 12 March.",
+    "options": [
+     "in",
+     "at",
+     "by",
+     "on"
+    ],
+    "answer": 3,
+    "explain": "Tanggal tertentu memakai on, seperti on 12 March. In hanya dipakai bila yang disebut bulan atau tahun saja."
+   },
+   {
+    "q": "The class starts ___ half past seven.",
+    "options": [
+     "in",
+     "at",
+     "on",
+     "during"
+    ],
+    "answer": 1,
+    "explain": "Jam tertentu adalah titik waktu sehingga memakai at. During harus diikuti masa atau acara, bukan jam mulai."
+   },
+   {
+    "q": "We usually exercise ___ (choose the best form) the morning.",
+    "options": [
+     "on",
+     "at",
+     "in",
+     "by"
+    ],
+    "answer": 2,
+    "explain": "Bagian hari seperti the morning memakai in. Pengecualian tetapnya at night dan on untuk hari, misalnya on Monday morning."
+   },
+   {
+    "q": "Please open your book ___ page twenty.",
+    "options": [
+     "in",
+     "on",
+     "at",
+     "into"
+    ],
+    "answer": 1,
+    "explain": "Halaman buku memakai on, seperti on page twenty. In the book berarti di dalam isi buku secara umum, bukan halaman tertentu."
+   },
+   {
+    "q": "They are waiting ___ the bus stop.",
+    "options": [
+     "in",
+     "on",
+     "at",
+     "into"
+    ],
+    "answer": 2,
+    "explain": "Bus stop diperlakukan sebagai titik lokasi sehingga memakai at. Into menunjukkan gerakan masuk, padahal kalimatnya menunjukkan posisi menunggu."
+   },
+   {
+    "q": "He lives ___ Surabaya with his family.",
+    "options": [
+     "at",
+     "in",
+     "on",
+     "to"
+    ],
+    "answer": 1,
+    "explain": "Kota sebagai wilayah tempat tinggal memakai in. At lebih cocok untuk titik kecil seperti at the station."
+   },
+   {
+    "q": "The meeting will be held ___ Friday afternoon.",
+    "options": [
+     "in",
+     "on",
+     "at",
+     "into"
+    ],
+    "answer": 1,
+    "explain": "Bila ada nama hari, preposisinya on meskipun diikuti afternoon. In the afternoon dipakai tanpa nama hari."
+   },
+   {
+    "q": "She is ___ home now, so you can call her.",
+    "options": [
+     "at",
+     "in",
+     "on",
+     "to"
+    ],
+    "answer": 0,
+    "explain": "At home adalah ungkapan tetap untuk berada di rumah. To home tidak dipakai sesudah is karena tidak ada gerakan menuju."
+   },
+   {
+    "q": "A note is stuck ___ the fridge door.",
+    "options": [
+     "on",
+     "in",
+     "at",
+     "into"
+    ],
+    "answer": 0,
+    "explain": "Catatan menempel pada permukaan pintu kulkas, jadi on. Into berarti masuk ke bagian dalam, berlawanan dengan menempel di permukaan."
+   },
+   {
+    "q": "He is waiting ___ the entrance of the building.",
+    "options": [
+     "in",
+     "on",
+     "at",
+     "into"
+    ],
+    "answer": 2,
+    "explain": "Entrance sebagai titik pertemuan memakai at. In menekankan berada di dalam area, sedangkan kalimat ini menunjuk titik pintu masuk."
+   },
+   {
+    "q": "Her birthday falls ___ 5 June every year.",
+    "options": [
+     "in",
+     "on",
+     "at",
+     "by"
+    ],
+    "answer": 1,
+    "explain": "Tanggal 5 June memakai on karena harinya spesifik. In June dipakai bila tanggalnya tidak disebutkan."
+   },
+   {
+    "q": "I will have finished the work ___ five o'clock.",
+    "options": [
+     "until",
+     "during",
+     "by",
+     "since"
+    ],
+    "answer": 2,
+    "explain": "By five o'clock berarti selesai paling lambat pukul lima. Until berarti kegiatan berlangsung terus sampai pukul lima, bukan batas selesai."
+   },
+   {
+    "q": "Stay here ___ the rain stops.",
+    "options": [
+     "by",
+     "during",
+     "since",
+     "until"
+    ],
+    "answer": 3,
+    "explain": "Until diikuti klausa the rain stops untuk menunjukkan batas akhir menunggu. During harus diikuti noun, bukan klausa lengkap."
+   },
+   {
+    "q": "She fell asleep ___ the flight to Bali.",
+    "options": [
+     "by",
+     "until",
+     "since",
+     "during"
+    ],
+    "answer": 3,
+    "explain": "During diikuti noun the flight dan berarti selama penerbangan. Until the flight akan berarti sampai penerbangan dimulai, berbeda maksudnya."
+   },
+   {
+    "q": "The office is open from nine ___ five.",
+    "options": [
+     "until",
+     "by",
+     "during",
+     "since"
+    ],
+    "answer": 0,
+    "explain": "Pasangan from nine until five menunjukkan rentang jam buka. By five berarti paling lambat pukul lima untuk menyelesaikan sesuatu."
+   },
+   {
+    "q": "___ the time we arrived, the film had already started.",
+    "options": [
+     "Until",
+     "By",
+     "During",
+     "Since"
+    ],
+    "answer": 1,
+    "explain": "By the time adalah ungkapan tetap yang berarti pada saat atau sebelum waktu itu. During the time dan since the time tidak membentuk pola ini."
+   },
+   {
+    "q": "He read a novel ___ the long journey.",
+    "options": [
+     "during",
+     "while",
+     "by",
+     "until"
+    ],
+    "answer": 0,
+    "explain": "During diikuti noun phrase the long journey. While harus diikuti klausa, misalnya while we were travelling."
+   },
+   {
+    "q": "Wait here ___ I return with the key.",
+    "options": [
+     "by",
+     "during",
+     "until",
+     "since"
+    ],
+    "answer": 2,
+    "explain": "Until I return menunjukkan menunggu sampai saya kembali. During tidak bisa diikuti klausa I return."
+   },
+   {
+    "q": "The report must be ready ___ tomorrow morning.",
+    "options": [
+     "until",
+     "during",
+     "since",
+     "by"
+    ],
+    "answer": 3,
+    "explain": "By tomorrow morning menetapkan batas waktu kesiapan laporan. Until tomorrow morning akan berarti keadaan siap berlangsung terus sampai besok pagi."
+   },
+   {
+    "q": "The shop stays open ___ nine in the evening.",
+    "options": [
+     "by",
+     "until",
+     "during",
+     "since"
+    ],
+    "answer": 1,
+    "explain": "Until nine menunjukkan toko tetap buka sampai pukul sembilan. By nine berarti paling lambat pukul sembilan, cocok untuk batas selesai."
+   },
+   {
+    "q": "He climbed ___ the ladder to reach the roof.",
+    "options": [
+     "across",
+     "through",
+     "along",
+     "up"
+    ],
+    "answer": 3,
+    "explain": "Up the ladder menunjukkan gerakan naik menuju atap. Along berarti menyusuri sisi tangga, bukan menaikinya."
+   },
+   {
+    "q": "The bird flew ___ the mountain and landed on the other side.",
+    "options": [
+     "under",
+     "into",
+     "over",
+     "among"
+    ],
+    "answer": 2,
+    "explain": "Over menunjukkan gerakan melintasi bagian atas gunung ke sisi lain. Among berarti berada di tengah kelompok, bukan melintasi satu gunung."
+   },
+   {
+    "q": "The children jumped ___ the pool with a loud splash.",
+    "options": [
+     "onto",
+     "at",
+     "into",
+     "along"
+    ],
+    "answer": 2,
+    "explain": "Into menunjukkan gerakan masuk ke air kolam. Onto berarti ke permukaan, padahal mereka masuk ke dalam air."
+   },
+   {
+    "q": "She walked ___ the station but stopped before reaching it.",
+    "options": [
+     "towards",
+     "to",
+     "into",
+     "onto"
+    ],
+    "answer": 0,
+    "explain": "Towards menunjukkan arah menuju stasiun tanpa menyatakan sudah sampai. To biasanya memberi kesan tujuan tercapai, bertentangan dengan stopped before reaching it."
+   },
+   {
+    "q": "He jumped ___ the wall and ran away.",
+    "options": [
+     "into",
+     "onto",
+     "off",
+     "along"
+    ],
+    "answer": 2,
+    "explain": "Off the wall berarti turun atau melompat menjauhi permukaan tembok. Onto justru berarti naik ke atas tembok."
+   },
+   {
+    "q": "We drove ___ the coast for several miles.",
+    "options": [
+     "along",
+     "across",
+     "into",
+     "among"
+    ],
+    "answer": 0,
+    "explain": "Along the coast berarti menyusuri garis pantai. Across berarti menyeberang dari satu sisi ke sisi lain."
+   },
+   {
+    "q": "The bus went ___ the school without stopping.",
+    "options": [
+     "past",
+     "into",
+     "onto",
+     "across"
+    ],
+    "answer": 0,
+    "explain": "Past the school berarti melewati sekolah dan terus berjalan. Into the school berarti masuk ke area atau gedung sekolah."
+   },
+   {
+    "q": "The ball rolled ___ the hill to the bottom.",
+    "options": [
+     "across",
+     "through",
+     "down",
+     "among"
+    ],
+    "answer": 2,
+    "explain": "Down the hill menunjukkan gerakan turun menuju bagian bawah. Across berarti melintasi permukaan dari sisi ke sisi."
+   },
+   {
+    "q": "They walked ___ the lake and returned to their starting point.",
+    "options": [
+     "around",
+     "across",
+     "through",
+     "into"
+    ],
+    "answer": 0,
+    "explain": "Around the lake berarti mengelilingi danau sampai kembali ke titik awal. Across the lake berarti menyeberanginya, bukan mengelilinginya."
+   },
+   {
+    "q": "Please listen ___ the teacher carefully.",
+    "options": [
+     "at",
+     "on",
+     "for",
+     "to"
+    ],
+    "answer": 3,
+    "explain": "Listen selalu diikuti to untuk orang atau hal yang didengarkan. Listen for berarti memasang telinga menunggu bunyi tertentu."
+   },
+   {
+    "q": "We are waiting ___ the bus at the corner.",
+    "options": [
+     "to",
+     "for",
+     "at",
+     "on"
+    ],
+    "answer": 1,
+    "explain": "Wait for berarti menunggu sesuatu yang diharapkan datang. Wait at menunjukkan tempat menunggu, bukan bus yang ditunggu."
+   },
+   {
+    "q": "This dictionary belongs ___ the school library.",
+    "options": [
+     "with",
+     "of",
+     "from",
+     "to"
+    ],
+    "answer": 3,
+    "explain": "Belong to menunjukkan kepemilikan atau asal kelompok. Belong with berarti cocok ditempatkan bersama sesuatu, bukan dimiliki."
+   },
+   {
+    "q": "I agree ___ you about this plan.",
+    "options": [
+     "to",
+     "with",
+     "on",
+     "at"
+    ],
+    "answer": 1,
+    "explain": "Agree with dipakai untuk orang yang pendapatnya disetujui. Agree to dipakai untuk menyetujui usul atau rencana."
+   },
+   {
+    "q": "Which sentence is correct?",
+    "options": [
+     "We discussed about the plan yesterday.",
+     "We discussed on the plan yesterday.",
+     "We discussed the plan yesterday.",
+     "We discussed for the plan yesterday."
+    ],
+    "answer": 2,
+    "explain": "Discuss adalah kata kerja transitif yang langsung diikuti objek the plan. Karena itu discuss about tidak diperlukan dan dianggap salah."
+   },
+   {
+    "q": "I cannot find my keys, so I am looking ___ them.",
+    "options": [
+     "at",
+     "for",
+     "on",
+     "to"
+    ],
+    "answer": 1,
+    "explain": "Look for berarti mencari sesuatu yang hilang. Look at berarti memandang sesuatu yang sudah terlihat."
+   },
+   {
+    "q": "She looks ___ her younger brother while their parents work.",
+    "options": [
+     "at",
+     "after",
+     "for",
+     "to"
+    ],
+    "answer": 1,
+    "explain": "Look after berarti merawat atau menjaga seseorang. Look for berarti mencari, sedangkan look at berarti memandang."
+   },
+   {
+    "q": "He paid ___ the meal with his card.",
+    "options": [
+     "for",
+     "at",
+     "on",
+     "with"
+    ],
+    "answer": 0,
+    "explain": "Pay for diikuti barang atau layanan yang dibayar. Pay with menunjukkan alat pembayaran, seperti with his card."
+   },
+   {
+    "q": "If you need help, ask ___ it politely.",
+    "options": [
+     "to",
+     "at",
+     "for",
+     "on"
+    ],
+    "answer": 2,
+    "explain": "Ask for berarti meminta sesuatu. Ask to harus diikuti kata kerja dan berarti meminta izin atau meminta untuk melakukan sesuatu."
+   },
+   {
+    "q": "After a long discussion, they arrived ___ a decision.",
+    "options": [
+     "in",
+     "on",
+     "at",
+     "to"
+    ],
+    "answer": 2,
+    "explain": "Arrive at a decision adalah ungkapan tetap untuk mencapai keputusan. Arrive in dipakai untuk kota atau negara, bukan keputusan."
+   },
+   {
+    "q": "The course consists ___ three main parts.",
+    "options": [
+     "of",
+     "from",
+     "with",
+     "in"
+    ],
+    "answer": 0,
+    "explain": "Consist of berarti terdiri dari bagian-bagian. Consist from bukan pola baku untuk menyatakan komposisi."
+   },
+   {
+    "q": "Careless driving can result ___ serious accidents.",
+    "options": [
+     "in",
+     "from",
+     "of",
+     "to"
+    ],
+    "answer": 0,
+    "explain": "Result in berarti mengakibatkan, jadi kecelakaan adalah hasilnya. Result from berarti disebabkan oleh, arah hubungannya terbalik."
+   },
+   {
+    "q": "She is recovering ___ a long illness.",
+    "options": [
+     "of",
+     "with",
+     "to",
+     "from"
+    ],
+    "answer": 3,
+    "explain": "Recover from berarti pulih dari penyakit atau keadaan buruk. Recover of dan recover with bukan pasangan yang benar."
+   },
+   {
+    "q": "The guard prevented him ___ entering the building.",
+    "options": [
+     "to",
+     "from",
+     "of",
+     "with"
+    ],
+    "answer": 1,
+    "explain": "Prevent someone from doing something adalah pola tetap untuk mencegah. Sesudah from, kata kerja memakai bentuk entering."
+   },
+   {
+    "q": "The police accused the man ___ stealing the phone.",
+    "options": [
+     "for",
+     "with",
+     "about",
+     "of"
+    ],
+    "answer": 3,
+    "explain": "Accuse someone of something adalah pola baku untuk menuduh. Accuse for tidak dipakai dalam pola tuduhan ini."
+   },
+   {
+    "q": "We congratulated her ___ winning the competition.",
+    "options": [
+     "for",
+     "about",
+     "on",
+     "with"
+    ],
+    "answer": 2,
+    "explain": "Congratulate someone on something adalah pasangan tetap untuk memberi selamat. Congratulate for sering terdengar, tetapi bentuk bakunya on."
+   },
+   {
+    "q": "Thank you ___ helping me carry these books.",
+    "options": [
+     "to",
+     "of",
+     "with",
+     "for"
+    ],
+    "answer": 3,
+    "explain": "Thank someone for something atau for doing something adalah pola tetap. Thank to tidak dipakai untuk alasan terima kasih."
+   },
+   {
+    "q": "You can rely ___ your friends in difficult times.",
+    "options": [
+     "to",
+     "with",
+     "from",
+     "on"
+    ],
+    "answer": 3,
+    "explain": "Rely on berarti mengandalkan seseorang. Rely to dan rely with bukan kolokasi yang benar."
+   },
+   {
+    "q": "He insisted ___ paying for everyone's dinner.",
+    "options": [
+     "to",
+     "in",
+     "on",
+     "at"
+    ],
+    "answer": 2,
+    "explain": "Insist on diikuti gerund paying untuk bersikeras melakukan sesuatu. Insist to pay bukan pola baku."
+   },
+   {
+    "q": "She succeeded ___ passing the difficult exam.",
+    "options": [
+     "at",
+     "in",
+     "on",
+     "to"
+    ],
+    "answer": 1,
+    "explain": "Succeed in diikuti gerund untuk berhasil melakukan sesuatu. Succeed at bisa untuk bidang, tetapi sebelum gerund passing pola bakunya in."
+   },
+   {
+    "q": "Our picnic plan depends ___ the weather tomorrow.",
+    "options": [
+     "from",
+     "on",
+     "with",
+     "to"
+    ],
+    "answer": 1,
+    "explain": "Depend on adalah pasangan tetap yang berarti bergantung pada. Depend from dan depend to tidak benar."
+   },
+   {
+    "q": "Who is responsible ___ locking the door tonight?",
+    "options": [
+     "for",
+     "of",
+     "to",
+     "with"
+    ],
+    "answer": 0,
+    "explain": "Responsible for diikuti tugas atau gerund locking. Responsible to dipakai untuk orang atau pihak yang menjadi atasan."
+   },
+   {
+    "q": "This ring is made ___ gold and still looks like gold.",
+    "options": [
+     "from",
+     "with",
+     "by",
+     "of"
+    ],
+    "answer": 3,
+    "explain": "Made of dipakai bila bahan asal masih tampak, seperti emas pada cincin. Made from dipakai bila bahan berubah bentuk secara total."
+   },
+   {
+    "q": "Wine is made ___ grapes through fermentation.",
+    "options": [
+     "from",
+     "of",
+     "with",
+     "by"
+    ],
+    "answer": 0,
+    "explain": "Made from dipakai karena anggur berubah menjadi wine. Made of akan menyiratkan anggurnya masih tampak sebagai bahan utuh."
+   },
+   {
+    "q": "He is capable ___ solving the problem alone.",
+    "options": [
+     "to",
+     "for",
+     "with",
+     "of"
+    ],
+    "answer": 3,
+    "explain": "Capable of diikuti gerund solving. Capable to solve bukan pola yang benar, berbeda dengan able to solve."
+   },
+   {
+    "q": "Bali is famous ___ its beautiful beaches.",
+    "options": [
+     "with",
+     "of",
+     "for",
+     "by"
+    ],
+    "answer": 2,
+    "explain": "Famous for menunjukkan hal yang membuat tempat itu terkenal. Famous with dan famous of bukan pasangan tetapnya."
+   },
+   {
+    "q": "Are you satisfied ___ the result of the test?",
+    "options": [
+     "with",
+     "of",
+     "from",
+     "at"
+    ],
+    "answer": 0,
+    "explain": "Satisfied with adalah pola tetap untuk puas terhadap hasil. Satisfied of dan satisfied from tidak dipakai."
+   },
+   {
+    "q": "The main advantage ___ living near school is saving time.",
+    "options": [
+     "of",
+     "to",
+     "for",
+     "with"
+    ],
+    "answer": 0,
+    "explain": "Advantage of diikuti gerund atau noun untuk keuntungan dari suatu keadaan. Advantage to biasanya muncul dalam pola advantage to someone."
+   },
+   {
+    "q": "We need a solution ___ this traffic problem.",
+    "options": [
+     "of",
+     "to",
+     "for",
+     "with"
+    ],
+    "answer": 1,
+    "explain": "Solution to adalah pasangan tetap untuk penyelesaian masalah. Solution of terdengar seperti milik, bukan jawaban atas masalah."
+   },
+   {
+    "q": "There has been a sharp increase ___ food prices.",
+    "options": [
+     "of",
+     "to",
+     "in",
+     "for"
+    ],
+    "answer": 2,
+    "explain": "Increase in dipakai untuk kenaikan pada harga atau jumlah. Increase of biasanya diikuti besar kenaikannya, misalnya an increase of ten percent."
+   },
+   {
+    "q": "The demand ___ tickets was higher than expected.",
+    "options": [
+     "of",
+     "to",
+     "for",
+     "with"
+    ],
+    "answer": 2,
+    "explain": "Demand for menunjukkan permintaan terhadap barang atau layanan. Demand of berarti tuntutan dari pihak tertentu, berbeda maksudnya."
+   },
+   {
+    "q": "The reason ___ the delay was heavy traffic.",
+    "options": [
+     "of",
+     "to",
+     "with",
+     "for"
+    ],
+    "answer": 3,
+    "explain": "Reason for diikuti noun the delay untuk alasan suatu kejadian. Reason of the delay bukan pola baku."
+   },
+   {
+    "q": "The number of students in the class ___ thirty.",
+    "options": [
+     "are",
+     "is",
+     "were",
+     "have"
+    ],
+    "answer": 1,
+    "explain": "Subjeknya the number yang tunggal, sedangkan of students hanya frasa penjelas. Karena itu kata kerjanya is, bukan are yang mengikuti students."
+   }
+  ]
+ }
+}

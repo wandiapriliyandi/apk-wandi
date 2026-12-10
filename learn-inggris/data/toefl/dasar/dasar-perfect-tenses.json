@@ -1,0 +1,899 @@
+{
+  "id": "dasar-perfect-tenses",
+  "section": "Tenses",
+  "title": "Perfect Tenses",
+  "subtitle": "Present, past, dan future perfect serta durasi",
+  "minutes": 15,
+  "lesson": {
+    "intro": "Perfect tenses menghubungkan satu kejadian dengan titik waktu lain: sekarang, masa lampau, atau masa mendatang.",
+    "points": [
+      {
+        "h": "Present perfect",
+        "body": "Pengalaman atau hasil yang relevan sekarang. Polanya have/has + bentuk ketiga, tanpa waktu lampau tertentu.",
+        "example": "I have visited Yogyakarta twice. (Saya sudah dua kali ke Yogyakarta.)"
+      },
+      {
+        "h": "Present perfect continuous",
+        "body": "Kegiatan yang mulai di masa lampau dan masih berlangsung atau baru berhenti. Polanya have/has been + -ing.",
+        "example": "She has been studying since morning. (Dia belajar sejak pagi.)"
+      },
+      {
+        "h": "Past perfect",
+        "body": "Kejadian yang selesai sebelum kejadian lampau lain. Polanya had + bentuk ketiga.",
+        "example": "We had eaten before the guests came. (Kami sudah makan sebelum tamu datang.)"
+      },
+      {
+        "h": "Future perfect",
+        "body": "Kejadian yang selesai sebelum batas mendatang. Polanya will have + bentuk ketiga.",
+        "example": "By 2027, he will have graduated. (Pada 2027, dia sudah lulus.)"
+      },
+      {
+        "h": "For dan since",
+        "body": "For diikuti lama waktu, since diikuti titik awal. Keduanya sering bersama perfect tenses.",
+        "example": "I have lived here for five years, since 2021. (Saya tinggal di sini lima tahun, sejak 2021.)"
+      }
+    ],
+    "tips": [
+      "Jangan memakai present perfect bersama yesterday atau last year.",
+      "Has untuk he/she/it, have untuk subjek lain.",
+      "Bentuk ketiga harus hafal: go-went-gone, write-wrote-written."
+    ],
+    "comparisons": [
+      {
+        "title": "Present perfect vs simple past",
+        "left": "Present perfect: I have lost my key. (hasil sekarang)",
+        "right": "Simple past: I lost my key yesterday. (waktu tertentu selesai)",
+        "note": "Yesterday memaksa simple past; present perfect tidak boleh ditempel waktu lampau tertentu."
+      },
+      {
+        "title": "Have been vs have gone",
+        "left": "Have been to Bali. (pernah pergi, sudah kembali)",
+        "right": "Has gone to Bali. (pergi, belum kembali)",
+        "note": "Been menekankan pengalaman; gone menekankan orangnya masih di sana/pergi."
+      },
+      {
+        "title": "Present perfect vs present perfect continuous",
+        "left": "I have read the book. (selesai, hasil)",
+        "right": "I have been reading the book. (proses/durasi)",
+        "note": "Bentuk continuous menekankan kegiatan dan lama berlangsung, bukan hasil akhir."
+      },
+      {
+        "title": "For vs since",
+        "left": "For five years. (lama waktu)",
+        "right": "Since 2021. (titik awal)",
+        "note": "For menjawab berapa lama; since menjawab mulai kapan."
+      }
+    ]
+  },
+  "test": {
+    "kind": "mcq",
+    "instructions": "Pilih jawaban yang paling tepat. Soal bertingkat dari dasar ke lebih sulit.",
+    "questions": [
+      {
+        "q": "I ___ this film before.",
+        "options": [
+          "have seen",
+          "saw last night ago",
+          "see yesterday",
+          "seeing"
+        ],
+        "answer": 0,
+        "explain": "Pengalaman tanpa waktu tertentu: have seen. Bedakan dengan pengecoh terdekatnya: bentuk lain mengubah makna waktu, status kejadian, atau pola yang dituntut kata sebelumnya, jadi tidak cocok dengan konteks soal."
+      },
+      {
+        "q": "She ___ her keys; she cannot enter.",
+        "options": [
+          "lose yesterday",
+          "losing",
+          "has lost",
+          "loses last night"
+        ],
+        "answer": 2,
+        "explain": "Hasil relevan sekarang: has lost. Bedakan dengan pengecoh terdekatnya: bentuk lain mengubah makna waktu, status kejadian, atau pola yang dituntut kata sebelumnya, jadi tidak cocok dengan konteks soal."
+      },
+      {
+        "q": "They ___ in this city since 2020.",
+        "options": [
+          "have lived",
+          "live yesterday",
+          "lived ago only",
+          "lives"
+        ],
+        "answer": 0,
+        "explain": "Since 2020 memakai present perfect. Bedakan dengan pengecoh terdekatnya: bentuk lain mengubah makna waktu, status kejadian, atau pola yang dituntut kata sebelumnya, jadi tidak cocok dengan konteks soal."
+      },
+      {
+        "q": "He has worked here ___ ten years.",
+        "options": [
+          "since",
+          "from ago",
+          "for",
+          "at"
+        ],
+        "answer": 2,
+        "explain": "Lama waktu memakai for. Bedakan dengan pengecoh terdekatnya: bentuk lain mengubah makna waktu, status kejadian, atau pola yang dituntut kata sebelumnya, jadi tidak cocok dengan konteks soal."
+      },
+      {
+        "q": "We have known each other ___ childhood.",
+        "options": [
+          "until yesterday",
+          "for",
+          "since",
+          "ago"
+        ],
+        "answer": 2,
+        "explain": "Titik awal memakai since. Bedakan dengan pengecoh terdekatnya: bentuk lain mengubah makna waktu, status kejadian, atau pola yang dituntut kata sebelumnya, jadi tidak cocok dengan konteks soal."
+      },
+      {
+        "q": "___ you ever eaten sushi?",
+        "options": [
+          "Do yesterday",
+          "Have",
+          "Did yesterday ever",
+          "Has"
+        ],
+        "answer": 1,
+        "explain": "Pengalaman ever memakai Have you ever. Bedakan dengan pengecoh terdekatnya: bentuk lain mengubah makna waktu, status kejadian, atau pola yang dituntut kata sebelumnya, jadi tidak cocok dengan konteks soal."
+      },
+      {
+        "q": "She has just ___ her homework.",
+        "options": [
+          "finishes",
+          "finishing",
+          "finish",
+          "finished"
+        ],
+        "answer": 3,
+        "explain": "Has + bentuk ketiga: finished. Bedakan dengan pengecoh terdekatnya: bentuk lain mengubah makna waktu, status kejadian, atau pola yang dituntut kata sebelumnya, jadi tidak cocok dengan konteks soal."
+      },
+      {
+        "q": "I have not ___ him today.",
+        "options": [
+          "seen",
+          "see",
+          "seeing",
+          "saw"
+        ],
+        "answer": 0,
+        "explain": "Have not + bentuk ketiga: seen. Bedakan dengan pengecoh terdekatnya: bentuk lain mengubah makna waktu, status kejadian, atau pola yang dituntut kata sebelumnya, jadi tidak cocok dengan konteks soal."
+      },
+      {
+        "q": "It ___ raining since morning, and it is still raining.",
+        "options": [
+          "has been",
+          "was ago",
+          "be",
+          "is yesterday"
+        ],
+        "answer": 0,
+        "explain": "Masih berlangsung: has been raining. Bedakan dengan pengecoh terdekatnya: bentuk lain mengubah makna waktu, status kejadian, atau pola yang dituntut kata sebelumnya, jadi tidak cocok dengan konteks soal."
+      },
+      {
+        "q": "They have been waiting ___ two hours.",
+        "options": [
+          "ago",
+          "since",
+          "for",
+          "at"
+        ],
+        "answer": 2,
+        "explain": "Durasi dua jam memakai for. Bedakan dengan pengecoh terdekatnya: bentuk lain mengubah makna waktu, status kejadian, atau pola yang dituntut kata sebelumnya, jadi tidak cocok dengan konteks soal."
+      },
+      {
+        "q": "My hands are dirty because I ___ in the garden.",
+        "options": [
+          "works",
+          "work yesterday",
+          "have been working",
+          "worked ago"
+        ],
+        "answer": 2,
+        "explain": "Baru berhenti dan hasilnya terlihat: have been working. Bedakan dengan pengecoh terdekatnya: bentuk lain mengubah makna waktu, status kejadian, atau pola yang dituntut kata sebelumnya, jadi tidak cocok dengan konteks soal."
+      },
+      {
+        "q": "Before the bell rang, the teacher ___ the lesson.",
+        "options": [
+          "finish",
+          "had finished",
+          "finishes",
+          "has finish"
+        ],
+        "answer": 1,
+        "explain": "Selesai sebelum momen lampau: had finished. Bedakan dengan pengecoh terdekatnya: bentuk lain mengubah makna waktu, status kejadian, atau pola yang dituntut kata sebelumnya, jadi tidak cocok dengan konteks soal."
+      },
+      {
+        "q": "She had ___ the book before the discussion.",
+        "options": [
+          "reads",
+          "to read yesterday",
+          "reading",
+          "read"
+        ],
+        "answer": 3,
+        "explain": "Had + bentuk ketiga read. Bedakan dengan pengecoh terdekatnya: bentuk lain mengubah makna waktu, status kejadian, atau pola yang dituntut kata sebelumnya, jadi tidak cocok dengan konteks soal."
+      },
+      {
+        "q": "By next week, we ___ the assignment.",
+        "options": [
+          "complete yesterday",
+          "completed ago",
+          "completes",
+          "will have completed"
+        ],
+        "answer": 3,
+        "explain": "Future perfect: will have completed. Bedakan dengan pengecoh terdekatnya: bentuk lain mengubah makna waktu, status kejadian, atau pola yang dituntut kata sebelumnya, jadi tidak cocok dengan konteks soal."
+      },
+      {
+        "q": "By 2030, she ___ as a doctor for a decade.",
+        "options": [
+          "will have worked",
+          "worked ago",
+          "works yesterday",
+          "work"
+        ],
+        "answer": 0,
+        "explain": "Durasi sampai batas mendatang: will have worked. Bedakan dengan pengecoh terdekatnya: bentuk lain mengubah makna waktu, status kejadian, atau pola yang dituntut kata sebelumnya, jadi tidak cocok dengan konteks soal."
+      },
+      {
+        "q": "He ___ already eaten when I called.",
+        "options": [
+          "is",
+          "have",
+          "has",
+          "had"
+        ],
+        "answer": 3,
+        "explain": "Lebih dulu dari telepon lampau: had. Bedakan dengan pengecoh terdekatnya: bentuk lain mengubah makna waktu, status kejadian, atau pola yang dituntut kata sebelumnya, jadi tidak cocok dengan konteks soal."
+      },
+      {
+        "q": "I have lived here ___ 2019.",
+        "options": [
+          "from yesterday",
+          "ago",
+          "since",
+          "for"
+        ],
+        "answer": 2,
+        "explain": "Tahun awal memakai since. Bedakan dengan pengecoh terdekatnya: bentuk lain mengubah makna waktu, status kejadian, atau pola yang dituntut kata sebelumnya, jadi tidak cocok dengan konteks soal."
+      },
+      {
+        "q": "She has ___ to the market; she is not home now.",
+        "options": [
+          "been",
+          "gone",
+          "go",
+          "went"
+        ],
+        "answer": 1,
+        "explain": "Pergi dan belum kembali: has gone. Bedakan dengan pengecoh terdekatnya: bentuk lain mengubah makna waktu, status kejadian, atau pola yang dituntut kata sebelumnya, jadi tidak cocok dengan konteks soal."
+      },
+      {
+        "q": "I have ___ to Bali three times.",
+        "options": [
+          "gone",
+          "go",
+          "been",
+          "went"
+        ],
+        "answer": 2,
+        "explain": "Pengalaman pergi dan kembali: have been. Bedakan dengan pengecoh terdekatnya: bentuk lain mengubah makna waktu, status kejadian, atau pola yang dituntut kata sebelumnya, jadi tidak cocok dengan konteks soal."
+      },
+      {
+        "q": "They have not finished ___.",
+        "options": [
+          "already",
+          "ago",
+          "yet",
+          "yesterday"
+        ],
+        "answer": 2,
+        "explain": "Kalimat negatif present perfect memakai yet. Bedakan dengan pengecoh terdekatnya: bentuk lain mengubah makna waktu, status kejadian, atau pola yang dituntut kata sebelumnya, jadi tidak cocok dengan konteks soal."
+      },
+      {
+        "q": "Have you finished your work ___?",
+        "options": [
+          "last night",
+          "ago",
+          "yesterday",
+          "yet"
+        ],
+        "answer": 3,
+        "explain": "Pertanyaan present perfect memakai yet. Bedakan dengan pengecoh terdekatnya: bentuk lain mengubah makna waktu, status kejadian, atau pola yang dituntut kata sebelumnya, jadi tidak cocok dengan konteks soal."
+      },
+      {
+        "q": "She ___ never tried spicy food.",
+        "options": [
+          "has",
+          "do",
+          "have",
+          "is"
+        ],
+        "answer": 0,
+        "explain": "She memakai has. Bedakan dengan pengecoh terdekatnya: bentuk lain mengubah makna waktu, status kejadian, atau pola yang dituntut kata sebelumnya, jadi tidak cocok dengan konteks soal."
+      },
+      {
+        "q": "The students had been ___ before the teacher arrived.",
+        "options": [
+          "studying",
+          "studied yesterday",
+          "study",
+          "studies"
+        ],
+        "answer": 0,
+        "explain": "Had been + -ing: studying. Bedakan dengan pengecoh terdekatnya: bentuk lain mengubah makna waktu, status kejadian, atau pola yang dituntut kata sebelumnya, jadi tidak cocok dengan konteks soal."
+      },
+      {
+        "q": "By the time the sun sets, we ___ home.",
+        "options": [
+          "arrives",
+          "will have arrived",
+          "arrive yesterday",
+          "arrived ago"
+        ],
+        "answer": 1,
+        "explain": "Selesai sebelum matahari terbenam: will have arrived. Bedakan dengan pengecoh terdekatnya: bentuk lain mengubah makna waktu, status kejadian, atau pola yang dituntut kata sebelumnya, jadi tidak cocok dengan konteks soal."
+      },
+      {
+        "q": "He has broken his leg, so he ___ walk now.",
+        "options": [
+          "cannot",
+          "can ago",
+          "could yesterday",
+          "must yesterday"
+        ],
+        "answer": 0,
+        "explain": "Hasil sekarang: cannot walk. Bedakan dengan pengecoh terdekatnya: bentuk lain mengubah makna waktu, status kejadian, atau pola yang dituntut kata sebelumnya, jadi tidak cocok dengan konteks soal."
+      },
+      {
+        "q": "I ___ three novels by this author so far.",
+        "options": [
+          "have read",
+          "read yesterday so far",
+          "reads",
+          "reading last night"
+        ],
+        "answer": 0,
+        "explain": "So far menunjukkan pengalaman sampai sekarang tanpa waktu tertentu, jadi have read tepat. Read yesterday so far bertentangan karena yesterday menuntut simple past tanpa so far."
+      },
+      {
+        "q": "She ___ just arrived, so her coat is still wet.",
+        "options": [
+          "have",
+          "has",
+          "is yesterday",
+          "did ago"
+        ],
+        "answer": 1,
+        "explain": "Subjek she memakai has dalam present perfect has just arrived. Have adalah pengecoh terdekat, tetapi have dipakai untuk I, you, we, dan they."
+      },
+      {
+        "q": "We have not received the package ___.",
+        "options": [
+          "already yesterday",
+          "ago",
+          "yet",
+          "last week"
+        ],
+        "answer": 2,
+        "explain": "Kalimat negatif present perfect memakai yet di akhir untuk sesuatu yang masih ditunggu. Already biasanya dipakai pada kalimat positif atau pertanyaan, bukan pola negatif ini."
+      },
+      {
+        "q": "Have you ___ tried durian?",
+        "options": [
+          "yesterday ever",
+          "ago",
+          "last night",
+          "ever"
+        ],
+        "answer": 3,
+        "explain": "Pertanyaan pengalaman hidup memakai Have you ever tried. Yesterday ever salah karena yesterday menandai waktu lampau tertentu yang tidak cocok dengan present perfect pengalaman."
+      },
+      {
+        "q": "He has never ___ abroad.",
+        "options": [
+          "travelled",
+          "travel yesterday",
+          "travels",
+          "travelling last year"
+        ],
+        "answer": 0,
+        "explain": "Has never harus diikuti bentuk ketiga travelled. Travel adalah bentuk dasar, sehingga tidak dapat langsung mengikuti has."
+      },
+      {
+        "q": "They have lived in Semarang ___ 2018.",
+        "options": [
+          "for",
+          "since",
+          "ago",
+          "at"
+        ],
+        "answer": 1,
+        "explain": "Tahun 2018 adalah titik awal, jadi since tepat. For adalah pengecoh terdekat, tetapi for harus diikuti lama waktu seperti eight years, bukan tahun awal."
+      },
+      {
+        "q": "She has taught at this school ___ twelve years.",
+        "options": [
+          "since",
+          "ago",
+          "for",
+          "from yesterday"
+        ],
+        "answer": 2,
+        "explain": "Twelve years adalah durasi, sehingga for tepat. Since harus diikuti titik awal seperti 2014, bukan jumlah tahun."
+      },
+      {
+        "q": "My eyes are red because I ___ at a screen all day.",
+        "options": [
+          "look yesterday",
+          "looks",
+          "looked ago",
+          "have been looking"
+        ],
+        "answer": 3,
+        "explain": "Kegiatan berlangsung sepanjang hari dan hasilnya terlihat sekarang, jadi have been looking tepat. Looked ago memutus hubungan kegiatan dengan keadaan mata saat ini."
+      },
+      {
+        "q": "The ground is wet. It ___ recently.",
+        "options": [
+          "has rained",
+          "rains yesterday",
+          "rain last night",
+          "raining ago"
+        ],
+        "answer": 0,
+        "explain": "Hasil hujan terlihat sekarang dan recently cocok dengan present perfect has rained. Rains yesterday salah karena bentuk present tidak dapat ditempel yesterday."
+      },
+      {
+        "q": "Before the movie started, we ___ our seats.",
+        "options": [
+          "find",
+          "had found",
+          "have find",
+          "finds yesterday"
+        ],
+        "answer": 1,
+        "explain": "Menemukan kursi terjadi sebelum film mulai di masa lampau, jadi had found tepat. Have find salah secara pola dan juga mengaitkan kejadian ke sekarang, bukan ke momen lampau."
+      },
+      {
+        "q": "She was tired because she ___ all night.",
+        "options": [
+          "works yesterday",
+          "work",
+          "had been working",
+          "has work ago"
+        ],
+        "answer": 2,
+        "explain": "Kelelahan lampau disebabkan kegiatan yang berlangsung sebelum momen itu, sehingga had been working tepat. Works yesterday tidak menunjukkan durasi sebelum keadaan lampau tersebut."
+      },
+      {
+        "q": "By the end of this month, I ___ the report.",
+        "options": [
+          "submit yesterday",
+          "submitted last month",
+          "submits",
+          "will have submitted"
+        ],
+        "answer": 3,
+        "explain": "Batas akhir bulan adalah titik mendatang dan laporan harus selesai sebelum itu, jadi will have submitted tepat. Submitted last month memindahkan penyelesaian ke masa lampau."
+      },
+      {
+        "q": "By next year, they ___ married for twenty years.",
+        "options": [
+          "will have been",
+          "are yesterday",
+          "were ago",
+          "be last year"
+        ],
+        "answer": 0,
+        "explain": "Keadaan menikah selama dua puluh tahun dihitung sampai tahun depan, sehingga will have been tepat. Were ago hanya menempatkan keadaan di masa lampau tanpa batas mendatang."
+      },
+      {
+        "q": "I have ___ my umbrella somewhere; I cannot find it now.",
+        "options": [
+          "leave yesterday",
+          "left",
+          "leaves",
+          "leaving last night"
+        ],
+        "answer": 1,
+        "explain": "Hasilnya terasa sekarang karena payung tidak ditemukan, jadi present perfect have left tepat. Leave yesterday salah pola dan yesterday juga tidak cocok dengan have."
+      },
+      {
+        "q": "Has the meeting ___ yet?",
+        "options": [
+          "start yesterday",
+          "starts",
+          "started",
+          "starting last night"
+        ],
+        "answer": 2,
+        "explain": "Sesudah has, kata kerja harus bentuk ketiga started. Start adalah bentuk dasar dan tidak dapat mengikuti has dalam present perfect."
+      },
+      {
+        "q": "We have already ___ lunch, so we are not hungry.",
+        "options": [
+          "eat yesterday",
+          "ate already ago",
+          "eats",
+          "eaten"
+        ],
+        "answer": 3,
+        "explain": "Have already harus diikuti bentuk ketiga eaten. Ate adalah bentuk lampau sederhana dan tidak dipakai sesudah have."
+      },
+      {
+        "q": "He ___ finished his homework before dinner yesterday.",
+        "options": [
+          "had",
+          "has yesterday",
+          "have",
+          "is ago"
+        ],
+        "answer": 0,
+        "explain": "Pekerjaan rumah selesai sebelum makan malam pada rangkaian kejadian lampau, jadi had tepat. Has yesterday bertentangan karena has mengaitkan hasil ke sekarang, sedangkan konteksnya urutan lampau."
+      },
+      {
+        "q": "I have known Dina ___ we were children.",
+        "options": [
+          "for",
+          "since",
+          "ago",
+          "at"
+        ],
+        "answer": 1,
+        "explain": "Since diikuti klausa titik awal we were children, jadi since tepat. For harus diikuti durasi, bukan klausa yang menandai awal perkenalan."
+      },
+      {
+        "q": "They have been friends ___ more than a decade.",
+        "options": [
+          "since",
+          "ago",
+          "for",
+          "until yesterday"
+        ],
+        "answer": 2,
+        "explain": "More than a decade adalah lama waktu, sehingga for tepat. Since memerlukan titik awal tertentu, bukan ukuran durasi."
+      },
+      {
+        "q": "She has been coughing ___ morning.",
+        "options": [
+          "for",
+          "ago",
+          "at yesterday",
+          "since"
+        ],
+        "answer": 3,
+        "explain": "Morning dalam konteks ini adalah titik awal sejak pagi, jadi since tepat. For harus diikuti durasi seperti three hours, bukan titik awal pagi."
+      },
+      {
+        "q": "We have been waiting ___ half an hour.",
+        "options": [
+          "for",
+          "since",
+          "ago",
+          "at"
+        ],
+        "answer": 0,
+        "explain": "Half an hour adalah durasi, sehingga for tepat. Since harus diikuti titik awal seperti seven o'clock."
+      },
+      {
+        "q": "The baby has finally fallen asleep after she ___ for an hour.",
+        "options": [
+          "cries yesterday",
+          "had been crying",
+          "cry",
+          "has cry ago"
+        ],
+        "answer": 1,
+        "explain": "Tangisan berlangsung sebelum bayi akhirnya tertidur, jadi past perfect continuous had been crying tepat. Cries yesterday tidak menunjukkan kegiatan yang mendahului momen lampau itu."
+      },
+      {
+        "q": "By the time the ambulance arrived, the patient ___ consciousness.",
+        "options": [
+          "loses",
+          "has lose",
+          "had lost",
+          "lose yesterday"
+        ],
+        "answer": 2,
+        "explain": "Kehilangan kesadaran terjadi sebelum ambulans tiba, sehingga had lost tepat. Has lose salah pola karena sesudah has harus bentuk ketiga dan konteksnya juga lampau."
+      },
+      {
+        "q": "By tomorrow evening, the workers ___ the bridge.",
+        "options": [
+          "repair yesterday",
+          "repaired last week",
+          "repairs",
+          "will have repaired"
+        ],
+        "answer": 3,
+        "explain": "Perbaikan selesai sebelum batas besok malam, jadi will have repaired tepat. Repaired last week tidak sesuai dengan batas penyelesaian mendatang."
+      },
+      {
+        "q": "By 2040, she ___ as a teacher for thirty years.",
+        "options": [
+          "will have been working",
+          "works yesterday",
+          "worked ago",
+          "work last year"
+        ],
+        "answer": 0,
+        "explain": "Durasi tiga puluh tahun dihitung sampai tahun 2040, sehingga future perfect continuous will have been working tepat. Worked ago tidak menghubungkan durasi itu ke batas mendatang."
+      },
+      {
+        "q": "I have never ___ such a beautiful sunrise.",
+        "options": [
+          "see yesterday",
+          "seen",
+          "saw never ago",
+          "seeing last night"
+        ],
+        "answer": 1,
+        "explain": "Pengalaman sampai sekarang memakai have never seen dengan bentuk ketiga seen. Saw adalah simple past dan tidak dapat mengikuti have."
+      },
+      {
+        "q": "She has ___ to Japan twice and hopes to go again.",
+        "options": [
+          "gone",
+          "went",
+          "been",
+          "go yesterday"
+        ],
+        "answer": 2,
+        "explain": "Been menunjukkan pergi dan sudah kembali, sesuai pengalaman dua kali dan harapan pergi lagi. Gone adalah pengecoh terdekat, tetapi gone berarti masih berada di sana atau belum kembali."
+      },
+      {
+        "q": "Where is Father? He has ___ to the office and will return at five.",
+        "options": [
+          "been",
+          "went yesterday",
+          "go",
+          "gone"
+        ],
+        "answer": 3,
+        "explain": "Gone menunjukkan ia pergi dan belum kembali, sesuai rencana pulang pukul lima. Been berarti ia sudah kembali, sehingga bertentangan dengan konteks masih di kantor."
+      },
+      {
+        "q": "We have not seen him ___ last month.",
+        "options": [
+          "since",
+          "for",
+          "ago",
+          "at"
+        ],
+        "answer": 0,
+        "explain": "Last month adalah titik awal terakhir kali melihatnya, jadi since tepat. For harus diikuti durasi, bukan titik waktu last month dalam pola ini."
+      },
+      {
+        "q": "It has been a long time ___ we last met.",
+        "options": [
+          "for",
+          "since",
+          "ago",
+          "until yesterday"
+        ],
+        "answer": 1,
+        "explain": "Pola It has been a long time since diikuti klausa kejadian terakhir, jadi since tepat. For tidak dapat memperkenalkan klausa we last met dalam pola ini."
+      },
+      {
+        "q": "She has written five emails ___.",
+        "options": [
+          "yesterday",
+          "last week",
+          "today",
+          "ago"
+        ],
+        "answer": 2,
+        "explain": "Today adalah rentang waktu yang belum selesai, sehingga present perfect cocok dengan today. Yesterday adalah waktu lampau tertentu yang menuntut simple past."
+      },
+      {
+        "q": "He ___ his leg last week, so he used crutches yesterday.",
+        "options": [
+          "has broken last week",
+          "have break",
+          "breaks ago",
+          "broke"
+        ],
+        "answer": 3,
+        "explain": "Last week adalah waktu lampau tertentu, jadi simple past broke tepat. Has broken last week adalah pengecoh terdekat, tetapi present perfect tidak boleh ditempel last week."
+      },
+      {
+        "q": "I have lost my wallet, so I ___ pay now.",
+        "options": [
+          "cannot",
+          "could yesterday",
+          "can ago",
+          "must last night"
+        ],
+        "answer": 0,
+        "explain": "Kehilangan dompet memberi hasil sekarang, yaitu tidak bisa membayar, jadi cannot tepat. Could yesterday memindahkan ketidakmampuan ke masa lampau dan mengabaikan akibat sekarang."
+      },
+      {
+        "q": "They had never ___ snow before they moved to Canada.",
+        "options": [
+          "see yesterday",
+          "seen",
+          "saw before ago",
+          "seeing last year"
+        ],
+        "answer": 1,
+        "explain": "Pengalaman sebelum pindah di masa lampau memakai had never seen. See adalah bentuk dasar dan tidak dapat mengikuti had."
+      },
+      {
+        "q": "After she had ___ the letter, she put it in an envelope.",
+        "options": [
+          "wrote",
+          "write yesterday",
+          "written",
+          "writing last night"
+        ],
+        "answer": 2,
+        "explain": "Had harus diikuti bentuk ketiga written. Wrote adalah pengecoh terdekat, tetapi wrote adalah simple past dan tidak dipakai sesudah had."
+      },
+      {
+        "q": "Before he retired, he ___ for the company for forty years.",
+        "options": [
+          "works yesterday",
+          "has work ago",
+          "work",
+          "had worked"
+        ],
+        "answer": 3,
+        "explain": "Masa kerja empat puluh tahun selesai sebelum pensiun di masa lampau, jadi had worked tepat. Has work ago salah pola dan tidak menunjukkan urutan sebelum pensiun."
+      },
+      {
+        "q": "By the time you graduate, you ___ many useful skills.",
+        "options": [
+          "will have learned",
+          "learn yesterday",
+          "learned last year",
+          "learns"
+        ],
+        "answer": 0,
+        "explain": "Keterampilan diperoleh sebelum kelulusan mendatang, sehingga will have learned tepat. Learned last year memindahkan perolehan itu ke masa lampau yang tidak terkait batas kelulusan."
+      },
+      {
+        "q": "We have been studying English ___ we entered junior high school.",
+        "options": [
+          "for",
+          "since",
+          "ago",
+          "at"
+        ],
+        "answer": 1,
+        "explain": "Since diikuti klausa titik awal we entered junior high school. For harus diikuti durasi, bukan klausa awal kegiatan."
+      },
+      {
+        "q": "How long have you ___ here?",
+        "options": [
+          "live yesterday",
+          "lives",
+          "lived",
+          "living last night"
+        ],
+        "answer": 2,
+        "explain": "Pertanyaan durasi sampai sekarang memakai have you lived dengan bentuk ketiga. Live adalah bentuk dasar dan tidak dapat mengikuti have."
+      },
+      {
+        "q": "She has just ___ the news and looks shocked.",
+        "options": [
+          "hear yesterday",
+          "hears",
+          "hearing last night",
+          "heard"
+        ],
+        "answer": 3,
+        "explain": "Has just harus diikuti bentuk ketiga heard. Hear adalah bentuk dasar, sehingga tidak cocok sesudah has."
+      },
+      {
+        "q": "I have already ___ that book, so you can borrow it.",
+        "options": [
+          "finished",
+          "finish yesterday",
+          "finishes",
+          "finishing last week"
+        ],
+        "answer": 0,
+        "explain": "Have already diikuti bentuk ketiga finished dan hasilnya relevan sekarang. Finish adalah bentuk dasar yang tidak dapat mengikuti have."
+      },
+      {
+        "q": "The children have been playing outside ___ two hours.",
+        "options": [
+          "since",
+          "for",
+          "ago",
+          "at"
+        ],
+        "answer": 1,
+        "explain": "Two hours adalah durasi kegiatan, jadi for tepat. Since memerlukan titik awal seperti four o'clock."
+      },
+      {
+        "q": "He was out of breath because he ___ up the stairs.",
+        "options": [
+          "runs yesterday",
+          "run",
+          "had been running",
+          "has run ago"
+        ],
+        "answer": 2,
+        "explain": "Kegiatan berlari berlangsung sebelum keadaan kehabisan napas di masa lampau, sehingga had been running tepat. Runs yesterday tidak menunjukkan kegiatan yang mendahului akibat lampau itu."
+      },
+      {
+        "q": "When we arrived, the concert ___ already begun.",
+        "options": [
+          "has yesterday",
+          "have",
+          "is ago",
+          "had"
+        ],
+        "answer": 3,
+        "explain": "Konser mulai sebelum kedatangan kami di masa lampau, jadi had already begun tepat. Has yesterday bertentangan karena has menghubungkan ke sekarang, bukan ke kedatangan lampau."
+      },
+      {
+        "q": "By next Monday, the package ___ at your house.",
+        "options": [
+          "will have arrived",
+          "arrives yesterday",
+          "arrived last week",
+          "arrive ago"
+        ],
+        "answer": 0,
+        "explain": "Paket tiba sebelum batas Senin depan, sehingga will have arrived tepat. Arrived last week salah karena kedatangan ditargetkan sebelum batas mendatang."
+      },
+      {
+        "q": "She has not called me ___ she moved away.",
+        "options": [
+          "for",
+          "since",
+          "ago",
+          "at"
+        ],
+        "answer": 1,
+        "explain": "Since diikuti klausa titik awal she moved away. For harus diikuti durasi, bukan klausa perpindahan."
+      },
+      {
+        "q": "We have visited this museum several times ___ the past year.",
+        "options": [
+          "yesterday",
+          "ago",
+          "in",
+          "last night"
+        ],
+        "answer": 2,
+        "explain": "In the past year adalah rentang sampai sekarang yang cocok dengan present perfect. Yesterday menandai satu hari lampau tertentu dan tidak cocok dengan several times dalam rentang itu."
+      },
+      {
+        "q": "He has made great progress ___ he started the course.",
+        "options": [
+          "for",
+          "ago",
+          "until yesterday",
+          "since"
+        ],
+        "answer": 3,
+        "explain": "Kemajuan dihitung sejak titik awal ia memulai kursus, jadi since tepat. For memerlukan durasi, bukan klausa he started the course."
+      },
+      {
+        "q": "I had ___ my phone at home, so I could not call you then.",
+        "options": [
+          "left",
+          "leave yesterday",
+          "leaves",
+          "leaving last night"
+        ],
+        "answer": 0,
+        "explain": "Telepon tertinggal sebelum momen lampau ketika panggilan tidak bisa dilakukan, jadi had left tepat. Leave adalah bentuk dasar dan tidak dapat mengikuti had."
+      },
+      {
+        "q": "By the end of the course, students ___ ten essays.",
+        "options": [
+          "write yesterday",
+          "will have written",
+          "wrote last month",
+          "writes"
+        ],
+        "answer": 1,
+        "explain": "Sepuluh esai selesai ditulis sebelum akhir kursus mendatang, sehingga will have written tepat. Wrote last month memindahkan penyelesaian ke masa lampau."
+      }
+    ]
+  }
+}

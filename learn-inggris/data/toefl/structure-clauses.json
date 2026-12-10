@@ -1,0 +1,163 @@
+{
+  "id": "structure-clauses",
+  "section": "Structure & Grammar",
+  "title": "Clauses",
+  "subtitle": "Noun clause, adjective clause, adverb clause, dan reduced clause",
+  "minutes": 18,
+  "lesson": {
+    "intro": "Clause adalah kelompok kata yang punya subjek dan kata kerja. Di TOEFL, clause muncul sebagai subjek, penjelas kata benda, atau penjelas waktu dan sebab. Mengenali jenisnya membantu kamu memilih kata penghubung yang tepat dan menghindari kalimat tidak lengkap.",
+    "points": [
+      {
+        "h": "Noun clause sebagai subjek atau objek",
+        "body": "Noun clause diawali that, whether, if, atau kata tanya seperti what dan why, dan berfungsi seperti kata benda. Di dalam noun clause, urutan kata adalah pernyataan biasa, bukan urutan pertanyaan.",
+        "example": "What the researcher found was unexpected. I wonder where he lives, bukan where does he live."
+      },
+      {
+        "h": "Adjective clause dengan who, which, that",
+        "body": "Adjective clause menjelaskan kata benda sebelumnya. Who untuk orang, which untuk benda, that untuk keduanya dalam klausa pembatas. Whose menunjukkan kepemilikan.",
+        "example": "The student who won the prize is my friend. The book which I borrowed is useful."
+      },
+      {
+        "h": "Kata ganti relatif sebagai objek boleh dihilangkan",
+        "body": "Bila who, which, atau that berfungsi sebagai objek, kata itu boleh dibuang. Bila berfungsi sebagai subjek, kata itu wajib ada. Ini sumber soal yang sering muncul.",
+        "example": "The report (that) she wrote was clear. The report that was published yesterday was clear."
+      },
+      {
+        "h": "Adverb clause: waktu, sebab, kontras",
+        "body": "Adverb clause diawali when, while, because, although, dan if. Although menunjukkan kontras dan tidak boleh digabung dengan but dalam satu kalimat. Because menunjukkan sebab dan diikuti clause lengkap, berbeda dengan because of yang diikuti kata benda.",
+        "example": "Although it rained, the event continued. Because of the rain, the event was delayed."
+      },
+      {
+        "h": "Reduced clause",
+        "body": "Adjective clause bisa dipadatkan menjadi frasa -ing untuk makna aktif atau past participle untuk makna pasif. Subjek frasa ini harus sama dengan subjek kalimat utama.",
+        "example": "Students living in dormitories pay monthly. The data collected yesterday are complete."
+      },
+      {
+        "h": "Dangling modifier harus dihindari",
+        "body": "Frasa pembuka seperti Walking to campus harus merujuk pada subjek kalimat utama. Bila subjeknya tidak cocok, kalimat menjadi salah secara logika dan grammar.",
+        "example": "Walking to campus, I met my lecturer. Bukan: Walking to campus, the rain started."
+      }
+    ],
+    "tips": [
+      "Di noun clause, pakai urutan pernyataan: where he lives.",
+      "Although tidak pernah berpasangan dengan but.",
+      "Because diikuti clause, because of diikuti kata benda."
+    ]
+  },
+  "test": {
+    "kind": "mcq",
+    "instructions": "Pilih kata atau frasa yang melengkapi kalimat dengan benar.",
+    "questions": [
+      {
+        "q": "____ the experiment failed surprised everyone in the laboratory.",
+        "options": [
+          "Which",
+          "What it",
+          "That",
+          "Because"
+        ],
+        "answer": 2,
+        "explain": "Noun clause subjek diawali that: That the experiment failed..."
+      },
+      {
+        "q": "I do not know ____ the meeting will be held.",
+        "options": [
+          "where will",
+          "will where",
+          "where",
+          "where is"
+        ],
+        "answer": 2,
+        "explain": "Di noun clause urutannya pernyataan: where the meeting will be held."
+      },
+      {
+        "q": "The professor ____ lectures are recorded teaches chemistry.",
+        "options": [
+          "whom",
+          "which",
+          "who",
+          "whose"
+        ],
+        "answer": 3,
+        "explain": "Whose menunjukkan kepemilikan: lectures milik professor."
+      },
+      {
+        "q": "The article ____ yesterday discusses climate policy.",
+        "options": [
+          "publish",
+          "published",
+          "publishing",
+          "to publish"
+        ],
+        "answer": 1,
+        "explain": "Reduced clause pasif memakai past participle published."
+      },
+      {
+        "q": "Although the task was difficult, ____.",
+        "options": [
+          "but they finished it",
+          "they finished it on time",
+          "and but finished",
+          "so they finished it"
+        ],
+        "answer": 1,
+        "explain": "Although sudah menunjukkan kontras, jadi tidak ditambah but."
+      },
+      {
+        "q": "The seminar was postponed ____ the speaker was ill.",
+        "options": [
+          "because",
+          "despite",
+          "in spite of",
+          "because of"
+        ],
+        "answer": 0,
+        "explain": "Because diikuti clause lengkap the speaker was ill."
+      },
+      {
+        "q": "Students ____ in the library must keep quiet.",
+        "options": [
+          "studying",
+          "study",
+          "studied",
+          "to study"
+        ],
+        "answer": 0,
+        "explain": "Reduced clause aktif: students studying in the library."
+      },
+      {
+        "q": "The city ____ I was born has changed a lot.",
+        "options": [
+          "which",
+          "who",
+          "whose",
+          "where"
+        ],
+        "answer": 3,
+        "explain": "Where merujuk pada tempat dan diikuti clause lengkap."
+      },
+      {
+        "q": "____ to the station, she realized she had forgotten her ticket.",
+        "options": [
+          "Walked",
+          "To walking",
+          "Walking",
+          "Walk"
+        ],
+        "answer": 2,
+        "explain": "Frasa -ing pembuka merujuk subjek she: Walking to the station."
+      },
+      {
+        "q": "What he said during the discussion ____ very helpful.",
+        "options": [
+          "are",
+          "was",
+          "were",
+          "have"
+        ],
+        "answer": 1,
+        "explain": "Noun clause sebagai subjek tunggal memakai was."
+      }
+    ]
+  }
+}

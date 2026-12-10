@@ -1,0 +1,163 @@
+{
+  "id": "structure-parallel",
+  "section": "Structure & Grammar",
+  "title": "Parallel Structure",
+  "subtitle": "Kesetaraan bentuk dalam daftar, pasangan kata, dan perbandingan",
+  "minutes": 15,
+  "lesson": {
+    "intro": "Parallel structure berarti unsur yang setara harus berbentuk sama: sama-sama kata benda, sama-sama gerund, atau sama-sama infinitive. Soal jenis ini terlihat mudah, tetapi pengecohnya sering mengubah satu unsur saja di akhir daftar.",
+    "points": [
+      {
+        "h": "Daftar tiga unsur harus sejenis",
+        "body": "Dalam daftar A, B, and C, ketiga unsur harus berbentuk sama. Bila dua unsur pertama gerund, unsur ketiga juga gerund. Periksa unsur terakhir karena di situlah kesalahan biasanya disembunyikan.",
+        "example": "She enjoys reading, writing, and discussing ideas."
+      },
+      {
+        "h": "Pasangan kata penghubung korelatif",
+        "body": "Pasangan both...and, either...or, neither...nor, dan not only...but also menuntut bentuk yang sejajar sesudah masing-masing kata. Letakkan pasangan itu tepat sebelum unsur yang disejajarkan.",
+        "example": "He is both a good teacher and a careful researcher."
+      },
+      {
+        "h": "Infinitive sejajar dengan infinitive",
+        "body": "Bila unsur pertama to-infinitive, unsur berikutnya juga to-infinitive, walau kata to kadang boleh dihilangkan pada unsur kedua bila maknanya jelas. Dalam soal TOEFL, bentuk penuh yang sejajar adalah pilihan aman.",
+        "example": "The program aims to train teachers and to improve materials."
+      },
+      {
+        "h": "Perbandingan harus membandingkan hal setara",
+        "body": "Dalam perbandingan, yang dibandingkan harus sejenis. Gunakan that of atau those of untuk menghindari membandingkan benda dengan orang atau tempat.",
+        "example": "The population of Jakarta is larger than that of Surabaya."
+      },
+      {
+        "h": "Kata sifat dan kata keterangan sejajar",
+        "body": "Unsur yang menjelaskan hal yang sama harus sama kelas katanya. Campuran kata sifat dan frasa preposisi sering menjadi pengecoh.",
+        "example": "The room is clean, bright, and comfortable."
+      },
+      {
+        "h": "Frasa preposisi sejajar",
+        "body": "Bila unsur pertama frasa preposisi, unsur berikutnya juga frasa preposisi dengan preposisi yang sesuai. Mengganti satu unsur menjadi clause merusak kesejajaran.",
+        "example": "She is interested in music, in painting, and in photography."
+      }
+    ],
+    "tips": [
+      "Periksa unsur terakhir daftar, di sana kesalahan paling sering disembunyikan.",
+      "Samakan bentuk sesudah both...and dan not only...but also.",
+      "Dalam perbandingan, pakai that of atau those of bila perlu."
+    ]
+  },
+  "test": {
+    "kind": "mcq",
+    "instructions": "Pilih kata atau frasa yang melengkapi kalimat dengan benar.",
+    "questions": [
+      {
+        "q": "The course teaches students to read critically, to write clearly, and ____.",
+        "options": [
+          "to speak confidently",
+          "confident speech",
+          "speaking confidently",
+          "speak confident"
+        ],
+        "answer": 0,
+        "explain": "Dua unsur pertama to-infinitive, jadi unsur ketiga to speak confidently."
+      },
+      {
+        "q": "She is responsible for planning the budget, hiring staff, and ____.",
+        "options": [
+          "train employees",
+          "to train new employees",
+          "trained employees",
+          "training new employees"
+        ],
+        "answer": 3,
+        "explain": "Planning dan hiring adalah gerund, jadi training."
+      },
+      {
+        "q": "He is not only a talented singer ____ a skilled guitarist.",
+        "options": [
+          "and also",
+          "but also",
+          "or also",
+          "also but"
+        ],
+        "answer": 1,
+        "explain": "Pasangan tetapnya not only...but also."
+      },
+      {
+        "q": "The climate of Bandung is cooler than ____ Jakarta.",
+        "options": [
+          "than",
+          "that of",
+          "it is",
+          "those of"
+        ],
+        "answer": 1,
+        "explain": "Yang dibandingkan adalah climate, jadi that of Jakarta."
+      },
+      {
+        "q": "The new library is spacious, modern, and ____.",
+        "options": [
+          "comfortably",
+          "with many books",
+          "comfortable",
+          "comfort"
+        ],
+        "answer": 2,
+        "explain": "Spacious dan modern adalah kata sifat, jadi comfortable."
+      },
+      {
+        "q": "You can either submit the form online ____ deliver it to the office.",
+        "options": [
+          "and",
+          "nor",
+          "or",
+          "but"
+        ],
+        "answer": 2,
+        "explain": "Pasangan either adalah or."
+      },
+      {
+        "q": "Good research requires patience, accuracy, and ____.",
+        "options": [
+          "to be honest",
+          "honest",
+          "honestly",
+          "honesty"
+        ],
+        "answer": 3,
+        "explain": "Patience dan accuracy adalah kata benda, jadi honesty."
+      },
+      {
+        "q": "She likes to swim in the morning and ____ in the evening.",
+        "options": [
+          "jogging",
+          "jogs",
+          "to jog",
+          "jogged"
+        ],
+        "answer": 2,
+        "explain": "Sejajar dengan to swim adalah to jog."
+      },
+      {
+        "q": "The manager asked us to check the data, to revise the report, and ____ it by Friday.",
+        "options": [
+          "submitting",
+          "to submit",
+          "submitted",
+          "submission"
+        ],
+        "answer": 1,
+        "explain": "Rangkaian to-infinitive ditutup dengan to submit."
+      },
+      {
+        "q": "His explanation was clear, logical, and ____.",
+        "options": [
+          "easy to understand",
+          "understanding easy",
+          "with ease",
+          "easily understood"
+        ],
+        "answer": 0,
+        "explain": "Clear dan logical kata sifat; easy to understand sejajar sebagai frasa kata sifat."
+      }
+    ]
+  }
+}

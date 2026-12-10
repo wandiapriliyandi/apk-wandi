@@ -1,0 +1,122 @@
+{
+ "id": "writing-discussion",
+ "lesson": {
+  "intro": "Pada Academic Discussion Writing, seorang profesor mengajukan pertanyaan dan dua mahasiswa menyampaikan pendapat mereka. Kamu menulis kontribusi diskusimu sendiri dalam 10 menit, minimal 100 kata. Kamu harus menyatakan posisi, mendukungnya dengan alasan dan contoh, serta menanggapi gagasan yang sudah ada.",
+  "points": [
+   {
+    "body": "Waktu hanya 10 menit, jadi jangan menulis pembuka panjang. Langsung sampaikan pendapatmu dan alasan utamanya. Posisi yang jelas sejak awal memudahkan penilai mengikuti tulisanmu.",
+    "example": "I believe schools should teach financial skills because students need them in daily life.",
+    "h": "Nyatakan posisi pada kalimat pertama"
+   },
+   {
+    "body": "Kontribusimu adalah bagian dari diskusi, bukan esai yang berdiri sendiri. Sebut nama salah satu mahasiswa dan nyatakan setuju, tidak setuju, atau menambahkan gagasannya. Tanggapan ini menunjukkan kamu membaca diskusi dengan cermat.",
+    "example": "I agree with Maria that practice matters, but I would add that feedback is equally important.",
+    "h": "Tanggapi pendapat mahasiswa lain"
+   },
+   {
+    "body": "Satu contoh konkret yang dijelaskan dua atau tiga kalimat lebih kuat daripada tiga contoh yang hanya disebut. Contoh bisa berasal dari pengalaman, pengamatan, atau situasi umum. Jelaskan hubungan contoh dengan pendapatmu.",
+    "example": "For instance, my cousin learned to budget in a school workshop and later saved enough for a laptop.",
+    "h": "Dukung dengan satu contoh yang dikembangkan"
+   },
+   {
+    "body": "Batas minimum adalah 100 kata, dan tulisan sekitar 120 sampai 150 kata memberi ruang pengembangan tanpa terburu-buru. Tulisan jauh lebih panjang berisiko banyak kesalahan karena waktu sempit. Hitung perkiraan kata saat berlatih.",
+    "example": "Position 25 words, response to a student 30 words, example 60 words, closing 15 words.",
+    "h": "Targetkan 120 sampai 150 kata"
+   },
+   {
+    "body": "Frasa seperti in my view, this is because, dan as a result membuat tulisan terdengar akademik. Hindari bahasa santai seperti yeah atau a lot of stuff. Kalimat yang bervariasi panjangnya juga membantu nilai.",
+    "example": "In my view, this approach is effective because it connects theory with real practice.",
+    "h": "Gunakan bahasa akademik yang sederhana"
+   }
+  ],
+  "tips": [
+   "Latih menulis 130 kata dalam 10 menit dengan pengatur waktu.",
+   "Siapkan frasa tanggapan baku: I agree with ... because, Although ... makes a good point.",
+   "Baca ulang pertanyaan profesor sebelum menulis agar jawabanmu tepat sasaran."
+  ]
+ },
+ "minutes": 20,
+ "section": "Writing",
+ "subtitle": "Menulis kontribusi diskusi kelas dalam 10 menit",
+ "test": {
+  "instructions": "Baca pertanyaan profesor dan dua pendapat mahasiswa pada prompt, lalu tulis kontribusimu minimal 100 kata dalam 10 menit. Nyatakan posisi, tanggapi salah satu mahasiswa, dan beri contoh. Setelah itu jawab kuis 5 soal.",
+  "kind": "writing",
+  "questions": [
+   {
+    "answer": 0,
+    "explain": "Kontribusi diskusi harus minimal 100 kata dan ditulis dalam 10 menit.",
+    "options": [
+     "100 words",
+     "50 words",
+     "200 words",
+     "300 words"
+    ],
+    "q": "What is the minimum length of an Academic Discussion response?"
+   },
+   {
+    "answer": 1,
+    "explain": "Menanggapi mahasiswa lain menunjukkan tulisanmu bagian dari diskusi dan kamu membaca pendapat yang ada.",
+    "options": [
+     "To make the response longer",
+     "To show your post is part of the discussion",
+     "Because the professor requires two names",
+     "To avoid stating your own opinion"
+    ],
+    "q": "Why should you mention one of the other students?"
+   },
+   {
+    "answer": 3,
+    "explain": "Pembuka terbaik langsung menyatakan posisi dan alasan utama tanpa berputar-putar.",
+    "options": [
+     "Education is a very important topic in modern society today.",
+     "There are many sides to this interesting question.",
+     "In this essay, I will discuss both opinions in detail.",
+     "I believe students should learn a foreign language because it opens job opportunities."
+    ],
+    "q": "Which opening is strongest for a 10-minute response?"
+   },
+   {
+    "answer": 2,
+    "explain": "Satu contoh yang dikembangkan menunjukkan kemampuan menjelaskan hubungan contoh dengan pendapat.",
+    "options": [
+     "Three examples named in one sentence",
+     "A famous quotation with no explanation",
+     "One concrete example developed over several sentences",
+     "Statistics you invent from memory"
+    ],
+    "q": "Which support is most effective in this task?"
+   },
+   {
+    "answer": 0,
+    "explain": "Frasa santai seperti a lot of stuff menurunkan kesan akademik tulisan.",
+    "options": [
+     "A lot of stuff like that",
+     "In my view",
+     "As a result",
+     "This is because"
+    ],
+    "q": "Which phrase is too informal for this writing?"
+   }
+  ],
+  "task": {
+   "checklist": [
+    "Posisiku jelas pada kalimat pertama.",
+    "Aku menanggapi pendapat Lena atau Marco dengan menyebut namanya.",
+    "Ada satu contoh konkret yang dikembangkan, bukan hanya disebut.",
+    "Tulisanku minimal 100 kata.",
+    "Bahasa yang kupakai akademik, tanpa kata santai.",
+    "Aku selesai dan sempat memeriksa tulisan dalam 10 menit."
+   ],
+   "example": "I believe university students should be required to take at least one course outside their major because it makes their education more complete. I agree with Lena that such courses develop creativity and a broader understanding of society. For example, an engineering student who studies history may learn how past inventions changed people's lives, and this knowledge can help her design technology that truly serves the public. Marco makes a fair point about cost, but one course will not seriously delay graduation if universities plan schedules carefully. In my view, the long-term benefits of a wider education are worth this small extra effort.",
+   "framework": [
+    "Kalimat posisi: I believe students should / should not be required to take a course outside their major because ...",
+    "Tanggapi Lena atau Marco dengan menyebut namanya.",
+    "Satu contoh konkret yang dikembangkan dua sampai tiga kalimat.",
+    "Penutup satu kalimat yang menegaskan kembali posisimu."
+   ],
+   "prompt": "Professor: Some people argue that university students should be required to take a course outside their major, such as art, history, or a foreign language. Others believe students should focus only on their major to graduate faster and save money. What is your opinion? Student A, Lena: I support required courses outside the major. They make students more creative and help them understand society better. Student B, Marco: I disagree. University is already expensive, and extra courses delay graduation. Students can learn other subjects on their own if they are interested.",
+   "writeSec": 600
+  }
+ },
+ "title": "Academic Discussion"
+}

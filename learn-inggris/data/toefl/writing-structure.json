@@ -1,0 +1,122 @@
+{
+ "id": "writing-structure",
+ "lesson": {
+  "intro": "Koherensi berarti gagasan dalam tulisan mengalir runtut sehingga pembaca tidak perlu menebak hubungan antarkalimat. Struktur yang jelas, kalimat topik yang tegas, dan kata penghubung yang tepat adalah tiga kunci utamanya. Materi ini berlaku untuk kedua tugas Writing.",
+  "points": [
+   {
+    "body": "Setiap paragraf isi membahas satu gagasan dan mengembangkannya dengan alasan serta contoh. Bila gagasan baru muncul, mulai paragraf baru. Paragraf yang mencampur banyak gagasan membuat pembaca kehilangan arah.",
+    "example": "Paragraph 1: lower cost. Paragraph 2: better health. Paragraph 3: stronger community.",
+    "h": "Satu paragraf, satu gagasan utama"
+   },
+   {
+    "body": "Kalimat pertama paragraf menyatakan gagasan utama paragraf itu. Kalimat berikutnya membuktikan atau menjelaskan kalimat topik. Penilai yang membaca cepat sangat terbantu oleh kalimat topik yang jelas.",
+    "example": "Online courses save students a great deal of money.",
+    "h": "Awali paragraf dengan kalimat topik"
+   },
+   {
+    "body": "Kata penghubung menandai hubungan gagasan: penambahan, pertentangan, sebab akibat, dan contoh. Memakai kata yang salah fungsi justru membingungkan. Pelajari kelompoknya dan gunakan secukupnya.",
+    "example": "In addition (penambahan). However (pertentangan). Therefore (akibat). For instance (contoh).",
+    "h": "Pakai kata penghubung sesuai fungsinya"
+   },
+   {
+    "body": "Mengulang kata kunci topik atau sinonimnya menghubungkan kalimat satu dengan berikutnya. Cara ini disebut rantai leksikal dan membuat tulisan terasa menyatu. Hindari mengganti kata kunci dengan kata yang maknanya bergeser.",
+    "example": "Public libraries help students. These libraries also offer free internet access.",
+    "h": "Ulangi kata kunci untuk menjaga benang merah"
+   },
+   {
+    "body": "Kesimpulan menegaskan kembali posisi dan alasan utama dengan kata yang berbeda. Jangan memperkenalkan gagasan baru di kesimpulan. Satu atau dua kalimat sudah cukup untuk tugas Writing TOEFL.",
+    "example": "For these reasons, investing in public libraries benefits the whole community.",
+    "h": "Tutup dengan kesimpulan yang merangkum"
+   }
+  ],
+  "tips": [
+   "Setelah menulis, baca hanya kalimat pertama tiap paragraf; urutannya harus sudah menceritakan seluruh gagasan.",
+   "Buat daftar kata penghubung per fungsi dan tempel di meja belajar.",
+   "Latih menulis kalimat topik untuk topik acak dalam satu menit."
+  ]
+ },
+ "minutes": 20,
+ "section": "Writing",
+ "subtitle": "Menyusun paragraf yang runtut dan saling terhubung",
+ "test": {
+  "instructions": "Tulis esai pendapat singkat sekitar 180 sampai 220 kata dalam 10 menit dengan struktur pembuka, dua paragraf isi dengan kalimat topik jelas, dan kesimpulan. Perhatikan kata penghubung. Setelah itu jawab kuis 5 soal.",
+  "kind": "writing",
+  "questions": [
+   {
+    "answer": 3,
+    "explain": "Kalimat topik menyatakan gagasan utama paragraf dan kalimat lain mengembangkannya.",
+    "options": [
+     "To end the paragraph with a joke",
+     "To list every example in the essay",
+     "To repeat the essay title",
+     "To state the main idea of the paragraph"
+    ],
+    "q": "What is the job of a topic sentence?"
+   },
+   {
+    "answer": 2,
+    "explain": "However menandai pertentangan; in addition penambahan, for instance contoh, therefore akibat.",
+    "options": [
+     "In addition",
+     "For instance",
+     "However",
+     "Therefore"
+    ],
+    "q": "Which transition word signals contrast?"
+   },
+   {
+    "answer": 1,
+    "explain": "Koherensi adalah aliran gagasan yang runtut dan logis sehingga mudah diikuti pembaca.",
+    "options": [
+     "Using the longest words possible",
+     "Ideas flowing in a clear, logical order",
+     "Writing many paragraphs",
+     "Avoiding all repetition"
+    ],
+    "q": "What does coherence mean in writing?"
+   },
+   {
+    "answer": 0,
+    "explain": "Kesimpulan merangkum; gagasan baru di akhir membuat tulisan terasa belum selesai.",
+    "options": [
+     "Introduce a brand-new idea",
+     "Restate the main position",
+     "Summarize the key reasons",
+     "Use different words from the introduction"
+    ],
+    "q": "What should a conclusion NOT do?"
+   },
+   {
+    "answer": 3,
+    "explain": "Pengulangan kata kunci libraries menghubungkan kedua kalimat dalam satu benang gagasan.",
+    "options": [
+     "Libraries help students. Bananas are yellow.",
+     "Libraries help students. Yesterday I cooked rice.",
+     "Libraries help students. The weather is nice today.",
+     "Libraries help students. These libraries also offer free internet."
+    ],
+    "q": "Which pair of sentences is most coherent?"
+   }
+  ],
+  "task": {
+   "checklist": [
+    "Setiap paragraf isi membahas satu gagasan utama.",
+    "Kalimat pertama tiap paragraf isi adalah kalimat topik yang jelas.",
+    "Kata penghubung kupakai sesuai fungsinya.",
+    "Kata kunci topik terulang secara wajar menjaga benang merah.",
+    "Kesimpulan merangkum tanpa gagasan baru.",
+    "Membaca kalimat pertama tiap paragraf saja sudah menunjukkan alur tulisanku."
+   ],
+   "example": "I disagree with the statement that public libraries are no longer necessary. Although the internet provides fast information, libraries still offer services that many people cannot get at home. First, public libraries give free access to books, computers, and the internet. This is especially important for students from low-income families who may not own a computer. For instance, in my town, students use the library every afternoon to finish homework and print their assignments. In addition, libraries are quiet and safe places to study and meet other people. Librarians also help visitors judge whether information is reliable, something search engines cannot always do. For these reasons, public libraries remain an essential part of the community, even in the age of the internet.",
+   "framework": [
+    "Pembuka: posisi jelas dalam dua kalimat.",
+    "Paragraf isi 1: kalimat topik alasan pertama, penjelasan, contoh.",
+    "Paragraf isi 2: kalimat topik alasan kedua dengan penanda in addition atau moreover.",
+    "Kesimpulan: tegaskan kembali posisi tanpa gagasan baru."
+   ],
+   "prompt": "Do you agree or disagree with the following statement? Public libraries are no longer necessary because people can find information on the internet. Use specific reasons and examples to support your answer.",
+   "writeSec": 600
+  }
+ },
+ "title": "Struktur Esai & Koherensi"
+}

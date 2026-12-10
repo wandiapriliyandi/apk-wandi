@@ -1,0 +1,1724 @@
+{
+ "id": "dasar-participle-phrase",
+ "section": "Phrases",
+ "title": "Participle Phrase",
+ "subtitle": "Frasa partisip: -ing aktif dan -ed pasif sebagai penjelas ringkas",
+ "minutes": 15,
+ "lesson": {
+  "intro": "Participle phrase diawali present participle (-ing) atau past participle (-ed) beserta penjelasnya. Frasa ini menjelaskan noun atau subjek kalimat utama secara ringkas, tanpa subjek dan kata kerja bantu sendiri.",
+  "points": [
+   {
+    "h": "Present participle -ing: aktif",
+    "body": "Subjek melakukan tindakan dalam frasa: Walking to school, she met her friend. She yang berjalan.",
+    "example": "Smiling at the camera, the children waved. (Sambil tersenyum ke kamera, anak-anak melambai.)"
+   },
+   {
+    "h": "Past participle -ed: pasif",
+    "body": "Subjek menerima tindakan: Built in 1990, the bridge is still strong. Jembatan dibangun, bukan membangun.",
+    "example": "Written in simple English, the book is easy to read. (Ditulis dalam bahasa Inggris sederhana, buku itu mudah dibaca.)"
+   },
+   {
+    "h": "Subjek harus sama",
+    "body": "Pelaku frasa partisip harus subjek kalimat utama. Bila berbeda, kalimatnya menggantung dan salah.",
+    "example": "Opening the door, he saw a cat. (Membuka pintu, dia melihat kucing.)"
+   },
+   {
+    "h": "Perfect participle: lebih dulu",
+    "body": "Having + past participle menunjukkan tindakan frasa selesai sebelum tindakan utama.",
+    "example": "Having finished her homework, she went to bed. (Sesudah menyelesaikan PR, dia tidur.)"
+   },
+   {
+    "h": "Sesudah noun sebagai penjelas",
+    "body": "Participle phrase sesudah noun menggantikan relative clause: the man standing there = the man who is standing there.",
+    "example": "Students living in dormitories pay monthly. (Siswa yang tinggal di asrama membayar bulanan.)"
+   }
+  ],
+  "tips": [
+   "Tanya siapa pelaku frasa -ing; jawabannya wajib subjek kalimat utama.",
+   "Bila subjek menerima tindakan, pilih -ed; bila melakukan, pilih -ing.",
+   "Having done untuk yang selesai lebih dulu, doing untuk yang bersamaan."
+  ],
+  "comparisons": [
+   {
+    "title": "-ing aktif vs -ed pasif",
+    "left": "The man repairing the car is my uncle. (dia memperbaiki)",
+    "right": "The car repaired yesterday runs well. (mobil diperbaiki)",
+    "note": "Repairing menunjukkan pelaku aktif, repaired menunjukkan benda yang dikenai tindakan."
+   },
+   {
+    "title": "participle phrase vs gerund phrase",
+    "left": "Walking home, she sang a song. (menjelaskan she)",
+    "right": "Walking home is good exercise. (subjek kalimat)",
+    "note": "Walking home di awal sebelum koma menjelaskan subjek; walking home sebagai subjek adalah gerund phrase."
+   },
+   {
+    "title": "having done vs doing",
+    "left": "Having eaten lunch, we continued working. (makan selesai dulu)",
+    "right": "Eating lunch, we talked about the plan. (sambil makan)",
+    "note": "Having + -ed menekankan urutan selesai lebih dulu; -ing biasa menunjukkan bersamaan."
+   },
+   {
+    "title": "dangling participle salah vs benar",
+    "left": "Walking to school, the rain started. (hujan tidak berjalan, salah)",
+    "right": "Walking to school, I got wet in the rain. (saya yang berjalan, benar)",
+    "note": "Frasa pembuka wajib menempel pada subjek sesudah koma; bila tidak, maknanya menggantung."
+   }
+  ]
+ },
+ "test": {
+  "kind": "mcq",
+  "instructions": "Langsung soal: pilih jawaban yang paling tepat tentang participle phrase. Penjelasan perbedaan tampil sesudah kamu menjawab.",
+  "questions": [
+   {
+    "q": "___ to school, she met an old friend.",
+    "options": [
+     "Walking",
+     "To walked",
+     "Walked",
+     "Walk"
+    ],
+    "answer": 0,
+    "explain": "She melakukan tindakan berjalan, jadi present participle Walking. Walked akan berarti dia dikenai tindakan berjalan, tidak masuk akal."
+   },
+   {
+    "q": "___ in 1985, the building is now a museum.",
+    "options": [
+     "Built",
+     "Building",
+     "Build",
+     "To building"
+    ],
+    "answer": 0,
+    "explain": "Gedung dibangun pada 1985, menerima tindakan, jadi past participle Built. Building akan berarti gedung itu yang membangun."
+   },
+   {
+    "q": "___ her homework, she went to bed early.",
+    "options": [
+     "Finish",
+     "Finished of",
+     "To finished",
+     "Having finished"
+    ],
+    "answer": 3,
+    "explain": "PR selesai sebelum tidur, jadi perfect participle Having finished. Finished saja tanpa having tidak membentuk frasa pembuka yang benar di sini."
+   },
+   {
+    "q": "The man ___ near the gate is the guard.",
+    "options": [
+     "stand",
+     "standing",
+     "stands of",
+     "stood of"
+    ],
+    "answer": 1,
+    "explain": "Standing near the gate menjelaskan man secara aktif, pengganti who is standing. Stands of dan stood of bukan bentuk frasa yang benar."
+   },
+   {
+    "q": "___ by the loud noise, the baby started crying.",
+    "options": [
+     "Frightening",
+     "Frighten",
+     "To frighten",
+     "Frightened"
+    ],
+    "answer": 3,
+    "explain": "Bayi ketakutan karena suara, menerima pengaruh, jadi Frightened. Frightening dipakai untuk suara yang menakutkan."
+   },
+   {
+    "q": "___ the door, he saw a small cat inside.",
+    "options": [
+     "Opened of",
+     "Opens",
+     "Open of",
+     "Opening"
+    ],
+    "answer": 3,
+    "explain": "He membuka pintu, pelaku aktif, jadi Opening. Opens adalah kata kerja utama yang akan membuat dua predikat tanpa penghubung."
+   },
+   {
+    "q": "The report ___ yesterday contains important data.",
+    "options": [
+     "writing",
+     "written",
+     "writes of",
+     "write"
+    ],
+    "answer": 1,
+    "explain": "Laporan ditulis kemarin, pasif, jadi written. Writing akan berarti laporan itu yang menulis."
+   },
+   {
+    "q": "___ tired, she decided to rest for a while.",
+    "options": [
+     "Felt of",
+     "Feeling",
+     "Feels",
+     "Feel of"
+    ],
+    "answer": 1,
+    "explain": "Feeling tired menjelaskan keadaan she secara aktif mengalami. Feels adalah predikat utama, tidak bisa jadi frasa pembuka."
+   },
+   {
+    "q": "Students ___ in the library must be quiet.",
+    "options": [
+     "study of",
+     "studies",
+     "studying",
+     "studied of"
+    ],
+    "answer": 2,
+    "explain": "Siswa yang sedang belajar, aktif, jadi studying. Studied akan berarti siswa dipelajari, makna terbalik."
+   },
+   {
+    "q": "___ carefully, the instructions are easy to follow.",
+    "options": [
+     "Reads",
+     "To reading",
+     "Reading of",
+     "Read"
+    ],
+    "answer": 3,
+    "explain": "Instruksi dibaca dengan hati-hati, pasif, jadi Read sebagai past participle. Reading akan menuntut pembaca sebagai subjek, bukan instructions."
+   },
+   {
+    "q": "___ the news, they jumped with joy.",
+    "options": [
+     "Hears",
+     "Hear of",
+     "Hearing",
+     "Heard of"
+    ],
+    "answer": 2,
+    "explain": "They mendengar berita, aktif, jadi Hearing. Hears adalah kata kerja utama tunggal yang tidak cocok."
+   },
+   {
+    "q": "The bridge ___ two islands was opened last year.",
+    "options": [
+     "connects of",
+     "connecting",
+     "connect",
+     "connected of"
+    ],
+    "answer": 1,
+    "explain": "Jembatan menghubungkan dua pulau, aktif, jadi connecting. Connects akan menjadi predikat kedua tanpa penghubung."
+   },
+   {
+    "q": "___ with fresh flowers, the room looked beautiful.",
+    "options": [
+     "Decorating of",
+     "Decorates",
+     "Decorate",
+     "Decorated"
+    ],
+    "answer": 3,
+    "explain": "Ruangan dihias bunga, menerima tindakan, jadi Decorated. Decorating menuntut ruangan sebagai pelaku menghias."
+   },
+   {
+    "q": "___ his keys, he could not open the door.",
+    "options": [
+     "Loses",
+     "Lose of",
+     "Lost of",
+     "Losing"
+    ],
+    "answer": 3,
+    "explain": "He kehilangan kunci, aktif, jadi Losing, atau Having lost untuk urutan lebih dulu. Loses adalah predikat utama."
+   },
+   {
+    "q": "The girl ___ a red dress is my cousin.",
+    "options": [
+     "wears of",
+     "wearing",
+     "worn of",
+     "wear of"
+    ],
+    "answer": 1,
+    "explain": "Gadis mengenakan gaun merah, aktif, jadi wearing. Worn dipakai untuk benda yang dikenakan."
+   },
+   {
+    "q": "___ in a small village, he learned to farm early.",
+    "options": [
+     "Bearing",
+     "Bear",
+     "To bear",
+     "Born"
+    ],
+    "answer": 3,
+    "explain": "Born in a small village adalah frasa pasif tetap untuk kelahiran. Bearing berarti membawa atau menanggung, makna berbeda."
+   },
+   {
+    "q": "___ the instructions twice, she still made a mistake.",
+    "options": [
+     "Reads",
+     "Read of",
+     "Having read",
+     "To reads"
+    ],
+    "answer": 2,
+    "explain": "Membaca selesai sebelum kesalahan terjadi, jadi Having read menekankan urutan. Reads adalah predikat utama."
+   },
+   {
+    "q": "People ___ near the river often fish in the morning.",
+    "options": [
+     "live of",
+     "lives",
+     "lived of",
+     "living"
+    ],
+    "answer": 3,
+    "explain": "Orang yang tinggal di dekat sungai, aktif, jadi living. Lives adalah kata kerja utama tunggal."
+   },
+   {
+    "q": "___ by his teacher, the student tried again.",
+    "options": [
+     "Encouraging of",
+     "Encourage",
+     "Encouraged",
+     "Encourages"
+    ],
+    "answer": 2,
+    "explain": "Siswa disemangati guru, pasif, jadi Encouraged. Encouraging akan berarti siswa yang menyemangati."
+   },
+   {
+    "q": "___ home, I saw smoke from the kitchen.",
+    "options": [
+     "Return of",
+     "Returned of",
+     "Returning",
+     "Returns"
+    ],
+    "answer": 2,
+    "explain": "I pulang, pelaku aktif, jadi Returning. Returns adalah predikat utama orang ketiga."
+   },
+   {
+    "q": "The documents ___ by the manager are on the desk.",
+    "options": [
+     "sign",
+     "signed",
+     "signing",
+     "signs of"
+    ],
+    "answer": 1,
+    "explain": "Dokumen ditandatangani manajer, pasif, jadi signed. Signing akan berarti dokumen yang menandatangani."
+   },
+   {
+    "q": "___ what to say, she remained silent.",
+    "options": [
+     "Not knowing",
+     "Not know of",
+     "Not knows",
+     "No knowing of"
+    ],
+    "answer": 0,
+    "explain": "Not knowing adalah bentuk negatif participle yang benar. Not know dan not knows tidak membentuk frasa partisip."
+   },
+   {
+    "q": "Children ___ outside need adult supervision.",
+    "options": [
+     "playing",
+     "played of",
+     "plays",
+     "play of"
+    ],
+    "answer": 0,
+    "explain": "Anak yang bermain di luar, aktif, jadi playing. Played akan berarti anak dimainkan, tidak tepat."
+   },
+   {
+    "q": "___ from milk, cheese is rich in protein.",
+    "options": [
+     "Made",
+     "Making",
+     "Make",
+     "Makes"
+    ],
+    "answer": 0,
+    "explain": "Keju dibuat dari susu, pasif, jadi Made. Making menuntut keju sebagai pelaku membuat."
+   },
+   {
+    "q": "___ the meeting, the manager thanked everyone.",
+    "options": [
+     "Close of",
+     "Closing",
+     "Closed of",
+     "Closes"
+    ],
+    "answer": 1,
+    "explain": "Manajer menutup rapat, aktif, jadi Closing. Closes adalah predikat utama yang bertabrakan dengan thanked."
+   },
+   {
+    "q": "___ the letter yesterday, she posted it this morning.",
+    "options": [
+     "Having written",
+     "Writing of",
+     "Written of",
+     "To wrote"
+    ],
+    "answer": 0,
+    "explain": "'Having written' menunjukkan menulis selesai sebelum surat dikirim pagi ini. Bentuk pasif 'written' akan berarti ia yang ditulis."
+   },
+   {
+    "q": "___ by the police, the thief admitted the crime.",
+    "options": [
+     "Questioning",
+     "Question",
+     "Questioned",
+     "To questioning"
+    ],
+    "answer": 2,
+    "explain": "Pencuri menerima tindakan ditanyai, jadi participle pasif 'questioned' yang tepat. 'Questioning' berarti pencuri yang menanyai polisi."
+   },
+   {
+    "q": "___ in Java, the coffee is exported to many countries.",
+    "options": [
+     "Growing",
+     "Grown",
+     "Grow",
+     "To grows"
+    ],
+    "answer": 1,
+    "explain": "Kopi ditanam di Jawa, jadi bentuk pasif 'grown'. 'Growing' akan berarti kopi menanam sesuatu."
+   },
+   {
+    "q": "The man ___ the car is our neighbour.",
+    "options": [
+     "repaired of",
+     "repair of",
+     "repairs of",
+     "repairing"
+    ],
+    "answer": 3,
+    "explain": "Laki-laki itu melakukan perbaikan, jadi participle aktif 'repairing' menerangkannya. Bentuk pasif 'repaired' akan berarti laki-laki itu diperbaiki."
+   },
+   {
+    "q": "The photos ___ during the trip are beautiful.",
+    "options": [
+     "taking",
+     "taken",
+     "take",
+     "takes of"
+    ],
+    "answer": 1,
+    "explain": "Foto diambil selama perjalanan, jadi participle pasif 'taken'. 'Taking' berarti foto yang mengambil sesuatu."
+   },
+   {
+    "q": "___ tired after the long journey, they rested at a hotel.",
+    "options": [
+     "Feeling",
+     "Felt of",
+     "Feel of",
+     "To feels"
+    ],
+    "answer": 0,
+    "explain": "Mereka merasakan lelah, jadi participle aktif 'feeling' membuka kalimat. Subjek kalimat utama 'they' juga yang merasa lelah."
+   },
+   {
+    "q": "___ the question, she asked the teacher to repeat it.",
+    "options": [
+     "Not understand of",
+     "No understanding of",
+     "Not understands",
+     "Not understanding"
+    ],
+    "answer": 3,
+    "explain": "Bentuk negatif participle adalah 'not understanding'. Frasa itu memberi alasan ia meminta guru mengulang pertanyaan."
+   },
+   {
+    "q": "___ by everyone, the song became very popular.",
+    "options": [
+     "Loving",
+     "Love",
+     "Loved",
+     "To loves"
+    ],
+    "answer": 2,
+    "explain": "Lagu disukai semua orang, jadi participle pasif 'loved'. 'Loving' berarti lagu yang menyukai."
+   },
+   {
+    "q": "___ her keys at home, she went back to get them.",
+    "options": [
+     "Leave of",
+     "Left of",
+     "Having left",
+     "To leaves"
+    ],
+    "answer": 2,
+    "explain": "'Having left' menunjukkan kunci tertinggal lebih dulu sebelum ia kembali. Urutan waktu ini tidak ditunjukkan bentuk sederhana lain."
+   },
+   {
+    "q": "___ carefully, the glass vase will last for years.",
+    "options": [
+     "Handling",
+     "Handle",
+     "To handles",
+     "Handled"
+    ],
+    "answer": 3,
+    "explain": "Vas ditangani dengan hati-hati, jadi participle pasif 'handled'. 'Handling' berarti vas yang menangani sesuatu."
+   },
+   {
+    "q": "Students ___ outside the classroom should wait quietly.",
+    "options": [
+     "waiting",
+     "waited of",
+     "waits of",
+     "wait of"
+    ],
+    "answer": 0,
+    "explain": "Siswa sedang menunggu, jadi participle aktif 'waiting' menerangkan 'students'. Bentuk pasif tidak cocok karena siswa melakukan tindakan menunggu."
+   },
+   {
+    "q": "___ from a distance, the mountain looks blue.",
+    "options": [
+     "Seeing",
+     "Seen",
+     "See",
+     "To sees"
+    ],
+    "answer": 1,
+    "explain": "Gunung dilihat dari jauh, jadi participle pasif 'seen'. 'Seeing' berarti gunung yang melihat."
+   },
+   {
+    "q": "___ the instructions, he assembled the shelf easily.",
+    "options": [
+     "Followed of",
+     "Follow of",
+     "Follows of",
+     "Following"
+    ],
+    "answer": 3,
+    "explain": "Ia mengikuti petunjuk, jadi participle aktif 'following'. Subjek 'he' melakukan tindakan mengikuti."
+   },
+   {
+    "q": "___ enough money, they bought a small house.",
+    "options": [
+     "Save of",
+     "Having saved",
+     "Saved of",
+     "To saves"
+    ],
+    "answer": 1,
+    "explain": "Menabung selesai sebelum rumah dibeli, jadi 'having saved' tepat. Bentuk pasif 'saved' akan berarti mereka yang ditabung."
+   },
+   {
+    "q": "___ in 1990, the company now has branches abroad.",
+    "options": [
+     "Founding",
+     "Found",
+     "Founded",
+     "To founds"
+    ],
+    "answer": 2,
+    "explain": "Perusahaan didirikan pada 1990, jadi participle pasif 'founded'. 'Founding' berarti perusahaan mendirikan sesuatu."
+   },
+   {
+    "q": "The girl ___ a blue bag is my sister.",
+    "options": [
+     "carrying",
+     "carried of",
+     "carry of",
+     "carries of"
+    ],
+    "answer": 0,
+    "explain": "Gadis itu membawa tas, jadi participle aktif 'carrying'. Taslah yang dibawa, bukan gadisnya."
+   },
+   {
+    "q": "___ by heavy rain, the match was postponed.",
+    "options": [
+     "Interrupted",
+     "Interrupting",
+     "Interrupt",
+     "To interrupts"
+    ],
+    "answer": 0,
+    "explain": "Pertandingan terganggu hujan, jadi participle pasif 'interrupted'. 'Interrupting' berarti pertandingan mengganggu hujan."
+   },
+   {
+    "q": "___ out of the window, she saw children playing.",
+    "options": [
+     "Looked of",
+     "Look of",
+     "Looks of",
+     "Looking"
+    ],
+    "answer": 3,
+    "explain": "Ia melihat keluar jendela, jadi participle aktif 'looking'. Subjek kalimat utama sama dengan pelaku melihat."
+   },
+   {
+    "q": "___ to hospital quickly, the patient recovered well.",
+    "options": [
+     "Taking",
+     "Take",
+     "Taken",
+     "To takes"
+    ],
+    "answer": 2,
+    "explain": "Pasien dibawa ke rumah sakit, jadi participle pasif 'taken'. 'Taking' berarti pasien membawa seseorang."
+   },
+   {
+    "q": "___ his work early, he went home.",
+    "options": [
+     "Finish of",
+     "Having finished",
+     "Finished of",
+     "To finishes"
+    ],
+    "answer": 1,
+    "explain": "'Having finished' menegaskan pekerjaan selesai sebelum ia pulang. Bentuk 'finished' saja akan terdengar pasif seolah ia diselesaikan."
+   },
+   {
+    "q": "The book ___ by a famous author sold well.",
+    "options": [
+     "writing",
+     "written",
+     "write",
+     "writes of"
+    ],
+    "answer": 1,
+    "explain": "Buku ditulis pengarang terkenal, jadi participle pasif 'written'. 'Writing' berarti buku yang menulis."
+   },
+   {
+    "q": "___ in warm water, the seeds will sprout.",
+    "options": [
+     "Keeping",
+     "Keep",
+     "Kept",
+     "To keeps"
+    ],
+    "answer": 2,
+    "explain": "Biji disimpan dalam air hangat, jadi participle pasif 'kept'. 'Keeping' berarti biji menyimpan sesuatu."
+   },
+   {
+    "q": "___ the good news, she smiled happily.",
+    "options": [
+     "Heard of",
+     "Hear of",
+     "Hears of",
+     "Hearing"
+    ],
+    "answer": 3,
+    "explain": "Ia mendengar kabar itu, jadi participle aktif 'hearing' memberi sebab senyumnya. Bentuk pasif tidak cocok untuk pelaku mendengar."
+   },
+   {
+    "q": "___ by their teacher, the students worked harder.",
+    "options": [
+     "Praised",
+     "Praising",
+     "Praise",
+     "To praises"
+    ],
+    "answer": 0,
+    "explain": "Siswa dipuji guru, jadi participle pasif 'praised'. 'Praising' berarti siswa memuji guru."
+   },
+   {
+    "q": "___ home late, he missed dinner.",
+    "options": [
+     "Arrived of",
+     "Arrive of",
+     "Arrives of",
+     "Arriving"
+    ],
+    "answer": 3,
+    "explain": "Ia tiba di rumah, jadi participle aktif 'arriving'. Frasa ini menerangkan subjek 'he' pada kalimat utama."
+   },
+   {
+    "q": "Which sentence is correct?",
+    "options": [
+     "Walking along the beach, she found a shell.",
+     "Walking along the beach, a shell was found by her.",
+     "Walked along the beach, she found a shell.",
+     "Walking along the beach, the shell found her."
+    ],
+    "answer": 0,
+    "explain": "Pelaku 'walking' harus subjek kalimat utama, yaitu 'she'. Pada pilihan lain pelaku berjalan menjadi kerang atau bentuk participle salah."
+   },
+   {
+    "q": "___ by the strong wind, several trees fell down.",
+    "options": [
+     "Shaking",
+     "Shaken",
+     "Shake",
+     "To shakes"
+    ],
+    "answer": 1,
+    "explain": "Pohon diguncang angin, jadi participle pasif 'shaken'. 'Shaking' berarti pohon mengguncang angin."
+   },
+   {
+    "q": "___ for his honesty, he was trusted by everyone.",
+    "options": [
+     "Knowing",
+     "Know",
+     "Known",
+     "To knows"
+    ],
+    "answer": 2,
+    "explain": "Ia dikenal karena kejujurannya, jadi participle pasif 'known'. 'Knowing' berarti ia mengetahui sesuatu."
+   },
+   {
+    "q": "___ the report carefully, the manager made a decision.",
+    "options": [
+     "Having reviewed",
+     "Review of",
+     "Reviewed of",
+     "To reviews"
+    ],
+    "answer": 0,
+    "explain": "'Having reviewed' menunjukkan peninjauan selesai sebelum keputusan dibuat. Manajer adalah pelaku meninjau, jadi bentuk aktif sempurna yang tepat."
+   },
+   {
+    "q": "___ in English, the letter was difficult for her to read.",
+    "options": [
+     "Writing",
+     "Write",
+     "Written",
+     "Writes of"
+    ],
+    "answer": 2,
+    "explain": "Surat ditulis dalam bahasa Inggris, jadi participle pasif 'written'. 'Writing' berarti surat yang menulis."
+   },
+   {
+    "q": "___ at the station, she bought a ticket.",
+    "options": [
+     "Waited of",
+     "Wait of",
+     "Waits of",
+     "Waiting"
+    ],
+    "answer": 3,
+    "explain": "Ia menunggu di stasiun, jadi participle aktif 'waiting'. Subjek 'she' melakukan tindakan menunggu."
+   },
+   {
+    "q": "___ by fire, the building had to be rebuilt.",
+    "options": [
+     "Destroying",
+     "Destroyed",
+     "Destroy",
+     "To destroys"
+    ],
+    "answer": 1,
+    "explain": "Bangunan hancur oleh api, jadi participle pasif 'destroyed'. 'Destroying' berarti bangunan menghancurkan api."
+   },
+   {
+    "q": "___ breakfast, she left for school.",
+    "options": [
+     "Eat of",
+     "Eaten of",
+     "Having eaten",
+     "To eats"
+    ],
+    "answer": 2,
+    "explain": "Sarapan selesai sebelum berangkat, jadi 'having eaten' tepat. Bentuk pasif 'eaten' akan berarti ia yang dimakan."
+   },
+   {
+    "q": "Workers ___ at the factory wear uniforms.",
+    "options": [
+     "employed",
+     "employing",
+     "employ",
+     "employs of"
+    ],
+    "answer": 0,
+    "explain": "Pekerja dipekerjakan di pabrik, jadi participle pasif 'employed'. 'Employing' berarti pekerja mempekerjakan orang lain."
+   },
+   {
+    "q": "___ carefully, the plan succeeded.",
+    "options": [
+     "Preparing",
+     "Prepared",
+     "Prepare",
+     "To prepares"
+    ],
+    "answer": 1,
+    "explain": "Rencana disiapkan dengan hati-hati, jadi participle pasif 'prepared'. 'Preparing' berarti rencana menyiapkan sesuatu."
+   },
+   {
+    "q": "___ the door, he left the house.",
+    "options": [
+     "Locked of",
+     "Lock of",
+     "Locks of",
+     "Locking"
+    ],
+    "answer": 3,
+    "explain": "Ia mengunci pintu, jadi participle aktif 'locking'. Pintulah yang dikunci, bukan dirinya."
+   },
+   {
+    "q": "___ with fresh roses, the vase looked lovely.",
+    "options": [
+     "Arranged",
+     "Arranging",
+     "Arrange",
+     "To arranges"
+    ],
+    "answer": 0,
+    "explain": "Vas dirangkai dengan mawar, jadi participle pasif 'arranged'. 'Arranging' berarti vas merangkai bunga."
+   },
+   {
+    "q": "___ to music, she cooked dinner.",
+    "options": [
+     "Listened of",
+     "Listen of",
+     "Listening",
+     "Listens of"
+    ],
+    "answer": 2,
+    "explain": "Ia mendengarkan musik sambil memasak, jadi participle aktif 'listening'. Dua tindakan dilakukan subjek yang sama."
+   },
+   {
+    "q": "___ by the noise, the baby woke up.",
+    "options": [
+     "Disturbing",
+     "Disturbed",
+     "Disturb",
+     "To disturbs"
+    ],
+    "answer": 1,
+    "explain": "Bayi terganggu suara, jadi participle pasif 'disturbed'. 'Disturbing' berarti bayi mengganggu suara."
+   },
+   {
+    "q": "___ all day, he felt exhausted.",
+    "options": [
+     "Work of",
+     "Worked of",
+     "To works",
+     "Having worked"
+    ],
+    "answer": 3,
+    "explain": "'Having worked' menunjukkan bekerja sepanjang hari sebelum merasa lelah. Bentuk pasif 'worked' tidak menunjukkan ia pelaku bekerja."
+   },
+   {
+    "q": "___ in a small town, she knows almost everyone.",
+    "options": [
+     "Lived of",
+     "Live of",
+     "Lives of",
+     "Living"
+    ],
+    "answer": 3,
+    "explain": "Ia tinggal di kota kecil, jadi participle aktif 'living'. Frasa ini memberi latar sebab ia mengenal banyak orang."
+   },
+   {
+    "q": "___ by his friends, he celebrated his birthday.",
+    "options": [
+     "Surrounding",
+     "Surrounded",
+     "Surround",
+     "To surrounds"
+    ],
+    "answer": 1,
+    "explain": "Ia dikelilingi teman-temannya, jadi participle pasif 'surrounded'. 'Surrounding' berarti ia mengelilingi teman-temannya."
+   },
+   {
+    "q": "___ the map, the tourists found the hotel.",
+    "options": [
+     "Using",
+     "Used of",
+     "Use of",
+     "Uses of"
+    ],
+    "answer": 0,
+    "explain": "Wisatawan memakai peta, jadi participle aktif 'using'. Peta adalah alat yang dipakai, bukan pelaku."
+   },
+   {
+    "q": "___ from recycled plastic, the bottle is lightweight.",
+    "options": [
+     "Producing",
+     "Produce",
+     "Produced",
+     "To produces"
+    ],
+    "answer": 2,
+    "explain": "Botol dibuat dari plastik daur ulang, jadi participle pasif 'produced'. 'Producing' berarti botol menghasilkan plastik."
+   },
+   {
+    "q": "___ what had happened, the police began an investigation.",
+    "options": [
+     "Learn of",
+     "Having learned",
+     "Learned of",
+     "To learns"
+    ],
+    "answer": 1,
+    "explain": "Polisi mempelajari kejadian lebih dulu, jadi 'having learned' tepat. Bentuk pasif 'learned' tidak menunjukkan polisi sebagai pelaku."
+   },
+   {
+    "q": "___ out of the house, she forgot her umbrella.",
+    "options": [
+     "Rushed of",
+     "Rush of",
+     "Rushes of",
+     "Rushing"
+    ],
+    "answer": 3,
+    "explain": "Ia bergegas keluar rumah, jadi participle aktif 'rushing'. Subjek kalimat utama sama dengan pelaku bergegas."
+   },
+   {
+    "q": "___ by the manager, the contract became valid.",
+    "options": [
+     "Signing",
+     "Sign",
+     "Signed",
+     "To signs"
+    ],
+    "answer": 2,
+    "explain": "Kontrak ditandatangani manajer, jadi participle pasif 'signed'. 'Signing' berarti kontrak menandatangani manajer."
+   },
+   {
+    "q": "___ the exam early, some students left the room.",
+    "options": [
+     "Completing",
+     "Completed of",
+     "Complete of",
+     "Completes of"
+    ],
+    "answer": 0,
+    "explain": "Siswa menyelesaikan ujian, jadi participle aktif 'completing'. Bentuk pasif akan berarti siswa diselesaikan."
+   },
+   {
+    "q": "___ with snow, the roof looked white.",
+    "options": [
+     "Covering",
+     "Cover",
+     "To covers",
+     "Covered"
+    ],
+    "answer": 3,
+    "explain": "Atap tertutup salju, jadi participle pasif 'covered'. 'Covering' berarti atap menutupi salju."
+   },
+   {
+    "q": "Which sentence is correct?",
+    "options": [
+     "Having finished dinner, the dishes were washed by us.",
+     "Having finished dinner, we washed the dishes.",
+     "Finished dinner, we washed the dishes of.",
+     "Having finish dinner, we washed the dishes."
+    ],
+    "answer": 1,
+    "explain": "Pelaku 'having finished' adalah 'we', sama dengan subjek kalimat utama. Pilihan pertama membuat piring seolah selesai makan malam."
+   },
+   {
+    "q": "___ their nets at dawn, the fishermen waited quietly by the river.",
+    "options": [
+     "Cast",
+     "To casts",
+     "Casts",
+     "Casting"
+    ],
+    "answer": 3,
+    "explain": "Nelayan melakukan tindakan menebar jala, jadi present participle aktif 'casting' membuka kalimat. 'Cast' sebagai past participle akan berarti nelayan yang ditebar seperti jala."
+   },
+   {
+    "q": "The chef, ___ the sauce slowly, tasted it twice before serving.",
+    "options": [
+     "stirred",
+     "stirs",
+     "stirring",
+     "to stir"
+    ],
+    "answer": 2,
+    "explain": "Frasa di tengah kalimat menjelaskan chef yang aktif mengaduk saus, jadi 'stirring' yang tepat. 'Stirred' akan berarti chef yang diaduk, bukan sausnya."
+   },
+   {
+    "q": "She left the office early, ___ to catch the last train home.",
+    "options": [
+     "hoped",
+     "hopes",
+     "hoping",
+     "hope"
+    ],
+    "answer": 2,
+    "explain": "Frasa di akhir kalimat menjelaskan she yang berharap, jadi bentuk aktif 'hoping' dipakai. 'Hoped' adalah past participle pasif dan tidak cocok untuk pelaku berharap."
+   },
+   {
+    "q": "___ the map upside down, the hikers still managed to find the trail.",
+    "options": [
+     "Holding",
+     "Held",
+     "Hold",
+     "Holds"
+    ],
+    "answer": 0,
+    "explain": "Para pendaki memegang peta, jadi participle aktif 'holding' menerangkan subjek kalimat utama. 'Held' akan berarti para pendaki yang dipegang seperti benda."
+   },
+   {
+    "q": "The children ran into the garden, ___ with excitement.",
+    "options": [
+     "shouted",
+     "shouting",
+     "shouts",
+     "to shouted"
+    ],
+    "answer": 1,
+    "explain": "Anak-anak berteriak sambil berlari, jadi 'shouting' menunjukkan tindakan aktif yang bersamaan. 'Shouted' berbentuk pasif dan akan berarti anak-anak diteriaki."
+   },
+   {
+    "q": "___ from the balcony, the singer greeted her fans below.",
+    "options": [
+     "Waving",
+     "Waved",
+     "Wave",
+     "Waves"
+    ],
+    "answer": 0,
+    "explain": "Penyanyi melambaikan tangan, jadi present participle 'waving' yang benar. 'Waved' akan membuat penyanyi seolah dilambaikan oleh orang lain."
+   },
+   {
+    "q": "The dog followed its owner around the park, ___ its tail happily.",
+    "options": [
+     "wagging",
+     "wagged",
+     "wags",
+     "to wag"
+    ],
+    "answer": 0,
+    "explain": "Anjing mengibaskan ekornya sendiri, jadi frasa aktif 'wagging its tail' tepat di akhir kalimat. 'Wagged' pasif akan berarti anjing yang dikibaskan."
+   },
+   {
+    "q": "___ through the old letters, Grandma smiled at the memories.",
+    "options": [
+     "Looked",
+     "Looking",
+     "Look",
+     "Looks"
+    ],
+    "answer": 1,
+    "explain": "Nenek melihat-lihat surat lama, jadi pelaku aktif memakai 'looking'. 'Looked' sebagai past participle akan berarti nenek yang dilihat."
+   },
+   {
+    "q": "The pilot, ___ the weather report carefully, decided to delay the takeoff.",
+    "options": [
+     "reviewed",
+     "reviews",
+     "to reviews",
+     "reviewing"
+    ],
+    "answer": 3,
+    "explain": "Frasa tengah 'reviewing the weather report' menjelaskan pilot sebagai pelaku aktif. 'Reviewed' akan berarti pilot yang ditinjau, padahal laporanlah yang ditinjau."
+   },
+   {
+    "q": "He answered the phone, ___ politely to the caller.",
+    "options": [
+     "spoken",
+     "speaks",
+     "speak",
+     "speaking"
+    ],
+    "answer": 3,
+    "explain": "Ia berbicara kepada penelepon, jadi 'speaking' aktif menerangkan he. 'Spoken' adalah bentuk pasif untuk sesuatu yang diucapkan, bukan untuk pembicaranya."
+   },
+   {
+    "q": "___ a heavy backpack, the student climbed the stairs slowly.",
+    "options": [
+     "Carried",
+     "Carry",
+     "Carries",
+     "Carrying"
+    ],
+    "answer": 3,
+    "explain": "Siswa membawa ransel berat, jadi participle aktif 'carrying' membuka kalimat. 'Carried' akan berarti siswa yang dibawa, sama seperti ranselnya."
+   },
+   {
+    "q": "The bees moved from flower to flower, ___ nectar for the hive.",
+    "options": [
+     "collected",
+     "collects",
+     "collecting",
+     "to collected"
+    ],
+    "answer": 2,
+    "explain": "Lebah mengumpulkan nektar, jadi frasa aktif 'collecting nectar' tepat. 'Collected' pasif akan berarti lebah yang dikumpulkan."
+   },
+   {
+    "q": "___ in bright colours, the mural attracts many visitors.",
+    "options": [
+     "Painting",
+     "Paint",
+     "Paints",
+     "Painted"
+    ],
+    "answer": 3,
+    "explain": "Mural dilukis dengan warna cerah, jadi past participle pasif 'painted' yang tepat. 'Painting' akan berarti mural itu yang melukis sesuatu."
+   },
+   {
+    "q": "The tickets, ___ online last week, were cheaper than at the counter.",
+    "options": [
+     "buying",
+     "buy",
+     "bought",
+     "buys"
+    ],
+    "answer": 2,
+    "explain": "Tiket dibeli secara daring, jadi frasa pasif 'bought online' menjelaskan tickets. 'Buying' akan berarti tiket yang membeli sesuatu."
+   },
+   {
+    "q": "The novel ends with a letter ___ many years earlier.",
+    "options": [
+     "writing",
+     "writes",
+     "write",
+     "written"
+    ],
+    "answer": 3,
+    "explain": "Surat itu ditulis bertahun-tahun sebelumnya, jadi 'written' pasif menerangkan letter. 'Writing' akan berarti surat yang menulis, padahal surat adalah hasil tulisan."
+   },
+   {
+    "q": "___ by heavy traffic, the bus arrived twenty minutes late.",
+    "options": [
+     "Delaying",
+     "Delay",
+     "Delayed",
+     "Delays"
+    ],
+    "answer": 2,
+    "explain": "Bus terlambat karena lalu lintas, jadi bus menerima pengaruh dan memakai 'delayed'. 'Delaying' akan berarti bus yang menunda lalu lintas."
+   },
+   {
+    "q": "The house ___ on the hill belongs to a retired teacher.",
+    "options": [
+     "built",
+     "building",
+     "builds",
+     "build"
+    ],
+    "answer": 0,
+    "explain": "Rumah dibangun di atas bukit, jadi reduced relative clause pasif 'built on the hill' tepat. 'Building' akan berarti rumah yang sedang membangun sesuatu."
+   },
+   {
+    "q": "___ regularly, the seedlings grew quickly in the spring.",
+    "options": [
+     "Watering",
+     "Water",
+     "Watered",
+     "Waters"
+    ],
+    "answer": 2,
+    "explain": "Bibit disiram secara teratur, jadi past participle 'watered' menunjukkan bibit menerima tindakan. 'Watering' menuntut bibit sebagai pelaku menyiram."
+   },
+   {
+    "q": "The message ___ to all parents explained the new schedule.",
+    "options": [
+     "sending",
+     "send",
+     "sent",
+     "sends"
+    ],
+    "answer": 2,
+    "explain": "Pesan dikirim kepada orang tua, jadi 'sent' pasif menerangkan message. 'Sending' akan berarti pesan yang mengirim sesuatu."
+   },
+   {
+    "q": "___ in a glass case, the ancient coin is protected from damage.",
+    "options": [
+     "Displaying",
+     "Displayed",
+     "Display",
+     "Displays"
+    ],
+    "answer": 1,
+    "explain": "Koin kuno dipajang dalam kotak kaca, jadi bentuk pasif 'displayed' yang benar. 'Displaying' akan berarti koin yang memajang benda lain."
+   },
+   {
+    "q": "The road, ___ by fallen trees, was closed for two days.",
+    "options": [
+     "blocking",
+     "blocks",
+     "block",
+     "blocked"
+    ],
+    "answer": 3,
+    "explain": "Jalan terhalang pohon tumbang, jadi frasa pasif 'blocked by fallen trees' menjelaskan road. 'Blocking' akan berarti jalan yang menghalangi pohon."
+   },
+   {
+    "q": "She wore a scarf ___ by her grandmother last winter.",
+    "options": [
+     "knitted",
+     "knitting",
+     "knits",
+     "knit"
+    ],
+    "answer": 0,
+    "explain": "Syal dirajut oleh neneknya, jadi 'knitted by her grandmother' adalah frasa pasif yang tepat. 'Knitting' akan berarti syal yang merajut."
+   },
+   {
+    "q": "___ for the ceremony, the hall looked elegant and bright.",
+    "options": [
+     "Preparing",
+     "Prepare",
+     "Prepared",
+     "Prepares"
+    ],
+    "answer": 2,
+    "explain": "Aula disiapkan untuk upacara, jadi aula menerima tindakan dan memakai 'prepared'. 'Preparing' akan berarti aula yang menyiapkan sesuatu."
+   },
+   {
+    "q": "The results ___ in the journal surprised many researchers.",
+    "options": [
+     "publishing",
+     "publish",
+     "published",
+     "publishes"
+    ],
+    "answer": 2,
+    "explain": "Hasil penelitian diterbitkan di jurnal, jadi 'published' pasif menerangkan results. 'Publishing' akan berarti hasil yang menerbitkan jurnal."
+   },
+   {
+    "q": "___ the application form, Dina submitted it online.",
+    "options": [
+     "Having complete",
+     "Completed of",
+     "To completing",
+     "Having completed"
+    ],
+    "answer": 3,
+    "explain": "Mengisi formulir selesai sebelum formulir dikirim, jadi perfect participle 'having completed' menunjukkan urutan itu. 'Completed' saja tanpa having akan terdengar pasif seolah Dina yang dilengkapi."
+   },
+   {
+    "q": "___ the problem for three hours, the team finally reached an agreement.",
+    "options": [
+     "Having discuss",
+     "Discussed of",
+     "To discussing",
+     "Having discussed"
+    ],
+    "answer": 3,
+    "explain": "Diskusi berlangsung dan selesai sebelum kesepakatan tercapai, jadi 'having discussed' tepat. Bentuk pasif 'discussed' akan berarti tim yang didiskusikan."
+   },
+   {
+    "q": "___ the gate, the farmer walked back to the house.",
+    "options": [
+     "Having locked",
+     "Having lock",
+     "Locked of",
+     "To locking"
+    ],
+    "answer": 0,
+    "explain": "Petani mengunci gerbang lebih dulu, baru berjalan pulang, jadi 'having locked' menekankan urutan selesai. 'Locked' saja akan berarti petani yang dikunci."
+   },
+   {
+    "q": "___ the museum, the students wrote a short reflection in class.",
+    "options": [
+     "Having visited",
+     "Having visit",
+     "Visited of",
+     "To visiting"
+    ],
+    "answer": 0,
+    "explain": "Kunjungan museum selesai sebelum siswa menulis refleksi, jadi 'having visited' yang benar. Bentuk 'visited' saja bersifat pasif dan tidak menunjukkan siswa sebagai pelaku."
+   },
+   {
+    "q": "___ enough evidence, the lawyer presented the case to the judge.",
+    "options": [
+     "Having gathered",
+     "Having gather",
+     "Gathered of",
+     "To gathering"
+    ],
+    "answer": 0,
+    "explain": "Pengacara mengumpulkan bukti lebih dulu, jadi perfect participle aktif 'having gathered' tepat. 'Gathered' saja akan berarti pengacara yang dikumpulkan."
+   },
+   {
+    "q": "___ the diagram carefully, she assembled the cabinet without help.",
+    "options": [
+     "Having study",
+     "Studied of",
+     "Having studied",
+     "To studying"
+    ],
+    "answer": 2,
+    "explain": "Mempelajari diagram selesai sebelum lemari dirakit, jadi 'having studied' menunjukkan urutan waktu. 'Studied' saja akan terdengar seperti ia yang dipelajari."
+   },
+   {
+    "q": "___ by a famous architect, the library has become a city landmark.",
+    "options": [
+     "Having been designed",
+     "Having designing",
+     "Having design",
+     "Designing of"
+    ],
+    "answer": 0,
+    "explain": "Perpustakaan dirancang oleh arsitek, jadi perfect participle pasif 'having been designed' yang tepat. 'Having designed' tanpa been akan berarti perpustakaan yang merancang."
+   },
+   {
+    "q": "___ several times, the old bridge was finally replaced last year.",
+    "options": [
+     "Having been repaired",
+     "Having repairing",
+     "Having repair",
+     "Repairing of"
+    ],
+    "answer": 0,
+    "explain": "Jembatan diperbaiki berkali-kali sebelum akhirnya diganti, jadi 'having been repaired' pasif dan sempurna. 'Having repaired' akan berarti jembatan yang memperbaiki sesuatu."
+   },
+   {
+    "q": "___ to the wrong address, the package was returned to the sender.",
+    "options": [
+     "Having sending",
+     "Having been sent",
+     "Having send",
+     "Sending of"
+    ],
+    "answer": 1,
+    "explain": "Paket dikirim ke alamat salah lebih dulu, jadi 'having been sent' menunjukkan tindakan pasif yang telah terjadi. 'Having sent' akan berarti paket yang mengirim sesuatu."
+   },
+   {
+    "q": "The report, ___ by two editors, was ready for publication.",
+    "options": [
+     "having checking",
+     "having been checked",
+     "having check",
+     "checking of"
+    ],
+    "answer": 1,
+    "explain": "Laporan diperiksa dua editor sebelum siap terbit, jadi frasa tengah 'having been checked' pasif sempurna. 'Having checked' akan berarti laporan yang memeriksa editor."
+   },
+   {
+    "q": "___ and hung in the sun all afternoon, the clothes were completely dry.",
+    "options": [
+     "Having washing",
+     "Having been washed",
+     "Having wash",
+     "Washing of"
+    ],
+    "answer": 1,
+    "explain": "Pakaian dicuci lebih dulu lalu dijemur, jadi 'having been washed' pasif sempurna yang benar. 'Having washed' akan berarti pakaian yang mencuci sesuatu."
+   },
+   {
+    "q": "___ of the schedule change, the employees adjusted their plans.",
+    "options": [
+     "Having been informed",
+     "Having informing",
+     "Having inform",
+     "Informing of"
+    ],
+    "answer": 0,
+    "explain": "Karyawan diberi tahu lebih dulu, jadi mereka menerima tindakan dan memakai 'having been informed'. 'Having informed' akan berarti karyawan yang memberi tahu orang lain."
+   },
+   {
+    "q": "Anyone ___ to join the club should register before Friday.",
+    "options": [
+     "wished",
+     "wishing",
+     "wishes",
+     "wish"
+    ],
+    "answer": 1,
+    "explain": "Anyone yang ingin bergabung adalah pelaku keinginan itu, jadi reduced relative clause aktif 'wishing to join' tepat. 'Wishes' adalah predikat utama dan akan bertabrakan dengan should register."
+   },
+   {
+    "q": "The woman ___ beside the window is our new principal.",
+    "options": [
+     "sitting",
+     "sat of",
+     "sits of",
+     "sit"
+    ],
+    "answer": 0,
+    "explain": "Wanita itu duduk di samping jendela, jadi 'sitting beside the window' menerangkan woman secara aktif. 'Sits' akan menjadi predikat kedua tanpa penghubung."
+   },
+   {
+    "q": "Passengers ___ to Surabaya should go to Gate 5.",
+    "options": [
+     "travelled of",
+     "travels of",
+     "travel of",
+     "travelling"
+    ],
+    "answer": 3,
+    "explain": "Penumpang yang bepergian ke Surabaya memakai participle aktif 'travelling' sebagai penjelas. 'Travelled' pasif tidak cocok karena penumpang melakukan perjalanan."
+   },
+   {
+    "q": "The paintings ___ on the wall were made by local artists.",
+    "options": [
+     "displaying",
+     "display",
+     "displays",
+     "displayed"
+    ],
+    "answer": 3,
+    "explain": "Lukisan dipajang di dinding, jadi 'displayed on the wall' pasif menerangkan paintings. 'Displaying' akan berarti lukisan yang memajang sesuatu."
+   },
+   {
+    "q": "Students ___ for the scholarship must submit an essay.",
+    "options": [
+     "applied of",
+     "applies of",
+     "applying",
+     "apply of"
+    ],
+    "answer": 2,
+    "explain": "Siswa mengajukan beasiswa secara aktif, jadi 'applying for the scholarship' tepat. 'Applied' akan berarti siswa yang diajukan seperti berkas."
+   },
+   {
+    "q": "The road ___ to the village is narrow and winding.",
+    "options": [
+     "leading",
+     "led of",
+     "leads of",
+     "lead"
+    ],
+    "answer": 0,
+    "explain": "Jalan menuju desa, jadi participle aktif 'leading to the village' menjelaskan road. 'Leads' adalah predikat utama yang akan bertabrakan dengan is."
+   },
+   {
+    "q": "Books ___ from the library must be returned within two weeks.",
+    "options": [
+     "borrowing",
+     "borrowed",
+     "borrow",
+     "borrows"
+    ],
+    "answer": 1,
+    "explain": "Buku dipinjam dari perpustakaan, jadi 'borrowed' pasif menerangkan books. 'Borrowing' akan berarti buku yang meminjam sesuatu."
+   },
+   {
+    "q": "The man ___ by the police yesterday has been released.",
+    "options": [
+     "arresting",
+     "arrested",
+     "arrest",
+     "arrests"
+    ],
+    "answer": 1,
+    "explain": "Laki-laki itu ditangkap polisi, jadi reduced relative clause pasif 'arrested by the police' tepat. 'Arresting' akan berarti laki-laki itu yang menangkap polisi."
+   },
+   {
+    "q": "She is the teacher ___ the school science club.",
+    "options": [
+     "supervised of",
+     "supervising",
+     "supervises of",
+     "supervise"
+    ],
+    "answer": 1,
+    "explain": "Guru membimbing klub sains secara aktif, jadi 'supervising the club' menerangkan teacher. 'Supervised' akan berarti guru yang dibimbing klub."
+   },
+   {
+    "q": "The package ___ on the porch is for you.",
+    "options": [
+     "left",
+     "leaving",
+     "leave",
+     "leaves"
+    ],
+    "answer": 0,
+    "explain": "Paket ditinggalkan di teras, jadi 'left on the porch' pasif menerangkan package. 'Leaving' akan berarti paket yang meninggalkan teras."
+   },
+   {
+    "q": "Visitors ___ the museum must buy tickets at the entrance.",
+    "options": [
+     "entered of",
+     "entering",
+     "enters of",
+     "enter of"
+    ],
+    "answer": 1,
+    "explain": "Pengunjung memasuki museum secara aktif, jadi 'entering the museum' tepat sebagai penjelas visitors. 'Entered' pasif akan berarti pengunjung yang dimasuki."
+   },
+   {
+    "q": "The song ___ by the choir last night was very beautiful.",
+    "options": [
+     "performed",
+     "performing",
+     "perform",
+     "performs"
+    ],
+    "answer": 0,
+    "explain": "Lagu dibawakan oleh paduan suara, jadi 'performed by the choir' pasif menerangkan song. 'Performing' akan berarti lagu yang tampil sendiri."
+   },
+   {
+    "q": "Which sentence about turning a corner is correct?",
+    "options": [
+     "Turning the corner, we saw the school.",
+     "Turning the corner, the school came into view.",
+     "Turned the corner, we saw the school.",
+     "Turning the corner, the school was seen by us."
+    ],
+    "answer": 0,
+    "explain": "Pelaku 'turning the corner' harus subjek kalimat utama, yaitu we. Pilihan lain membuat sekolah seolah berbelok di tikungan atau memakai bentuk participle yang salah."
+   },
+   {
+    "q": "Which sentence about reading a book is correct?",
+    "options": [
+     "Having read the book, a summary was written by Rani.",
+     "Having read the book, the summary impressed Rani.",
+     "Having read the book, Rani wrote a summary.",
+     "Having reads the book, Rani wrote a summary."
+    ],
+    "answer": 2,
+    "explain": "Pelaku 'having read' adalah Rani, sama dengan subjek kalimat utama. Pada pilihan pasif, ringkasan seolah yang membaca buku sehingga frasanya menggantung."
+   },
+   {
+    "q": "Which sentence has no dangling modifier?",
+    "options": [
+     "While driving to work, a deer crossed the road in front of Maya.",
+     "While driving to work, Maya saw a deer near the road.",
+     "Driven to work, Maya saw a deer near the road.",
+     "While driving to work, a deer was seen by Maya."
+    ],
+    "answer": 1,
+    "explain": "Pelaku mengemudi adalah Maya, jadi subjek sesudah koma harus Maya. Pilihan dengan deer sebagai subjek membuat rusa seolah mengemudi ke kantor."
+   },
+   {
+    "q": "___ the soup, the cook added a little more salt.",
+    "options": [
+     "Tasted",
+     "Tasting",
+     "Taste of",
+     "To tasted"
+    ],
+    "answer": 1,
+    "explain": "Koki mencicipi sup, jadi participle aktif 'tasting' menempel pada subjek cook. 'Tasted' akan berarti koki yang dicicipi seperti sup."
+   },
+   {
+    "q": "Which sentence about a muddy dog is correct?",
+    "options": [
+     "Covered in mud, the dog was bathed by its owner.",
+     "Covering in mud, the dog was bathed by its owner.",
+     "Covered in mud, we bathed the dog.",
+     "Covered in mud, a bath was given to the dog."
+    ],
+    "answer": 0,
+    "explain": "Yang tertutup lumpur adalah anjing, jadi subjek kalimat utama harus the dog. Pilihan 'we bathed the dog' membuat kita yang tertutup lumpur."
+   },
+   {
+    "q": "Choose the correct revision: 'Opening the window, the fresh air entered the room.'",
+    "options": [
+     "Opening the window, the fresh air was let into the room.",
+     "Opened the window, the fresh air entered the room.",
+     "Opening the window, entering the room was the fresh air.",
+     "Opening the window, she let the fresh air enter the room."
+    ],
+    "answer": 3,
+    "explain": "Frasa 'opening the window' membutuhkan pelaku manusia sebagai subjek, yaitu she. Kalimat asal menggantung karena udara segar tidak membuka jendela."
+   },
+   {
+    "q": "Which sentence about a lost wallet is correct?",
+    "options": [
+     "Having lost his wallet, every pocket was searched by him.",
+     "Having lose his wallet, he searched every pocket.",
+     "Having lost his wallet, he searched every pocket.",
+     "Lost his wallet, he searched every pocket."
+    ],
+    "answer": 2,
+    "explain": "Perfect participle 'having lost' menunjukkan dompet hilang lebih dulu dan pelakunya he. Pilihan pasif membuat kantong seolah yang kehilangan dompet."
+   },
+   {
+    "q": "___ by the sudden announcement, the audience gasped in surprise.",
+    "options": [
+     "Surprising",
+     "Surprised",
+     "Surprise",
+     "To surprises"
+    ],
+    "answer": 1,
+    "explain": "Penonton terkejut oleh pengumuman, jadi mereka menerima pengaruh dan memakai 'surprised'. 'Surprising' dipakai untuk pengumuman yang mengejutkan."
+   },
+   {
+    "q": "Which sentence about entering a classroom is correct?",
+    "options": [
+     "Walking into the classroom, the lesson began at once.",
+     "Walking into the classroom, the teacher greeted the students.",
+     "Walked into the classroom, the teacher greeted the students.",
+     "Walking into the classroom, the whiteboard was cleaned by the teacher."
+    ],
+    "answer": 1,
+    "explain": "Pelaku berjalan masuk kelas adalah guru, jadi subjek kalimat utama harus the teacher. Pilihan lain membuat pelajaran atau papan tulis seolah berjalan masuk."
+   },
+   {
+    "q": "Which sentence uses the participle phrase correctly?",
+    "options": [
+     "Exhausted after the match, the captain lifted the trophy.",
+     "Exhausted after the match, the trophy was lifted by the captain.",
+     "Exhausting after the match, the captain lifted the trophy.",
+     "Exhausted after the match, the trophy lifted the captain."
+    ],
+    "answer": 0,
+    "explain": "Yang kelelahan adalah kapten, jadi frasa 'exhausted' harus menempel pada the captain. Pilihan pasif membuat trofi seolah yang kelelahan sesudah pertandingan."
+   },
+   {
+    "q": "___ a beginner, he asked many questions during the lesson.",
+    "options": [
+     "Be",
+     "Been",
+     "Being",
+     "To being"
+    ],
+    "answer": 2,
+    "explain": "Being a beginner memberi sebab ia banyak bertanya, jadi 'being' membuka frasa sebab. 'Been' adalah past participle dan tidak bisa berdiri sendiri tanpa having."
+   },
+   {
+    "q": "___ any experience, she felt nervous on her first day at work.",
+    "options": [
+     "Not have",
+     "No having of",
+     "Not having",
+     "Not has"
+    ],
+    "answer": 2,
+    "explain": "Bentuk negatif perfect participle adalah 'not having', yang memberi sebab kegugupannya. 'Not have' dan 'not has' tidak membentuk frasa partisip."
+   },
+   {
+    "q": "___ ill, the teacher cancelled the afternoon class.",
+    "options": [
+     "Be",
+     "Been of",
+     "Being",
+     "To be of"
+    ],
+    "answer": 2,
+    "explain": "Being ill memberi sebab pembatalan kelas, jadi 'being' dipakai untuk keadaan subjek. 'Been' membutuhkan having di depannya untuk membentuk frasa."
+   },
+   {
+    "q": "___ the price was high, she still bought the ticket for the concert.",
+    "options": [
+     "Known",
+     "Know",
+     "Knows",
+     "Knowing"
+    ],
+    "answer": 3,
+    "explain": "Knowing the price was high memberi latar konsesi bahwa ia tetap membeli tiket. 'Known' pasif akan berarti ia yang diketahui, bukan ia yang mengetahui."
+   },
+   {
+    "q": "___ about the icy road, the drivers still drove too fast.",
+    "options": [
+     "Having warning",
+     "Having warn",
+     "Having been warned",
+     "Warning of"
+    ],
+    "answer": 2,
+    "explain": "Pengemudi sudah diperingatkan lebih dulu tetapi tetap ngebut, jadi 'having been warned' pasif sempurna bernada konsesi. 'Having warned' akan berarti pengemudi yang memperingatkan orang lain."
+   },
+   {
+    "q": "___ only twelve years old, he plays the piano like a professional.",
+    "options": [
+     "Being",
+     "Be",
+     "Been",
+     "To being"
+    ],
+    "answer": 0,
+    "explain": "Being only twelve memberi latar konsesi terhadap kemampuan pianonya yang luar biasa. 'Been' tidak bisa membuka frasa tanpa having."
+   },
+   {
+    "q": "___ no time left, we took a taxi to the station.",
+    "options": [
+     "Being",
+     "Been",
+     "Having",
+     "Have of"
+    ],
+    "answer": 2,
+    "explain": "Having no time left memberi sebab kami naik taksi, jadi 'having' yang tepat. 'Being no time left' salah karena subjek we bukan waktu."
+   },
+   {
+    "q": "___ the rain, the players continued the match until the final whistle.",
+    "options": [
+     "Ignoring",
+     "Ignored",
+     "Ignore",
+     "Ignores"
+    ],
+    "answer": 0,
+    "explain": "Pemain mengabaikan hujan dan tetap bermain, jadi participle aktif 'ignoring' bernada konsesi. 'Ignored' akan berarti pemain yang diabaikan."
+   },
+   {
+    "q": "___ his mistake, he apologised to his friend at once.",
+    "options": [
+     "Realized",
+     "Realizing",
+     "Realize",
+     "Realizes"
+    ],
+    "answer": 1,
+    "explain": "Ia menyadari kesalahannya lalu meminta maaf, jadi 'realizing' aktif memberi sebab dan urutan. 'Realized' pasif akan berarti ia yang disadari."
+   },
+   {
+    "q": "With the sun ___, we started our journey home.",
+    "options": [
+     "set of",
+     "sets of",
+     "setting",
+     "to setting"
+    ],
+    "answer": 2,
+    "explain": "Pola with plus noun plus participle aktif 'with the sun setting' menunjukkan latar waktu perjalanan. 'Sets' adalah predikat utama dan tidak bisa mengikuti pola with ini."
+   },
+   {
+    "q": "With her arms ___, she waited impatiently for an answer.",
+    "options": [
+     "folding",
+     "fold",
+     "folded",
+     "folds"
+    ],
+    "answer": 2,
+    "explain": "Lengan terlipat adalah keadaan pasif, jadi 'with her arms folded' yang tepat. 'Folding' akan berarti lengan sedang melipat sesuatu."
+   },
+   {
+    "q": "He sat by the window with a book ___ on his lap.",
+    "options": [
+     "resting",
+     "rested of",
+     "rests of",
+     "rest"
+    ],
+    "answer": 0,
+    "explain": "Buku berada di pangkuannya, jadi 'with a book resting on his lap' memakai participle aktif untuk posisi buku. 'Rests' adalah predikat utama yang tidak cocok sesudah with plus noun."
+   },
+   {
+    "q": "With the door ___ open, the room felt cold all night.",
+    "options": [
+     "leaving",
+     "left",
+     "leave",
+     "leaves"
+    ],
+    "answer": 1,
+    "explain": "Pintu dibiarkan terbuka, jadi keadaan pasif 'with the door left open' tepat. 'Leaving' akan berarti pintu yang meninggalkan sesuatu."
+   },
+   {
+    "q": "She spoke with her voice ___ with emotion.",
+    "options": [
+     "trembled of",
+     "trembles of",
+     "tremble",
+     "trembling"
+    ],
+    "answer": 3,
+    "explain": "Suara bergetar secara aktif, jadi 'with her voice trembling' mengikuti pola with plus noun plus -ing. 'Trembles' adalah predikat utama dan merusak pola itu."
+   },
+   {
+    "q": "With all the tickets ___, the concert was declared sold out.",
+    "options": [
+     "selling",
+     "sell",
+     "sells",
+     "sold"
+    ],
+    "answer": 3,
+    "explain": "Tiket sudah terjual semua, jadi keadaan pasif 'with all the tickets sold' yang benar. 'Selling' akan berarti tiket yang menjual sesuatu."
+   },
+   {
+    "q": "He walked in with mud ___ his shoes.",
+    "options": [
+     "covered of",
+     "covers of",
+     "covering",
+     "cover"
+    ],
+    "answer": 2,
+    "explain": "Lumpur menutupi sepatunya, jadi participle aktif 'covering his shoes' tepat sesudah with mud. 'Covered' akan berarti lumpur yang ditutupi sepatu."
+   },
+   {
+    "q": "With the engine ___, the car would not start.",
+    "options": [
+     "damaging",
+     "damage",
+     "damages",
+     "damaged"
+    ],
+    "answer": 3,
+    "explain": "Mesin rusak adalah keadaan pasif, jadi 'with the engine damaged' menjelaskan sebab mobil tidak menyala. 'Damaging' akan berarti mesin yang merusak sesuatu."
+   }
+  ]
+ }
+}

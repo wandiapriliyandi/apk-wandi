@@ -1,0 +1,163 @@
+{
+  "id": "pengantar",
+  "section": "Pengantar",
+  "title": "Pengantar TOEFL & Strategi",
+  "subtitle": "Format iBT dan ITP, cara skor dihitung, dan strategi waktu",
+  "minutes": 15,
+  "lesson": {
+    "intro": "TOEFL mengukur kemampuan bahasa Inggris akademik untuk kuliah dan kerja. Ada dua format utama yang perlu kamu kenal: TOEFL iBT berbasis internet dan TOEFL ITP berbasis kertas yang sering dipakai kampus di Indonesia. Materi ini memetakan keduanya supaya kamu belajar dengan target yang jelas.",
+    "points": [
+      {
+        "h": "TOEFL iBT: empat seksi, skor 0-120",
+        "body": "iBT terdiri dari Reading, Listening, Speaking, dan Writing. Setiap seksi dinilai 0 sampai 30, lalu dijumlah menjadi skor total 0 sampai 120. Tes ini dipakai untuk pendaftaran kuliah di luar negeri dan banyak beasiswa.",
+        "example": "Skor Reading 24 + Listening 25 + Speaking 22 + Writing 23 = total 94."
+      },
+      {
+        "h": "Bentuk iBT modern sekitar 2 jam",
+        "body": "Format iBT sekarang ringkas, sekitar 2 jam. Reading berisi 2 bacaan dengan 20 soal dalam 35 menit, Listening 28 soal, Speaking 4 tugas, dan Writing 2 tugas. Karena waktunya ketat, kecepatan membaca dan mencatat poin penting sangat menentukan.",
+        "example": "Reading: 35 menit untuk 20 soal, berarti rata-rata kurang dari 2 menit per soal."
+      },
+      {
+        "h": "TOEFL ITP: tiga seksi, skor 310-677",
+        "body": "ITP berisi Listening Comprehension, Structure and Written Expression, dan Reading Comprehension. Tidak ada Speaking dan Writing. Skor totalnya 310 sampai 677, dan format ini umum untuk syarat kelulusan, CPNS, dan beasiswa dalam negeri.",
+        "example": "ITP: Listening 50 soal, Structure 40 soal, Reading 50 soal."
+      },
+      {
+        "h": "Cara skor dihitung",
+        "body": "Pada iBT, jawaban Reading dan Listening dinilai benar atau salah, sedangkan Speaking dan Writing dinilai penilai terlatih dengan rubrik. Pada ITP, skor tiap seksi dikonversi ke skala resmi lalu digabung. Artinya, menaikkan seksi terlemah biasanya cara tercepat menaikkan total.",
+        "example": "Jika Structure paling rendah, latihan grammar terarah memberi kenaikan paling cepat."
+      },
+      {
+        "h": "Strategi waktu yang aman",
+        "body": "Jangan terjebak satu soal. Tandai soal sulit, jawab yang mudah dulu, lalu kembali bila waktu tersisa. Di Reading, baca pertanyaan dan cari kata kunci di teks; di Listening, catat ide utama dan kata penanda seperti however dan for example.",
+        "example": "Aturan praktis: bila 90 detik belum ketemu, tebak terbaik lalu lanjut."
+      },
+      {
+        "h": "Urutan belajar yang disarankan",
+        "body": "Mulai dari kosakata akademik dan grammar dasar, lalu latih Reading dan Listening, terakhir Speaking dan Writing dengan timer. Kerjakan tes per materi di aplikasi ini, catat skor terbaikmu, dan ulangi materi dengan skor di bawah 70 persen.",
+        "example": "Contoh urutan: Kosakata, Structure, Reading, Listening, Writing, Speaking."
+      }
+    ],
+    "tips": [
+      "Kenali dulu format yang kamu butuhkan, iBT atau ITP, sebelum menyusun jadwal belajar.",
+      "Latihan selalu dengan timer agar kecepatanmu terlatih, bukan hanya ketepatan.",
+      "Tidak ada pengurangan nilai untuk jawaban salah, jadi jangan kosongkan jawaban."
+    ]
+  },
+  "test": {
+    "kind": "mcq",
+    "instructions": "Jawab 10 soal tentang format, skor, dan strategi TOEFL. Pilih satu jawaban terbaik.",
+    "questions": [
+      {
+        "q": "Berapa rentang skor total TOEFL iBT?",
+        "options": [
+          "0 sampai 100",
+          "310 sampai 677",
+          "0 sampai 120",
+          "0 sampai 30"
+        ],
+        "answer": 2,
+        "explain": "iBT dinilai 0-120, hasil jumlah empat seksi yang masing-masing 0-30."
+      },
+      {
+        "q": "Seksi apa saja yang ada di TOEFL iBT?",
+        "options": [
+          "Grammar, Vocabulary, Speaking",
+          "Reading, Listening, Structure",
+          "Reading, Listening, Speaking, Writing",
+          "Listening, Structure, Reading"
+        ],
+        "answer": 2,
+        "explain": "iBT menguji empat keterampilan: Reading, Listening, Speaking, dan Writing."
+      },
+      {
+        "q": "Berapa skor maksimum tiap seksi iBT?",
+        "options": [
+          "10",
+          "100",
+          "25",
+          "30"
+        ],
+        "answer": 3,
+        "explain": "Setiap seksi iBT dinilai pada skala 0 sampai 30."
+      },
+      {
+        "q": "Format TOEFL yang skornya 310 sampai 677 adalah...",
+        "options": [
+          "TOEFL ITP",
+          "TOEFL Primary",
+          "TOEFL Junior",
+          "TOEFL iBT"
+        ],
+        "answer": 0,
+        "explain": "Skala 310-677 adalah skala TOEFL ITP, bukan iBT."
+      },
+      {
+        "q": "Seksi yang TIDAK ada di TOEFL ITP adalah...",
+        "options": [
+          "Listening",
+          "Speaking",
+          "Reading",
+          "Structure"
+        ],
+        "answer": 1,
+        "explain": "ITP hanya berisi Listening, Structure, dan Reading, tanpa Speaking dan Writing."
+      },
+      {
+        "q": "Pada iBT modern, bagian Reading berisi...",
+        "options": [
+          "2 bacaan, 20 soal, 35 menit",
+          "3 bacaan, 30 soal, 60 menit",
+          "5 bacaan, 50 soal, 55 menit",
+          "1 bacaan, 10 soal, 20 menit"
+        ],
+        "answer": 0,
+        "explain": "Reading iBT modern berisi 2 bacaan akademik, 20 soal, dalam 35 menit."
+      },
+      {
+        "q": "Berapa jumlah tugas Speaking pada iBT?",
+        "options": [
+          "3 tugas",
+          "4 tugas",
+          "6 tugas",
+          "2 tugas"
+        ],
+        "answer": 1,
+        "explain": "Speaking iBT berisi 4 tugas: 1 independent dan 3 integrated."
+      },
+      {
+        "q": "Strategi terbaik bila terjebak soal sulit adalah...",
+        "options": [
+          "Kosongkan dan tidak kembali",
+          "Ganti semua jawaban sebelumnya",
+          "Tandai, lanjut ke soal lain, kembali bila ada waktu",
+          "Berhenti sampai ketemu jawabannya"
+        ],
+        "answer": 2,
+        "explain": "Menandai dan melanjutkan menjaga waktumu; soal sulit bisa ditinjau lagi nanti."
+      },
+      {
+        "q": "Mengapa jawaban tidak boleh dikosongkan?",
+        "options": [
+          "Soal kosong dihitung benar",
+          "Pengawas akan menegur",
+          "Ada bonus untuk jawaban kosong",
+          "Tidak ada pengurangan nilai untuk jawaban salah"
+        ],
+        "answer": 3,
+        "explain": "TOEFL tidak mengurangi nilai jawaban salah, jadi tebakan terbaik selalu lebih baik daripada kosong."
+      },
+      {
+        "q": "Cara tercepat menaikkan skor total biasanya adalah...",
+        "options": [
+          "Mengulang materi yang sudah dikuasai",
+          "Menaikkan seksi dengan skor terendah",
+          "Belajar tanpa timer",
+          "Menghafal semua kata di kamus"
+        ],
+        "answer": 1,
+        "explain": "Seksi terlemah punya ruang naik paling besar, jadi latihan terarah di sana paling efektif."
+      }
+    ]
+  }
+}

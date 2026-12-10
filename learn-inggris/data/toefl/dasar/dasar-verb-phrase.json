@@ -1,0 +1,1724 @@
+{
+  "id": "dasar-verb-phrase",
+  "section": "Phrases",
+  "title": "Verb Phrase",
+  "subtitle": "Kelompok kata kerja: kata kerja bantu + kata kerja utama",
+  "minutes": 15,
+  "lesson": {
+    "intro": "Verb phrase adalah kelompok kata yang berfungsi sebagai kata kerja, terdiri dari kata kerja bantu dan kata kerja utama. Ia menentukan tense, pasif, dan kesesuaian subjek.",
+    "points": [
+      {
+        "h": "Apa itu verb phrase",
+        "body": "Satu kata kerja utama, boleh didahului bantu be, have, do, dan modal. Seluruh kelompok bekerja sebagai satu predikat.",
+        "example": "She has been studying. (Dia telah sedang belajar.)"
+      },
+      {
+        "h": "Bantu be",
+        "body": "Be berubah menurut subjek dan waktu. Be + verb-ing = continuous, be + verb 3 = pasif.",
+        "example": "The report was written yesterday. (Laporan itu ditulis kemarin.)"
+      },
+      {
+        "h": "Bantu have",
+        "body": "Have/has/had + verb 3 membentuk perfect. Sesudah have selalu verb 3.",
+        "example": "They have finished the task. (Mereka telah menyelesaikan tugas.)"
+      },
+      {
+        "h": "Modal + verb dasar",
+        "body": "Sesudah modal kata kerja utama selalu bentuk dasar tanpa to dan tanpa -s.",
+        "example": "He must submit the form today. (Dia harus menyerahkan formulir hari ini.)"
+      },
+      {
+        "h": "Urutan bantu panjang",
+        "body": "Urutannya tetap: modal + have + be + kata kerja utama. Not/always sesudah bantu pertama.",
+        "example": "She will have been working for a year. (Dia akan telah bekerja selama setahun.)"
+      }
+    ],
+    "tips": [
+      "Cari kata kerja utama, lalu bantu di depannya untuk membaca tense.",
+      "Sesudah modal dan do/does/did selalu verb dasar.",
+      "Have + verb 3; be + verb-ing atau verb 3."
+    ],
+    "comparisons": [
+      {
+        "title": "Present perfect vs past simple",
+        "left": "has finished (hasilnya kini)",
+        "right": "finished yesterday (waktu lampau tertentu)",
+        "note": "Have/has + verb 3 menekankan relevansi sekarang dan tidak boleh ditemani yesterday. Past simple wajib bila waktunya spesifik."
+      },
+      {
+        "title": "Pasif vs aktif",
+        "left": "was written (ditulis)",
+        "right": "wrote (menulis)",
+        "note": "Be + verb 3 pasif: subjek menerima aksi. Tanpa be, verb 2 aktif. Hilangnya be mengubah pelaku."
+      },
+      {
+        "title": "Modal vs kata kerja biasa",
+        "left": "must submit (tanpa -s/to)",
+        "right": "submits / to submit",
+        "note": "Sesudah modal selalu verb dasar. Menambah -s atau to sesudah modal kesalahan pola klasik."
+      },
+      {
+        "title": "Continuous vs simple",
+        "left": "are reading now (sedang)",
+        "right": "read every day (kebiasaan)",
+        "note": "Be + verb-ing sedang berlangsung; simple rutinitas. Now/every day membedakan."
+      }
+    ]
+  },
+  "test": {
+    "kind": "mcq",
+    "instructions": "Langsung soal: pilih jawaban paling tepat, bertingkat mudah ke sulit. Kunci dan penjelasan perbedaan tampil sesudah menjawab.",
+    "questions": [
+      {
+        "q": "Which group is the verb phrase in: 'The students are reading the article.'?",
+        "options": [
+          "The students",
+          "are reading",
+          "the article",
+          "students are"
+        ],
+        "answer": 1,
+        "explain": "Are reading adalah be + verb-ing. The students adalah subjek, bukan predikat."
+      },
+      {
+        "q": "'She ___ to campus every day.'",
+        "options": [
+          "go",
+          "going",
+          "goes",
+          "gone"
+        ],
+        "answer": 2,
+        "explain": "Kebiasaan dan subjek she: goes. Going butuh bantu be."
+      },
+      {
+        "q": "'They have finished their homework.' shows ___.",
+        "options": [
+          "a completed action with present relevance",
+          "a future plan",
+          "a passive action",
+          "an obligation"
+        ],
+        "answer": 0,
+        "explain": "Have + verb 3 adalah present perfect. Pasif butuh be + verb 3."
+      },
+      {
+        "q": "'He must ___ the report before Friday.'",
+        "options": [
+          "submits",
+          "to submit",
+          "submitted",
+          "submit"
+        ],
+        "answer": 3,
+        "explain": "Sesudah modal must: verb dasar submit. To submit dan submits sama-sama melanggar pola modal."
+      },
+      {
+        "q": "'The letter was sent yesterday.' is ___.",
+        "options": [
+          "active present",
+          "future perfect",
+          "passive past",
+          "present continuous"
+        ],
+        "answer": 2,
+        "explain": "Was + verb 3 adalah pasif lampau. Aktif lampau cukup sent tanpa was."
+      },
+      {
+        "q": "'I ___ for the exam since Monday.'",
+        "options": [
+          "study",
+          "have been studying",
+          "am study",
+          "studies"
+        ],
+        "answer": 1,
+        "explain": "Since Monday menuntut present perfect continuous. Am study bukan pola yang ada."
+      },
+      {
+        "q": "Which sentence is correct?",
+        "options": [
+          "She can sings well.",
+          "She cans sing well.",
+          "She can to sing well.",
+          "She can sing well."
+        ],
+        "answer": 3,
+        "explain": "Modal can + verb dasar sing. Sings dan to sing salah sesudah modal."
+      },
+      {
+        "q": "'Do you understand the question?' The auxiliary is ___.",
+        "options": [
+          "do",
+          "understand",
+          "you",
+          "question"
+        ],
+        "answer": 0,
+        "explain": "Do adalah bantu pembentuk pertanyaan. Understand adalah kata kerja utama."
+      },
+      {
+        "q": "'The bridge ___ built in 1990.'",
+        "options": [
+          "is",
+          "has",
+          "were",
+          "was"
+        ],
+        "answer": 3,
+        "explain": "Subjek tunggal, lampau pasif: was built. Were untuk jamak."
+      },
+      {
+        "q": "'She will have completed the course by June.' has ___ auxiliaries.",
+        "options": [
+          "one",
+          "two",
+          "three",
+          "none"
+        ],
+        "answer": 1,
+        "explain": "Will dan have adalah dua bantu. Completed adalah kata kerja utama."
+      },
+      {
+        "q": "'The children ___ in the garden now.'",
+        "options": [
+          "are playing",
+          "plays",
+          "is playing",
+          "play yesterday"
+        ],
+        "answer": 0,
+        "explain": "Now dan subjek jamak: are playing. Is untuk tunggal."
+      },
+      {
+        "q": "'He has never seen snow.' The main verb is ___.",
+        "options": [
+          "has",
+          "never",
+          "seen",
+          "snow"
+        ],
+        "answer": 2,
+        "explain": "Seen kata kerja utama verb 3. Has hanya bantu perfect."
+      },
+      {
+        "q": "'You should ___ more water.'",
+        "options": [
+          "drinks",
+          "drink",
+          "to drink",
+          "drank"
+        ],
+        "answer": 1,
+        "explain": "Sesudah should verb dasar drink. Drank bentuk lampau tidak cocok sesudah modal."
+      },
+      {
+        "q": "Which is past perfect?",
+        "options": [
+          "has left",
+          "leaves",
+          "is leaving",
+          "had left"
+        ],
+        "answer": 3,
+        "explain": "Had + verb 3 adalah past perfect. Has left adalah present perfect."
+      },
+      {
+        "q": "'The windows are cleaned every week.' is ___.",
+        "options": [
+          "present passive",
+          "past active",
+          "future passive",
+          "present perfect"
+        ],
+        "answer": 0,
+        "explain": "Are + verb 3 pasif present. Every week menegaskan kebiasaan kini."
+      },
+      {
+        "q": "'Neither of the answers ___ correct.'",
+        "options": [
+          "are",
+          "were",
+          "is",
+          "have"
+        ],
+        "answer": 2,
+        "explain": "Neither dianggap tunggal: is. Are tertipu kata answers yang jamak."
+      },
+      {
+        "q": "'She does not like coffee.' Why base form 'like'?",
+        "options": [
+          "Because of not",
+          "Because of she",
+          "Because of coffee",
+          "Because of does"
+        ],
+        "answer": 3,
+        "explain": "Does sudah membawa penanda orang ketiga, jadi like kembali dasar. Likes akan dobel penanda."
+      },
+      {
+        "q": "'By next year, they ___ in this city for ten years.'",
+        "options": [
+          "live",
+          "will have lived",
+          "lives",
+          "are live"
+        ],
+        "answer": 1,
+        "explain": "By next year + durasi menuntut future perfect. Live saja tidak menunjukkan penyelesaian."
+      },
+      {
+        "q": "Which sentence is correct (case 2)?",
+        "options": [
+          "He is go to school.",
+          "He going to school.",
+          "He goes to school.",
+          "He gone to school."
+        ],
+        "answer": 2,
+        "explain": "Present simple subjek he: goes. Is go dan going tanpa bantu sama-sama rusak."
+      },
+      {
+        "q": "'The cake is being baked now.' shows ___.",
+        "options": [
+          "passive continuous",
+          "active perfect",
+          "simple past",
+          "modal obligation"
+        ],
+        "answer": 0,
+        "explain": "Is being + verb 3 pasif sedang berlangsung. Aktifnya would be is baking."
+      },
+      {
+        "q": "'Everyone ___ invited to the meeting.'",
+        "options": [
+          "were",
+          "was",
+          "have",
+          "are being yesterday"
+        ],
+        "answer": 1,
+        "explain": "Everyone tunggal, pasif lampau: was invited. Were untuk jamak."
+      },
+      {
+        "q": "'I would help you if I could.' The modals are ___.",
+        "options": [
+          "help and could",
+          "I and you",
+          "if and would",
+          "would and could"
+        ],
+        "answer": 3,
+        "explain": "Would dan could modal. Help kata kerja utama."
+      },
+      {
+        "q": "'The data ___ analyzed by the team last night.'",
+        "options": [
+          "were",
+          "is",
+          "was",
+          "has"
+        ],
+        "answer": 2,
+        "explain": "Lampau pasif tunggal dalam konteks ini: was analyzed. Is present tidak cocok last night."
+      },
+      {
+        "q": "Which means in progress at a past moment?",
+        "options": [
+          "was reading",
+          "has read",
+          "will read",
+          "reads"
+        ],
+        "answer": 0,
+        "explain": "Was + verb-ing past continuous. Has read menekankan hasil, bukan proses lampau."
+      },
+      {
+        "q": "'She ___ her keys, so she cannot open the door.'",
+        "options": [
+          "loses yesterday",
+          "has lost",
+          "lose",
+          "is lose"
+        ],
+        "answer": 1,
+        "explain": "Akibatnya kini: present perfect has lost. Past simple butuh waktu lampau."
+      },
+      {
+        "q": "Which is the correct verb phrase?",
+        "options": [
+          "has be working",
+          "have been work",
+          "has working been",
+          "has been working"
+        ],
+        "answer": 3,
+        "explain": "Urutan bantu yang benar adalah has + been + verb-ing untuk present perfect continuous. Bentuk lain menukar urutan atau memakai bentuk kata kerja yang salah."
+      },
+      {
+        "q": "She ___ TV when I called her last night.",
+        "options": [
+          "has watch",
+          "was watching",
+          "watches",
+          "watch"
+        ],
+        "answer": 1,
+        "explain": "Was watching menunjukkan kegiatan sedang berlangsung pada momen lampau ketika telepon datang. Watches adalah kebiasaan sekarang, bukan latar kejadian lampau."
+      },
+      {
+        "q": "The report ___ by the team tomorrow.",
+        "options": [
+          "will finish",
+          "will be finished",
+          "finishes yesterday",
+          "is finish"
+        ],
+        "answer": 1,
+        "explain": "Report menerima tindakan dan waktunya besok, jadi pasif masa depan will be finished. Will finish berarti laporan yang menyelesaikan sesuatu."
+      },
+      {
+        "q": "He ___ in Jakarta since 2020.",
+        "options": [
+          "lives",
+          "has lived",
+          "live",
+          "lived yesterday"
+        ],
+        "answer": 1,
+        "explain": "Since 2020 menunjukkan durasi sampai sekarang sehingga present perfect has lived. Lives saja tidak menampung titik awal sejak 2020 dengan tepat."
+      },
+      {
+        "q": "Which sentence uses a modal perfect?",
+        "options": [
+          "She is calling.",
+          "She called yesterday.",
+          "She should have called.",
+          "She should call."
+        ],
+        "answer": 2,
+        "explain": "Should have called adalah modal + have + verb 3 untuk penyesalan atau kritik masa lalu. Should call adalah saran untuk sekarang atau masa depan."
+      },
+      {
+        "q": "They ___ the movie before it started raining.",
+        "options": [
+          "have watch",
+          "watch",
+          "had watched",
+          "are watch"
+        ],
+        "answer": 2,
+        "explain": "Had watched menunjukkan selesai sebelum kejadian lampau lain, yaitu hujan mulai. Have watched menghubungkan ke sekarang, bukan ke titik lampau itu."
+      },
+      {
+        "q": "The windows ___ cleaned right now.",
+        "options": [
+          "has been yesterday",
+          "be",
+          "are being",
+          "is being"
+        ],
+        "answer": 2,
+        "explain": "Windows jamak dan proses pasif sedang berlangsung, jadi are being cleaned. Is being hanya untuk subjek tunggal."
+      },
+      {
+        "q": "You ___ smoke in the hospital. It is forbidden.",
+        "options": [
+          "must not",
+          "may",
+          "don't have to",
+          "need not"
+        ],
+        "answer": 0,
+        "explain": "Must not berarti dilarang. Don't have to dan need not hanya berarti tidak wajib, jadi maknanya jauh lebih lemah."
+      },
+      {
+        "q": "You ___ bring an umbrella; the sky is clear. (not necessary)",
+        "options": [
+          "don't have to",
+          "must",
+          "must not",
+          "should not ever"
+        ],
+        "answer": 0,
+        "explain": "Don't have to berarti tidak perlu, bukan dilarang. Must not akan berarti membawa payung itu terlarang, yang tidak sesuai konteks."
+      },
+      {
+        "q": "Which is correct?",
+        "options": [
+          "Did she go home?",
+          "She did went home?",
+          "Does she went home?",
+          "Did she went home?"
+        ],
+        "answer": 0,
+        "explain": "Sesudah did, kata kerja utama kembali bentuk dasar go. Went sudah menandai lampau sehingga tidak boleh dobel dengan did."
+      },
+      {
+        "q": "She ___ speak three languages when she was ten.",
+        "options": [
+          "can",
+          "may",
+          "could",
+          "will"
+        ],
+        "answer": 2,
+        "explain": "Could menunjukkan kemampuan pada masa lalu. Can adalah kemampuan sekarang sehingga tidak cocok dengan when she was ten."
+      },
+      {
+        "q": "The bridge ___ repaired next month.",
+        "options": [
+          "will",
+          "is repair",
+          "will be",
+          "has repair"
+        ],
+        "answer": 2,
+        "explain": "Bridge menerima perbaikan di masa depan, jadi will be repaired. Will saja akan membutuhkan kata kerja aktif sesudahnya."
+      },
+      {
+        "q": "He ___ his homework yet.",
+        "options": [
+          "haven't finish",
+          "didn't finishes",
+          "hasn't finished",
+          "not finish"
+        ],
+        "answer": 2,
+        "explain": "Yet dalam kalimat negatif present perfect memakai hasn't finished untuk subjek he. Haven't untuk subjek jamak atau I/you."
+      },
+      {
+        "q": "Which verb phrase is future perfect continuous?",
+        "options": [
+          "has waited",
+          "will have been waiting",
+          "will wait",
+          "was waiting"
+        ],
+        "answer": 1,
+        "explain": "Will have been waiting menunjukkan durasi yang akan sudah berlangsung sampai titik masa depan. Has waited adalah present perfect tanpa unsur masa depan."
+      },
+      {
+        "q": "The baby ___ all night, so the parents are tired.",
+        "options": [
+          "is cry",
+          "cry",
+          "cries yesterday",
+          "has been crying"
+        ],
+        "answer": 3,
+        "explain": "Has been crying menekankan proses yang berlangsung sampai berdampak sekarang. Cries yesterday mencampur bentuk sekarang dengan keterangan lampau."
+      },
+      {
+        "q": "I ___ to the dentist tomorrow. I have an appointment.",
+        "options": [
+          "went",
+          "goes",
+          "am going",
+          "gone"
+        ],
+        "answer": 2,
+        "explain": "Am going menyatakan rencana yang sudah diatur untuk besok. Went adalah lampau dan goes tidak cocok dengan subjek I."
+      },
+      {
+        "q": "Which sentence is passive?",
+        "options": [
+          "Cook the meal.",
+          "The chef cooked the meal.",
+          "The chef is cooking.",
+          "The meal was cooked by the chef."
+        ],
+        "answer": 3,
+        "explain": "Subjek the meal menerima tindakan dan polanya was + verb 3. Kalimat pertama aktif karena chef melakukan tindakan."
+      },
+      {
+        "q": "She ___ English for five years before she moved abroad.",
+        "options": [
+          "study",
+          "has studied",
+          "had been studying",
+          "studies"
+        ],
+        "answer": 2,
+        "explain": "Had been studying menunjukkan durasi sebelum kejadian lampau moved. Has studied menghubungkan durasi itu ke sekarang."
+      },
+      {
+        "q": "He must ___ tired after the long trip. (conclusion)",
+        "options": [
+          "being",
+          "is",
+          "be",
+          "was be"
+        ],
+        "answer": 2,
+        "explain": "Sesudah modal must, kata kerja dasar be dipakai untuk kesimpulan sekarang. Is tidak boleh langsung sesudah modal."
+      },
+      {
+        "q": "They ___ have left already; the office is empty. (conclusion)",
+        "options": [
+          "should to",
+          "must",
+          "will to",
+          "can to"
+        ],
+        "answer": 1,
+        "explain": "Must have left adalah kesimpulan kuat tentang masa lalu. Modal lain dengan to salah bentuk dan maknanya tidak setepat kesimpulan ini."
+      },
+      {
+        "q": "Which is correct?",
+        "options": [
+          "She not like tea.",
+          "She doesn't like tea.",
+          "She doesn't likes tea.",
+          "She don't like tea."
+        ],
+        "answer": 1,
+        "explain": "Doesn't sudah membawa tanda orang ketiga, jadi kata kerja utama like bentuk dasar. Likes dobel penanda dan don't tidak cocok dengan she."
+      },
+      {
+        "q": "The letter ___ yesterday.",
+        "options": [
+          "sent",
+          "was sent",
+          "is send",
+          "sends"
+        ],
+        "answer": 1,
+        "explain": "Letter dikirim, bukan mengirim, dan waktunya lampau: was sent. Sent aktif membutuhkan subjek pelaku."
+      },
+      {
+        "q": "We ___ dinner when the guests arrived.",
+        "options": [
+          "were having",
+          "has",
+          "had have",
+          "have"
+        ],
+        "answer": 0,
+        "explain": "Were having adalah latar kegiatan yang sedang berlangsung saat tamu tiba. Have tidak menunjukkan proses lampau itu."
+      },
+      {
+        "q": "Which auxiliary completes the question: '___ you ever visited Bali?'",
+        "options": [
+          "Has",
+          "Have",
+          "Did yesterday",
+          "Do"
+        ],
+        "answer": 1,
+        "explain": "Ever dengan present perfect dan subjek you memakai have. Has untuk he/she/it, sedangkan do tidak diikuti visited dalam pola ini."
+      },
+      {
+        "q": "He ___ rather stay at home tonight.",
+        "options": [
+          "can to",
+          "would",
+          "must to",
+          "will to"
+        ],
+        "answer": 1,
+        "explain": "Would rather adalah pola tetap untuk pilihan. Modal lain tidak membentuk pola rather dan to sesudah modal salah."
+      },
+      {
+        "q": "The work ___ done by Friday.",
+        "options": [
+          "will has been",
+          "will have been",
+          "has be",
+          "is do"
+        ],
+        "answer": 1,
+        "explain": "Will have been done adalah pasif future perfect: selesai sebelum batas Friday. Urutan bantu harus will + have + been + verb 3."
+      },
+      {
+        "q": "She ___ be at home; her car is outside. (strong conclusion)",
+        "options": [
+          "needn't",
+          "mustn't",
+          "can't",
+          "must"
+        ],
+        "answer": 3,
+        "explain": "Must be berarti hampir pasti berada di rumah berdasarkan bukti mobil. Can't be berarti mustahil, berlawanan dengan bukti."
+      },
+      {
+        "q": "He ___ be the manager; he looks too young. (impossible)",
+        "options": [
+          "can't",
+          "may",
+          "must",
+          "should"
+        ],
+        "answer": 0,
+        "explain": "Can't be menyatakan ketidakmungkinan menurut pembicara. Must be justru kesimpulan positif yang kuat."
+      },
+      {
+        "q": "Which sentence shows obligation in the past?",
+        "options": [
+          "I must leave early now.",
+          "I had to leave early.",
+          "I leave early every day.",
+          "I will leave early."
+        ],
+        "answer": 1,
+        "explain": "Had to adalah bentuk lampau kewajiban. Must umumnya untuk kewajiban sekarang atau masa depan dekat."
+      },
+      {
+        "q": "The students ___ their projects by next week.",
+        "options": [
+          "will have finished",
+          "finishes",
+          "is finish",
+          "finish yesterday"
+        ],
+        "answer": 0,
+        "explain": "By next week menandai batas masa depan sehingga future perfect will have finished. Finish yesterday bertabrakan waktu."
+      },
+      {
+        "q": "She ___ reading when the power went out.",
+        "options": [
+          "have",
+          "has",
+          "were",
+          "was"
+        ],
+        "answer": 3,
+        "explain": "Subjek she tunggal dan proses lampau memakai was reading. Were untuk subjek jamak atau you."
+      },
+      {
+        "q": "Which is correct?",
+        "options": [
+          "He has gone home.",
+          "He gone home has.",
+          "He have gone home.",
+          "He has went home."
+        ],
+        "answer": 0,
+        "explain": "Present perfect memakai verb 3 gone, bukan went yang adalah bentuk lampau. Has cocok dengan he, have tidak."
+      },
+      {
+        "q": "The cake ___ delicious. (linking verb)",
+        "options": [
+          "is taste",
+          "taste",
+          "tasting",
+          "tastes"
+        ],
+        "answer": 3,
+        "explain": "Tastes adalah kata kerja penghubung yang diikuti kata sifat delicious. Is taste salah karena taste di sini bukan kata kerja yang butuh be."
+      },
+      {
+        "q": "They ___ to school by bus every day.",
+        "options": [
+          "gone",
+          "going",
+          "goes",
+          "go"
+        ],
+        "answer": 3,
+        "explain": "They jamak sehingga kata kerja dasar go untuk kebiasaan. Goes hanya untuk he/she/it."
+      },
+      {
+        "q": "Which verb phrase contains a phrasal verb?",
+        "options": [
+          "looked after the baby",
+          "has looked",
+          "was looking",
+          "looked at the baby carefully"
+        ],
+        "answer": 0,
+        "explain": "Looked after berarti merawat, makna baru dari gabungan look + after. Looked at berarti memandang, bukan merawat."
+      },
+      {
+        "q": "She ___ up early tomorrow because of the flight.",
+        "options": [
+          "has to get",
+          "must gets",
+          "needs get",
+          "have to gets"
+        ],
+        "answer": 0,
+        "explain": "Has to get menyatakan kewajiban dan sesudah to memakai bentuk dasar get. Must gets salah karena modal diikuti bentuk dasar."
+      },
+      {
+        "q": "The problem ___ solved yet.",
+        "options": [
+          "haven't been",
+          "isn't solve",
+          "hasn't been",
+          "didn't solved"
+        ],
+        "answer": 2,
+        "explain": "Problem tunggal dan pasif present perfect negatif: hasn't been solved. Haven't untuk subjek jamak."
+      },
+      {
+        "q": "Which sentence is correct?",
+        "options": [
+          "I agreeing with you.",
+          "I agree with you.",
+          "I am agree with you.",
+          "I agrees with you."
+        ],
+        "answer": 1,
+        "explain": "Agree adalah kata kerja utama, bukan kata sifat, jadi tanpa am. Agrees hanya untuk he/she/it."
+      },
+      {
+        "q": "He ___ married last year.",
+        "options": [
+          "got",
+          "get",
+          "gets now",
+          "getting"
+        ],
+        "answer": 0,
+        "explain": "Got married adalah kejadian lampau dengan keterangan last year. Gets now bertabrakan dengan waktu lampau."
+      },
+      {
+        "q": "The train ___ at 7 a.m. every day. (schedule)",
+        "options": [
+          "left tomorrow",
+          "is leave",
+          "leaving",
+          "leaves"
+        ],
+        "answer": 3,
+        "explain": "Jadwal tetap memakai simple present leaves. Left adalah lampau sehingga tidak cocok dengan every day."
+      },
+      {
+        "q": "She ___ her mother right now. (temporary action)",
+        "options": [
+          "help yesterday",
+          "helped now",
+          "helps every day",
+          "is helping"
+        ],
+        "answer": 3,
+        "explain": "Right now menandai proses sementara is helping. Helps every day adalah kebiasaan, bukan kejadian saat ini."
+      },
+      {
+        "q": "Which is a stative verb use?",
+        "options": [
+          "I knows the answer.",
+          "I am knowing the answer.",
+          "I knowing the answer.",
+          "I know the answer."
+        ],
+        "answer": 3,
+        "explain": "Know adalah kata kerja keadaan dan umumnya tidak memakai continuous. Am knowing terdengar salah dalam bahasa baku."
+      },
+      {
+        "q": "They ___ married for ten years.",
+        "options": [
+          "were be yesterday",
+          "are be",
+          "have been",
+          "has been"
+        ],
+        "answer": 2,
+        "explain": "Have been married for ten years menunjukkan keadaan yang berlangsung sampai sekarang. Has been untuk subjek tunggal."
+      },
+      {
+        "q": "He ___ the report by the time we arrived.",
+        "options": [
+          "finish",
+          "finishes",
+          "has finish",
+          "had finished"
+        ],
+        "answer": 3,
+        "explain": "Had finished selesai sebelum arrived, dua kejadian lampau berurutan. Has finish salah bentuk dan waktunya sekarang."
+      },
+      {
+        "q": "Which question is correct?",
+        "options": [
+          "Where went you did?",
+          "Where did you went?",
+          "Where you did go?",
+          "Where did you go?"
+        ],
+        "answer": 3,
+        "explain": "Pertanyaan lampau: kata tanya + did + subjek + kata kerja dasar. Went dobel penanda lampau dengan did."
+      },
+      {
+        "q": "She ___ to buy milk, so we have none.",
+        "options": [
+          "forget",
+          "forgot",
+          "forgetting",
+          "forgets yesterday"
+        ],
+        "answer": 1,
+        "explain": "Forgot adalah kejadian lampau yang menyebabkan keadaan sekarang. Forgets yesterday mencampur bentuk dan waktu."
+      },
+      {
+        "q": "The documents ___ signed by the director.",
+        "options": [
+          "must is",
+          "must being",
+          "must be",
+          "must to be"
+        ],
+        "answer": 2,
+        "explain": "Modal pasif polanya must + be + verb 3. Must is dan must to be salah urutan bantunya."
+      },
+      {
+        "q": "I ___ him since we were children.",
+        "options": [
+          "have known",
+          "knows",
+          "am knowing",
+          "know yesterday"
+        ],
+        "answer": 0,
+        "explain": "Since we were children menunjukkan keadaan sampai sekarang: have known. Know adalah stative sehingga tidak memakai continuous."
+      },
+      {
+        "q": "Which sentence shows a repeated past habit?",
+        "options": [
+          "He used to smoke.",
+          "He used smoke now.",
+          "He use to smokes.",
+          "He is used to smoke."
+        ],
+        "answer": 0,
+        "explain": "Used to + kata kerja dasar menunjukkan kebiasaan lampau yang sudah berhenti. Be used to berarti terbiasa dan diikuti gerund atau noun."
+      },
+      {
+        "q": "She ___ used to waking up early now.",
+        "options": [
+          "is",
+          "was yesterday only",
+          "are",
+          "be"
+        ],
+        "answer": 0,
+        "explain": "Is used to waking berarti sekarang terbiasa bangun pagi. Pola ini beda dari used to wake yang berarti dulu biasa tetapi sekarang tidak."
+      },
+      {
+        "q": "In 'The museum will have been renovated by December,' the complete verb phrase is ___.",
+        "options": [
+          "will have been renovated",
+          "will have been",
+          "have been renovated by",
+          "museum will have"
+        ],
+        "answer": 0,
+        "explain": "Urutan bantu panjangnya modal + have + been + verb 3, sehingga seluruhnya 'will have been renovated' dan bermakna future perfect passive. Pengecoh 'will have been' memotong kata kerja utama renovated, padahal renovated adalah inti aksinya."
+      },
+      {
+        "q": "By the time the lecture ended, the students ___ for two hours.",
+        "options": [
+          "have been listening",
+          "had been listening",
+          "are listening",
+          "will listening"
+        ],
+        "answer": 1,
+        "explain": "Aksi mendengarkan berlangsung selama dua jam sebelum titik lampau 'lecture ended', jadi past perfect continuous 'had been listening'. Bentuk 'have been listening' berjangkar ke sekarang, bukan ke momen lampau itu."
+      },
+      {
+        "q": "She ___ her thesis when her laptop suddenly shut down.",
+        "options": [
+          "writes now",
+          "has write",
+          "was writing",
+          "were writing"
+        ],
+        "answer": 2,
+        "explain": "Aksi menulis sedang berlangsung di masa lampau lalu disela kejadian 'shut down', jadi past continuous 'was writing' untuk subjek tunggal she. Bentuk 'were writing' hanya untuk subjek jamak atau you."
+      },
+      {
+        "q": "Which sentence about the announcement is correct?",
+        "options": [
+          "The results has been announced.",
+          "The results is announced yesterday.",
+          "The results announcing yesterday.",
+          "The results have been announced."
+        ],
+        "answer": 3,
+        "explain": "Subjek results jamak, jadi bantu perfect-nya have, dan 'have been announced' adalah present perfect passive. Pengecoh 'has been announced' salah karena has hanya untuk subjek tunggal."
+      },
+      {
+        "q": "You ___ submit the form online; the office also accepts paper copies. (not necessary)",
+        "options": [
+          "don't have to",
+          "must not",
+          "can't ever",
+          "shouldn't have"
+        ],
+        "answer": 0,
+        "explain": "Konteksnya tidak wajib karena ada pilihan lain, jadi 'don't have to' yang berarti tidak perlu. Sebaliknya 'must not' berarti dilarang, yang bertentangan dengan adanya pilihan kertas."
+      },
+      {
+        "q": "Which negative sentence is correct?",
+        "options": [
+          "She doesn't has a car.",
+          "She doesn't have a car.",
+          "She not has a car.",
+          "She doesn't having a car."
+        ],
+        "answer": 1,
+        "explain": "Sesudah do-support doesn't, kata kerja utama kembali ke bentuk dasar have, jadi 'doesn't have'. Pengecoh 'doesn't has' menggandakan penanda orang ketiga pada doesn't dan has sekaligus."
+      },
+      {
+        "q": "___ the package arrived yet?",
+        "options": [
+          "Did",
+          "Do",
+          "Has",
+          "Are"
+        ],
+        "answer": 2,
+        "explain": "Kata arrived di sini verb 3, jadi pasangannya bantu perfect has untuk subjek tunggal the package. Bentuk 'Did' menuntut verb dasar arrive, bukan arrived."
+      },
+      {
+        "q": "He ___ have seen the notice; otherwise, he would have replied.",
+        "options": [
+          "must",
+          "may to",
+          "should",
+          "can't"
+        ],
+        "answer": 3,
+        "explain": "Kesimpulan negatif tentang masa lampau memakai can't have + verb 3, artinya tidak mungkin dia telah melihat pengumuman itu. Pengecoh 'must have seen' justru kesimpulan positif yang berlawanan dengan fakta dia tidak membalas."
+      },
+      {
+        "q": "Please turn ___ before you leave; the room is too dark.",
+        "options": [
+          "it on",
+          "on it",
+          "it off",
+          "on them"
+        ],
+        "answer": 0,
+        "explain": "Phrasal verb turn on bersifat separable, dan objek kata ganti it wajib di tengah: 'turn it on'. Bentuk 'turn on it' salah posisi, sedangkan 'it off' berarti mematikan, lawan dari kebutuhan ruangan yang gelap."
+      },
+      {
+        "q": "She has ___ finished the assignment, so she can go home now.",
+        "options": [
+          "yet",
+          "already",
+          "ever yesterday",
+          "still not"
+        ],
+        "answer": 1,
+        "explain": "Adverb already lazim menyela di antara has dan verb 3 untuk menyatakan sudah selesai, jadi 'has already finished'. Kata yet biasanya di akhir kalimat tanya atau negatif, bukan di posisi ini."
+      },
+      {
+        "q": "She ___ the fence all morning, and she still has not finished.",
+        "options": [
+          "has painted",
+          "paints",
+          "has been painting",
+          "is paint"
+        ],
+        "answer": 2,
+        "explain": "Frasa all morning dan keterangan belum selesai menunjukkan proses yang masih berlangsung, jadi present perfect continuous 'has been painting'. Bentuk 'has painted' menekankan hasil yang sudah tuntas, bertentangan dengan belum selesai."
+      },
+      {
+        "q": "The road ___ at the moment, so traffic is slow.",
+        "options": [
+          "is repairing",
+          "has repaired",
+          "repairs",
+          "is being repaired"
+        ],
+        "answer": 3,
+        "explain": "Subjek the road menerima aksi perbaikan dan aksinya sedang berlangsung, jadi present continuous passive 'is being repaired'. Pengecoh 'is repairing' aktif, seolah jalan yang memperbaiki sesuatu."
+      },
+      {
+        "q": "He ___ finish the race, even though he was injured. (emphasis)",
+        "options": [
+          "did",
+          "does yesterday",
+          "done",
+          "doing"
+        ],
+        "answer": 0,
+        "explain": "Do-support lampau did + verb dasar memberi penekanan bahwa dia benar-benar menyelesaikan lomba. Bentuk does untuk masa sekarang, jadi tidak cocok dengan konteks was injured."
+      },
+      {
+        "q": "At this time tomorrow, we ___ over the Pacific.",
+        "options": [
+          "will flying",
+          "will be flying",
+          "will flown",
+          "be fly"
+        ],
+        "answer": 1,
+        "explain": "Pada titik waktu tertentu besok aksi sedang berlangsung, jadi future continuous 'will be flying' dengan pola modal + be + verb-ing. Pengecoh 'will flying' menghilangkan be yang wajib ada."
+      },
+      {
+        "q": "By June, she ___ here for five years.",
+        "options": [
+          "will have work",
+          "has working",
+          "will have been working",
+          "will be work"
+        ],
+        "answer": 2,
+        "explain": "Durasi lima tahun yang mencapai titik masa depan June memakai future perfect continuous 'will have been working'. Urutannya modal + have + been + verb-ing, jadi 'will have work' salah bentuk verb utamanya."
+      },
+      {
+        "q": "The bridge ___ for six months and is still not finished.",
+        "options": [
+          "has repaired",
+          "is repair",
+          "repairs",
+          "has been being repaired"
+        ],
+        "answer": 3,
+        "explain": "Jembatan menerima aksi, prosesnya mulai enam bulan lalu dan belum selesai, jadi present perfect continuous passive 'has been being repaired'. Bentuk 'has been repaired' akan berarti perbaikan sudah tuntas, bertentangan dengan still not finished."
+      },
+      {
+        "q": "The meeting was put off until Friday. 'Put off' means ___.",
+        "options": [
+          "postponed",
+          "cancelled forever",
+          "started early",
+          "recorded"
+        ],
+        "answer": 0,
+        "explain": "Phrasal verb put off berarti menunda ke waktu lain, di sini sampai Jumat. Itu berbeda dari cancelled forever yang berarti dibatalkan selamanya tanpa jadwal baru."
+      },
+      {
+        "q": "He is always ___ his keys, so we often wait for him.",
+        "options": [
+          "lose",
+          "losing",
+          "lost yesterday",
+          "loses"
+        ],
+        "answer": 1,
+        "explain": "Pola is always + verb-ing menyatakan kebiasaan berulang yang sering mengganggu, jadi 'is always losing'. Bentuk loses tidak bisa mengikuti is karena sesudah be perlu verb-ing atau verb 3."
+      },
+      {
+        "q": "You shouldn't have ___ so much money on that bag.",
+        "options": [
+          "spend",
+          "spends",
+          "spent",
+          "spending"
+        ],
+        "answer": 2,
+        "explain": "Modal perfect polanya modal + have + verb 3, jadi shouldn't have spent untuk penyesalan atas aksi lampau. Pengecoh spend adalah verb dasar yang hanya cocok langsung sesudah modal tanpa have."
+      },
+      {
+        "q": "She has finished the report, ___?",
+        "options": [
+          "doesn't she",
+          "isn't she",
+          "didn't she",
+          "hasn't she"
+        ],
+        "answer": 3,
+        "explain": "Question tag mengikuti bantu pada kalimat utama, yaitu has, dan dibalik polaritasnya menjadi hasn't she. Pengecoh doesn't she tidak cocok karena kalimat utamanya tidak memakai does."
+      },
+      {
+        "q": "The application must ___ before the deadline.",
+        "options": [
+          "be submitted",
+          "submitted",
+          "be submit",
+          "submitting"
+        ],
+        "answer": 0,
+        "explain": "Sesudah modal must, pasif dibentuk dengan be + verb 3, jadi 'must be submitted'. Pengecoh 'must submitted' menghilangkan be, padahal submitted sendiri tidak bisa langsung mengikuti modal."
+      },
+      {
+        "q": "I ___ him yesterday at the market.",
+        "options": [
+          "have seen",
+          "saw",
+          "see now",
+          "am see"
+        ],
+        "answer": 1,
+        "explain": "Keterangan yesterday adalah waktu lampau spesifik, jadi past simple saw yang wajib dipakai. Present perfect 'have seen' tidak boleh ditemani yesterday karena hasilnya berjangkar ke sekarang."
+      },
+      {
+        "q": "Which sentence uses a stative verb correctly?",
+        "options": [
+          "I am believing you now.",
+          "She is owning a house.",
+          "He seems tired today.",
+          "They are knowing the answer."
+        ],
+        "answer": 2,
+        "explain": "Kata seems adalah stative verb yang menyatakan keadaan, jadi bentuk simple 'seems tired' yang benar. Pengecoh seperti 'are knowing' salah karena know tidak dipakai dalam bentuk continuous."
+      },
+      {
+        "q": "Had she known about the change, she would have helped. The auxiliary in the first clause is ___.",
+        "options": [
+          "would",
+          "have",
+          "helped",
+          "Had"
+        ],
+        "answer": 3,
+        "explain": "Klausa pertama adalah past perfect terbalik tanpa if, bantunya Had yang pindah ke depan subjek. Kata would dan have berada di klausa kedua, sedangkan helped adalah kata kerja utama klausa pertama."
+      },
+      {
+        "q": "Neither the teacher nor the students ___ in the room when I arrived.",
+        "options": [
+          "were",
+          "was",
+          "is",
+          "has"
+        ],
+        "answer": 0,
+        "explain": "Pada pola neither...nor, kata kerja mengikuti subjek terdekat, yaitu the students yang jamak, jadi were untuk masa lampau. Pengecoh was akan benar hanya bila subjek terdekatnya tunggal."
+      },
+      {
+        "q": "The number of applicants ___ increased this year.",
+        "options": [
+          "have",
+          "has",
+          "are",
+          "were increase"
+        ],
+        "answer": 1,
+        "explain": "Subjek sebenarnya adalah the number yang tunggal, jadi bantunya has dan frasanya 'has increased'. Pengecoh have tergoda oleh applicants yang jamak, padahal itu hanya keterangan sesudah of."
+      },
+      {
+        "q": "She looks ___ her sick grandmother and cooks for her every day.",
+        "options": [
+          "up",
+          "down",
+          "after",
+          "into"
+        ],
+        "answer": 2,
+        "explain": "Phrasal verb look after berarti merawat atau menjaga, cocok dengan memasak untuk neneknya tiap hari. Sebaliknya look into berarti menyelidiki dan look up berarti mencari informasi, bukan merawat."
+      },
+      {
+        "q": "He ___ promoted to manager last month.",
+        "options": [
+          "is promote",
+          "has promote",
+          "promotes",
+          "was promoted"
+        ],
+        "answer": 3,
+        "explain": "Dia menerima promosi pada waktu lampau last month, jadi past passive 'was promoted' dengan pola be lampau + verb 3. Pengecoh promotes aktif masa sekarang, seolah dia yang mempromosikan orang lain."
+      },
+      {
+        "q": "She said she ___ call me that evening.",
+        "options": [
+          "would",
+          "will yesterday",
+          "calls",
+          "calling"
+        ],
+        "answer": 0,
+        "explain": "Dalam reported speech, will berubah menjadi would untuk masa depan dari sudut pandang lampau, jadi 'she would call'. Bentuk will tetap dipakai hanya bila ucapannya dilaporkan sebagai rencana yang masih berlaku kini."
+      },
+      {
+        "q": "Watch out! The box ___ fall.",
+        "options": [
+          "will to fall",
+          "is going to fall",
+          "fall",
+          "falling"
+        ],
+        "answer": 1,
+        "explain": "Prediksi berdasarkan bukti yang terlihat saat ini memakai be going to, jadi 'is going to fall'. Pengecoh 'will to fall' salah karena sesudah modal will tidak ada to."
+      },
+      {
+        "q": "We ___ the director at ten tomorrow; the meeting is already booked.",
+        "options": [
+          "meet yesterday",
+          "meets",
+          "are meeting",
+          "meeting"
+        ],
+        "answer": 2,
+        "explain": "Present continuous 'are meeting' dipakai untuk rencana masa depan yang sudah diatur pasti, ditandai already booked. Pengecoh meets adalah present simple orang ketiga dan tidak cocok dengan subjek we."
+      },
+      {
+        "q": "The house ___ before the storm arrived.",
+        "options": [
+          "has painted",
+          "is painting",
+          "paints",
+          "had been painted"
+        ],
+        "answer": 3,
+        "explain": "Pengecatan selesai sebelum titik lampau lain 'storm arrived' dan rumah menerima aksi, jadi past perfect passive 'had been painted'. Bentuk 'has painted' berjangkar ke sekarang dan aktif, dua-duanya tidak cocok."
+      },
+      {
+        "q": "She must ___ now; I can hear her voice in the next room.",
+        "options": [
+          "be talking",
+          "talks",
+          "talked yesterday",
+          "be talk"
+        ],
+        "answer": 0,
+        "explain": "Kesimpulan tentang aksi yang sedang berlangsung memakai must be + verb-ing, jadi 'must be talking'. Pengecoh 'must talks' salah karena sesudah modal kata kerja harus bentuk dasar, dan di sini perlu be talking."
+      },
+      {
+        "q": "You ___ apologize for being late to the meeting.",
+        "options": [
+          "ought",
+          "ought to",
+          "oughts to",
+          "oughting to"
+        ],
+        "answer": 1,
+        "explain": "Ungkapan kewajiban atau saran kuat ought selalu diikuti to + verb dasar, jadi 'ought to apologize'. Berbeda dengan modal biasa seperti should yang tanpa to, ought tidak bisa berdiri sendiri sebelum verb."
+      },
+      {
+        "q": "You needn't have ___ a taxi; I could have driven you.",
+        "options": [
+          "take",
+          "takes",
+          "taken",
+          "taking"
+        ],
+        "answer": 2,
+        "explain": "Pola needn't have + verb 3 berarti aksi itu terlanjur dilakukan padahal tidak perlu, jadi 'needn't have taken'. Pengecoh take adalah verb dasar yang tidak bisa mengikuti have."
+      },
+      {
+        "q": "He didn't need to ___ early, so he stayed in bed.",
+        "options": [
+          "gets up",
+          "got up",
+          "getting up",
+          "get up"
+        ],
+        "answer": 3,
+        "explain": "Sesudah didn't need to, kata kerja kembali bentuk dasar get up, dan maknanya dia memang tidak bangun pagi. Ini berbeda dari needn't have got up yang berarti dia terlanjur bangun padahal tidak perlu."
+      },
+      {
+        "q": "They have never ___ Paris.",
+        "options": [
+          "visited",
+          "visit",
+          "visits",
+          "visiting"
+        ],
+        "answer": 0,
+        "explain": "Adverb never menyela di antara have dan verb 3, jadi 'have never visited' untuk pengalaman sampai sekarang. Pengecoh visit adalah verb dasar yang tidak bisa mengikuti have."
+      },
+      {
+        "q": "Who ___ the window yesterday?",
+        "options": [
+          "did broke",
+          "broke",
+          "does broke",
+          "broken"
+        ],
+        "answer": 1,
+        "explain": "Who di sini subjek pelaku, jadi tidak perlu do-support dan verb-nya langsung past simple broke. Pengecoh 'did broke' menggandakan penanda lampau pada did dan broke sekaligus."
+      },
+      {
+        "q": "What ___ she buy yesterday?",
+        "options": [
+          "does",
+          "has",
+          "did",
+          "is"
+        ],
+        "answer": 2,
+        "explain": "What adalah objek, jadi pertanyaan lampau butuh do-support did + verb dasar buy. Pengecoh has menuntut verb 3 bought, bukan buy."
+      },
+      {
+        "q": "They did not ___ the announcement this morning.",
+        "options": [
+          "heard",
+          "hears",
+          "hearing",
+          "hear"
+        ],
+        "answer": 3,
+        "explain": "Sesudah did not, kata kerja utama kembali ke bentuk dasar hear karena penanda lampau sudah dibawa did. Pengecoh heard menggandakan bentuk lampau itu."
+      },
+      {
+        "q": "I cannot put up with this noise any longer. 'Put up with' means ___.",
+        "options": [
+          "tolerate",
+          "postpone",
+          "install",
+          "wear"
+        ],
+        "answer": 0,
+        "explain": "Phrasal verb tiga kata put up with berarti menoleransi atau menahan sesuatu yang mengganggu. Itu berbeda dari put off yang berarti menunda, pengecoh terdekatnya."
+      },
+      {
+        "q": "In 'She will probably arrive late,' the verb phrase is ___.",
+        "options": [
+          "will probably",
+          "will arrive",
+          "probably arrive",
+          "she will"
+        ],
+        "answer": 1,
+        "explain": "Verb phrase-nya modal will + kata kerja utama arrive, sedangkan probably adalah adverb penyela yang bukan bagian inti predikat. Pengecoh 'probably arrive' menghilangkan modal will yang menentukan makna masa depan."
+      },
+      {
+        "q": "The report has not ___ yet.",
+        "options": [
+          "submit",
+          "submitting",
+          "been submitted",
+          "be submit"
+        ],
+        "answer": 2,
+        "explain": "Laporan menerima aksi dan belum selesai sampai sekarang, jadi present perfect passive negatif 'has not been submitted'. Pengecoh 'be submit' salah urutan karena sesudah has perlu been + verb 3."
+      },
+      {
+        "q": "The house was being ___ when we visited it last week.",
+        "options": [
+          "paint",
+          "painting",
+          "paints",
+          "painted"
+        ],
+        "answer": 3,
+        "explain": "Pola was being + verb 3 adalah past continuous passive, jadi 'was being painted' untuk aksi yang sedang dikerjakan pada subjek. Pengecoh painting akan membuatnya aktif, seolah rumah yang mengecat."
+      },
+      {
+        "q": "The work should have ___ yesterday.",
+        "options": [
+          "been completed",
+          "complete",
+          "completing",
+          "be complete"
+        ],
+        "answer": 0,
+        "explain": "Kewajiban lampau yang tidak terpenuhi dan subjek menerima aksi memakai should have been + verb 3, jadi 'should have been completed'. Pengecoh 'be complete' salah karena sesudah have perlu been, bukan be."
+      },
+      {
+        "q": "She had her car ___ at the workshop yesterday.",
+        "options": [
+          "repair",
+          "repaired",
+          "repairs",
+          "to repair"
+        ],
+        "answer": 1,
+        "explain": "Pola causative have + objek + verb 3 berarti menyuruh orang lain mengerjakan, jadi 'had her car repaired'. Pengecoh repair bentuk dasar akan berarti mobilnya yang memperbaiki, tidak masuk akal."
+      },
+      {
+        "q": "We got the documents ___ by a translator.",
+        "options": [
+          "translate",
+          "translates",
+          "translated",
+          "to translating"
+        ],
+        "answer": 2,
+        "explain": "Pola get + objek + verb 3 sama seperti causative have, jadi 'got the documents translated' oleh penerjemah. Bentuk to translate hanya cocok bila subjeknya orang yang disuruh, bukan dokumennya."
+      },
+      {
+        "q": "The teacher made the students ___ the exercise again.",
+        "options": [
+          "to do",
+          "doing",
+          "did",
+          "do"
+        ],
+        "answer": 3,
+        "explain": "Kata kerja make diikuti objek + verb dasar tanpa to, jadi 'made the students do'. Ini berbeda dari force atau ask yang memakai to-infinitive seperti forced them to do."
+      },
+      {
+        "q": "She let her son ___ outside with his friends.",
+        "options": [
+          "play",
+          "to play",
+          "plays",
+          "played yesterday"
+        ],
+        "answer": 0,
+        "explain": "Kata kerja let juga diikuti objek + verb dasar tanpa to, jadi 'let her son play'. Pengecoh to play tergoda pola allow yang memang memakai to, seperti allowed him to play."
+      },
+      {
+        "q": "He stopped ___ because he was too tired to continue.",
+        "options": [
+          "to work",
+          "working",
+          "work yesterday",
+          "works"
+        ],
+        "answer": 1,
+        "explain": "Stop + verb-ing berarti berhenti melakukan aksi itu, jadi 'stopped working' karena lelah. Sebaliknya stop to work berarti berhenti sejenak untuk mulai bekerja, makna yang berlawanan."
+      },
+      {
+        "q": "I clearly remember ___ the door before leaving the house.",
+        "options": [
+          "to lock",
+          "lock yesterday",
+          "locking",
+          "locks"
+        ],
+        "answer": 2,
+        "explain": "Remember + verb-ing mengingat aksi yang sudah terjadi, jadi 'remember locking' pintu tadi. Bentuk remember to lock berarti ingat untuk mengunci nanti, tugas yang belum dilakukan."
+      },
+      {
+        "q": "Don't forget ___ the lights before you leave.",
+        "options": [
+          "turning off",
+          "turn off yesterday",
+          "turns off",
+          "to turn off"
+        ],
+        "answer": 3,
+        "explain": "Forget + to-infinitive untuk tugas yang harus dilakukan, jadi 'forget to turn off' sebelum pergi. Sebaliknya forget + verb-ing berarti lupa bahwa aksi itu pernah dilakukan."
+      },
+      {
+        "q": "She picked ___ the book from the floor.",
+        "options": [
+          "up",
+          "it up",
+          "upped",
+          "picking"
+        ],
+        "answer": 0,
+        "explain": "Phrasal verb pick up berarti mengambil, dan objek benda the book diletakkan sesudah partikel up. Pengecoh 'it up' salah karena objeknya sudah disebut sebagai the book, bukan kata ganti."
+      },
+      {
+        "q": "When I arrived at the cinema, the film had already ___.",
+        "options": [
+          "start",
+          "started",
+          "starts",
+          "starting"
+        ],
+        "answer": 1,
+        "explain": "Film mulai sebelum titik lampau 'I arrived', jadi past perfect 'had already started' dengan already menyela di antara had dan verb 3. Pengecoh start adalah verb dasar yang tidak bisa mengikuti had."
+      },
+      {
+        "q": "By Friday, the bridge will have been ___.",
+        "options": [
+          "repair",
+          "repairing",
+          "repaired",
+          "repairs"
+        ],
+        "answer": 2,
+        "explain": "Titik masa depan by Friday dan jembatan menerima aksi, jadi future perfect passive 'will have been repaired'. Pengecoh repairing akan membuatnya aktif continuous, seolah jembatan yang memperbaiki."
+      },
+      {
+        "q": "How long ___ you been waiting for the bus?",
+        "options": [
+          "has",
+          "did",
+          "do",
+          "have"
+        ],
+        "answer": 3,
+        "explain": "Pola present perfect continuous untuk you memakai have, jadi 'have you been waiting' menanyakan durasi sampai sekarang. Pengecoh has hanya untuk subjek tunggal orang ketiga."
+      },
+      {
+        "q": "While we ___ dinner, the lights suddenly went out.",
+        "options": [
+          "were cooking",
+          "has cook",
+          "cooks",
+          "cooking"
+        ],
+        "answer": 0,
+        "explain": "Aksi memasak sedang berlangsung di masa lampau ketika lampu mati, jadi past continuous 'were cooking' untuk subjek we. Pengecoh cooks adalah present simple dan tidak cocok dengan went out yang lampau."
+      },
+      {
+        "q": "Despite the heavy traffic, she ___ arrive on time yesterday.",
+        "options": [
+          "could to",
+          "was able to",
+          "can",
+          "able"
+        ],
+        "answer": 1,
+        "explain": "Keberhasilan spesifik pada satu kejadian lampau memakai was able to, jadi 'was able to arrive'. Kata could lebih untuk kemampuan umum di masa lampau, bukan keberhasilan sekali itu."
+      },
+      {
+        "q": "They can't have ___ already; their bags are still here.",
+        "options": [
+          "leave",
+          "leaving",
+          "left",
+          "leaves"
+        ],
+        "answer": 2,
+        "explain": "Kesimpulan negatif lampau memakai can't have + verb 3, jadi 'can't have left' karena tas mereka masih ada. Pengecoh leave adalah verb dasar yang tidak bisa mengikuti have."
+      },
+      {
+        "q": "I should have ___ harder for the exam; now I regret it.",
+        "options": [
+          "study",
+          "studying",
+          "studies",
+          "studied"
+        ],
+        "answer": 3,
+        "explain": "Penyesalan atas aksi lampau memakai should have + verb 3, jadi 'should have studied'. Pengecoh studying adalah verb-ing yang hanya cocok sesudah be, bukan sesudah have."
+      },
+      {
+        "q": "She has just ___ home from work.",
+        "options": [
+          "arrived",
+          "arrive",
+          "arrives",
+          "arriving"
+        ],
+        "answer": 0,
+        "explain": "Adverb just menyela di antara has dan verb 3 untuk aksi yang baru saja terjadi, jadi 'has just arrived'. Pengecoh arrive adalah verb dasar yang tidak bisa mengikuti has."
+      },
+      {
+        "q": "Have you finished your homework ___?",
+        "options": [
+          "already yesterday",
+          "yet",
+          "ever ago",
+          "still yesterday"
+        ],
+        "answer": 1,
+        "explain": "Kata yet di akhir kalimat tanya present perfect menanyakan apakah sudah selesai sampai sekarang. Pengecoh already yesterday mencampur already dengan keterangan waktu lampau spesifik yang tidak cocok dengan present perfect."
+      },
+      {
+        "q": "Have you ever ___ sushi before?",
+        "options": [
+          "eat",
+          "eats",
+          "eaten",
+          "eating"
+        ],
+        "answer": 2,
+        "explain": "Pengalaman hidup sampai sekarang memakai present perfect have + verb 3, dan ever menyela di tengahnya, jadi 'have you ever eaten'. Pengecoh eat adalah verb dasar yang hanya cocok sesudah do-support."
+      },
+      {
+        "q": "It has been raining ___ noon.",
+        "options": [
+          "for",
+          "during",
+          "from yesterday",
+          "since"
+        ],
+        "answer": 3,
+        "explain": "Kata since diikuti titik waktu mulai, yaitu noon, jadi 'has been raining since noon'. Sebaliknya for diikuti durasi seperti for three hours, bukan titik waktu."
+      },
+      {
+        "q": "They have lived in this town ___ ten years.",
+        "options": [
+          "for",
+          "since",
+          "at",
+          "by"
+        ],
+        "answer": 0,
+        "explain": "Durasi sepuluh tahun memakai for, jadi 'have lived here for ten years'. Pengecoh since menuntut titik waktu mulai seperti since 2016, bukan lamanya waktu."
+      },
+      {
+        "q": "The form needs to ___ signed by your supervisor.",
+        "options": [
+          "been",
+          "be",
+          "is",
+          "being"
+        ],
+        "answer": 1,
+        "explain": "Infinitive pasif polanya to be + verb 3, jadi 'needs to be signed' oleh atasan. Pengecoh been hanya dipakai sesudah have, bukan sesudah to."
+      },
+      {
+        "q": "She seems to have ___ the answer all along.",
+        "options": [
+          "know",
+          "knows",
+          "known",
+          "knowing"
+        ],
+        "answer": 2,
+        "explain": "Perfect infinitive polanya to have + verb 3, jadi 'seems to have known' untuk keadaan yang sudah berlangsung sebelumnya. Pengecoh know adalah verb dasar yang tidak bisa mengikuti have."
+      },
+      {
+        "q": "He must be ___ after working all night without rest.",
+        "options": [
+          "tire",
+          "tiring yesterday",
+          "tires",
+          "tired"
+        ],
+        "answer": 3,
+        "explain": "Kesimpulan must be diikuti kata sifat tired yang menggambarkan keadaan orangnya, jadi 'must be tired'. Kata tiring menggambarkan sesuatu yang menyebabkan lelah, bukan orang yang merasakannya."
+      },
+      {
+        "q": "She is getting used to ___ up early for her new job.",
+        "options": [
+          "waking",
+          "wake",
+          "wakes",
+          "woke"
+        ],
+        "answer": 0,
+        "explain": "Pola get used to berarti sedang membiasakan diri dan diikuti verb-ing, jadi 'getting used to waking up'. Ini berbeda dari used to wake yang berarti dulu terbiasa tetapi sekarang tidak lagi."
+      },
+      {
+        "q": "I am used to ___ in a noisy city, so the traffic does not bother me.",
+        "options": [
+          "live",
+          "living",
+          "lives",
+          "lived yesterday"
+        ],
+        "answer": 1,
+        "explain": "Pola be used to berarti sudah terbiasa dan diikuti verb-ing, jadi 'am used to living'. Pengecoh live tergoda pola used to live untuk kebiasaan lampau yang sudah berhenti."
+      },
+      {
+        "q": "He didn't use to ___ coffee, but now he drinks it every day.",
+        "options": [
+          "drank",
+          "drinks",
+          "drink",
+          "drinking"
+        ],
+        "answer": 2,
+        "explain": "Bentuk negatif kebiasaan lampau didn't use to diikuti verb dasar drink. Pengecoh drank menggandakan penanda lampau yang sudah dibawa didn't."
+      },
+      {
+        "q": "Our car broke down on the way to the airport. 'Broke down' means ___.",
+        "options": [
+          "was sold",
+          "turned around",
+          "was cleaned",
+          "stopped working"
+        ],
+        "answer": 3,
+        "explain": "Phrasal verb break down untuk kendaraan berarti mesinnya rusak dan berhenti bekerja. Itu berbeda dari turned around yang berarti berbalik arah dengan sengaja."
+      },
+      {
+        "q": "In 'She could have been sleeping when you called,' the complete verb phrase is ___.",
+        "options": [
+          "could have been sleeping",
+          "could have been",
+          "have been sleeping when",
+          "been sleeping"
+        ],
+        "answer": 0,
+        "explain": "Urutan lengkapnya modal could + have + been + verb-ing sleeping, yaitu modal perfect continuous. Pengecoh 'could have been' memotong kata kerja utama sleeping yang menyatakan aksinya."
+      },
+      {
+        "q": "Which sentence about the winner is correct?",
+        "options": [
+          "They have chose the winner.",
+          "They have chosen the winner.",
+          "They has chosen the winner.",
+          "They have choosing the winner."
+        ],
+        "answer": 1,
+        "explain": "Sesudah have wajib verb 3, dan verb 3 dari choose adalah chosen, jadi 'have chosen'. Pengecoh chose adalah verb 2 yang hanya cocok tanpa bantu have."
+      },
+      {
+        "q": "The report ___ right now, so please wait a moment.",
+        "options": [
+          "has written",
+          "has been writing",
+          "is being written",
+          "writes yesterday"
+        ],
+        "answer": 2,
+        "explain": "Laporan menerima aksi yang sedang berlangsung sekarang, jadi present continuous passive 'is being written'. Pengecoh 'has been writing' aktif dan menuntut subjek orang yang menulis, bukan laporan."
+      }
+    ]
+  }
+}

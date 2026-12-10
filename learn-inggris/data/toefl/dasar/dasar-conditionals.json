@@ -1,0 +1,1724 @@
+{
+  "id": "dasar-conditionals",
+  "section": "Grammar Dasar",
+  "title": "Conditionals",
+  "subtitle": "Kalimat pengandaian tipe 0, 1, 2, dan 3",
+  "minutes": 25,
+  "lesson": {
+    "intro": "Conditional menghubungkan syarat dan hasil. Tipe ditentukan oleh seberapa nyata syarat itu dan waktunya.",
+    "points": [
+      {
+        "h": "Tipe 0",
+        "body": "Fakta umum: if + present, present.",
+        "example": "If you heat ice, it melts. (Jika es dipanaskan, es mencair.)"
+      },
+      {
+        "h": "Tipe 1",
+        "body": "Kemungkinan nyata mendatang: if + present, will + kata kerja dasar.",
+        "example": "If it rains, we will stay home. (Jika hujan, kami tinggal di rumah.)"
+      },
+      {
+        "h": "Tipe 2",
+        "body": "Khayalan sekarang: if + past, would + kata kerja dasar. Were dipakai untuk semua subjek dalam gaya formal.",
+        "example": "If I were rich, I would travel. (Jika saya kaya, saya akan berkelana.)"
+      },
+      {
+        "h": "Tipe 3",
+        "body": "Penyesalan lampau: if + past perfect, would have + bentuk ketiga.",
+        "example": "If you had studied, you would have passed. (Jika dulu belajar, kamu lulus.)"
+      },
+      {
+        "h": "Unless dan wish",
+        "body": "Unless berarti if not. Wish + past untuk keinginan berlawanan dengan sekarang.",
+        "example": "Unless you hurry, you will be late. (Kecuali kamu bergegas, kamu terlambat.)"
+      }
+    ],
+    "tips": [
+      "Jangan memakai will langsung sesudah if pada tipe 1.",
+      "Tipe 2 memakai past tetapi maknanya sekarang.",
+      "Tipe 3 selalu membicarakan masa lampau yang tidak terjadi."
+    ],
+    "comparisons": [
+      {
+        "title": "Tipe 1 vs tipe 2",
+        "left": "If I have money, I will buy it. (mungkin nyata)",
+        "right": "If I had money, I would buy it. (khayalan, sekarang tidak punya)",
+        "note": "Bentuk past pada tipe 2 bukan waktu lampau, melainkan jarak dari kenyataan."
+      },
+      {
+        "title": "Tipe 2 vs tipe 3",
+        "left": "If I knew, I would tell you. (sekarang tidak tahu)",
+        "right": "If I had known, I would have told you. (dulu tidak tahu)",
+        "note": "Tipe 3 memakai had + bentuk ketiga dan would have."
+      },
+      {
+        "title": "If vs unless",
+        "left": "If you do not hurry, you will be late.",
+        "right": "Unless you hurry, you will be late.",
+        "note": "Unless sudah mengandung not, jadi jangan menambah not lagi."
+      },
+      {
+        "title": "Tipe 0 vs tipe 1",
+        "left": "If water reaches 100 degrees, it boils. (selalu benar)",
+        "right": "If it rains tomorrow, we will cancel. (kejadian tertentu)",
+        "note": "Tipe 0 adalah hukum umum; tipe 1 adalah rencana/kemungkinan tertentu."
+      }
+    ]
+  },
+  "test": {
+    "kind": "mcq",
+    "instructions": "Pilih jawaban yang paling tepat. Soal bertingkat dari dasar ke lebih sulit.",
+    "questions": [
+      {
+        "q": "If you heat ice, it ___.",
+        "options": [
+          "will melt yesterday",
+          "would melt",
+          "melts",
+          "melted"
+        ],
+        "answer": 2,
+        "explain": "Fakta umum tipe 0: melts. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "If it rains tomorrow, we ___ at home.",
+        "options": [
+          "would stay yesterday",
+          "will stay",
+          "stayed",
+          "stay last night"
+        ],
+        "answer": 1,
+        "explain": "Tipe 1: will stay. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "If I ___ rich, I would travel the world.",
+        "options": [
+          "am",
+          "had been yesterday",
+          "were",
+          "will be"
+        ],
+        "answer": 2,
+        "explain": "Khayalan sekarang: were. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "If you had studied, you ___ passed.",
+        "options": [
+          "will",
+          "would yesterday",
+          "had",
+          "would have"
+        ],
+        "answer": 3,
+        "explain": "Tipe 3: would have passed. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "Unless you hurry, you ___ late.",
+        "options": [
+          "were",
+          "would have been",
+          "will be",
+          "are yesterday"
+        ],
+        "answer": 2,
+        "explain": "Unless + tipe 1: will be. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "If she ___ hard, she will pass.",
+        "options": [
+          "studies",
+          "would study",
+          "studied yesterday",
+          "will study"
+        ],
+        "answer": 0,
+        "explain": "Sesudah if tipe 1 memakai present studies. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "If I knew the answer, I ___ you.",
+        "options": [
+          "tell last night",
+          "would tell",
+          "told yesterday",
+          "will tell"
+        ],
+        "answer": 1,
+        "explain": "Tipe 2: would tell. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "If they had left earlier, they ___ the train.",
+        "options": [
+          "would not have missed",
+          "will not miss",
+          "missed",
+          "do not miss"
+        ],
+        "answer": 0,
+        "explain": "Tipe 3 negatif: would not have missed. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "If water ___ 100 degrees, it boils.",
+        "options": [
+          "would reach",
+          "reached yesterday",
+          "reaches",
+          "will reach"
+        ],
+        "answer": 2,
+        "explain": "Tipe 0: reaches. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "If he ___ tomorrow, I will call you.",
+        "options": [
+          "comes",
+          "came yesterday",
+          "will come",
+          "would come"
+        ],
+        "answer": 0,
+        "explain": "If + present comes. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "If I were you, I ___ apologize.",
+        "options": [
+          "had",
+          "will",
+          "did",
+          "would"
+        ],
+        "answer": 3,
+        "explain": "Saran khayalan: would apologize. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "If she had driven carefully, she ___ the accident.",
+        "options": [
+          "avoids",
+          "will avoid",
+          "would have avoided",
+          "avoided"
+        ],
+        "answer": 2,
+        "explain": "Tipe 3: would have avoided. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "Unless it ___, we will play outside.",
+        "options": [
+          "rained yesterday",
+          "will rain",
+          "does not rain",
+          "rains"
+        ],
+        "answer": 3,
+        "explain": "Unless rains berarti jika tidak hujan. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "If you ___ the button, the machine starts.",
+        "options": [
+          "will press",
+          "would press",
+          "press",
+          "pressed yesterday"
+        ],
+        "answer": 2,
+        "explain": "Tipe 0: press. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "If we ___ enough time, we would visit the museum.",
+        "options": [
+          "will have",
+          "have",
+          "had",
+          "had had yesterday only"
+        ],
+        "answer": 2,
+        "explain": "Khayalan sekarang memakai had. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "If he had known, he ___ helped.",
+        "options": [
+          "will",
+          "would have",
+          "would yesterday",
+          "had"
+        ],
+        "answer": 1,
+        "explain": "Would have helped. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "If I ___ you tomorrow, I will give you the book.",
+        "options": [
+          "saw yesterday",
+          "would see",
+          "see",
+          "will see"
+        ],
+        "answer": 2,
+        "explain": "If + present see. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "She would be happier if she ___ near her family.",
+        "options": [
+          "will live",
+          "lives tomorrow",
+          "lived",
+          "had lived yesterday only"
+        ],
+        "answer": 2,
+        "explain": "Tipe 2: lived. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "If they ___ the map, they would not have got lost.",
+        "options": [
+          "use",
+          "will use",
+          "used tomorrow",
+          "had used"
+        ],
+        "answer": 3,
+        "explain": "Tipe 3: had used. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "If you mix blue and yellow, you ___ green.",
+        "options": [
+          "get",
+          "would get",
+          "will got",
+          "got yesterday"
+        ],
+        "answer": 0,
+        "explain": "Fakta umum: get. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "If he ___ late again, he will lose his job.",
+        "options": [
+          "would be",
+          "will be",
+          "is",
+          "was yesterday"
+        ],
+        "answer": 2,
+        "explain": "If + present is. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "I wish I ___ taller.",
+        "options": [
+          "were",
+          "had been yesterday",
+          "am",
+          "will be"
+        ],
+        "answer": 0,
+        "explain": "Wish sekarang memakai were. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "I wish I ___ studied harder last year.",
+        "options": [
+          "had",
+          "will have",
+          "am",
+          "have"
+        ],
+        "answer": 0,
+        "explain": "Wish lampau memakai had studied. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "If she ___ the truth, she would tell us.",
+        "options": [
+          "will know",
+          "had known yesterday only",
+          "knows tomorrow",
+          "knew"
+        ],
+        "answer": 3,
+        "explain": "Tipe 2: knew. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "If we had saved money, we ___ a house.",
+        "options": [
+          "bought",
+          "buy",
+          "can buy tomorrow",
+          "could have bought"
+        ],
+        "answer": 3,
+        "explain": "Tipe 3: could have bought. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "Unless you ___ quiet, the baby will wake up.",
+        "options": [
+          "will be",
+          "were yesterday",
+          "are",
+          "are not"
+        ],
+        "answer": 2,
+        "explain": "Unless are quiet berarti jika tidak diam. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "If the sun ___, the snow melts.",
+        "options": [
+          "shines",
+          "shone yesterday",
+          "would shine",
+          "will shine"
+        ],
+        "answer": 0,
+        "explain": "Tipe 0: shines. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "If I ___ a bird, I would fly.",
+        "options": [
+          "will be",
+          "had been yesterday",
+          "were",
+          "am"
+        ],
+        "answer": 2,
+        "explain": "Khayalan: were a bird. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "If you had called me, I ___ come.",
+        "options": [
+          "will",
+          "would have",
+          "had",
+          "would yesterday"
+        ],
+        "answer": 1,
+        "explain": "Would have come. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "If she ___ the exam, her parents will be proud.",
+        "options": [
+          "passed yesterday",
+          "would pass",
+          "passes",
+          "will pass"
+        ],
+        "answer": 2,
+        "explain": "If + present passes. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "He would help if he ___ time.",
+        "options": [
+          "had had yesterday only",
+          "had",
+          "has",
+          "will have"
+        ],
+        "answer": 1,
+        "explain": "Tipe 2: had time. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "If they ___ earlier, they would have seen the show.",
+        "options": [
+          "arrive",
+          "arrived tomorrow",
+          "will arrive",
+          "had arrived"
+        ],
+        "answer": 3,
+        "explain": "Tipe 3: had arrived. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "If you ___ plants, they die.",
+        "options": [
+          "do not water",
+          "did not water yesterday",
+          "would not water",
+          "will not water"
+        ],
+        "answer": 0,
+        "explain": "Tipe 0 negatif: do not water. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "If it ___ sunny tomorrow, we will go to the beach.",
+        "options": [
+          "would be",
+          "is",
+          "will be",
+          "was yesterday"
+        ],
+        "answer": 1,
+        "explain": "If + present is. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "If I ___ in your position, I would accept.",
+        "options": [
+          "am",
+          "had been yesterday",
+          "were",
+          "will be"
+        ],
+        "answer": 2,
+        "explain": "Were in your position. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "If she had not been ill, she ___ attended.",
+        "options": [
+          "had",
+          "would yesterday",
+          "will",
+          "would have"
+        ],
+        "answer": 3,
+        "explain": "Would have attended. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "Unless he ___, we will start without him.",
+        "options": [
+          "will come",
+          "comes",
+          "does not come",
+          "came yesterday"
+        ],
+        "answer": 1,
+        "explain": "Unless comes. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "If metal ___, it expands.",
+        "options": [
+          "was heated yesterday",
+          "would be heated",
+          "will be heated",
+          "is heated"
+        ],
+        "answer": 3,
+        "explain": "Fakta umum pasif: is heated. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "If we ___ a car, we would drive there.",
+        "options": [
+          "had had yesterday only",
+          "have",
+          "will have",
+          "had"
+        ],
+        "answer": 3,
+        "explain": "Khayalan sekarang: had a car. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "If you had listened, you ___ understood.",
+        "options": [
+          "will",
+          "would yesterday",
+          "would have",
+          "had"
+        ],
+        "answer": 2,
+        "explain": "Would have understood. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "If he ___ his homework, the teacher will check it.",
+        "options": [
+          "finishes",
+          "finished yesterday",
+          "will finish",
+          "would finish"
+        ],
+        "answer": 0,
+        "explain": "If + present finishes. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "She wishes she ___ speak French.",
+        "options": [
+          "shall",
+          "could",
+          "will",
+          "can"
+        ],
+        "answer": 1,
+        "explain": "Wish kemampuan sekarang memakai could. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "If I ___ you, I would not do that.",
+        "options": [
+          "am",
+          "will be",
+          "were",
+          "had been yesterday"
+        ],
+        "answer": 2,
+        "explain": "If I were you. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "If the weather had been better, we ___ out.",
+        "options": [
+          "would have gone",
+          "go",
+          "went",
+          "will go"
+        ],
+        "answer": 0,
+        "explain": "Would have gone. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "Unless you ___ now, you will miss the bus.",
+        "options": [
+          "leave",
+          "do not leave",
+          "will leave",
+          "left yesterday"
+        ],
+        "answer": 0,
+        "explain": "Unless leave. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "If babies ___, they cry.",
+        "options": [
+          "will be hungry",
+          "were hungry yesterday",
+          "would be hungry",
+          "are hungry"
+        ],
+        "answer": 3,
+        "explain": "Fakta umum: are hungry. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "If she ___ more money, she would buy a bigger house.",
+        "options": [
+          "has",
+          "had",
+          "will have",
+          "had had yesterday only"
+        ],
+        "answer": 1,
+        "explain": "Tipe 2: had more money. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "If we had taken a taxi, we ___ on time.",
+        "options": [
+          "arrived",
+          "would have arrived",
+          "will arrive",
+          "arrive"
+        ],
+        "answer": 1,
+        "explain": "Would have arrived. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "If you ___ this medicine, you will feel better.",
+        "options": [
+          "would take",
+          "took yesterday",
+          "will take",
+          "take"
+        ],
+        "answer": 3,
+        "explain": "If + present take. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "I would have called if I ___ your number.",
+        "options": [
+          "know",
+          "will know",
+          "had known",
+          "knew tomorrow"
+        ],
+        "answer": 2,
+        "explain": "Tipe 3: had known. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "If you drop a glass on concrete, it ___.",
+        "options": [
+          "breaks",
+          "would break",
+          "will broke",
+          "had broken"
+        ],
+        "answer": 0,
+        "explain": "Zero conditional untuk fakta umum: if + present simple, present simple. Would break untuk pengandaian tidak nyata, sedangkan will broke salah bentuk karena will harus diikuti kata kerja dasar."
+      },
+      {
+        "q": "If the train is late, we ___ the meeting.",
+        "options": [
+          "would have missed",
+          "miss",
+          "will miss",
+          "missed"
+        ],
+        "answer": 2,
+        "explain": "Conditional 1 untuk kemungkinan nyata di masa depan: if + present simple, will + kata kerja dasar. Would have missed untuk masa lalu yang sudah lewat, bukan rencana besok."
+      },
+      {
+        "q": "If I ___ enough money now, I would buy that laptop.",
+        "options": [
+          "have",
+          "had",
+          "will have",
+          "would have"
+        ],
+        "answer": 1,
+        "explain": "Conditional 2 untuk keadaan sekarang yang tidak nyata: if + past simple, would + kata kerja dasar. Have berarti benar-benar punya, padahal would buy menunjukkan hanya pengandaian."
+      },
+      {
+        "q": "If she had locked the door, the thief ___ in.",
+        "options": [
+          "will not get",
+          "would not have got",
+          "does not get",
+          "would not get"
+        ],
+        "answer": 1,
+        "explain": "Conditional 3 untuk masa lalu yang tidak terjadi: if + had + past participle, would have + past participle. Would not get untuk pengandaian sekarang, bukan kejadian lampau."
+      },
+      {
+        "q": "Unless the price drops, we ___ this house.",
+        "options": [
+          "will not buy",
+          "would have bought",
+          "buy yesterday",
+          "had bought"
+        ],
+        "answer": 0,
+        "explain": "Unless berarti if not, jadi kalimatnya setara if the price does not drop, we will not buy. Jangan menambah not lagi di klausa if karena unless sudah mengandung makna negatif."
+      },
+      {
+        "q": "If you see Rina, please ___ her this message.",
+        "options": [
+          "will give",
+          "would give",
+          "give",
+          "gave"
+        ],
+        "answer": 2,
+        "explain": "Conditional 1 bisa berisi perintah: if + present simple, lalu imperative. Will give terdengar seperti janji, padahal please menunjukkan permintaan langsung kepada lawan bicara."
+      },
+      {
+        "q": "I would help you if I ___ how to fix it.",
+        "options": [
+          "know",
+          "knew",
+          "will know",
+          "have known"
+        ],
+        "answer": 1,
+        "explain": "Would help menandai conditional 2, jadi klausa if memakai past simple knew untuk keadaan sekarang yang tidak nyata. Know adalah fakta sekarang, bertabrakan dengan would."
+      },
+      {
+        "q": "If they had invited us, we ___ to the party.",
+        "options": [
+          "will go",
+          "go",
+          "would have gone",
+          "would go"
+        ],
+        "answer": 2,
+        "explain": "Undangan itu tidak terjadi di masa lalu, jadi conditional 3: would have gone. Would go dipakai untuk pengandaian sekarang atau masa depan, bukan acara yang sudah lewat."
+      },
+      {
+        "q": "Water turns to steam if you ___ it enough.",
+        "options": [
+          "heat",
+          "heated",
+          "will heat",
+          "would heat"
+        ],
+        "answer": 0,
+        "explain": "Fakta ilmiah memakai zero conditional dengan present simple di kedua klausa. Heated atau would heat membuat kalimat terdengar pengandaian, padahal ini hukum alam."
+      },
+      {
+        "q": "If he calls tonight, I ___ him about the plan.",
+        "options": [
+          "would tell",
+          "had told",
+          "tell yesterday",
+          "will tell"
+        ],
+        "answer": 3,
+        "explain": "Panggilan malam ini masih mungkin terjadi, jadi conditional 1: if + present simple, will + kata kerja dasar. Would tell untuk situasi tidak nyata."
+      },
+      {
+        "q": "If I were the manager, I ___ the schedule.",
+        "options": [
+          "will change",
+          "would change",
+          "change yesterday",
+          "had changed"
+        ],
+        "answer": 1,
+        "explain": "If I were menandai pengandaian tidak nyata, pasangannya would + kata kerja dasar. Will change dipakai bila kemungkinannya nyata, bukan berandai menjadi manajer."
+      },
+      {
+        "q": "She would have passed if she ___ one more question correctly.",
+        "options": [
+          "answers",
+          "answered",
+          "had answered",
+          "will answer"
+        ],
+        "answer": 2,
+        "explain": "Hasil lampau would have passed menuntut if + had + past participle. Answered adalah conditional 2 untuk sekarang, tidak cocok dengan hasil masa lalu."
+      },
+      {
+        "q": "Unless you wear a jacket, you ___ cold.",
+        "options": [
+          "will feel",
+          "would have felt",
+          "felt",
+          "had felt"
+        ],
+        "answer": 0,
+        "explain": "Unless you wear berarti if you do not wear, kemungkinan nyata, jadi will feel. Would have felt hanya untuk masa lalu yang tidak terjadi."
+      },
+      {
+        "q": "If the baby sleeps, we ___ quietly in the kitchen.",
+        "options": [
+          "would talk",
+          "talk",
+          "had talked",
+          "talked yesterday"
+        ],
+        "answer": 1,
+        "explain": "Kebiasaan umum memakai zero conditional: present simple di kedua sisi. Would talk mengubahnya jadi pengandaian, padahal maksudnya rutinitas setiap bayi tidur."
+      },
+      {
+        "q": "We would travel more if tickets ___ cheaper.",
+        "options": [
+          "are",
+          "will be",
+          "were",
+          "had been"
+        ],
+        "answer": 2,
+        "explain": "Conditional 2: if + past simple were untuk keadaan sekarang yang berlawanan dengan kenyataan. Are adalah fakta, tidak sejalan dengan would travel."
+      },
+      {
+        "q": "He would have won the race if he ___ at the start.",
+        "options": [
+          "does not fall",
+          "did not fall",
+          "will not fall",
+          "had not fallen"
+        ],
+        "answer": 3,
+        "explain": "Kejadian lampau yang tidak terjadi memakai had not fallen sesudah if. Did not fall adalah past simple untuk conditional 2, bukan conditional 3."
+      },
+      {
+        "q": "If you finish early, you ___ leave.",
+        "options": [
+          "may",
+          "would have",
+          "had",
+          "were"
+        ],
+        "answer": 0,
+        "explain": "Conditional 1 dapat memakai modal may untuk izin bila syarat terpenuhi. Would have butuh past participle dan berarti masa lalu, tidak cocok di sini."
+      },
+      {
+        "q": "If I lived closer to school, I ___ to class.",
+        "options": [
+          "will walk",
+          "would walk",
+          "walk yesterday",
+          "had walked"
+        ],
+        "answer": 1,
+        "explain": "Lived adalah past simple pengandaian sekarang, jadi hasilnya would walk. Will walk untuk kemungkinan nyata, padahal penutur tinggal jauh."
+      },
+      {
+        "q": "If the team had practiced more, they ___ better.",
+        "options": [
+          "play",
+          "will play",
+          "would have played",
+          "would play"
+        ],
+        "answer": 2,
+        "explain": "Latihan yang kurang terjadi di masa lalu, hasilnya would have played. Would play untuk pengandaian sekarang, bukan pertandingan yang sudah selesai."
+      },
+      {
+        "q": "If you touch ice, your hand ___ cold.",
+        "options": [
+          "felt",
+          "would feel",
+          "will felt",
+          "feels"
+        ],
+        "answer": 3,
+        "explain": "Zero conditional fakta umum: feels, present simple. Felt dan would feel menggeser makna ke lampau atau pengandaian."
+      },
+      {
+        "q": "I wish I ___ the answer to this question.",
+        "options": [
+          "know",
+          "knew",
+          "will know",
+          "am knowing"
+        ],
+        "answer": 1,
+        "explain": "Wish untuk keinginan sekarang yang tidak nyata memakai past simple knew. Know berarti benar-benar tahu, berlawanan dengan makna wish."
+      },
+      {
+        "q": "She wishes she ___ abroad last year.",
+        "options": [
+          "had studied",
+          "studies",
+          "will study",
+          "study"
+        ],
+        "answer": 0,
+        "explain": "Wish tentang masa lalu yang disesali memakai had + past participle. Studies dan will study menunjuk sekarang atau masa depan, bukan tahun lalu."
+      },
+      {
+        "q": "If only we ___ more time yesterday.",
+        "options": [
+          "have",
+          "had had",
+          "will have",
+          "has"
+        ],
+        "answer": 1,
+        "explain": "If only untuk penyesalan masa lalu memakai had had, bentuk past perfect dari have. Have saja tidak cukup lampau untuk yesterday yang sudah lewat."
+      },
+      {
+        "q": "Provided that you pay on time, you ___ a discount.",
+        "options": [
+          "would have got",
+          "get yesterday",
+          "will get",
+          "had got"
+        ],
+        "answer": 2,
+        "explain": "Provided that berarti asalkan, syarat nyata, jadi will get seperti conditional 1. Would have got untuk masa lalu yang gagal terjadi."
+      },
+      {
+        "q": "As long as you drive slowly, you ___ safe.",
+        "options": [
+          "will be",
+          "would have been",
+          "were yesterday",
+          "had been"
+        ],
+        "answer": 0,
+        "explain": "As long as menyatakan syarat nyata yang berkelanjutan, hasilnya will be. Bentuk lampau would have been tidak cocok dengan syarat sekarang."
+      },
+      {
+        "q": "Take an umbrella in case it ___.",
+        "options": [
+          "rained",
+          "rains",
+          "would rain",
+          "had rained"
+        ],
+        "answer": 1,
+        "explain": "In case diikuti present simple untuk berjaga-jaga terhadap kemungkinan. Rained atau had rained menunjuk masa lalu, padahal hujan belum tentu turun."
+      },
+      {
+        "q": "Had I known about the traffic, I ___ earlier.",
+        "options": [
+          "leave",
+          "will leave",
+          "would have left",
+          "would leave"
+        ],
+        "answer": 2,
+        "explain": "Had I known adalah inversi conditional 3 tanpa if, pasangannya would have left. Would leave untuk pengandaian sekarang, bukan kejadian lampau."
+      },
+      {
+        "q": "Were she here now, she ___ us.",
+        "options": [
+          "will help",
+          "helps yesterday",
+          "had helped",
+          "would help"
+        ],
+        "answer": 3,
+        "explain": "Were she here adalah inversi conditional 2, hasilnya would help. Will help untuk kemungkinan nyata, padahal dia tidak di sini."
+      },
+      {
+        "q": "Should you need help, please ___ me.",
+        "options": [
+          "call",
+          "called",
+          "would have called",
+          "had called"
+        ],
+        "answer": 0,
+        "explain": "Should you need adalah inversi conditional 1 yang sopan, diikuti perintah call. Called dan had called menunjuk masa lalu, tidak sesuai permintaan."
+      },
+      {
+        "q": "Suppose you won a million dollars, what ___ you do?",
+        "options": [
+          "will",
+          "would",
+          "did yesterday",
+          "had"
+        ],
+        "answer": 1,
+        "explain": "Suppose + past simple won membuka pengandaian tidak nyata, jadi would you do. Will you do untuk rencana nyata, bukan berandai menang."
+      },
+      {
+        "q": "But for your help, I ___ finished on time.",
+        "options": [
+          "will not have",
+          "do not have",
+          "would not have",
+          "am not"
+        ],
+        "answer": 2,
+        "explain": "But for berarti tanpa, untuk masa lalu hasilnya would not have finished. Will not have menunjuk masa depan, padahal pekerjaan sudah selesai."
+      },
+      {
+        "q": "Hurry up, otherwise we ___ the bus.",
+        "options": [
+          "missed",
+          "would have missed",
+          "had missed",
+          "will miss"
+        ],
+        "answer": 3,
+        "explain": "Otherwise berarti kalau tidak, akibat nyata di masa depan: will miss. Missed dan would have missed untuk kejadian yang sudah lewat."
+      },
+      {
+        "q": "If I had taken the job, I ___ in Jakarta now.",
+        "options": [
+          "would be living",
+          "will live yesterday",
+          "live last year",
+          "had lived"
+        ],
+        "answer": 0,
+        "explain": "Mixed conditional: sebab lampau had taken, akibat sekarang would be living. Inilah bedanya dengan conditional 3 murni yang akibatnya juga lampau."
+      },
+      {
+        "q": "If she were more careful, she ___ that mistake yesterday.",
+        "options": [
+          "will not make",
+          "would not have made",
+          "does not make",
+          "makes"
+        ],
+        "answer": 1,
+        "explain": "Mixed conditional terbalik: sifat sekarang were careful, akibat lampau would not have made. Yesterday menuntut bentuk have made, bukan makes."
+      },
+      {
+        "q": "It is time we ___ home.",
+        "options": [
+          "go",
+          "will go",
+          "went",
+          "gone"
+        ],
+        "answer": 2,
+        "explain": "It is time + past simple went untuk sesuatu yang seharusnya sudah dilakukan. Go dan will go terlalu netral, tidak membawa nada sudah waktunya."
+      },
+      {
+        "q": "I would rather you ___ here tomorrow.",
+        "options": [
+          "stay",
+          "stayed",
+          "will stay",
+          "stays"
+        ],
+        "answer": 1,
+        "explain": "Would rather + subjek lain memakai past simple stayed untuk keinginan tentang orang lain. Stay tanpa subjek lain boleh, tetapi di sini subjeknya you."
+      },
+      {
+        "q": "If you had told me sooner, I ___ you.",
+        "options": [
+          "help",
+          "will help",
+          "would help",
+          "could have helped"
+        ],
+        "answer": 3,
+        "explain": "Conditional 3 bisa memakai could have + past participle untuk kemampuan lampau yang hilang. Would help saja kurang lampau untuk kejadian yang sudah lewat."
+      },
+      {
+        "q": "If plants do not get sunlight, they ___.",
+        "options": [
+          "die",
+          "died yesterday",
+          "would have died",
+          "will died"
+        ],
+        "answer": 0,
+        "explain": "Zero conditional fakta umum: die. Will died salah bentuk, dan would have died untuk penyesalan lampau."
+      },
+      {
+        "q": "If the shop opens at nine, we ___ there at nine.",
+        "options": [
+          "would have been",
+          "will be",
+          "were yesterday",
+          "had been"
+        ],
+        "answer": 1,
+        "explain": "Jadwal dan rencana nyata memakai conditional 1: will be. Would have been berarti tidak jadi pergi di masa lalu."
+      },
+      {
+        "q": "He acts as if he ___ the boss.",
+        "options": [
+          "is",
+          "will be",
+          "were",
+          "be yesterday"
+        ],
+        "answer": 2,
+        "explain": "As if untuk keadaan tidak nyata memakai were. Is berarti dia benar-benar bos, padahal kalimatnya menyiratkan dia hanya berlagak."
+      },
+      {
+        "q": "If you should see him, ___ him my regards.",
+        "options": [
+          "gave",
+          "would give",
+          "had given",
+          "give"
+        ],
+        "answer": 3,
+        "explain": "If you should see adalah conditional 1 sopan, diikuti perintah give. Gave dan had given menunjuk masa lalu."
+      },
+      {
+        "q": "Unless the museum is open, we ___ inside.",
+        "options": [
+          "cannot go",
+          "could have gone",
+          "went",
+          "had gone"
+        ],
+        "answer": 0,
+        "explain": "Unless berarti if not, jadi unless it is open setara if it is not open, akibatnya cannot go. Could have gone untuk kesempatan lampau yang hilang."
+      },
+      {
+        "q": "If I ___ you, I would take the offer.",
+        "options": [
+          "am",
+          "were",
+          "will be",
+          "had been"
+        ],
+        "answer": 1,
+        "explain": "Ungkapan nasihat If I were you selalu memakai were untuk semua subjek. Am adalah fakta, bukan pengandaian menjadi orang lain."
+      },
+      {
+        "q": "They would have arrived earlier if the road ___ blocked.",
+        "options": [
+          "is not",
+          "was not",
+          "had not been",
+          "will not be"
+        ],
+        "answer": 2,
+        "explain": "Sebab lampau memakai had not been sesudah if pada conditional 3. Was not adalah past simple untuk conditional 2 sekarang."
+      },
+      {
+        "q": "If you press this key, the screen ___.",
+        "options": [
+          "lit yesterday",
+          "would light",
+          "had lit",
+          "lights"
+        ],
+        "answer": 3,
+        "explain": "Zero conditional untuk cara kerja alat: lights. Would light membuatnya pengandaian, padahal ini fungsi tombol yang pasti."
+      },
+      {
+        "q": "She will call you as soon as she ___ home.",
+        "options": [
+          "gets",
+          "will get",
+          "got yesterday",
+          "would get"
+        ],
+        "answer": 0,
+        "explain": "As soon as untuk masa depan memakai present simple gets, sama seperti klausa if. Will get di klausa waktu adalah kesalahan umum penutur Indonesia."
+      },
+      {
+        "q": "Wait here until I ___ back.",
+        "options": [
+          "will come",
+          "come",
+          "came yesterday",
+          "would come"
+        ],
+        "answer": 1,
+        "explain": "Until untuk masa depan memakai present simple come. Will come hanya di klausa utama, bukan sesudah until."
+      },
+      {
+        "q": "If he had been taller, he ___ the shelf.",
+        "options": [
+          "reaches",
+          "will reach",
+          "could have reached",
+          "reach yesterday"
+        ],
+        "answer": 2,
+        "explain": "Conditional 3 dengan could have reached untuk kemampuan lampau. Reaches dan will reach menunjuk sekarang atau masa depan."
+      },
+      {
+        "q": "I wish it ___ raining now so we could go out.",
+        "options": [
+          "is not",
+          "was not yesterday",
+          "will not be",
+          "were not"
+        ],
+        "answer": 3,
+        "explain": "Wish tentang keadaan sekarang memakai were not. Is not adalah fakta, berlawanan dengan keinginan penutur."
+      },
+      {
+        "q": "If you had saved the file, you ___ it now.",
+        "options": [
+          "would not lose",
+          "will not lose yesterday",
+          "do not lose",
+          "lost"
+        ],
+        "answer": 0,
+        "explain": "Mixed conditional: sebab lampau had saved, akibat sekarang would not lose. Beda dengan conditional 3 yang akibatnya would not have lost."
+      },
+      {
+        "q": "If the library ___ open on Sunday, we will study there.",
+        "options": [
+          "is",
+          "will be",
+          "would be",
+          "were"
+        ],
+        "answer": 0,
+        "explain": "Klausa if kemungkinan masa depan memakai present simple is. Pengecoh terdekat mengubah waktu atau tingkat kenyataan situasinya, jadi pasangan bentuk kata kerjanya tidak cocok dengan klausa lain."
+      },
+      {
+        "q": "If you freeze water, it ___ solid.",
+        "options": [
+          "will became",
+          "would become",
+          "becomes",
+          "became yesterday"
+        ],
+        "answer": 2,
+        "explain": "Fakta umum tipe 0 memakai present simple di kedua klausa. Pengecoh terdekat mengubah waktu atau tingkat kenyataan situasinya, jadi pasangan bentuk kata kerjanya tidak cocok dengan klausa lain."
+      },
+      {
+        "q": "If Dina had worn a helmet, she ___ safer during the fall.",
+        "options": [
+          "will be",
+          "would have been",
+          "is",
+          "would be yesterday"
+        ],
+        "answer": 1,
+        "explain": "Hasil lampau yang tidak terjadi memakai would have + past participle. Pengecoh terdekat mengubah waktu atau tingkat kenyataan situasinya, jadi pasangan bentuk kata kerjanya tidak cocok dengan klausa lain."
+      },
+      {
+        "q": "If I ___ a pilot, I would visit many countries.",
+        "options": [
+          "am",
+          "will be",
+          "had been",
+          "were"
+        ],
+        "answer": 3,
+        "explain": "Keadaan khayalan sekarang tipe 2 memakai were untuk semua subjek. Pengecoh terdekat mengubah waktu atau tingkat kenyataan situasinya, jadi pasangan bentuk kata kerjanya tidak cocok dengan klausa lain."
+      },
+      {
+        "q": "Unless the tickets are cheap, we ___ the concert.",
+        "options": [
+          "would have attended",
+          "will not attend",
+          "attended",
+          "do not attended"
+        ],
+        "answer": 1,
+        "explain": "Unless berarti if not, dengan akibat masa depan will not attend. Pengecoh terdekat mengubah waktu atau tingkat kenyataan situasinya, jadi pasangan bentuk kata kerjanya tidak cocok dengan klausa lain."
+      },
+      {
+        "q": "If the soup tastes bland, ___ a little salt.",
+        "options": [
+          "add",
+          "will add",
+          "would add",
+          "added"
+        ],
+        "answer": 0,
+        "explain": "Perintah dalam conditional tipe 1 memakai kata kerja dasar add. Pengecoh terdekat mengubah waktu atau tingkat kenyataan situasinya, jadi pasangan bentuk kata kerjanya tidak cocok dengan klausa lain."
+      },
+      {
+        "q": "If he had apologized sooner, they ___ friends again.",
+        "options": [
+          "might become tomorrow",
+          "will become",
+          "become yesterday",
+          "might have become"
+        ],
+        "answer": 3,
+        "explain": "Kemungkinan hasil lampau yang terlewat memakai might have + past participle. Pengecoh terdekat mengubah waktu atau tingkat kenyataan situasinya, jadi pasangan bentuk kata kerjanya tidak cocok dengan klausa lain."
+      },
+      {
+        "q": "If she practiced daily, her pronunciation ___ quickly.",
+        "options": [
+          "will improves",
+          "improved yesterday",
+          "would improve",
+          "had improved"
+        ],
+        "answer": 2,
+        "explain": "Kebiasaan khayalan sekarang berpasangan dengan would + kata kerja dasar. Pengecoh terdekat mengubah waktu atau tingkat kenyataan situasinya, jadi pasangan bentuk kata kerjanya tidak cocok dengan klausa lain."
+      },
+      {
+        "q": "If the alarm rings, everyone ___ the building.",
+        "options": [
+          "leaves",
+          "would leave",
+          "left",
+          "will leaves"
+        ],
+        "answer": 0,
+        "explain": "Prosedur tetap tipe 0 memakai present simple leaves. Pengecoh terdekat mengubah waktu atau tingkat kenyataan situasinya, jadi pasangan bentuk kata kerjanya tidak cocok dengan klausa lain."
+      },
+      {
+        "q": "If you ___ the report tonight, I will review it tomorrow.",
+        "options": [
+          "will finish",
+          "finished",
+          "finish",
+          "would finish"
+        ],
+        "answer": 2,
+        "explain": "Sesudah if untuk rencana nanti dipakai present simple finish. Pengecoh terdekat mengubah waktu atau tingkat kenyataan situasinya, jadi pasangan bentuk kata kerjanya tidak cocok dengan klausa lain."
+      },
+      {
+        "q": "If they had booked earlier, the room ___ cheaper.",
+        "options": [
+          "will be",
+          "would have been",
+          "is",
+          "would be"
+        ],
+        "answer": 1,
+        "explain": "Syarat lampau had booked menuntut hasil lampau would have been. Pengecoh terdekat mengubah waktu atau tingkat kenyataan situasinya, jadi pasangan bentuk kata kerjanya tidak cocok dengan klausa lain."
+      },
+      {
+        "q": "If I ___ your address, I would send the package.",
+        "options": [
+          "know",
+          "will know",
+          "had known",
+          "knew"
+        ],
+        "answer": 3,
+        "explain": "Tidak tahu alamat sekarang adalah khayalan tipe 2, jadi knew. Pengecoh terdekat mengubah waktu atau tingkat kenyataan situasinya, jadi pasangan bentuk kata kerjanya tidak cocok dengan klausa lain."
+      },
+      {
+        "q": "Unless you save your work, the computer ___ it when it shuts down.",
+        "options": [
+          "would have lost",
+          "will lose",
+          "lost yesterday",
+          "loses last night"
+        ],
+        "answer": 1,
+        "explain": "Unless you save berarti jika tidak menyimpan, akibatnya will lose. Pengecoh terdekat mengubah waktu atau tingkat kenyataan situasinya, jadi pasangan bentuk kata kerjanya tidak cocok dengan klausa lain."
+      },
+      {
+        "q": "If metal is cooled, it ___ slightly.",
+        "options": [
+          "contracts",
+          "would contract",
+          "contracted",
+          "will contracted"
+        ],
+        "answer": 0,
+        "explain": "Fakta ilmiah umum memakai present simple contracts. Pengecoh terdekat mengubah waktu atau tingkat kenyataan situasinya, jadi pasangan bentuk kata kerjanya tidak cocok dengan klausa lain."
+      },
+      {
+        "q": "If we ___ the last bus, we will take a taxi.",
+        "options": [
+          "will miss",
+          "missed",
+          "would miss",
+          "miss"
+        ],
+        "answer": 3,
+        "explain": "Kemungkinan nanti memakai if + present simple miss. Pengecoh terdekat mengubah waktu atau tingkat kenyataan situasinya, jadi pasangan bentuk kata kerjanya tidak cocok dengan klausa lain."
+      },
+      {
+        "q": "If the children had slept earlier, they ___ tired this morning.",
+        "options": [
+          "will not be",
+          "are not yesterday",
+          "would not be",
+          "would not have be"
+        ],
+        "answer": 2,
+        "explain": "Mixed conditional: sebab lampau, hasil keadaan sekarang would not be. Pengecoh terdekat mengubah waktu atau tingkat kenyataan situasinya, jadi pasangan bentuk kata kerjanya tidak cocok dengan klausa lain."
+      },
+      {
+        "q": "If you were more patient, you ___ fewer mistakes.",
+        "options": [
+          "would make",
+          "will make",
+          "made yesterday",
+          "had made"
+        ],
+        "answer": 0,
+        "explain": "Sifat khayalan sekarang berpasangan dengan would make. Pengecoh terdekat mengubah waktu atau tingkat kenyataan situasinya, jadi pasangan bentuk kata kerjanya tidak cocok dengan klausa lain."
+      },
+      {
+        "q": "If she had not missed the flight, she ___ in Bali now.",
+        "options": [
+          "will be",
+          "is yesterday",
+          "would be",
+          "would have be"
+        ],
+        "answer": 2,
+        "explain": "Sebab lampau berdampak pada keadaan sekarang, jadi would be. Pengecoh terdekat mengubah waktu atau tingkat kenyataan situasinya, jadi pasangan bentuk kata kerjanya tidak cocok dengan klausa lain."
+      },
+      {
+        "q": "If the road is icy, drivers ___ more slowly.",
+        "options": [
+          "would drove",
+          "drive",
+          "drove",
+          "will drives"
+        ],
+        "answer": 1,
+        "explain": "Aturan umum memakai present simple drive. Pengecoh terdekat mengubah waktu atau tingkat kenyataan situasinya, jadi pasangan bentuk kata kerjanya tidak cocok dengan klausa lain."
+      },
+      {
+        "q": "If I ___ enough sleep last night, I would feel fresh now.",
+        "options": [
+          "get",
+          "will get",
+          "would get",
+          "had got"
+        ],
+        "answer": 3,
+        "explain": "Mixed conditional memakai past perfect had got untuk sebab lampau. Pengecoh terdekat mengubah waktu atau tingkat kenyataan situasinya, jadi pasangan bentuk kata kerjanya tidak cocok dengan klausa lain."
+      },
+      {
+        "q": "If you had asked politely, he ___ you.",
+        "options": [
+          "could helps",
+          "could have helped",
+          "will help yesterday",
+          "helps"
+        ],
+        "answer": 1,
+        "explain": "Kemampuan hasil lampau yang terlewat memakai could have helped. Pengecoh terdekat mengubah waktu atau tingkat kenyataan situasinya, jadi pasangan bentuk kata kerjanya tidak cocok dengan klausa lain."
+      },
+      {
+        "q": "If the price were lower, more people ___ it.",
+        "options": [
+          "would buy",
+          "will buys",
+          "bought yesterday",
+          "had bought"
+        ],
+        "answer": 0,
+        "explain": "Harga khayalan sekarang berpasangan dengan would buy. Pengecoh terdekat mengubah waktu atau tingkat kenyataan situasinya, jadi pasangan bentuk kata kerjanya tidak cocok dengan klausa lain."
+      },
+      {
+        "q": "Unless she calls before noon, we ___ lunch without her.",
+        "options": [
+          "would have started",
+          "started",
+          "start yesterday",
+          "will start"
+        ],
+        "answer": 3,
+        "explain": "Unless she calls berarti jika dia tidak menelepon, rencana will start. Pengecoh terdekat mengubah waktu atau tingkat kenyataan situasinya, jadi pasangan bentuk kata kerjanya tidak cocok dengan klausa lain."
+      },
+      {
+        "q": "If you mix vinegar and baking soda, bubbles ___.",
+        "options": [
+          "would formed",
+          "formed yesterday only",
+          "form",
+          "will forms"
+        ],
+        "answer": 2,
+        "explain": "Reaksi yang selalu terjadi memakai present simple form. Pengecoh terdekat mengubah waktu atau tingkat kenyataan situasinya, jadi pasangan bentuk kata kerjanya tidak cocok dengan klausa lain."
+      },
+      {
+        "q": "If the meeting ___ at ten, please arrive at nine forty-five.",
+        "options": [
+          "starts",
+          "will start",
+          "started",
+          "would start"
+        ],
+        "answer": 0,
+        "explain": "Jadwal sebagai syarat memakai present simple starts sesudah if. Pengecoh terdekat mengubah waktu atau tingkat kenyataan situasinya, jadi pasangan bentuk kata kerjanya tidak cocok dengan klausa lain."
+      },
+      {
+        "q": "If he were honest, he ___ the mistake.",
+        "options": [
+          "will admits",
+          "admitted yesterday",
+          "would admit",
+          "had admitted"
+        ],
+        "answer": 2,
+        "explain": "Sifat khayalan sekarang berpasangan dengan would admit. Pengecoh terdekat mengubah waktu atau tingkat kenyataan situasinya, jadi pasangan bentuk kata kerjanya tidak cocok dengan klausa lain."
+      },
+      {
+        "q": "If we had brought a map, we ___ lost now.",
+        "options": [
+          "will not be",
+          "would not be",
+          "are not yesterday",
+          "would not have be"
+        ],
+        "answer": 1,
+        "explain": "Sebab lampau berdampak sekarang, jadi would not be. Pengecoh terdekat mengubah waktu atau tingkat kenyataan situasinya, jadi pasangan bentuk kata kerjanya tidak cocok dengan klausa lain."
+      },
+      {
+        "q": "If she studies medicine, she ___ a doctor one day.",
+        "options": [
+          "would have become",
+          "became yesterday",
+          "becomes last year",
+          "may become"
+        ],
+        "answer": 3,
+        "explain": "Hasil masa depan yang mungkin memakai may become. Pengecoh terdekat mengubah waktu atau tingkat kenyataan situasinya, jadi pasangan bentuk kata kerjanya tidak cocok dengan klausa lain."
+      },
+      {
+        "q": "If I ___ taller, I would join the basketball team.",
+        "options": [
+          "am",
+          "were",
+          "will be",
+          "had been"
+        ],
+        "answer": 1,
+        "explain": "Keadaan tubuh khayalan sekarang memakai were. Pengecoh terdekat mengubah waktu atau tingkat kenyataan situasinya, jadi pasangan bentuk kata kerjanya tidak cocok dengan klausa lain."
+      },
+      {
+        "q": "If the letter had arrived yesterday, I ___ it already.",
+        "options": [
+          "would have read",
+          "will read",
+          "read tomorrow",
+          "would reads"
+        ],
+        "answer": 0,
+        "explain": "Hasil khayalan lampau memakai would have read. Pengecoh terdekat mengubah waktu atau tingkat kenyataan situasinya, jadi pasangan bentuk kata kerjanya tidak cocok dengan klausa lain."
+      },
+      {
+        "q": "Unless the weather improves, the match ___ postponed.",
+        "options": [
+          "would have be",
+          "was yesterday",
+          "is last week",
+          "will be"
+        ],
+        "answer": 3,
+        "explain": "Syarat present dengan unless menghasilkan keputusan will be postponed. Pengecoh terdekat mengubah waktu atau tingkat kenyataan situasinya, jadi pasangan bentuk kata kerjanya tidak cocok dengan klausa lain."
+      },
+      {
+        "q": "If you ___ a plant in darkness, it grows weak.",
+        "options": [
+          "will keep",
+          "kept yesterday only",
+          "keep",
+          "would keep"
+        ],
+        "answer": 2,
+        "explain": "Kebenaran umum memakai present simple keep. Pengecoh terdekat mengubah waktu atau tingkat kenyataan situasinya, jadi pasangan bentuk kata kerjanya tidak cocok dengan klausa lain."
+      },
+      {
+        "q": "If they ___ the gate, the dog would not escape.",
+        "options": [
+          "closed",
+          "close",
+          "will close",
+          "had close"
+        ],
+        "answer": 0,
+        "explain": "Kebiasaan khayalan sekarang memakai past simple closed. Pengecoh terdekat mengubah waktu atau tingkat kenyataan situasinya, jadi pasangan bentuk kata kerjanya tidak cocok dengan klausa lain."
+      },
+      {
+        "q": "If he had trained harder, he ___ the final yesterday.",
+        "options": [
+          "might reaches",
+          "will reach",
+          "might have reached",
+          "reaches"
+        ],
+        "answer": 2,
+        "explain": "Peluang lampau yang hilang memakai might have reached. Pengecoh terdekat mengubah waktu atau tingkat kenyataan situasinya, jadi pasangan bentuk kata kerjanya tidak cocok dengan klausa lain."
+      },
+      {
+        "q": "If I lived near the sea, I ___ every morning.",
+        "options": [
+          "will swims",
+          "would swim",
+          "swam yesterday",
+          "had swum"
+        ],
+        "answer": 1,
+        "explain": "Tempat tinggal khayalan sekarang memakai would swim. Pengecoh terdekat mengubah waktu atau tingkat kenyataan situasinya, jadi pasangan bentuk kata kerjanya tidak cocok dengan klausa lain."
+      },
+      {
+        "q": "If the baby ___ hungry, she cries.",
+        "options": [
+          "will be",
+          "would be",
+          "were",
+          "is"
+        ],
+        "answer": 3,
+        "explain": "Pola yang selalu terjadi memakai is dan cries. Pengecoh terdekat mengubah waktu atau tingkat kenyataan situasinya, jadi pasangan bentuk kata kerjanya tidak cocok dengan klausa lain."
+      },
+      {
+        "q": "If you ___ me the truth yesterday, I would not be angry now.",
+        "options": [
+          "tell",
+          "had told",
+          "will tell",
+          "would tell"
+        ],
+        "answer": 1,
+        "explain": "Sebab lampau had told berdampak pada emosi sekarang. Pengecoh terdekat mengubah waktu atau tingkat kenyataan situasinya, jadi pasangan bentuk kata kerjanya tidak cocok dengan klausa lain."
+      },
+      {
+        "q": "If she had accepted the scholarship, she ___ abroad now.",
+        "options": [
+          "would be studying",
+          "will study yesterday",
+          "studies last year",
+          "would have study"
+        ],
+        "answer": 0,
+        "explain": "Keputusan lampau berbeda menghasilkan aktivitas sekarang would be studying. Pengecoh terdekat mengubah waktu atau tingkat kenyataan situasinya, jadi pasangan bentuk kata kerjanya tidak cocok dengan klausa lain."
+      },
+      {
+        "q": "Unless you listen carefully, you ___ the instructions.",
+        "options": [
+          "would have missed",
+          "missed",
+          "miss yesterday",
+          "will miss"
+        ],
+        "answer": 3,
+        "explain": "Peringatan masa depan memakai unless + present dan will miss. Pengecoh terdekat mengubah waktu atau tingkat kenyataan situasinya, jadi pasangan bentuk kata kerjanya tidak cocok dengan klausa lain."
+      },
+      {
+        "q": "If the train ___ on time, we will catch the ferry.",
+        "options": [
+          "will arrive",
+          "arrived",
+          "arrives",
+          "would arrive"
+        ],
+        "answer": 2,
+        "explain": "Klausa if tipe 1 memakai arrives, bukan will arrive. Pengecoh terdekat mengubah waktu atau tingkat kenyataan situasinya, jadi pasangan bentuk kata kerjanya tidak cocok dengan klausa lain."
+      },
+      {
+        "q": "If I ___ a millionaire, I would build a library.",
+        "options": [
+          "were",
+          "am",
+          "will be",
+          "had been"
+        ],
+        "answer": 0,
+        "explain": "Status khayalan sekarang memakai were. Pengecoh terdekat mengubah waktu atau tingkat kenyataan situasinya, jadi pasangan bentuk kata kerjanya tidak cocok dengan klausa lain."
+      },
+      {
+        "q": "If they had checked the weather, they ___ umbrellas.",
+        "options": [
+          "will bring yesterday",
+          "bring",
+          "would have brought",
+          "would brings"
+        ],
+        "answer": 2,
+        "explain": "Tindakan lampau yang tidak dilakukan memakai would have brought. Pengecoh terdekat mengubah waktu atau tingkat kenyataan situasinya, jadi pasangan bentuk kata kerjanya tidak cocok dengan klausa lain."
+      },
+      {
+        "q": "If you heat butter, it ___.",
+        "options": [
+          "would melt",
+          "melts",
+          "melted",
+          "will melts"
+        ],
+        "answer": 1,
+        "explain": "Fakta yang selalu benar memakai present simple melts. Pengecoh terdekat mengubah waktu atau tingkat kenyataan situasinya, jadi pasangan bentuk kata kerjanya tidak cocok dengan klausa lain."
+      },
+      {
+        "q": "If he ___ the password, he would log in.",
+        "options": [
+          "remembers",
+          "will remember",
+          "had remember",
+          "remembered"
+        ],
+        "answer": 3,
+        "explain": "Tidak ingat sekarang adalah tipe 2, jadi remembered. Pengecoh terdekat mengubah waktu atau tingkat kenyataan situasinya, jadi pasangan bentuk kata kerjanya tidak cocok dengan klausa lain."
+      },
+      {
+        "q": "If we had left at dawn, we ___ the sunrise.",
+        "options": [
+          "could sees",
+          "could have seen",
+          "will see yesterday",
+          "see"
+        ],
+        "answer": 1,
+        "explain": "Peluang lampau terlewat memakai could have seen. Pengecoh terdekat mengubah waktu atau tingkat kenyataan situasinya, jadi pasangan bentuk kata kerjanya tidak cocok dengan klausa lain."
+      },
+      {
+        "q": "If she were the teacher, she ___ more examples.",
+        "options": [
+          "would give",
+          "will gives",
+          "gave yesterday",
+          "had given"
+        ],
+        "answer": 0,
+        "explain": "Peran khayalan sekarang berpasangan dengan would give. Pengecoh terdekat mengubah waktu atau tingkat kenyataan situasinya, jadi pasangan bentuk kata kerjanya tidak cocok dengan klausa lain."
+      },
+      {
+        "q": "Unless the shop accepts cards, we ___ cash.",
+        "options": [
+          "would have needed",
+          "needed yesterday",
+          "need last night",
+          "will need"
+        ],
+        "answer": 3,
+        "explain": "Unless berarti jika toko tidak menerima kartu, jadi will need. Pengecoh terdekat mengubah waktu atau tingkat kenyataan situasinya, jadi pasangan bentuk kata kerjanya tidak cocok dengan klausa lain."
+      },
+      {
+        "q": "If you ___ the window open, rain may come in.",
+        "options": [
+          "will leave",
+          "left",
+          "leave",
+          "would leave"
+        ],
+        "answer": 2,
+        "explain": "Syarat nyata yang mungkin memakai leave dan may come. Pengecoh terdekat mengubah waktu atau tingkat kenyataan situasinya, jadi pasangan bentuk kata kerjanya tidak cocok dengan klausa lain."
+      },
+      {
+        "q": "If I had known the exam was today, I ___ last night.",
+        "options": [
+          "would have studied",
+          "will study",
+          "study yesterday",
+          "would studies"
+        ],
+        "answer": 0,
+        "explain": "Penyesalan lampau memakai would have studied. Pengecoh terdekat mengubah waktu atau tingkat kenyataan situasinya, jadi pasangan bentuk kata kerjanya tidak cocok dengan klausa lain."
+      },
+      {
+        "q": "If he spoke Spanish, he ___ the tourists.",
+        "options": [
+          "could helps",
+          "will help yesterday",
+          "could help",
+          "had helped"
+        ],
+        "answer": 2,
+        "explain": "Kemampuan khayalan sekarang memakai could help. Pengecoh terdekat mengubah waktu atau tingkat kenyataan situasinya, jadi pasangan bentuk kata kerjanya tidak cocok dengan klausa lain."
+      }
+    ]
+  }
+}

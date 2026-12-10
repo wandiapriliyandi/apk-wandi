@@ -1,0 +1,163 @@
+{
+  "id": "structure-sva",
+  "section": "Structure & Grammar",
+  "title": "Subject-Verb Agreement",
+  "subtitle": "Kesesuaian subjek dan kata kerja dalam kalimat akademik",
+  "minutes": 15,
+  "lesson": {
+    "intro": "Subject-verb agreement berarti kata kerja harus cocok dengan subjeknya, tunggal atau jamak. Di soal Structure ITP, pengecohnya sering berupa frasa panjang di antara subjek dan kata kerja, atau subjek yang bentuknya menipu seperti news dan mathematics.",
+    "points": [
+      {
+        "h": "Cari subjek inti, abaikan frasa di tengah",
+        "body": "Frasa preposisi seperti of the students tidak mengubah subjek. Temukan kata benda inti sebelum kata kerja, lalu cocokkan. Cara ini menyelesaikan sebagian besar soal agreement.",
+        "example": "The quality of these products is high. Subjeknya quality (tunggal), bukan products."
+      },
+      {
+        "h": "Subjek tunggal tak tentu memakai kata kerja tunggal",
+        "body": "Kata seperti each, every, everyone, somebody, dan neither sebagai subjek selalu tunggal. Walau maknanya terasa banyak, bentuk gramatikalnya tunggal.",
+        "example": "Each of the participants has a certificate. Bukan have."
+      },
+      {
+        "h": "There is dan there are mengikuti kata benda sesudahnya",
+        "body": "Dalam pola there is/are, yang menentukan adalah kata benda setelah kata kerja. Benda tunggal memakai is, benda jamak memakai are, termasuk dalam bentuk lampau was dan were.",
+        "example": "There are several reasons for the delay. There is one main reason."
+      },
+      {
+        "h": "Kata benda yang menipu",
+        "body": "News, mathematics, physics, dan economics berbentuk seperti jamak tetapi diperlakukan tunggal. Sebaliknya, police dan people adalah jamak. Data dan media dalam tulisan akademik formal sering diperlakukan jamak.",
+        "example": "The news was surprising. The police are investigating the case."
+      },
+      {
+        "h": "Subjek gabungan: and, or, nor",
+        "body": "Dua subjek yang digabung and umumnya jamak. Bila digabung or atau nor, kata kerja mengikuti subjek yang paling dekat dengannya. Pola either...or dan neither...nor mengikuti aturan kedekatan ini.",
+        "example": "Neither the teacher nor the students were present. Kata kerja mengikuti students."
+      },
+      {
+        "h": "Jumlah dan ukuran sebagai satu kesatuan",
+        "body": "Jumlah uang, waktu, dan jarak yang dipandang satu kesatuan memakai kata kerja tunggal. Sebaliknya, frasa a number of berarti banyak dan memakai kata kerja jamak, sedangkan the number of memakai tunggal.",
+        "example": "Ten kilometers is a long walk. A number of students were absent."
+      }
+    ],
+    "tips": [
+      "Coret frasa preposisi di antara subjek dan kata kerja sebelum memilih.",
+      "Hafal daftar subjek tunggal: each, every, everyone, somebody, nobody, neither.",
+      "Untuk or/nor, lihat subjek terdekat dengan kata kerja."
+    ]
+  },
+  "test": {
+    "kind": "mcq",
+    "instructions": "Pilih kata atau frasa yang melengkapi kalimat dengan benar.",
+    "questions": [
+      {
+        "q": "The results of the experiment ____ published last month.",
+        "options": [
+          "was",
+          "has",
+          "were",
+          "is"
+        ],
+        "answer": 2,
+        "explain": "Subjeknya results yang jamak, jadi kata kerja lampau jamak were."
+      },
+      {
+        "q": "Each of the applicants ____ to submit two references.",
+        "options": [
+          "having",
+          "are",
+          "has",
+          "have"
+        ],
+        "answer": 2,
+        "explain": "Each adalah subjek tunggal, sehingga memakai has."
+      },
+      {
+        "q": "There ____ several factors that influence the price.",
+        "options": [
+          "are",
+          "be",
+          "is",
+          "was"
+        ],
+        "answer": 0,
+        "explain": "Kata benda sesudahnya factors yang jamak, jadi there are."
+      },
+      {
+        "q": "Mathematics ____ required for all first-year engineering students.",
+        "options": [
+          "were",
+          "is",
+          "have",
+          "are"
+        ],
+        "answer": 1,
+        "explain": "Mathematics diperlakukan sebagai kata benda tunggal, memakai is."
+      },
+      {
+        "q": "Neither the manager nor the employees ____ informed about the change.",
+        "options": [
+          "was",
+          "has",
+          "were",
+          "is"
+        ],
+        "answer": 2,
+        "explain": "Dengan neither...nor, kata kerja mengikuti subjek terdekat, employees, jadi were."
+      },
+      {
+        "q": "A number of studies ____ shown a similar pattern.",
+        "options": [
+          "is",
+          "was",
+          "has",
+          "have"
+        ],
+        "answer": 3,
+        "explain": "A number of berarti banyak, sehingga kata kerjanya jamak: have shown."
+      },
+      {
+        "q": "The number of visitors ____ increased this year.",
+        "options": [
+          "has",
+          "are",
+          "have",
+          "were"
+        ],
+        "answer": 0,
+        "explain": "The number of adalah subjek tunggal, jadi has increased."
+      },
+      {
+        "q": "Everyone in the two classes ____ a different schedule.",
+        "options": [
+          "have",
+          "has",
+          "were",
+          "are"
+        ],
+        "answer": 1,
+        "explain": "Everyone adalah subjek tunggal, memakai has."
+      },
+      {
+        "q": "Ten thousand rupiah ____ not enough to buy the book.",
+        "options": [
+          "are",
+          "have",
+          "were",
+          "is"
+        ],
+        "answer": 3,
+        "explain": "Jumlah uang dipandang satu kesatuan, memakai kata kerja tunggal is."
+      },
+      {
+        "q": "The police ____ looking for the missing documents.",
+        "options": [
+          "has",
+          "are",
+          "is",
+          "was"
+        ],
+        "answer": 1,
+        "explain": "Police adalah kata benda jamak, jadi are looking."
+      }
+    ]
+  }
+}

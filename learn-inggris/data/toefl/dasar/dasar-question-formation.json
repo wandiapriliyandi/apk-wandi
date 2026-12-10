@@ -1,0 +1,1724 @@
+{
+ "id": "dasar-question-formation",
+ "section": "Grammar Dasar",
+ "title": "Question Formation",
+ "subtitle": "Membentuk pertanyaan yang benar",
+ "minutes": 20,
+ "lesson": {
+  "intro": "Pertanyaan bahasa Inggris punya urutan khusus: kata tanya, kata bantu, subjek, lalu kata kerja dasar.",
+  "points": [
+   {
+    "h": "Urutan dasar",
+    "body": "Kata tanya + kata bantu + subjek + kata kerja dasar.",
+    "example": "Where does she live? = Di mana dia tinggal?"
+   },
+   {
+    "h": "do/does/did",
+    "body": "Do untuk I/you/we/they, does untuk he/she/it, did untuk lampau; kata kerja kembali dasar.",
+    "example": "Does he study? Did he study?"
+   },
+   {
+    "h": "Pertanyaan subjek",
+    "body": "Bila kata tanya adalah subjek, tidak memakai do/did.",
+    "example": "Who wrote this? = Siapa yang menulis ini?"
+   },
+   {
+    "h": "Tidak langsung",
+    "body": "Di dalam kalimat lain urutannya seperti pernyataan.",
+    "example": "Tell me where she lives."
+   },
+   {
+    "h": "Tag question",
+    "body": "Tag membalik positif-negatif dan memakai kata bantu yang sama.",
+    "example": "You are ready, aren't you?"
+   }
+  ],
+  "tips": [
+   "Cari subjek dan waktunya dulu.",
+   "Sesudah do/does/did kata kerja bentuk dasar.",
+   "Pertanyaan subjek tanpa did."
+  ],
+  "comparisons": [
+   {
+    "title": "Urutan tanya vs pernyataan",
+    "left": "Where does she live? = Di mana dia tinggal?",
+    "right": "She lives in Jakarta. = Dia tinggal di Jakarta.",
+    "note": "Pertanyaan menaruh kata bantu sebelum subjek; pernyataan sebaliknya. Where she lives salah sebagai pertanyaan langsung."
+   },
+   {
+    "title": "do/does/did",
+    "left": "Does he study? = Apakah dia belajar?",
+    "right": "Did he study yesterday? = Apakah dia belajar kemarin?",
+    "note": "Does untuk subjek tunggal sekarang, did untuk lampau; kata kerja utama kembali bentuk dasar."
+   },
+   {
+    "title": "Pertanyaan subjek vs objek",
+    "left": "Who wrote this? = Siapa yang menulis ini?",
+    "right": "What did she write? = Apa yang dia tulis?",
+    "note": "Bila kata tanya adalah subjek, tidak perlu do/did. Who did write salah untuk makna ini."
+   },
+   {
+    "title": "Pertanyaan tidak langsung",
+    "left": "Can you tell me where she lives?",
+    "right": "Where does she live?",
+    "note": "Di dalam pertanyaan tidak langsung urutannya seperti pernyataan, tanpa does dan tanpa tanda tanya di tengah."
+   }
+  ]
+ },
+ "test": {
+  "kind": "mcq",
+  "instructions": "Pilih jawaban yang paling tepat. Soal tersusun dalam paket 10 soal bertingkat dari mudah ke sulit; kunci dan penjelasan tampil sesudah menjawab.",
+  "questions": [
+   {
+    "q": "Where ___ she live?",
+    "options": [
+     "do",
+     "does",
+     "is",
+     "did yesterday"
+    ],
+    "answer": 1,
+    "explain": "Subjek she tunggal sekarang memakai does, kata kerja bentuk dasar. Bedanya, urutan tanya menaruh kata bantu sebelum subjek, sedangkan urutan pernyataan menaruh subjek sebelum kata kerja; pengecoh terdekat salah karena memakai urutan pernyataan di dalam pertanyaan."
+   },
+   {
+    "q": "What ___ they study?",
+    "options": [
+     "does",
+     "is",
+     "do",
+     "has"
+    ],
+    "answer": 2,
+    "explain": "Subjek they memakai do. Bedanya, urutan tanya menaruh kata bantu sebelum subjek, sedangkan urutan pernyataan menaruh subjek sebelum kata kerja; pengecoh terdekat salah karena memakai urutan pernyataan di dalam pertanyaan."
+   },
+   {
+    "q": "When ___ the class start?",
+    "options": [
+     "does",
+     "do",
+     "are",
+     "have"
+    ],
+    "answer": 0,
+    "explain": "The class tunggal memakai does. Bedanya, urutan tanya menaruh kata bantu sebelum subjek, sedangkan urutan pernyataan menaruh subjek sebelum kata kerja; pengecoh terdekat salah karena memakai urutan pernyataan di dalam pertanyaan."
+   },
+   {
+    "q": "Why ___ he absent yesterday?",
+    "options": [
+     "were",
+     "does",
+     "do",
+     "was"
+    ],
+    "answer": 3,
+    "explain": "He lampau dengan be menjadi was. Bedanya, urutan tanya menaruh kata bantu sebelum subjek, sedangkan urutan pernyataan menaruh subjek sebelum kata kerja; pengecoh terdekat salah karena memakai urutan pernyataan di dalam pertanyaan."
+   },
+   {
+    "q": "How ___ students are here?",
+    "options": [
+     "much",
+     "long",
+     "many",
+     "often"
+    ],
+    "answer": 2,
+    "explain": "Students countable jamak memakai many. Bedanya, urutan tanya menaruh kata bantu sebelum subjek, sedangkan urutan pernyataan menaruh subjek sebelum kata kerja; pengecoh terdekat salah karena memakai urutan pernyataan di dalam pertanyaan."
+   },
+   {
+    "q": "How ___ time do we have?",
+    "options": [
+     "many",
+     "much",
+     "far",
+     "old"
+    ],
+    "answer": 1,
+    "explain": "Time uncountable memakai much. Bedanya, urutan tanya menaruh kata bantu sebelum subjek, sedangkan urutan pernyataan menaruh subjek sebelum kata kerja; pengecoh terdekat salah karena memakai urutan pernyataan di dalam pertanyaan."
+   },
+   {
+    "q": "___ you speak English?",
+    "options": [
+     "Does",
+     "Is",
+     "Are speak",
+     "Do"
+    ],
+    "answer": 3,
+    "explain": "Pertanyaan ya/tidak sekarang memakai Do. Bedanya, urutan tanya menaruh kata bantu sebelum subjek, sedangkan urutan pernyataan menaruh subjek sebelum kata kerja; pengecoh terdekat salah karena memakai urutan pernyataan di dalam pertanyaan."
+   },
+   {
+    "q": "___ she a teacher?",
+    "options": [
+     "Is",
+     "Does",
+     "Do",
+     "Has"
+    ],
+    "answer": 0,
+    "explain": "She dengan be menjadi Is. Bedanya, urutan tanya menaruh kata bantu sebelum subjek, sedangkan urutan pernyataan menaruh subjek sebelum kata kerja; pengecoh terdekat salah karena memakai urutan pernyataan di dalam pertanyaan."
+   },
+   {
+    "q": "___ they ready?",
+    "options": [
+     "Is",
+     "Does",
+     "Do ready",
+     "Are"
+    ],
+    "answer": 3,
+    "explain": "They dengan be menjadi Are. Bedanya, urutan tanya menaruh kata bantu sebelum subjek, sedangkan urutan pernyataan menaruh subjek sebelum kata kerja; pengecoh terdekat salah karena memakai urutan pernyataan di dalam pertanyaan."
+   },
+   {
+    "q": "What time ___ the train leave?",
+    "options": [
+     "do",
+     "does",
+     "is",
+     "are"
+    ],
+    "answer": 1,
+    "explain": "The train tunggal memakai does. Bedanya, urutan tanya menaruh kata bantu sebelum subjek, sedangkan urutan pernyataan menaruh subjek sebelum kata kerja; pengecoh terdekat salah karena memakai urutan pernyataan di dalam pertanyaan."
+   },
+   {
+    "q": "Where ___ you go yesterday?",
+    "options": [
+     "do",
+     "did",
+     "does",
+     "went"
+    ],
+    "answer": 1,
+    "explain": "Lampau memakai did dan kata kerja dasar go. Bedanya, urutan tanya menaruh kata bantu sebelum subjek, sedangkan urutan pernyataan menaruh subjek sebelum kata kerja; pengecoh terdekat salah karena memakai urutan pernyataan di dalam pertanyaan."
+   },
+   {
+    "q": "What ___ she buy last week?",
+    "options": [
+     "does",
+     "do",
+     "did",
+     "bought"
+    ],
+    "answer": 2,
+    "explain": "Did untuk lampau, buy bentuk dasar. Bedanya, urutan tanya menaruh kata bantu sebelum subjek, sedangkan urutan pernyataan menaruh subjek sebelum kata kerja; pengecoh terdekat salah karena memakai urutan pernyataan di dalam pertanyaan."
+   },
+   {
+    "q": "___ he finish the task?",
+    "options": [
+     "Did",
+     "Does",
+     "Do",
+     "Is finish"
+    ],
+    "answer": 0,
+    "explain": "Pertanyaan lampau diawali Did. Bedanya, urutan tanya menaruh kata bantu sebelum subjek, sedangkan urutan pernyataan menaruh subjek sebelum kata kerja; pengecoh terdekat salah karena memakai urutan pernyataan di dalam pertanyaan."
+   },
+   {
+    "q": "Why ___ they late this morning?",
+    "options": [
+     "was",
+     "did",
+     "do",
+     "were"
+    ],
+    "answer": 3,
+    "explain": "They lampau dengan be menjadi were. Bedanya, urutan tanya menaruh kata bantu sebelum subjek, sedangkan urutan pernyataan menaruh subjek sebelum kata kerja; pengecoh terdekat salah karena memakai urutan pernyataan di dalam pertanyaan."
+   },
+   {
+    "q": "How long ___ the trip take?",
+    "options": [
+     "does",
+     "do",
+     "did",
+     "took"
+    ],
+    "answer": 2,
+    "explain": "Trip lampau memakai did take. Bedanya, urutan tanya menaruh kata bantu sebelum subjek, sedangkan urutan pernyataan menaruh subjek sebelum kata kerja; pengecoh terdekat salah karena memakai urutan pernyataan di dalam pertanyaan."
+   },
+   {
+    "q": "___ you ever visited Bali?",
+    "options": [
+     "Do",
+     "Have",
+     "Did visited",
+     "Are visit"
+    ],
+    "answer": 1,
+    "explain": "Pengalaman memakai Have you ever dan past participle. Bedanya, urutan tanya menaruh kata bantu sebelum subjek, sedangkan urutan pernyataan menaruh subjek sebelum kata kerja; pengecoh terdekat salah karena memakai urutan pernyataan di dalam pertanyaan."
+   },
+   {
+    "q": "Has she ___ her homework?",
+    "options": [
+     "finish",
+     "finishes",
+     "finishing yesterday",
+     "finished"
+    ],
+    "answer": 3,
+    "explain": "Has diikuti past participle finished. Bedanya, urutan tanya menaruh kata bantu sebelum subjek, sedangkan urutan pernyataan menaruh subjek sebelum kata kerja; pengecoh terdekat salah karena memakai urutan pernyataan di dalam pertanyaan."
+   },
+   {
+    "q": "Can you ___ me, please?",
+    "options": [
+     "help",
+     "helps",
+     "helped",
+     "to help me yesterday"
+    ],
+    "answer": 0,
+    "explain": "Modal can diikuti kata kerja dasar help. Bedanya, urutan tanya menaruh kata bantu sebelum subjek, sedangkan urutan pernyataan menaruh subjek sebelum kata kerja; pengecoh terdekat salah karena memakai urutan pernyataan di dalam pertanyaan."
+   },
+   {
+    "q": "Should we ___ now?",
+    "options": [
+     "leaves",
+     "left",
+     "leaving yesterday",
+     "leave"
+    ],
+    "answer": 3,
+    "explain": "Should diikuti kata kerja dasar. Bedanya, urutan tanya menaruh kata bantu sebelum subjek, sedangkan urutan pernyataan menaruh subjek sebelum kata kerja; pengecoh terdekat salah karena memakai urutan pernyataan di dalam pertanyaan."
+   },
+   {
+    "q": "Will they ___ tomorrow?",
+    "options": [
+     "comes",
+     "come",
+     "came",
+     "coming yesterday"
+    ],
+    "answer": 1,
+    "explain": "Will diikuti kata kerja dasar come. Bedanya, urutan tanya menaruh kata bantu sebelum subjek, sedangkan urutan pernyataan menaruh subjek sebelum kata kerja; pengecoh terdekat salah karena memakai urutan pernyataan di dalam pertanyaan."
+   },
+   {
+    "q": "Who ___ this book?",
+    "options": [
+     "did write",
+     "wrote",
+     "does write",
+     "write yesterday"
+    ],
+    "answer": 1,
+    "explain": "Who sebagai subjek, langsung kata kerja lampau wrote tanpa did. Bedanya, urutan tanya menaruh kata bantu sebelum subjek, sedangkan urutan pernyataan menaruh subjek sebelum kata kerja; pengecoh terdekat salah karena memakai urutan pernyataan di dalam pertanyaan."
+   },
+   {
+    "q": "What ___ yesterday?",
+    "options": [
+     "did happen to it",
+     "does happens",
+     "happened",
+     "happen"
+    ],
+    "answer": 2,
+    "explain": "What sebagai subjek memakai happened langsung. Bedanya, urutan tanya menaruh kata bantu sebelum subjek, sedangkan urutan pernyataan menaruh subjek sebelum kata kerja; pengecoh terdekat salah karena memakai urutan pernyataan di dalam pertanyaan."
+   },
+   {
+    "q": "Who ___ to help us?",
+    "options": [
+     "wants",
+     "do want",
+     "does wants",
+     "want yesterday"
+    ],
+    "answer": 0,
+    "explain": "Who subjek tunggal memakai wants. Bedanya, urutan tanya menaruh kata bantu sebelum subjek, sedangkan urutan pernyataan menaruh subjek sebelum kata kerja; pengecoh terdekat salah karena memakai urutan pernyataan di dalam pertanyaan."
+   },
+   {
+    "q": "Which student ___ the prize?",
+    "options": [
+     "did won",
+     "does won",
+     "win yesterday",
+     "won"
+    ],
+    "answer": 3,
+    "explain": "Which student subjek, won langsung. Bedanya, urutan tanya menaruh kata bantu sebelum subjek, sedangkan urutan pernyataan menaruh subjek sebelum kata kerja; pengecoh terdekat salah karena memakai urutan pernyataan di dalam pertanyaan."
+   },
+   {
+    "q": "How often ___ she exercise?",
+    "options": [
+     "do",
+     "is",
+     "does",
+     "has exercise"
+    ],
+    "answer": 2,
+    "explain": "How often menanyakan frekuensi, does untuk she. Bedanya, urutan tanya menaruh kata bantu sebelum subjek, sedangkan urutan pernyataan menaruh subjek sebelum kata kerja; pengecoh terdekat salah karena memakai urutan pernyataan di dalam pertanyaan."
+   },
+   {
+    "q": "How far ___ the station from here?",
+    "options": [
+     "does",
+     "is",
+     "do",
+     "are"
+    ],
+    "answer": 1,
+    "explain": "Jarak dengan be: How far is. Bedanya, urutan tanya menaruh kata bantu sebelum subjek, sedangkan urutan pernyataan menaruh subjek sebelum kata kerja; pengecoh terdekat salah karena memakai urutan pernyataan di dalam pertanyaan."
+   },
+   {
+    "q": "Whose book ___ this?",
+    "options": [
+     "are",
+     "does",
+     "do",
+     "is"
+    ],
+    "answer": 3,
+    "explain": "Whose book tunggal memakai is. Bedanya, urutan tanya menaruh kata bantu sebelum subjek, sedangkan urutan pernyataan menaruh subjek sebelum kata kerja; pengecoh terdekat salah karena memakai urutan pernyataan di dalam pertanyaan."
+   },
+   {
+    "q": "What kind of music ___ you like?",
+    "options": [
+     "do",
+     "does",
+     "is",
+     "are like"
+    ],
+    "answer": 0,
+    "explain": "You memakai do like. Bedanya, urutan tanya menaruh kata bantu sebelum subjek, sedangkan urutan pernyataan menaruh subjek sebelum kata kerja; pengecoh terdekat salah karena memakai urutan pernyataan di dalam pertanyaan."
+   },
+   {
+    "q": "Why ___ the results different?",
+    "options": [
+     "is",
+     "does",
+     "do",
+     "are"
+    ],
+    "answer": 3,
+    "explain": "The results jamak memakai are. Bedanya, urutan tanya menaruh kata bantu sebelum subjek, sedangkan urutan pernyataan menaruh subjek sebelum kata kerja; pengecoh terdekat salah karena memakai urutan pernyataan di dalam pertanyaan."
+   },
+   {
+    "q": "When ___ the results announced?",
+    "options": [
+     "was",
+     "were",
+     "did",
+     "do"
+    ],
+    "answer": 1,
+    "explain": "Pasif lampau jamak were announced. Bedanya, urutan tanya menaruh kata bantu sebelum subjek, sedangkan urutan pernyataan menaruh subjek sebelum kata kerja; pengecoh terdekat salah karena memakai urutan pernyataan di dalam pertanyaan."
+   },
+   {
+    "q": "Can you tell me where she ___?",
+    "options": [
+     "does live",
+     "lives",
+     "live",
+     "is live"
+    ],
+    "answer": 1,
+    "explain": "Pertanyaan tidak langsung urutan pernyataan: she lives. Bedanya, urutan tanya menaruh kata bantu sebelum subjek, sedangkan urutan pernyataan menaruh subjek sebelum kata kerja; pengecoh terdekat salah karena memakai urutan pernyataan di dalam pertanyaan."
+   },
+   {
+    "q": "Do you know what time it ___?",
+    "options": [
+     "is it",
+     "does be",
+     "is",
+     "are"
+    ],
+    "answer": 2,
+    "explain": "Tidak langsung: what time it is. Bedanya, urutan tanya menaruh kata bantu sebelum subjek, sedangkan urutan pernyataan menaruh subjek sebelum kata kerja; pengecoh terdekat salah karena memakai urutan pernyataan di dalam pertanyaan."
+   },
+   {
+    "q": "She asked why I ___ late.",
+    "options": [
+     "was",
+     "am",
+     "were",
+     "did be"
+    ],
+    "answer": 0,
+    "explain": "Tidak langsung dan lampau: why I was late. Bedanya, urutan tanya menaruh kata bantu sebelum subjek, sedangkan urutan pernyataan menaruh subjek sebelum kata kerja; pengecoh terdekat salah karena memakai urutan pernyataan di dalam pertanyaan."
+   },
+   {
+    "q": "Tell me how much it ___.",
+    "options": [
+     "does cost",
+     "cost",
+     "is cost",
+     "costs"
+    ],
+    "answer": 3,
+    "explain": "Tidak langsung: how much it costs. Bedanya, urutan tanya menaruh kata bantu sebelum subjek, sedangkan urutan pernyataan menaruh subjek sebelum kata kerja; pengecoh terdekat salah karena memakai urutan pernyataan di dalam pertanyaan."
+   },
+   {
+    "q": "I wonder where they ___.",
+    "options": [
+     "did go",
+     "go yesterday",
+     "went",
+     "does go"
+    ],
+    "answer": 2,
+    "explain": "Tidak langsung: where they went. Bedanya, urutan tanya menaruh kata bantu sebelum subjek, sedangkan urutan pernyataan menaruh subjek sebelum kata kerja; pengecoh terdekat salah karena memakai urutan pernyataan di dalam pertanyaan."
+   },
+   {
+    "q": "You are a student, ___?",
+    "options": [
+     "isn't you",
+     "aren't you",
+     "don't you",
+     "are you"
+    ],
+    "answer": 1,
+    "explain": "Tag untuk are adalah aren't you. Bedanya, urutan tanya menaruh kata bantu sebelum subjek, sedangkan urutan pernyataan menaruh subjek sebelum kata kerja; pengecoh terdekat salah karena memakai urutan pernyataan di dalam pertanyaan."
+   },
+   {
+    "q": "She can swim, ___?",
+    "options": [
+     "doesn't she",
+     "isn't she",
+     "can she",
+     "can't she"
+    ],
+    "answer": 3,
+    "explain": "Tag modal can menjadi can't she. Bedanya, urutan tanya menaruh kata bantu sebelum subjek, sedangkan urutan pernyataan menaruh subjek sebelum kata kerja; pengecoh terdekat salah karena memakai urutan pernyataan di dalam pertanyaan."
+   },
+   {
+    "q": "They finished early, ___?",
+    "options": [
+     "didn't they",
+     "don't they",
+     "aren't they",
+     "did they"
+    ],
+    "answer": 0,
+    "explain": "Tag lampau finished adalah didn't they. Bedanya, urutan tanya menaruh kata bantu sebelum subjek, sedangkan urutan pernyataan menaruh subjek sebelum kata kerja; pengecoh terdekat salah karena memakai urutan pernyataan di dalam pertanyaan."
+   },
+   {
+    "q": "He doesn't smoke, ___?",
+    "options": [
+     "doesn't he",
+     "is he",
+     "do he",
+     "does he"
+    ],
+    "answer": 3,
+    "explain": "Kalimat negatif tag-nya positif does he. Bedanya, urutan tanya menaruh kata bantu sebelum subjek, sedangkan urutan pernyataan menaruh subjek sebelum kata kerja; pengecoh terdekat salah karena memakai urutan pernyataan di dalam pertanyaan."
+   },
+   {
+    "q": "Let's begin, ___?",
+    "options": [
+     "will we",
+     "shall we",
+     "do we",
+     "aren't we"
+    ],
+    "answer": 1,
+    "explain": "Tag ajakan Let's adalah shall we. Bedanya, urutan tanya menaruh kata bantu sebelum subjek, sedangkan urutan pernyataan menaruh subjek sebelum kata kerja; pengecoh terdekat salah karena memakai urutan pernyataan di dalam pertanyaan."
+   },
+   {
+    "q": "___ is your name?",
+    "options": [
+     "Who name",
+     "What",
+     "How name",
+     "Which name is"
+    ],
+    "answer": 1,
+    "explain": "Menanyakan nama memakai What. Bedanya, urutan tanya menaruh kata bantu sebelum subjek, sedangkan urutan pernyataan menaruh subjek sebelum kata kerja; pengecoh terdekat salah karena memakai urutan pernyataan di dalam pertanyaan."
+   },
+   {
+    "q": "___ old are you?",
+    "options": [
+     "What",
+     "Who",
+     "How",
+     "When"
+    ],
+    "answer": 2,
+    "explain": "Umur memakai How old. Bedanya, urutan tanya menaruh kata bantu sebelum subjek, sedangkan urutan pernyataan menaruh subjek sebelum kata kerja; pengecoh terdekat salah karena memakai urutan pernyataan di dalam pertanyaan."
+   },
+   {
+    "q": "___ do you go to school?",
+    "options": [
+     "How",
+     "What way do",
+     "Who",
+     "Which go"
+    ],
+    "answer": 0,
+    "explain": "Cara pergi memakai How. Bedanya, urutan tanya menaruh kata bantu sebelum subjek, sedangkan urutan pernyataan menaruh subjek sebelum kata kerja; pengecoh terdekat salah karena memakai urutan pernyataan di dalam pertanyaan."
+   },
+   {
+    "q": "___ book is yours, this one or that one?",
+    "options": [
+     "What",
+     "Who",
+     "Whose is",
+     "Which"
+    ],
+    "answer": 3,
+    "explain": "Pilihan terbatas memakai Which. Bedanya, urutan tanya menaruh kata bantu sebelum subjek, sedangkan urutan pernyataan menaruh subjek sebelum kata kerja; pengecoh terdekat salah karena memakai urutan pernyataan di dalam pertanyaan."
+   },
+   {
+    "q": "___ bag is this?",
+    "options": [
+     "Who",
+     "Whom bag",
+     "Whose",
+     "Which bag is"
+    ],
+    "answer": 2,
+    "explain": "Kepemilikan memakai Whose. Bedanya, urutan tanya menaruh kata bantu sebelum subjek, sedangkan urutan pernyataan menaruh subjek sebelum kata kerja; pengecoh terdekat salah karena memakai urutan pernyataan di dalam pertanyaan."
+   },
+   {
+    "q": "___ did you choose this topic?",
+    "options": [
+     "What reason did",
+     "Why",
+     "How choose",
+     "When choose"
+    ],
+    "answer": 1,
+    "explain": "Alasan memakai Why. Bedanya, urutan tanya menaruh kata bantu sebelum subjek, sedangkan urutan pernyataan menaruh subjek sebelum kata kerja; pengecoh terdekat salah karena memakai urutan pernyataan di dalam pertanyaan."
+   },
+   {
+    "q": "___ will the meeting be held?",
+    "options": [
+     "What place will",
+     "Who",
+     "How place",
+     "Where"
+    ],
+    "answer": 3,
+    "explain": "Tempat memakai Where. Bedanya, urutan tanya menaruh kata bantu sebelum subjek, sedangkan urutan pernyataan menaruh subjek sebelum kata kerja; pengecoh terdekat salah karena memakai urutan pernyataan di dalam pertanyaan."
+   },
+   {
+    "q": "___ many chapters are there?",
+    "options": [
+     "How",
+     "What",
+     "Which many",
+     "Who many"
+    ],
+    "answer": 0,
+    "explain": "Jumlah countable memakai How many. Bedanya, urutan tanya menaruh kata bantu sebelum subjek, sedangkan urutan pernyataan menaruh subjek sebelum kata kerja; pengecoh terdekat salah karena memakai urutan pernyataan di dalam pertanyaan."
+   },
+   {
+    "q": "___ does the word mean?",
+    "options": [
+     "How mean",
+     "Which mean does",
+     "Who mean",
+     "What"
+    ],
+    "answer": 3,
+    "explain": "Arti memakai What does it mean. Bedanya, urutan tanya menaruh kata bantu sebelum subjek, sedangkan urutan pernyataan menaruh subjek sebelum kata kerja; pengecoh terdekat salah karena memakai urutan pernyataan di dalam pertanyaan."
+   },
+   {
+    "q": "___ you help me with this?",
+    "options": [
+     "Do help",
+     "Could",
+     "Are help",
+     "Does help"
+    ],
+    "answer": 1,
+    "explain": "Permintaan sopan memakai Could you. Bedanya, urutan tanya menaruh kata bantu sebelum subjek, sedangkan urutan pernyataan menaruh subjek sebelum kata kerja; pengecoh terdekat salah karena memakai urutan pernyataan di dalam pertanyaan."
+   },
+   {
+    "q": "How long ___ you been waiting here?",
+    "options": [
+     "are",
+     "have",
+     "do",
+     "did"
+    ],
+    "answer": 1,
+    "explain": "Present perfect continuous memakai have been + -ing untuk durasi sampai sekarang. Bedanya, are waiting hanya menekankan sekarang, sedangkan have been waiting menunjukkan proses yang sudah berjalan."
+   },
+   {
+    "q": "What ___ you doing when the phone rang?",
+    "options": [
+     "are",
+     "did",
+     "have",
+     "were"
+    ],
+    "answer": 3,
+    "explain": "Past continuous memakai were + -ing untuk kegiatan yang sedang berlangsung saat kejadian lain terjadi. Bedanya, did doing salah bentuk, sedangkan were doing menunjukkan latar waktu lampau."
+   },
+   {
+    "q": "Why ___ the library closed early yesterday?",
+    "options": [
+     "did",
+     "was",
+     "does",
+     "is"
+    ],
+    "answer": 1,
+    "explain": "Subjek library dan kata sifat closed membutuhkan was pada waktu lampau. Bedanya, did dipakai sebelum kata kerja dasar, sedangkan was dipakai sebelum kata sifat atau bentuk pasif."
+   },
+   {
+    "q": "Who ___ the window last night?",
+    "options": [
+     "did break",
+     "breaks",
+     "broken",
+     "broke"
+    ],
+    "answer": 3,
+    "explain": "Who sebagai subjek memakai kata kerja lampau broke tanpa did. Bedanya, pertanyaan objek memakai did + subjek, sedangkan pertanyaan subjek langsung memakai kata kerja lampau."
+   },
+   {
+    "q": "What ___ the teacher explain just now?",
+    "options": [
+     "was",
+     "did",
+     "does",
+     "has"
+    ],
+    "answer": 1,
+    "explain": "What sebagai objek dan waktu lampau memakai did + subjek + kata kerja dasar explain. Bedanya, was explain salah bentuk, sedangkan did menandai lampau sehingga explain tetap dasar."
+   },
+   {
+    "q": "How many people ___ invited to the seminar?",
+    "options": [
+     "did",
+     "was",
+     "were",
+     "have"
+    ],
+    "answer": 2,
+    "explain": "People jamak dan bentuk pasif invited memakai were. Bedanya, was untuk tunggal, sedangkan were invited menunjukkan orang-orang diundang."
+   },
+   {
+    "q": "Where ___ this report printed?",
+    "options": [
+     "was",
+     "did",
+     "does",
+     "are"
+    ],
+    "answer": 0,
+    "explain": "Report tunggal pasif lampau memakai was printed. Bedanya, did printed aktif dan salah, sedangkan was printed berarti laporan itu dicetak."
+   },
+   {
+    "q": "___ anyone seen my keys?",
+    "options": [
+     "Does",
+     "Is",
+     "Did yesterday",
+     "Has"
+    ],
+    "answer": 3,
+    "explain": "Anyone tunggal dalam present perfect memakai has seen. Bedanya, does seen salah bentuk, sedangkan has seen menanyakan pengalaman atau hasil sampai sekarang."
+   },
+   {
+    "q": "What time ___ the library open on Sundays?",
+    "options": [
+     "is",
+     "do",
+     "did",
+     "does"
+    ],
+    "answer": 3,
+    "explain": "Kebiasaan hari Minggu memakai does + kata kerja dasar open. Bedanya, is open menanyakan keadaan, sedangkan does open menanyakan jadwal rutin."
+   },
+   {
+    "q": "How often ___ the buses run in the morning?",
+    "options": [
+     "does",
+     "are",
+     "is",
+     "do"
+    ],
+    "answer": 3,
+    "explain": "Buses jamak memakai do dalam pertanyaan frekuensi. Bedanya, does untuk subjek tunggal, sedangkan do run cocok untuk jadwal berulang subjek jamak."
+   },
+   {
+    "q": "___ she been to Jakarta before?",
+    "options": [
+     "Did",
+     "Does",
+     "Has",
+     "Is"
+    ],
+    "answer": 2,
+    "explain": "Pengalaman memakai has been to. Bedanya, did been salah bentuk, sedangkan has been menanyakan pernah pergi dan kembali."
+   },
+   {
+    "q": "Why ___ you not tell me earlier?",
+    "options": [
+     "did",
+     "were",
+     "are",
+     "have"
+    ],
+    "answer": 0,
+    "explain": "Pertanyaan negatif lampau memakai did + subjek + not + kata kerja dasar. Bedanya, were tell salah, sedangkan did not tell menandai lampau pada kata bantu."
+   },
+   {
+    "q": "What ___ wrong with the computer?",
+    "options": [
+     "does",
+     "is",
+     "did yesterday",
+     "are"
+    ],
+    "answer": 1,
+    "explain": "Wrong adalah kata sifat sehingga memakai is. Bedanya, does membutuhkan kata kerja dasar, sedangkan is wrong menanyakan keadaan."
+   },
+   {
+    "q": "How ___ is the new building?",
+    "options": [
+     "many",
+     "tall",
+     "much",
+     "long time"
+    ],
+    "answer": 1,
+    "explain": "How tall menanyakan tinggi. Bedanya, how many untuk jumlah benda hitung, sedangkan how tall khusus ukuran vertikal."
+   },
+   {
+    "q": "How ___ does the bag weigh?",
+    "options": [
+     "many",
+     "heavy",
+     "far",
+     "much"
+    ],
+    "answer": 3,
+    "explain": "How much menanyakan berat dalam pola how much does it weigh. Bedanya, how many untuk benda yang dihitung satu-satu, sedangkan berat diukur dengan much."
+   },
+   {
+    "q": "Whose laptop ___ on the desk?",
+    "options": [
+     "are",
+     "does",
+     "did",
+     "is"
+    ],
+    "answer": 3,
+    "explain": "Laptop tunggal memakai is. Bedanya, whose menanyakan pemilik, sedangkan are hanya untuk subjek jamak."
+   },
+   {
+    "q": "Which route ___ faster, by train or by bus?",
+    "options": [
+     "is",
+     "are",
+     "does",
+     "do"
+    ],
+    "answer": 0,
+    "explain": "Route tunggal dan pilihan memakai is faster. Bedanya, which memilih dari pilihan terbatas, sedangkan what lebih terbuka."
+   },
+   {
+    "q": "What ___ happen if we miss the train?",
+    "options": [
+     "will",
+     "does yesterday",
+     "is",
+     "are"
+    ],
+    "answer": 0,
+    "explain": "Akibat masa depan memakai will happen. Bedanya, is happen salah bentuk, sedangkan will menunjukkan kemungkinan sesudah syarat if."
+   },
+   {
+    "q": "___ I borrow your dictionary for a moment?",
+    "options": [
+     "Am",
+     "Do yesterday",
+     "May",
+     "Have"
+    ],
+    "answer": 2,
+    "explain": "May I adalah permintaan izin sopan. Bedanya, do I borrow terdengar menanyakan kebiasaan, sedangkan may I meminta izin."
+   },
+   {
+    "q": "Would you ___ opening the window?",
+    "options": [
+     "like to",
+     "want",
+     "mind",
+     "please"
+    ],
+    "answer": 2,
+    "explain": "Would you mind diikuti kata kerja -ing opening. Bedanya, would you like diikuti to, sedangkan mind selalu diikuti gerund."
+   },
+   {
+    "q": "Could you tell me where the station ___?",
+    "options": [
+     "is",
+     "does",
+     "is it",
+     "are"
+    ],
+    "answer": 0,
+    "explain": "Pertanyaan tidak langsung memakai urutan pernyataan the station is. Bedanya, is it adalah urutan pertanyaan langsung, sedangkan sesudah tell me subjek mendahului kata kerja."
+   },
+   {
+    "q": "Do you know when the meeting ___?",
+    "options": [
+     "starts",
+     "does start",
+     "start does",
+     "is start"
+    ],
+    "answer": 0,
+    "explain": "Klausa tidak langsung memakai subjek + kata kerja starts. Bedanya, does start adalah urutan pertanyaan langsung, sedangkan when the meeting starts adalah urutan pernyataan."
+   },
+   {
+    "q": "She asked me what my name ___.",
+    "options": [
+     "was",
+     "is it",
+     "does",
+     "were"
+    ],
+    "answer": 0,
+    "explain": "Laporan pertanyaan lampau memakai was sesudah subjek my name. Bedanya, is it mempertahankan urutan langsung, sedangkan asked me menuntut urutan pernyataan."
+   },
+   {
+    "q": "I wonder how old he ___.",
+    "options": [
+     "does",
+     "is he",
+     "is",
+     "are"
+    ],
+    "answer": 2,
+    "explain": "Sesudah I wonder, urutannya subjek he + is. Bedanya, is he hanya untuk pertanyaan langsung, sedangkan klausa tidak langsung tidak dibalik."
+   },
+   {
+    "q": "Can you explain why the answer ___ correct?",
+    "options": [
+     "does",
+     "is it",
+     "is",
+     "are"
+    ],
+    "answer": 2,
+    "explain": "Why the answer is correct memakai urutan pernyataan. Bedanya, is it correct adalah pertanyaan langsung, sedangkan sesudah explain why subjek tetap sebelum kata kerja."
+   },
+   {
+    "q": "You have finished the report, ___?",
+    "options": [
+     "don't you",
+     "isn't it",
+     "haven't you",
+     "didn't you"
+    ],
+    "answer": 2,
+    "explain": "Tag mengikuti kata bantu have sehingga haven't you. Bedanya, didn't you untuk lampau sederhana, sedangkan have finished adalah present perfect."
+   },
+   {
+    "q": "She rarely comes late, ___?",
+    "options": [
+     "doesn't she",
+     "is she",
+     "did she",
+     "does she"
+    ],
+    "answer": 3,
+    "explain": "Rarely bermakna negatif sehingga tag-nya positif does she. Bedanya, doesn't she dipakai bila pernyataan positif biasa, sedangkan rarely membuat tag berbalik positif."
+   },
+   {
+    "q": "Nobody called yesterday, ___?",
+    "options": [
+     "did they",
+     "didn't they",
+     "does he",
+     "wasn't it"
+    ],
+    "answer": 0,
+    "explain": "Nobody bermakna negatif dan kata ganti tag-nya they. Bedanya, didn't they mengulang negatif, sedangkan nobody menuntut tag positif."
+   },
+   {
+    "q": "Open the door, ___?",
+    "options": [
+     "do you",
+     "are you",
+     "will you",
+     "shall we"
+    ],
+    "answer": 2,
+    "explain": "Permintaan perintah memakai tag will you. Bedanya, shall we untuk ajakan let's, sedangkan perintah kepada orang lain memakai will you."
+   },
+   {
+    "q": "I am late, ___?",
+    "options": [
+     "aren't I",
+     "amn't I",
+     "isn't I",
+     "don't I"
+    ],
+    "answer": 0,
+    "explain": "Tag khusus untuk I am adalah aren't I. Bedanya, amn't I tidak baku, sedangkan aren't I adalah bentuk tetap yang diterima."
+   },
+   {
+    "q": "What did you buy the flowers ___?",
+    "options": [
+     "to",
+     "with yesterday",
+     "for",
+     "by"
+    ],
+    "answer": 2,
+    "explain": "What ... for menanyakan tujuan. Bedanya, why juga menanyakan alasan, sedangkan what for menanyakan kegunaan benda yang dibeli."
+   },
+   {
+    "q": "Who did you speak ___ about the problem?",
+    "options": [
+     "to",
+     "with yesterday",
+     "for it",
+     "at"
+    ],
+    "answer": 0,
+    "explain": "Speak to someone adalah pasangan tetap, preposisi boleh di akhir pertanyaan. Bedanya, speak at berarti berbicara searah, sedangkan speak to berarti berkomunikasi dengan orang itu."
+   },
+   {
+    "q": "Which city do you come ___?",
+    "options": [
+     "to yesterday",
+     "at",
+     "with",
+     "from"
+    ],
+    "answer": 3,
+    "explain": "Come from menanyakan asal. Bedanya, come to menanyakan tujuan, sedangkan from menunjukkan tempat asal."
+   },
+   {
+    "q": "What are you looking ___?",
+    "options": [
+     "for",
+     "at yesterday",
+     "to",
+     "with"
+    ],
+    "answer": 0,
+    "explain": "Look for berarti mencari. Bedanya, look at berarti memandang, sedangkan looking for menanyakan benda yang dicari."
+   },
+   {
+    "q": "How ___ sugar do you need?",
+    "options": [
+     "many",
+     "much",
+     "often",
+     "far"
+    ],
+    "answer": 1,
+    "explain": "Sugar tidak dapat dihitung sehingga how much. Bedanya, how many untuk benda hitung seperti cups, sedangkan sugar diukur jumlahnya."
+   },
+   {
+    "q": "How ___ does it take to reach the campus?",
+    "options": [
+     "far",
+     "long",
+     "much time",
+     "often"
+    ],
+    "answer": 1,
+    "explain": "How long menanyakan durasi perjalanan. Bedanya, how far menanyakan jarak, sedangkan take menunjukkan waktu yang dibutuhkan."
+   },
+   {
+    "q": "___ you mind if I sit here?",
+    "options": [
+     "Do yesterday",
+     "Would",
+     "Are",
+     "Have"
+    ],
+    "answer": 1,
+    "explain": "Would you mind if adalah permintaan sopan. Bedanya, do you mind juga bisa, tetapi would lebih sopan dan cocok dengan if I sit."
+   },
+   {
+    "q": "Why don't we ___ a break now?",
+    "options": [
+     "taking",
+     "take",
+     "takes",
+     "took"
+    ],
+    "answer": 1,
+    "explain": "Why don't we diikuti kata kerja dasar take sebagai saran. Bedanya, taking salah sesudah we, sedangkan take menunjukkan usulan kegiatan."
+   },
+   {
+    "q": "Shall we ___ the discussion at nine?",
+    "options": [
+     "starts",
+     "starting",
+     "start",
+     "started"
+    ],
+    "answer": 2,
+    "explain": "Shall we diikuti kata kerja dasar start. Bedanya, shall we adalah ajakan, sedangkan will we terdengar menanyakan masa depan."
+   },
+   {
+    "q": "What if the price ___ too high?",
+    "options": [
+     "does",
+     "are",
+     "be yesterday",
+     "is"
+    ],
+    "answer": 3,
+    "explain": "What if diikuti klausa subjek + is. Bedanya, does too high salah, sedangkan is too high menyatakan keadaan yang dikhawatirkan."
+   },
+   {
+    "q": "How come she ___ absent today?",
+    "options": [
+     "does",
+     "is",
+     "did yesterday",
+     "are"
+    ],
+    "answer": 1,
+    "explain": "How come diikuti urutan pernyataan she is, bukan dibalik. Bedanya, why is she dibalik, sedangkan how come she is mempertahankan urutan biasa."
+   },
+   {
+    "q": "___ of these books do you recommend?",
+    "options": [
+     "What of",
+     "Which",
+     "Whose of",
+     "How"
+    ],
+    "answer": 1,
+    "explain": "Which of memilih dari kelompok terbatas these books. Bedanya, what lebih umum, sedangkan which of menunjuk pilihan tertentu."
+   },
+   {
+    "q": "What sort of job ___ she looking for?",
+    "options": [
+     "does",
+     "are",
+     "is",
+     "did yesterday"
+    ],
+    "answer": 2,
+    "explain": "Looking for membutuhkan is karena present continuous. Bedanya, does she look for menanyakan kebiasaan, sedangkan is looking menunjukkan pencarian sekarang."
+   },
+   {
+    "q": "When ___ you last see him?",
+    "options": [
+     "have",
+     "are",
+     "did",
+     "does"
+    ],
+    "answer": 2,
+    "explain": "Last see menunjuk waktu lampau tertentu sehingga did. Bedanya, have seen tidak cocok dengan last sebagai waktu spesifik, sedangkan did see tepat."
+   },
+   {
+    "q": "How many times ___ you visited this museum?",
+    "options": [
+     "have",
+     "did yesterday",
+     "do",
+     "are"
+    ],
+    "answer": 0,
+    "explain": "Pengalaman sampai sekarang memakai have visited. Bedanya, did visited salah bentuk, sedangkan have visited cocok dengan jumlah pengalaman."
+   },
+   {
+    "q": "___ the documents been signed yet?",
+    "options": [
+     "Did",
+     "Are",
+     "Have",
+     "Does"
+    ],
+    "answer": 2,
+    "explain": "Documents jamak present perfect pasif memakai have been signed. Bedanya, are signed keadaan sekarang, sedangkan have been signed menanyakan selesai atau belum."
+   },
+   {
+    "q": "What ___ the word 'rapid' mean?",
+    "options": [
+     "is",
+     "do",
+     "did yesterday",
+     "does"
+    ],
+    "answer": 3,
+    "explain": "Mean adalah kata kerja sehingga does ... mean. Bedanya, is mean salah, sedangkan does menandai pertanyaan present untuk subjek tunggal."
+   },
+   {
+    "q": "Why ___ there so many people here?",
+    "options": [
+     "is",
+     "are",
+     "does",
+     "did yesterday"
+    ],
+    "answer": 1,
+    "explain": "People jamak sesudah there memakai are. Bedanya, is untuk satu orang, sedangkan are cocok dengan so many people."
+   },
+   {
+    "q": "How ___ you spell your surname?",
+    "options": [
+     "does",
+     "are",
+     "is",
+     "do"
+    ],
+    "answer": 3,
+    "explain": "Subjek you memakai do spell. Bedanya, does untuk he atau she, sedangkan do cocok dengan you."
+   },
+   {
+    "q": "___ there any seats left?",
+    "options": [
+     "Is",
+     "Are",
+     "Does",
+     "Has"
+    ],
+    "answer": 1,
+    "explain": "Seats jamak memakai are there. Bedanya, is there untuk tunggal, sedangkan any seats left jamak."
+   },
+   {
+    "q": "___ the museum open on Mondays?",
+    "options": [
+     "Is",
+     "Does",
+     "Do",
+     "Are"
+    ],
+    "answer": 0,
+    "explain": "Museum adalah subjek tunggal dan kata sifat open sesudahnya, jadi pertanyaan memakai Is. Does dipakai sebelum kata kerja dasar, bukan sebelum kata sifat."
+   },
+   {
+    "q": "What ___ your sister do for a living?",
+    "options": [
+     "does",
+     "do",
+     "has",
+     "is"
+    ],
+    "answer": 0,
+    "explain": "Pekerjaan ditanyakan dengan pola What does she do. Does cocok untuk subjek tunggal, sedangkan do untuk subjek jamak atau I dan you."
+   },
+   {
+    "q": "___ the students submitted the forms yet?",
+    "options": [
+     "Have",
+     "Does",
+     "Is",
+     "Did submitted"
+    ],
+    "answer": 0,
+    "explain": "Yet dan bentuk submitted menunjukkan present perfect, jadi kata bantu yang tepat adalah Have. Did harus diikuti kata kerja dasar, bukan submitted."
+   },
+   {
+    "q": "Why ___ the road closed this morning?",
+    "options": [
+     "was",
+     "does",
+     "were",
+     "did"
+    ],
+    "answer": 0,
+    "explain": "Road adalah subjek tunggal dalam kalimat pasif lampau, jadi dipakai was. Were untuk subjek jamak, sedangkan did memerlukan kata kerja dasar aktif."
+   },
+   {
+    "q": "How ___ is the nearest pharmacy from the dormitory?",
+    "options": [
+     "far",
+     "often",
+     "long time",
+     "many"
+    ],
+    "answer": 0,
+    "explain": "How far menanyakan jarak. How many untuk benda terhitung dan how often untuk frekuensi, bukan jarak."
+   },
+   {
+    "q": "___ you mind waiting outside for a minute?",
+    "options": [
+     "Would",
+     "Do yesterday",
+     "Are wait",
+     "Have"
+    ],
+    "answer": 0,
+    "explain": "Permintaan sopan memakai Would you mind diikuti kata kerja ing. Are dan have tidak membentuk pola permintaan ini."
+   },
+   {
+    "q": "Who ___ the new schedule to the class?",
+    "options": [
+     "announced",
+     "does announced",
+     "announce yesterday",
+     "did announced"
+    ],
+    "answer": 0,
+    "explain": "Who di sini adalah subjek, jadi langsung diikuti kata kerja lampau announced tanpa did. Did announced salah karena sesudah did harus kata kerja dasar."
+   },
+   {
+    "q": "What ___ during the experiment?",
+    "options": [
+     "happened",
+     "does happened",
+     "did happened",
+     "happens yesterday"
+    ],
+    "answer": 0,
+    "explain": "What berperan sebagai subjek dan kejadiannya lampau, jadi happened yang benar. Did tidak dipakai pada pertanyaan subjek seperti ini."
+   },
+   {
+    "q": "Which laptop ___ cheaper, this one or that one?",
+    "options": [
+     "is",
+     "do",
+     "are",
+     "does"
+    ],
+    "answer": 0,
+    "explain": "Which laptop adalah subjek tunggal dan cheaper adalah kata sifat, jadi memakai is. Does dipakai sebelum kata kerja, bukan kata sifat."
+   },
+   {
+    "q": "How often ___ the shuttle leave for the airport?",
+    "options": [
+     "does",
+     "is leave",
+     "are",
+     "do"
+    ],
+    "answer": 0,
+    "explain": "Shuttle tunggal dan leave kata kerja dasar, jadi kata bantunya does. Do dipakai untuk subjek jamak."
+   },
+   {
+    "q": "___ there a printer on this floor?",
+    "options": [
+     "Is",
+     "Have",
+     "Are",
+     "Does"
+    ],
+    "answer": 0,
+    "explain": "A printer adalah benda tunggal, jadi pertanyaan keberadaan memakai Is there. Are there dipakai untuk benda jamak."
+   },
+   {
+    "q": "___ there any tickets available for tonight?",
+    "options": [
+     "Are",
+     "Does",
+     "Has",
+     "Is"
+    ],
+    "answer": 0,
+    "explain": "Tickets jamak, jadi memakai Are there. Is there hanya untuk subjek tunggal atau benda tak terhitung."
+   },
+   {
+    "q": "Can you tell me why the class ___ cancelled?",
+    "options": [
+     "was",
+     "does",
+     "were",
+     "did"
+    ],
+    "answer": 0,
+    "explain": "Dalam pertanyaan tidak langsung urutannya seperti kalimat berita, dan class cancelled adalah pasif lampau tunggal, jadi was. Were untuk subjek jamak."
+   },
+   {
+    "q": "Do you know where the library ___?",
+    "options": [
+     "does is",
+     "is",
+     "are",
+     "does be"
+    ],
+    "answer": 1,
+    "explain": "Sesudah where dalam pertanyaan tidak langsung tidak ada inversi, jadi urutannya the library is. Bentuk does is tidak pernah benar."
+   },
+   {
+    "q": "She asked whether I ___ join the trip.",
+    "options": [
+     "am can",
+     "could",
+     "can yesterday",
+     "did can"
+    ],
+    "answer": 1,
+    "explain": "Pertanyaan laporan dengan whether memakai could sebagai bentuk lampau dari can. Did can salah karena dua kata bantu tidak digabung begitu."
+   },
+   {
+    "q": "I wonder how much the course ___ altogether.",
+    "options": [
+     "cost",
+     "costs",
+     "is cost",
+     "does costs"
+    ],
+    "answer": 1,
+    "explain": "Dalam klausa tidak langsung kata kerjanya costs tanpa does. Does costs salah karena does sudah menandai orang ketiga."
+   },
+   {
+    "q": "He is not coming today, ___?",
+    "options": [
+     "isn't he",
+     "is he",
+     "does he",
+     "did he"
+    ],
+    "answer": 1,
+    "explain": "Pernyataan negatif memakai tag positif is he. Tag harus berlawanan polaritas dengan pernyataan utamanya."
+   },
+   {
+    "q": "They have not finished yet, ___?",
+    "options": [
+     "haven't they",
+     "have they",
+     "did they",
+     "do they"
+    ],
+    "answer": 1,
+    "explain": "Pernyataan negatif have not memakai tag positif have they. Haven't they akan membuat dua bagian sama-sama negatif."
+   },
+   {
+    "q": "She will call us tonight, ___?",
+    "options": [
+     "isn't she",
+     "won't she",
+     "will she not",
+     "doesn't she"
+    ],
+    "answer": 1,
+    "explain": "Kata bantu will pada pernyataan positif menjadi won't pada tag. Doesn't dan isn't tidak cocok dengan will."
+   },
+   {
+    "q": "Open your books, ___?",
+    "options": [
+     "shall we",
+     "will you",
+     "are you",
+     "do you"
+    ],
+    "answer": 1,
+    "explain": "Perintah kepada lawan bicara memakai tag will you. Shall we khusus untuk ajakan let's."
+   },
+   {
+    "q": "___ did you put the keys after dinner?",
+    "options": [
+     "What place did",
+     "Where",
+     "Who",
+     "How place"
+    ],
+    "answer": 1,
+    "explain": "Where menanyakan tempat dan langsung diikuti did you put. What place did bukan pola pertanyaan yang baku."
+   },
+   {
+    "q": "___ train should we take to the city center?",
+    "options": [
+     "How train",
+     "Which",
+     "Whose train is",
+     "What train does"
+    ],
+    "answer": 1,
+    "explain": "Which dipakai untuk memilih dari pilihan tertentu, misalnya jadwal kereta yang tersedia. Whose menanyakan kepemilikan."
+   },
+   {
+    "q": "___ language do they speak in Brazil?",
+    "options": [
+     "Which language does",
+     "What",
+     "Whose",
+     "How language"
+    ],
+    "answer": 1,
+    "explain": "What language adalah pola umum untuk menanyakan bahasa. Which juga mungkin bila ada pilihan terbatas, tetapi opsi lain di sini tidak baku."
+   },
+   {
+    "q": "___ did the lecture begin, at eight or nine?",
+    "options": [
+     "What time begin",
+     "When",
+     "How time",
+     "Which hour did"
+    ],
+    "answer": 1,
+    "explain": "When menanyakan waktu secara umum dan cocok dengan pilihan jam. What time juga bisa, tetapi bentuk opsi lain tidak tepat."
+   },
+   {
+    "q": "How ___ chapters have you read so far?",
+    "options": [
+     "much",
+     "many",
+     "long",
+     "often"
+    ],
+    "answer": 1,
+    "explain": "Chapters adalah benda terhitung jamak, jadi how many. How much untuk benda tak terhitung."
+   },
+   {
+    "q": "How ___ water should I add to the mixture?",
+    "options": [
+     "many",
+     "far",
+     "much",
+     "often"
+    ],
+    "answer": 2,
+    "explain": "Water tak terhitung, jadi how much. How many hanya untuk benda yang bisa dihitung satu per satu."
+   },
+   {
+    "q": "___ you ever tried Indonesian satay?",
+    "options": [
+     "Are try",
+     "Did tried",
+     "Have",
+     "Does"
+    ],
+    "answer": 2,
+    "explain": "Ever dan tried menunjukkan pengalaman present perfect, jadi Have you ever tried. Did harus diikuti try, bukan tried."
+   },
+   {
+    "q": "Has the report ___ checked by the manager?",
+    "options": [
+     "being check",
+     "did",
+     "been",
+     "be yesterday"
+    ],
+    "answer": 2,
+    "explain": "Pasif present perfect memakai has been checked. Been adalah bentuk yang melengkapi has dan participle checked."
+   },
+   {
+    "q": "Were the windows ___ during the storm?",
+    "options": [
+     "break",
+     "broke",
+     "broken",
+     "breaking yesterday"
+    ],
+    "answer": 2,
+    "explain": "Kalimat pasif lampau memakai were broken. Broke adalah bentuk aktif lampau dan tidak cocok sesudah were."
+   },
+   {
+    "q": "What will you ___ after graduation?",
+    "options": [
+     "does",
+     "did",
+     "do",
+     "doing yesterday"
+    ],
+    "answer": 2,
+    "explain": "Sesudah will selalu kata kerja dasar, jadi do. Does dan did tidak mengikuti will."
+   },
+   {
+    "q": "Should the students ___ their phones during the quiz?",
+    "options": [
+     "turned off",
+     "turning off yesterday",
+     "turn off",
+     "turns off"
+    ],
+    "answer": 2,
+    "explain": "Sesudah should dipakai kata kerja dasar turn off. Turns adalah bentuk orang ketiga yang tidak mengikuti modal."
+   },
+   {
+    "q": "May I ___ your pen for a second?",
+    "options": [
+     "borrowed",
+     "to borrow yesterday",
+     "borrow",
+     "borrows"
+    ],
+    "answer": 2,
+    "explain": "May diikuti kata kerja dasar borrow. Borrows dan borrowed tidak mengikuti modal."
+   },
+   {
+    "q": "Why ___ she crying when you arrived?",
+    "options": [
+     "were",
+     "did",
+     "was",
+     "does"
+    ],
+    "answer": 2,
+    "explain": "Crying menunjukkan past continuous dengan subjek tunggal, jadi was. Did tidak diikuti bentuk ing dalam pola ini."
+   },
+   {
+    "q": "What ___ you looking for in the drawer?",
+    "options": [
+     "does",
+     "did yesterday",
+     "are",
+     "is"
+    ],
+    "answer": 2,
+    "explain": "You memakai are dalam present continuous are looking. Is hanya untuk subjek tunggal."
+   },
+   {
+    "q": "How long ___ she lived in this city?",
+    "options": [
+     "are",
+     "does",
+     "has",
+     "did lived"
+    ],
+    "answer": 2,
+    "explain": "How long dengan lived menanyakan durasi sampai sekarang, jadi has lived. Did lived salah karena did harus diikuti live."
+   },
+   {
+    "q": "___ the meeting been postponed again?",
+    "options": [
+     "Does",
+     "Is postponed yesterday",
+     "Has",
+     "Did postponed"
+    ],
+    "answer": 2,
+    "explain": "Been postponed adalah pasif present perfect, jadi kata bantunya Has. Did tidak bisa diikuti been postponed."
+   },
+   {
+    "q": "Who ___ you invite to the workshop?",
+    "options": [
+     "invited you",
+     "are invite",
+     "did",
+     "does invited"
+    ],
+    "answer": 2,
+    "explain": "Who di sini objek, jadi perlu did you invite. Ini berbeda dari pertanyaan subjek yang tanpa did."
+   },
+   {
+    "q": "What ___ she say about the new rule?",
+    "options": [
+     "says yesterday",
+     "is say",
+     "does said",
+     "did"
+    ],
+    "answer": 3,
+    "explain": "Kejadian lampau dengan objek what memakai did she say. Sesudah did kata kerjanya kembali dasar, yaitu say."
+   },
+   {
+    "q": "Which book ___ you choose for the assignment?",
+    "options": [
+     "does chose",
+     "chose you",
+     "are choose",
+     "did"
+    ],
+    "answer": 3,
+    "explain": "Which book adalah objek pilihan, jadi pola did you choose yang benar. Does chose salah bentuk dan waktu."
+   },
+   {
+    "q": "How ___ is the water in the pool?",
+    "options": [
+     "many",
+     "much water is",
+     "often",
+     "deep"
+    ],
+    "answer": 3,
+    "explain": "How deep menanyakan kedalaman. How many dan how often menanyakan jumlah dan frekuensi."
+   },
+   {
+    "q": "How ___ are the tickets for students?",
+    "options": [
+     "far",
+     "often",
+     "many price",
+     "much"
+    ],
+    "answer": 3,
+    "explain": "Harga ditanyakan dengan How much are the tickets. How many menanyakan jumlah benda terhitung."
+   },
+   {
+    "q": "___ you like some tea before we start?",
+    "options": [
+     "Do like yesterday",
+     "Are like",
+     "Have like",
+     "Would"
+    ],
+    "answer": 3,
+    "explain": "Tawaran sopan memakai Would you like. Do you like menanyakan kesukaan umum, bukan tawaran saat ini."
+   },
+   {
+    "q": "Shall I ___ the window for you?",
+    "options": [
+     "opens",
+     "opened",
+     "opening yesterday",
+     "open"
+    ],
+    "answer": 3,
+    "explain": "Shall I diikuti kata kerja dasar open untuk menawarkan bantuan. Opens dan opened tidak mengikuti shall."
+   },
+   {
+    "q": "Why not ___ the earlier bus?",
+    "options": [
+     "takes",
+     "took",
+     "taking",
+     "take"
+    ],
+    "answer": 3,
+    "explain": "Saran Why not selalu diikuti kata kerja dasar take. Taking dan takes tidak cocok dengan pola ini."
+   },
+   {
+    "q": "What if it ___ tomorrow?",
+    "options": [
+     "rained yesterday",
+     "does rain yesterday",
+     "rain",
+     "rains"
+    ],
+    "answer": 3,
+    "explain": "What if untuk kemungkinan masa depan memakai present simple rains. Rain tanpa s tidak cocok dengan subjek it."
+   },
+   {
+    "q": "How come the shop ___ closed today?",
+    "options": [
+     "did yesterday",
+     "are",
+     "does",
+     "is"
+    ],
+    "answer": 3,
+    "explain": "How come diikuti urutan kalimat berita, jadi the shop is closed. Tidak ada inversi does sesudah how come."
+   },
+   {
+    "q": "___ of the two routes is shorter?",
+    "options": [
+     "What of",
+     "Whose of",
+     "How",
+     "Which"
+    ],
+    "answer": 3,
+    "explain": "Which of the two menanyakan pilihan dari dua rute tertentu. What of bukan pola yang benar."
+   },
+   {
+    "q": "What kind of work ___ he do?",
+    "options": [
+     "is do",
+     "are",
+     "do",
+     "does"
+    ],
+    "answer": 3,
+    "explain": "He tunggal dan kata kerja do, jadi kata bantunya does. Do dipakai untuk subjek jamak atau you."
+   },
+   {
+    "q": "When ___ you last checked your email?",
+    "options": [
+     "did checked",
+     "does",
+     "are",
+     "have"
+    ],
+    "answer": 3,
+    "explain": "Last checked dengan have membentuk present perfect untuk waktu terakhir sampai sekarang. Did checked salah karena sesudah did harus check."
+   },
+   {
+    "q": "___ anyone know the answer to this question?",
+    "options": [
+     "Are",
+     "Have know",
+     "Do",
+     "Does"
+    ],
+    "answer": 3,
+    "explain": "Anyone diperlakukan sebagai subjek tunggal, jadi Does anyone know. Do dipakai untuk subjek jamak."
+   }
+  ]
+ }
+}

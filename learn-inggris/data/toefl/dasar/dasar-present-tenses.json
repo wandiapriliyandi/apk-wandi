@@ -1,0 +1,899 @@
+{
+  "id": "dasar-present-tenses",
+  "section": "Tenses",
+  "title": "Present Tenses",
+  "subtitle": "Simple, continuous, perfect: kebiasaan, sedang, hasil sekarang",
+  "minutes": 15,
+  "lesson": {
+    "intro": "Tiga present tense membedakan kebiasaan, yang sedang berlangsung, dan lampau yang hasilnya terasa sekarang. Keterangan waktu petunjuknya.",
+    "points": [
+      {
+        "h": "Present simple",
+        "body": "Kebiasaan, fakta, jadwal. He/she/it + -s. Penanda every day, usually, always.",
+        "example": "She usually walks to campus. (Dia biasanya berjalan ke kampus.)"
+      },
+      {
+        "h": "Present continuous",
+        "body": "Sedang berlangsung/rencana dekat: am/is/are + verb-ing. Penanda now, look, listen.",
+        "example": "Look! The baby is smiling. (Lihat! Bayinya tersenyum.)"
+      },
+      {
+        "h": "Present perfect",
+        "body": "Pengalaman/hasil relevan kini tanpa waktu spesifik: have/has + verb 3. Already, just, ever, since, for, yet.",
+        "example": "I have just finished my homework. (Saya baru menyelesaikan PR.)"
+      },
+      {
+        "h": "Perfect continuous",
+        "body": "Proses mulai lampau masih berjalan: have/has been + verb-ing + since/for.",
+        "example": "It has been raining since morning. (Hujan sejak pagi.)"
+      },
+      {
+        "h": "Kata keadaan",
+        "body": "Know, believe, love, own, understand tidak continuous.",
+        "example": "I know the answer now. (Saya tahu jawabannya sekarang.)"
+      }
+    ],
+    "tips": [
+      "Every day simple; now continuous.",
+      "Since/for/already perfect, tanpa yesterday.",
+      "Know/believe/love tanpa -ing."
+    ],
+    "comparisons": [
+      {
+        "title": "Simple vs continuous",
+        "left": "She walks every day. (kebiasaan)",
+        "right": "She is walking now. (sedang)",
+        "note": "Every day/usually simple; now/look/listen continuous."
+      },
+      {
+        "title": "Present perfect vs past simple",
+        "left": "I have lost my keys. (akibat kini)",
+        "right": "I lost my keys yesterday. (spesifik)",
+        "note": "Perfect tidak boleh yesterday. Past wajib waktu disebut."
+      },
+      {
+        "title": "Since vs for",
+        "left": "since 2020 (titik awal)",
+        "right": "for three years (durasi)",
+        "note": "Since titik waktu, for lamanya. Pasangannya tidak tertukar."
+      },
+      {
+        "title": "Keadaan vs aksi",
+        "left": "I know the answer. (keadaan)",
+        "right": "I am learning it. (proses)",
+        "note": "Know/believe/love/own tanpa continuous."
+      }
+    ]
+  },
+  "test": {
+    "kind": "mcq",
+    "instructions": "Langsung soal: pilih jawaban paling tepat, bertingkat mudah ke sulit. Kunci dan penjelasan perbedaan tampil sesudah menjawab.",
+    "questions": [
+      {
+        "q": "'She ___ to school every day.'",
+        "options": [
+          "go",
+          "goes",
+          "is go",
+          "gone"
+        ],
+        "answer": 1,
+        "explain": "Kebiasaan she: goes. Going butuh be."
+      },
+      {
+        "q": "'Look! The children ___ in the yard.'",
+        "options": [
+          "play",
+          "plays",
+          "are playing",
+          "played yesterday"
+        ],
+        "answer": 2,
+        "explain": "Look sedang: are playing. Simple kebiasaan."
+      },
+      {
+        "q": "'I ___ my keys. I cannot find them.'",
+        "options": [
+          "have lost",
+          "lose yesterday",
+          "loses",
+          "am lose"
+        ],
+        "answer": 0,
+        "explain": "Akibat kini: have lost. Past butuh waktu spesifik."
+      },
+      {
+        "q": "Choose the correct sentence (case 14):",
+        "options": [
+          "He usually is walking to work.",
+          "He walks to work now usually.",
+          "He is walks to work.",
+          "He usually walks to work."
+        ],
+        "answer": 3,
+        "explain": "Usually kebiasaan: walks. Continuous saat ini."
+      },
+      {
+        "q": "'They ___ here since 2020.'",
+        "options": [
+          "live",
+          "lives",
+          "have lived",
+          "are live"
+        ],
+        "answer": 2,
+        "explain": "Since titik waktu: have lived. Simple tidak bisa since."
+      },
+      {
+        "q": "'She ___ English for three years.'",
+        "options": [
+          "studies yesterday",
+          "has studied",
+          "study",
+          "is study"
+        ],
+        "answer": 1,
+        "explain": "For durasi sampai kini: has studied. Past sudah selesai."
+      },
+      {
+        "q": "'Water ___ at 100 degrees Celsius.'",
+        "options": [
+          "boil",
+          "is boil",
+          "boiling yesterday",
+          "boils"
+        ],
+        "answer": 3,
+        "explain": "Fakta umum: boils. Continuous sesaat."
+      },
+      {
+        "q": "'I ___ the answer now.'",
+        "options": [
+          "know",
+          "am knowing",
+          "knows",
+          "known"
+        ],
+        "answer": 0,
+        "explain": "Know keadaan tanpa continuous. Now tidak memaksa -ing."
+      },
+      {
+        "q": "'He ___ just arrived.'",
+        "options": [
+          "have",
+          "is",
+          "does",
+          "has"
+        ],
+        "answer": 3,
+        "explain": "Just + he: has arrived. Have untuk jamak/I."
+      },
+      {
+        "q": "'We ___ dinner at the moment.'",
+        "options": [
+          "have",
+          "are having",
+          "has",
+          "having yesterday"
+        ],
+        "answer": 1,
+        "explain": "At the moment: are having. Have kebiasaan."
+      },
+      {
+        "q": "Choose the correct sentence (case 15):",
+        "options": [
+          "I saw him yesterday.",
+          "I have seen him yesterday.",
+          "I have saw him yesterday.",
+          "I see him yesterday."
+        ],
+        "answer": 0,
+        "explain": "Yesterday past simple saw. Perfect dilarang yesterday."
+      },
+      {
+        "q": "'She ___ in this office for five years.'",
+        "options": [
+          "works yesterday",
+          "work",
+          "has been working",
+          "is work"
+        ],
+        "answer": 2,
+        "explain": "Durasi proses: has been working. Simple kebiasaan."
+      },
+      {
+        "q": "'The sun ___ in the east.'",
+        "options": [
+          "rise",
+          "rises",
+          "is rise",
+          "rising yesterday"
+        ],
+        "answer": 1,
+        "explain": "Fakta alam: rises. Bukan continuous."
+      },
+      {
+        "q": "'___ you ever visited Bali?'",
+        "options": [
+          "Do",
+          "Are",
+          "Does",
+          "Have"
+        ],
+        "answer": 3,
+        "explain": "Ever pengalaman perfect: Have. Do kebiasaan."
+      },
+      {
+        "q": "'He ___ TV every evening.'",
+        "options": [
+          "watches",
+          "watch",
+          "is watch",
+          "watched now"
+        ],
+        "answer": 0,
+        "explain": "Every evening he: watches. Continuous sekarang saja."
+      },
+      {
+        "q": "'Listen! Someone ___ at the door.'",
+        "options": [
+          "knock",
+          "knocks every day",
+          "is knocking",
+          "knocked yesterday"
+        ],
+        "answer": 2,
+        "explain": "Listen sedang: is knocking. Simple rutinitas."
+      },
+      {
+        "q": "'They ___ already finished the report.'",
+        "options": [
+          "has",
+          "are",
+          "does",
+          "have"
+        ],
+        "answer": 3,
+        "explain": "Already they: have finished. Has tunggal."
+      },
+      {
+        "q": "'I ___ here for two hours.' (still waiting)",
+        "options": [
+          "wait yesterday",
+          "have been waiting",
+          "waits",
+          "am wait"
+        ],
+        "answer": 1,
+        "explain": "Masih menunggu durasi: have been waiting. Simple kebiasaan."
+      },
+      {
+        "q": "'She ___ coffee every morning.'",
+        "options": [
+          "drink",
+          "is drink",
+          "drinks",
+          "drunk"
+        ],
+        "answer": 2,
+        "explain": "Every morning she: drinks. Continuous bukan rutinitas."
+      },
+      {
+        "q": "Choose the correct sentence (case 16):",
+        "options": [
+          "He believes the story.",
+          "He is believing the story.",
+          "He believe the story now.",
+          "He believing the story."
+        ],
+        "answer": 0,
+        "explain": "Believe keadaan: believes. Is believing salah."
+      },
+      {
+        "q": "'We ___ each other since childhood.'",
+        "options": [
+          "know",
+          "have known",
+          "knows",
+          "are knowing"
+        ],
+        "answer": 1,
+        "explain": "Since childhood: have known. Know tanpa continuous."
+      },
+      {
+        "q": "'The train ___ at 7 every morning.'",
+        "options": [
+          "leave",
+          "is leave",
+          "leaving yesterday",
+          "leaves"
+        ],
+        "answer": 3,
+        "explain": "Jadwal: leaves. Continuous keberangkatan sesaat."
+      },
+      {
+        "q": "'She ___ her homework yet.'",
+        "options": [
+          "does not finishes",
+          "is not finish",
+          "has not finished",
+          "not finish yesterday"
+        ],
+        "answer": 2,
+        "explain": "Yet negatif perfect: has not finished. Yet pola ini bukan past."
+      },
+      {
+        "q": "'It ___ since last night.'",
+        "options": [
+          "has been raining",
+          "rains",
+          "rain",
+          "is rain"
+        ],
+        "answer": 0,
+        "explain": "Sejak semalam masih: has been raining. Rains kebiasaan umum."
+      },
+      {
+        "q": "'My father ___ in a bank.'",
+        "options": [
+          "work",
+          "works",
+          "is work",
+          "working yesterday"
+        ],
+        "answer": 1,
+        "explain": "Pekerjaan tetap: works. Continuous sedang bekerja saja."
+      },
+      {
+        "q": "The library ___ at eight every morning.",
+        "options": [
+          "opens",
+          "open",
+          "is open yesterday",
+          "opening"
+        ],
+        "answer": 0,
+        "explain": "Jadwal rutin memakai present simple, dan subjek tunggal the library membutuhkan opens. Pengecoh open adalah bentuk untuk subjek jamak atau I dan you, jadi tidak cocok di sini."
+      },
+      {
+        "q": "Look at the sky! Dark clouds ___ above the hills.",
+        "options": [
+          "gather every day",
+          "are gathering",
+          "gathers",
+          "gathered yesterday"
+        ],
+        "answer": 1,
+        "explain": "Look at the sky menunjukkan kejadian yang sedang terjadi, sehingga polanya are gathering. Pengecoh gather every day mengubahnya menjadi kebiasaan, padahal awan itu sedang berkumpul sekarang."
+      },
+      {
+        "q": "I ___ that novel twice, so I know the ending.",
+        "options": [
+          "read yesterday",
+          "reads",
+          "have read",
+          "am read"
+        ],
+        "answer": 2,
+        "explain": "Pengalaman sampai sekarang tanpa waktu spesifik memakai have read. Pengecoh read yesterday menuntut waktu lampau tertentu dan tidak menekankan pengalaman yang masih relevan kini."
+      },
+      {
+        "q": "She ___ the fence since noon and her hands are still covered in paint.",
+        "options": [
+          "paints every day",
+          "paint",
+          "is paint",
+          "has been painting"
+        ],
+        "answer": 3,
+        "explain": "Since noon plus tanda proses yang masih berlanjut memakai has been painting. Pengecoh paints every day hanya menyatakan rutinitas dan tidak menunjukkan durasi sejak tengah hari."
+      },
+      {
+        "q": "The museum ___ on Mondays.",
+        "options": [
+          "does not open",
+          "do not opens",
+          "is not open yesterday",
+          "not opens"
+        ],
+        "answer": 0,
+        "explain": "Fakta jadwal negatif untuk subjek tunggal memakai does not open, dengan kata kerja dasar sesudah does. Pengecoh do not opens salah dua kali karena does yang dibutuhkan dan open tidak boleh berakhiran s."
+      },
+      {
+        "q": "Why ___ a thick coat today? It is unusually cold.",
+        "options": [
+          "do you wears",
+          "are you wearing",
+          "you wearing",
+          "does you wear"
+        ],
+        "answer": 1,
+        "explain": "Today dan situasi sementara sekarang memakai present continuous are you wearing. Pengecoh do you wears salah bentuk, sedangkan pertanyaan kebiasaan pun tidak sesuai dengan alasan cuaca hari ini."
+      },
+      {
+        "q": "He ___ in an airplane before.",
+        "options": [
+          "never flies yesterday",
+          "is never fly",
+          "has never flown",
+          "have never flown"
+        ],
+        "answer": 2,
+        "explain": "Never untuk pengalaman sampai kini memakai present perfect has never flown. Pengecoh have never flown dekat maknanya, tetapi have tidak cocok dengan subjek he."
+      },
+      {
+        "q": "Water ___ of hydrogen and oxygen.",
+        "options": [
+          "is consisting",
+          "consist",
+          "consisting",
+          "consists"
+        ],
+        "answer": 3,
+        "explain": "Komposisi tetap adalah fakta, jadi present simple consists yang tepat. Pengecoh is consisting keliru karena consist adalah kata keadaan yang tidak dipakai dalam bentuk continuous."
+      },
+      {
+        "q": "My brother ___ in his room right now, so please be quiet.",
+        "options": [
+          "is studying",
+          "studies every night",
+          "study",
+          "studied now"
+        ],
+        "answer": 0,
+        "explain": "Right now menunjukkan aksi sedang berlangsung, sehingga is studying yang benar. Pengecoh studies every night menyatakan kebiasaan malam hari, bukan keadaan saat ini."
+      },
+      {
+        "q": "They ___ in this neighborhood for a decade.",
+        "options": [
+          "live yesterday",
+          "have lived",
+          "lives",
+          "are live"
+        ],
+        "answer": 1,
+        "explain": "For a decade yang berlanjut sampai sekarang memakai have lived. Pengecoh lives salah subjek dan juga tidak dapat menunjukkan rentang waktu sampai kini."
+      },
+      {
+        "q": "The train to Bandung ___ at six tomorrow morning according to the schedule.",
+        "options": [
+          "depart",
+          "is depart",
+          "departs",
+          "departed tomorrow"
+        ],
+        "answer": 2,
+        "explain": "Jadwal resmi memakai present simple walaupun waktunya besok, jadi departs yang tepat. Pengecoh depart tidak cocok dengan subjek tunggal the train."
+      },
+      {
+        "q": "Listen! The baby ___ in the next room.",
+        "options": [
+          "cries every night",
+          "cry",
+          "cried now",
+          "is crying"
+        ],
+        "answer": 3,
+        "explain": "Listen memberi tanda bunyi yang sedang terjadi, sehingga is crying yang benar. Pengecoh cries every night adalah kebiasaan, bukan tangisan yang terdengar sekarang."
+      },
+      {
+        "q": "She ___ spicy food at all.",
+        "options": [
+          "does not like",
+          "do not likes",
+          "is not liking",
+          "not like"
+        ],
+        "answer": 0,
+        "explain": "Kesukaan adalah keadaan tetap dan subjek she memakai does not like. Pengecoh is not liking keliru karena like umumnya tidak berbentuk continuous untuk kesukaan."
+      },
+      {
+        "q": "We ___ lunch, so we are not hungry.",
+        "options": [
+          "just eats",
+          "have just eaten",
+          "are just eat",
+          "has just eaten"
+        ],
+        "answer": 1,
+        "explain": "Just dan hasil yang terasa sekarang memakai have just eaten. Pengecoh has just eaten dekat, tetapi has hanya untuk subjek tunggal orang ketiga."
+      },
+      {
+        "q": "These days he ___ his keys, and it annoys everyone.",
+        "options": [
+          "always lose",
+          "is always lose",
+          "is always losing",
+          "loses yesterday"
+        ],
+        "answer": 2,
+        "explain": "Always dengan present continuous dapat menunjukkan kebiasaan menyebalkan yang berulang akhir-akhir ini. Pengecoh always lose salah karena subjek he membutuhkan loses pada present simple."
+      },
+      {
+        "q": "I ___ the lesson now after your explanation.",
+        "options": [
+          "am understanding",
+          "understands",
+          "understanding",
+          "understand"
+        ],
+        "answer": 3,
+        "explain": "Understand adalah kata keadaan, jadi bentuknya understand walaupun ada kata now. Pengecoh am understanding adalah kesalahan khas karena now tidak memaksa semua kata kerja menjadi continuous."
+      },
+      {
+        "q": "___ you finished your assignment yet?",
+        "options": [
+          "Have",
+          "Do",
+          "Are",
+          "Does"
+        ],
+        "answer": 0,
+        "explain": "Yet dalam pertanyaan tentang penyelesaian sampai kini memakai present perfect Have you finished. Pengecoh Do you finished salah pola dan akan berarti menanyakan kebiasaan bila kata kerjanya dasar."
+      },
+      {
+        "q": "The sun ___ in the west.",
+        "options": [
+          "set",
+          "sets",
+          "is set every day",
+          "setting"
+        ],
+        "answer": 1,
+        "explain": "Fakta alam memakai present simple sets untuk subjek tunggal. Pengecoh set adalah bentuk dasar untuk subjek jamak, jadi tidak sesuai dengan the sun."
+      },
+      {
+        "q": "She ___ the dentist tomorrow afternoon; the appointment is confirmed.",
+        "options": [
+          "meets yesterday",
+          "meet",
+          "is meeting",
+          "is meet"
+        ],
+        "answer": 2,
+        "explain": "Present continuous dapat menyatakan rencana dekat yang sudah pasti, sehingga is meeting tepat. Pengecoh meets yesterday mencampur bentuk present dengan waktu lampau."
+      },
+      {
+        "q": "They ___ for the bus for twenty minutes and it still has not come.",
+        "options": [
+          "wait every day",
+          "waits",
+          "are wait",
+          "have been waiting"
+        ],
+        "answer": 3,
+        "explain": "Durasi for twenty minutes yang masih berlangsung memakai have been waiting. Pengecoh wait every day hanya rutinitas dan tidak menjelaskan penantian yang belum selesai."
+      },
+      {
+        "q": "He ___ his teeth twice a day.",
+        "options": [
+          "brushes",
+          "brush",
+          "is brush",
+          "brushed every day"
+        ],
+        "answer": 0,
+        "explain": "Twice a day adalah frekuensi kebiasaan, dan he membutuhkan brushes. Pengecoh brush adalah bentuk untuk I, you, atau subjek jamak."
+      },
+      {
+        "q": "It ___ dark now, so turn on the lights.",
+        "options": [
+          "gets every evening",
+          "is getting",
+          "get",
+          "got now"
+        ],
+        "answer": 1,
+        "explain": "Perubahan yang sedang terjadi sekarang memakai is getting. Pengecoh gets every evening menyatakan pola rutin, bukan perubahan yang terlihat saat ini."
+      },
+      {
+        "q": "I ___ Dr. Sari since 2019.",
+        "options": [
+          "know yesterday",
+          "am knowing",
+          "have known",
+          "knows"
+        ],
+        "answer": 2,
+        "explain": "Since 2019 menunjukkan keadaan yang mulai lampau dan berlanjut, jadi have known yang benar. Pengecoh am knowing keliru karena know adalah kata keadaan tanpa continuous."
+      },
+      {
+        "q": "___ she speak French fluently?",
+        "options": [
+          "Do",
+          "Is",
+          "Has",
+          "Does"
+        ],
+        "answer": 3,
+        "explain": "Pertanyaan kemampuan atau kebiasaan dengan subjek she memakai Does she speak. Pengecoh Do tidak cocok dengan she, sedangkan Has membutuhkan kata kerja bentuk ketiga."
+      },
+      {
+        "q": "The students ___ an exam in the hall now.",
+        "options": [
+          "are taking",
+          "takes",
+          "take yesterday",
+          "is taking"
+        ],
+        "answer": 0,
+        "explain": "Now dan subjek jamak the students memakai are taking. Pengecoh is taking dekat polanya, tetapi is hanya untuk subjek tunggal."
+      },
+      {
+        "q": "He ___ his arm, so he cannot play basketball today.",
+        "options": [
+          "breaks every day",
+          "has broken",
+          "is break",
+          "have broken"
+        ],
+        "answer": 1,
+        "explain": "Kejadian lampau dengan akibat sekarang memakai has broken. Pengecoh breaks every day berarti kebiasaan mematahkan, yang tidak sesuai dengan akibat hari ini."
+      },
+      {
+        "q": "The earth ___ around the sun.",
+        "options": [
+          "revolve",
+          "is revolve",
+          "revolves",
+          "revolved every year"
+        ],
+        "answer": 2,
+        "explain": "Fakta ilmiah tetap memakai present simple revolves. Pengecoh revolve tidak cocok dengan subjek tunggal the earth."
+      },
+      {
+        "q": "She usually takes the bus, but today she ___ a taxi.",
+        "options": [
+          "takes every day",
+          "take",
+          "took today usually",
+          "is taking"
+        ],
+        "answer": 3,
+        "explain": "Usually pada klausa pertama adalah rutinitas, sedangkan today menunjukkan pengecualian yang sedang terjadi sehingga is taking tepat. Pengecoh takes every day mengabaikan kontras dengan usually."
+      },
+      {
+        "q": "I ___ him recently.",
+        "options": [
+          "have not seen",
+          "do not saw",
+          "am not see",
+          "has not seen"
+        ],
+        "answer": 0,
+        "explain": "Recently dengan pengalaman sampai kini memakai have not seen. Pengecoh has not seen dekat, tetapi has tidak cocok dengan subjek I."
+      },
+      {
+        "q": "This soup ___ delicious.",
+        "options": [
+          "is tasting",
+          "tastes",
+          "taste",
+          "tasting"
+        ],
+        "answer": 1,
+        "explain": "Taste di sini menyatakan sifat rasa, bukan aksi mencicipi, jadi tastes yang benar. Pengecoh is tasting berarti seseorang sedang mencicipi sup itu."
+      },
+      {
+        "q": "The chef ___ the soup to check the salt.",
+        "options": [
+          "tastes delicious",
+          "taste",
+          "is tasting",
+          "tasted now"
+        ],
+        "answer": 2,
+        "explain": "Di sini taste adalah aksi mencicipi yang sedang dilakukan koki, sehingga is tasting tepat. Pengecoh tastes delicious menyatakan sifat sup, bukan tindakan koki."
+      },
+      {
+        "q": "They ___ badminton every Sunday.",
+        "options": [
+          "plays",
+          "are play",
+          "played every Sunday",
+          "play"
+        ],
+        "answer": 3,
+        "explain": "Every Sunday adalah rutinitas dan subjek they memakai play tanpa s. Pengecoh plays hanya untuk subjek tunggal orang ketiga."
+      },
+      {
+        "q": "She ___ piano for months and still practices every afternoon.",
+        "options": [
+          "has been learning",
+          "learns yesterday",
+          "is learn",
+          "learn"
+        ],
+        "answer": 0,
+        "explain": "For months plus proses yang masih berjalan memakai has been learning. Pengecoh learns yesterday salah waktu dan tidak menunjukkan durasi sampai sekarang."
+      },
+      {
+        "q": "Listen! The phone ___ in the office.",
+        "options": [
+          "rings every morning",
+          "is ringing",
+          "ring",
+          "rang now"
+        ],
+        "answer": 1,
+        "explain": "Listen menandakan bunyi yang sedang terjadi, jadi is ringing yang tepat. Pengecoh rings every morning adalah rutinitas, bukan dering yang terdengar kini."
+      },
+      {
+        "q": "He ___ on Sundays because the shop is closed.",
+        "options": [
+          "do not works",
+          "is not work",
+          "does not work",
+          "not works"
+        ],
+        "answer": 2,
+        "explain": "Rutinitas negatif subjek he memakai does not work dengan kata kerja dasar. Pengecoh do not works salah pada kata bantu dan akhiran kata kerja sekaligus."
+      },
+      {
+        "q": "We ___ the tickets already, so we do not need to queue.",
+        "options": [
+          "has booked",
+          "book yesterday",
+          "are book",
+          "have booked"
+        ],
+        "answer": 3,
+        "explain": "Already dan hasil yang berlaku sekarang memakai have booked. Pengecoh has booked dekat maknanya, tetapi subjek we membutuhkan have."
+      },
+      {
+        "q": "She ___ in a dormitory temporarily while her house is being renovated.",
+        "options": [
+          "is living",
+          "live",
+          "are living",
+          "living"
+        ],
+        "answer": 0,
+        "explain": "Temporarily menunjukkan tempat tinggal sementara, sehingga is living paling tepat. Pengecoh are living salah karena subjek she adalah tunggal."
+      },
+      {
+        "q": "Prices ___ every year in this market.",
+        "options": [
+          "rises",
+          "rise",
+          "are rise",
+          "rose every year"
+        ],
+        "answer": 1,
+        "explain": "Every year adalah pola berulang dan subjek jamak prices memakai rise. Pengecoh rises hanya cocok untuk subjek tunggal seperti price."
+      },
+      {
+        "q": "I ___ about your offer carefully before I decide.",
+        "options": [
+          "is thinking",
+          "thinking",
+          "am thinking",
+          "thinks"
+        ],
+        "answer": 2,
+        "explain": "Think di sini berarti mempertimbangkan sebagai proses sekarang, jadi am thinking yang benar. Pengecoh thinks salah subjek dan lebih berarti berpendapat sebagai keadaan."
+      },
+      {
+        "q": "She ___ three emails so far today.",
+        "options": [
+          "write",
+          "is write",
+          "have written",
+          "has written"
+        ],
+        "answer": 3,
+        "explain": "So far today menunjukkan jumlah hasil sampai sekarang, sehingga has written tepat. Pengecoh have written dekat, tetapi have tidak cocok dengan she."
+      },
+      {
+        "q": "He ___ breakfast before school.",
+        "options": [
+          "never eats",
+          "never eat",
+          "is never eat",
+          "never ate every day"
+        ],
+        "answer": 0,
+        "explain": "Never adalah keterangan frekuensi kebiasaan, dan he membutuhkan eats. Pengecoh never eat kehilangan akhiran s untuk subjek tunggal."
+      },
+      {
+        "q": "___ they coming to the party tonight?",
+        "options": [
+          "Do",
+          "Are",
+          "Does",
+          "Is"
+        ],
+        "answer": 1,
+        "explain": "Coming adalah bentuk continuous untuk rencana malam ini, dan subjek they membutuhkan Are. Pengecoh Is coming hanya untuk subjek tunggal."
+      },
+      {
+        "q": "It ___ a lot this week, and the roads are still wet.",
+        "options": [
+          "rain",
+          "rains yesterday",
+          "has rained",
+          "raining"
+        ],
+        "answer": 2,
+        "explain": "This week yang belum selesai dan akibat jalan basah memakai has rained. Pengecoh rains yesterday mencampur present simple dengan penanda lampau."
+      },
+      {
+        "q": "She ___ two bicycles.",
+        "options": [
+          "is owning",
+          "own",
+          "owning",
+          "owns"
+        ],
+        "answer": 3,
+        "explain": "Own menyatakan kepemilikan sebagai keadaan, jadi owns yang benar. Pengecoh is owning keliru karena kata kepemilikan tidak dipakai dalam continuous."
+      },
+      {
+        "q": "We ___ a new classroom at the moment.",
+        "options": [
+          "are building",
+          "builds",
+          "build yesterday",
+          "is building"
+        ],
+        "answer": 0,
+        "explain": "At the moment menunjukkan proses sekarang dan subjek we memakai are building. Pengecoh is building dekat, tetapi is tidak cocok dengan we."
+      },
+      {
+        "q": "He ___ , so he is sweating and breathing hard.",
+        "options": [
+          "runs yesterday",
+          "has been running",
+          "is run",
+          "run every morning"
+        ],
+        "answer": 1,
+        "explain": "Keringat sekarang adalah bukti proses lari yang baru berlangsung, jadi has been running tepat. Pengecoh run every morning hanya kebiasaan dan tidak menjelaskan keadaan tubuhnya kini."
+      },
+      {
+        "q": "___ the train stop at this station?",
+        "options": [
+          "Do",
+          "Is",
+          "Does",
+          "Has"
+        ],
+        "answer": 2,
+        "explain": "Pertanyaan jadwal dengan subjek tunggal the train memakai Does the train stop. Pengecoh Do tidak cocok dengan subjek tunggal itu."
+      },
+      {
+        "q": "I ___ my appetite since I caught a cold.",
+        "options": [
+          "lose yesterday",
+          "am lose",
+          "loses",
+          "have lost"
+        ],
+        "answer": 3,
+        "explain": "Since I caught a cold menunjukkan hasil yang berlanjut sampai kini, sehingga have lost tepat. Pengecoh lose yesterday salah pola dan waktunya tidak sesuai."
+      },
+      {
+        "q": "She ___ three languages fluently.",
+        "options": [
+          "speaks",
+          "speak",
+          "is speak",
+          "spoken"
+        ],
+        "answer": 0,
+        "explain": "Kemampuan tetap memakai present simple speaks untuk subjek she. Pengecoh speak adalah bentuk dasar untuk subjek jamak atau I dan you."
+      },
+      {
+        "q": "They ___ married for ten years.",
+        "options": [
+          "are marry",
+          "have been",
+          "marry yesterday",
+          "has been"
+        ],
+        "answer": 1,
+        "explain": "For ten years menunjukkan keadaan menikah yang berlanjut sampai sekarang, jadi have been married yang benar. Pengecoh has been dekat, tetapi subjek they membutuhkan have."
+      }
+    ]
+  }
+}

@@ -1,0 +1,1724 @@
+{
+ "id": "dasar-sva",
+ "section": "Grammar Dasar",
+ "title": "Subject-Verb Agreement",
+ "subtitle": "Kata kerja mengikuti subjek",
+ "minutes": 20,
+ "lesson": {
+  "intro": "Kata kerja harus cocok dengan subjek intinya, bukan kata terdekat yang menipu di tengah kalimat.",
+  "points": [
+   {
+    "h": "Tunggal dan jamak",
+    "body": "Subjek tunggal kata kerja tunggal, jamak kata kerja jamak.",
+    "example": "The student is here. The students are here."
+   },
+   {
+    "h": "Each dan everyone",
+    "body": "Each, every, everyone, someone, nobody selalu tunggal.",
+    "example": "Each of the students has a book."
+   },
+   {
+    "h": "Berakhiran s tapi tunggal",
+    "body": "News, mathematics, physics tunggal.",
+    "example": "The news is good."
+   },
+   {
+    "h": "Frasa penipu",
+    "body": "Along with dan as well as tidak mengubah subjek inti.",
+    "example": "The teacher, along with students, is here."
+   },
+   {
+    "h": "There dan kedekatan",
+    "body": "There mengikuti benda sesudahnya; either/neither mengikuti subjek terdekat.",
+    "example": "There are two books. Neither answer is correct."
+   }
+  ],
+  "tips": [
+   "Temukan subjek inti, abaikan frasa di tengah.",
+   "Each/everyone selalu tunggal.",
+   "Cek benda sesudah there."
+  ],
+  "comparisons": [
+   {
+    "title": "Subjek tunggal vs jamak",
+    "left": "The student is here.",
+    "right": "The students are here.",
+    "note": "Kata kerja mengikuti jumlah subjek inti."
+   },
+   {
+    "title": "each/everyone vs kata sesudahnya",
+    "left": "Each of the students has a book.",
+    "right": "Each of the students have (salah)",
+    "note": "Each dan everyone tunggal meski diikuti kata jamak; pengecoh tertipu kata terdekat."
+   },
+   {
+    "title": "news/mathematics",
+    "left": "The news is good. Mathematics is difficult.",
+    "right": "The news are (salah)",
+    "note": "News dan mathematics berakhiran s tetapi tunggal."
+   },
+   {
+    "title": "either/neither dan there",
+    "left": "Neither answer is correct. There are two books.",
+    "right": "Neither answer are (salah)",
+    "note": "Neither tunggal; there mengikuti kata benda sesudahnya, is untuk tunggal dan are untuk jamak."
+   }
+  ]
+ },
+ "test": {
+  "kind": "mcq",
+  "instructions": "Pilih jawaban yang paling tepat. Soal tersusun dalam paket 10 soal bertingkat dari mudah ke sulit; kunci dan penjelasan tampil sesudah menjawab.",
+  "questions": [
+   {
+    "q": "The student ___ important.",
+    "options": [
+     "are",
+     "is",
+     "were",
+     "have"
+    ],
+    "answer": 1,
+    "explain": "The student tunggal, jadi is, bukan are. Bedanya, kata kerja mengikuti subjek intinya, bukan kata benda terdekat di frasa sesudahnya; pengecoh terdekat salah karena tertipu kata yang paling dekat dengan kata kerja."
+   },
+   {
+    "q": "The teacher ___ important.",
+    "options": [
+     "are",
+     "were",
+     "is",
+     "have"
+    ],
+    "answer": 2,
+    "explain": "The teacher tunggal, jadi is, bukan are. Bedanya, kata kerja mengikuti subjek intinya, bukan kata benda terdekat di frasa sesudahnya; pengecoh terdekat salah karena tertipu kata yang paling dekat dengan kata kerja."
+   },
+   {
+    "q": "The book ___ important.",
+    "options": [
+     "is",
+     "are",
+     "were",
+     "have"
+    ],
+    "answer": 0,
+    "explain": "The book tunggal, jadi is, bukan are. Bedanya, kata kerja mengikuti subjek intinya, bukan kata benda terdekat di frasa sesudahnya; pengecoh terdekat salah karena tertipu kata yang paling dekat dengan kata kerja."
+   },
+   {
+    "q": "The result ___ important.",
+    "options": [
+     "are",
+     "were",
+     "have",
+     "is"
+    ],
+    "answer": 3,
+    "explain": "The result tunggal, jadi is, bukan are. Bedanya, kata kerja mengikuti subjek intinya, bukan kata benda terdekat di frasa sesudahnya; pengecoh terdekat salah karena tertipu kata yang paling dekat dengan kata kerja."
+   },
+   {
+    "q": "The method ___ important.",
+    "options": [
+     "are",
+     "were",
+     "is",
+     "have"
+    ],
+    "answer": 2,
+    "explain": "The method tunggal, jadi is, bukan are. Bedanya, kata kerja mengikuti subjek intinya, bukan kata benda terdekat di frasa sesudahnya; pengecoh terdekat salah karena tertipu kata yang paling dekat dengan kata kerja."
+   },
+   {
+    "q": "The child ___ important.",
+    "options": [
+     "are",
+     "is",
+     "were",
+     "have"
+    ],
+    "answer": 1,
+    "explain": "The child tunggal, jadi is, bukan are. Bedanya, kata kerja mengikuti subjek intinya, bukan kata benda terdekat di frasa sesudahnya; pengecoh terdekat salah karena tertipu kata yang paling dekat dengan kata kerja."
+   },
+   {
+    "q": "The city ___ important.",
+    "options": [
+     "are",
+     "were",
+     "have",
+     "is"
+    ],
+    "answer": 3,
+    "explain": "The city tunggal, jadi is, bukan are. Bedanya, kata kerja mengikuti subjek intinya, bukan kata benda terdekat di frasa sesudahnya; pengecoh terdekat salah karena tertipu kata yang paling dekat dengan kata kerja."
+   },
+   {
+    "q": "The problem ___ important.",
+    "options": [
+     "is",
+     "are",
+     "were",
+     "have"
+    ],
+    "answer": 0,
+    "explain": "The problem tunggal, jadi is, bukan are. Bedanya, kata kerja mengikuti subjek intinya, bukan kata benda terdekat di frasa sesudahnya; pengecoh terdekat salah karena tertipu kata yang paling dekat dengan kata kerja."
+   },
+   {
+    "q": "The answer ___ important.",
+    "options": [
+     "are",
+     "were",
+     "have",
+     "is"
+    ],
+    "answer": 3,
+    "explain": "The answer tunggal, jadi is, bukan are. Bedanya, kata kerja mengikuti subjek intinya, bukan kata benda terdekat di frasa sesudahnya; pengecoh terdekat salah karena tertipu kata yang paling dekat dengan kata kerja."
+   },
+   {
+    "q": "The lesson ___ important.",
+    "options": [
+     "are",
+     "is",
+     "were",
+     "have"
+    ],
+    "answer": 1,
+    "explain": "The lesson tunggal, jadi is, bukan are. Bedanya, kata kerja mengikuti subjek intinya, bukan kata benda terdekat di frasa sesudahnya; pengecoh terdekat salah karena tertipu kata yang paling dekat dengan kata kerja."
+   },
+   {
+    "q": "The students ___ important.",
+    "options": [
+     "is",
+     "are",
+     "was",
+     "has"
+    ],
+    "answer": 1,
+    "explain": "The students jamak, jadi are, bukan is. Bedanya, kata kerja mengikuti subjek intinya, bukan kata benda terdekat di frasa sesudahnya; pengecoh terdekat salah karena tertipu kata yang paling dekat dengan kata kerja."
+   },
+   {
+    "q": "The teachers ___ important.",
+    "options": [
+     "is",
+     "was",
+     "are",
+     "has"
+    ],
+    "answer": 2,
+    "explain": "The teachers jamak, jadi are, bukan is. Bedanya, kata kerja mengikuti subjek intinya, bukan kata benda terdekat di frasa sesudahnya; pengecoh terdekat salah karena tertipu kata yang paling dekat dengan kata kerja."
+   },
+   {
+    "q": "The books ___ important.",
+    "options": [
+     "are",
+     "is",
+     "was",
+     "has"
+    ],
+    "answer": 0,
+    "explain": "The books jamak, jadi are, bukan is. Bedanya, kata kerja mengikuti subjek intinya, bukan kata benda terdekat di frasa sesudahnya; pengecoh terdekat salah karena tertipu kata yang paling dekat dengan kata kerja."
+   },
+   {
+    "q": "The results ___ important.",
+    "options": [
+     "is",
+     "was",
+     "has",
+     "are"
+    ],
+    "answer": 3,
+    "explain": "The results jamak, jadi are, bukan is. Bedanya, kata kerja mengikuti subjek intinya, bukan kata benda terdekat di frasa sesudahnya; pengecoh terdekat salah karena tertipu kata yang paling dekat dengan kata kerja."
+   },
+   {
+    "q": "The methods ___ important.",
+    "options": [
+     "is",
+     "was",
+     "are",
+     "has"
+    ],
+    "answer": 2,
+    "explain": "The methods jamak, jadi are, bukan is. Bedanya, kata kerja mengikuti subjek intinya, bukan kata benda terdekat di frasa sesudahnya; pengecoh terdekat salah karena tertipu kata yang paling dekat dengan kata kerja."
+   },
+   {
+    "q": "The children ___ important.",
+    "options": [
+     "is",
+     "are",
+     "was",
+     "has"
+    ],
+    "answer": 1,
+    "explain": "The children jamak, jadi are, bukan is. Bedanya, kata kerja mengikuti subjek intinya, bukan kata benda terdekat di frasa sesudahnya; pengecoh terdekat salah karena tertipu kata yang paling dekat dengan kata kerja."
+   },
+   {
+    "q": "The cities ___ important.",
+    "options": [
+     "is",
+     "was",
+     "has",
+     "are"
+    ],
+    "answer": 3,
+    "explain": "The cities jamak, jadi are, bukan is. Bedanya, kata kerja mengikuti subjek intinya, bukan kata benda terdekat di frasa sesudahnya; pengecoh terdekat salah karena tertipu kata yang paling dekat dengan kata kerja."
+   },
+   {
+    "q": "The problems ___ important.",
+    "options": [
+     "are",
+     "is",
+     "was",
+     "has"
+    ],
+    "answer": 0,
+    "explain": "The problems jamak, jadi are, bukan is. Bedanya, kata kerja mengikuti subjek intinya, bukan kata benda terdekat di frasa sesudahnya; pengecoh terdekat salah karena tertipu kata yang paling dekat dengan kata kerja."
+   },
+   {
+    "q": "The answers ___ important.",
+    "options": [
+     "is",
+     "was",
+     "has",
+     "are"
+    ],
+    "answer": 3,
+    "explain": "The answers jamak, jadi are, bukan is. Bedanya, kata kerja mengikuti subjek intinya, bukan kata benda terdekat di frasa sesudahnya; pengecoh terdekat salah karena tertipu kata yang paling dekat dengan kata kerja."
+   },
+   {
+    "q": "The lessons ___ important.",
+    "options": [
+     "is",
+     "are",
+     "was",
+     "has"
+    ],
+    "answer": 1,
+    "explain": "The lessons jamak, jadi are, bukan is. Bedanya, kata kerja mengikuti subjek intinya, bukan kata benda terdekat di frasa sesudahnya; pengecoh terdekat salah karena tertipu kata yang paling dekat dengan kata kerja."
+   },
+   {
+    "q": "Each of the students ___ a book.",
+    "options": [
+     "have",
+     "has",
+     "are",
+     "were"
+    ],
+    "answer": 1,
+    "explain": "Each tunggal meski diikuti students jamak. Bedanya, kata kerja mengikuti subjek intinya, bukan kata benda terdekat di frasa sesudahnya; pengecoh terdekat salah karena tertipu kata yang paling dekat dengan kata kerja."
+   },
+   {
+    "q": "Every student ___ present.",
+    "options": [
+     "are",
+     "were",
+     "is",
+     "have"
+    ],
+    "answer": 2,
+    "explain": "Every student tunggal. Bedanya, kata kerja mengikuti subjek intinya, bukan kata benda terdekat di frasa sesudahnya; pengecoh terdekat salah karena tertipu kata yang paling dekat dengan kata kerja."
+   },
+   {
+    "q": "Everyone ___ ready.",
+    "options": [
+     "is",
+     "are",
+     "were",
+     "have"
+    ],
+    "answer": 0,
+    "explain": "Everyone tunggal. Bedanya, kata kerja mengikuti subjek intinya, bukan kata benda terdekat di frasa sesudahnya; pengecoh terdekat salah karena tertipu kata yang paling dekat dengan kata kerja."
+   },
+   {
+    "q": "Someone ___ at the door.",
+    "options": [
+     "are",
+     "were",
+     "have",
+     "is"
+    ],
+    "answer": 3,
+    "explain": "Someone tunggal. Bedanya, kata kerja mengikuti subjek intinya, bukan kata benda terdekat di frasa sesudahnya; pengecoh terdekat salah karena tertipu kata yang paling dekat dengan kata kerja."
+   },
+   {
+    "q": "Nobody ___ the answer.",
+    "options": [
+     "know",
+     "are know",
+     "knows",
+     "have know"
+    ],
+    "answer": 2,
+    "explain": "Nobody tunggal, knows. Bedanya, kata kerja mengikuti subjek intinya, bukan kata benda terdekat di frasa sesudahnya; pengecoh terdekat salah karena tertipu kata yang paling dekat dengan kata kerja."
+   },
+   {
+    "q": "The news ___ good.",
+    "options": [
+     "are",
+     "is",
+     "were",
+     "have"
+    ],
+    "answer": 1,
+    "explain": "News tunggal meski berakhiran s. Bedanya, kata kerja mengikuti subjek intinya, bukan kata benda terdekat di frasa sesudahnya; pengecoh terdekat salah karena tertipu kata yang paling dekat dengan kata kerja."
+   },
+   {
+    "q": "Mathematics ___ difficult for some students.",
+    "options": [
+     "are",
+     "were",
+     "have",
+     "is"
+    ],
+    "answer": 3,
+    "explain": "Mathematics nama bidang tunggal. Bedanya, kata kerja mengikuti subjek intinya, bukan kata benda terdekat di frasa sesudahnya; pengecoh terdekat salah karena tertipu kata yang paling dekat dengan kata kerja."
+   },
+   {
+    "q": "Physics ___ a science subject.",
+    "options": [
+     "is",
+     "are",
+     "were",
+     "have"
+    ],
+    "answer": 0,
+    "explain": "Physics tunggal. Bedanya, kata kerja mengikuti subjek intinya, bukan kata benda terdekat di frasa sesudahnya; pengecoh terdekat salah karena tertipu kata yang paling dekat dengan kata kerja."
+   },
+   {
+    "q": "The team ___ winning the game.",
+    "options": [
+     "are",
+     "were",
+     "have",
+     "is"
+    ],
+    "answer": 3,
+    "explain": "Team sebagai satu kesatuan tunggal di sini. Bedanya, kata kerja mengikuti subjek intinya, bukan kata benda terdekat di frasa sesudahnya; pengecoh terdekat salah karena tertipu kata yang paling dekat dengan kata kerja."
+   },
+   {
+    "q": "My family ___ in Jakarta.",
+    "options": [
+     "live",
+     "lives",
+     "are live",
+     "have live"
+    ],
+    "answer": 1,
+    "explain": "Family sebagai kesatuan tunggal, lives. Bedanya, kata kerja mengikuti subjek intinya, bukan kata benda terdekat di frasa sesudahnya; pengecoh terdekat salah karena tertipu kata yang paling dekat dengan kata kerja."
+   },
+   {
+    "q": "There ___ a book on the table.",
+    "options": [
+     "are",
+     "is",
+     "were",
+     "have"
+    ],
+    "answer": 1,
+    "explain": "Sesudah there, a book tunggal jadi is. Bedanya, kata kerja mengikuti subjek intinya, bukan kata benda terdekat di frasa sesudahnya; pengecoh terdekat salah karena tertipu kata yang paling dekat dengan kata kerja."
+   },
+   {
+    "q": "There ___ two books on the table.",
+    "options": [
+     "is",
+     "was",
+     "are",
+     "has"
+    ],
+    "answer": 2,
+    "explain": "Two books jamak jadi are. Bedanya, kata kerja mengikuti subjek intinya, bukan kata benda terdekat di frasa sesudahnya; pengecoh terdekat salah karena tertipu kata yang paling dekat dengan kata kerja."
+   },
+   {
+    "q": "Neither answer ___ (choose the best form) correct.",
+    "options": [
+     "is",
+     "are",
+     "were",
+     "have"
+    ],
+    "answer": 0,
+    "explain": "Neither tunggal. Bedanya, kata kerja mengikuti subjek intinya, bukan kata benda terdekat di frasa sesudahnya; pengecoh terdekat salah karena tertipu kata yang paling dekat dengan kata kerja."
+   },
+   {
+    "q": "Either of the methods ___ well.",
+    "options": [
+     "work",
+     "are work",
+     "have work",
+     "works"
+    ],
+    "answer": 3,
+    "explain": "Either tunggal, works. Bedanya, kata kerja mengikuti subjek intinya, bukan kata benda terdekat di frasa sesudahnya; pengecoh terdekat salah karena tertipu kata yang paling dekat dengan kata kerja."
+   },
+   {
+    "q": "The teacher, along with the students, ___ here.",
+    "options": [
+     "are",
+     "were",
+     "is",
+     "have"
+    ],
+    "answer": 2,
+    "explain": "Subjek inti teacher; along with tidak mengubah jumlah. Bedanya, kata kerja mengikuti subjek intinya, bukan kata benda terdekat di frasa sesudahnya; pengecoh terdekat salah karena tertipu kata yang paling dekat dengan kata kerja."
+   },
+   {
+    "q": "The students, as well as the teacher, ___ here.",
+    "options": [
+     "is",
+     "are",
+     "was",
+     "has"
+    ],
+    "answer": 1,
+    "explain": "Subjek inti students jamak. Bedanya, kata kerja mengikuti subjek intinya, bukan kata benda terdekat di frasa sesudahnya; pengecoh terdekat salah karena tertipu kata yang paling dekat dengan kata kerja."
+   },
+   {
+    "q": "A number of students ___ absent.",
+    "options": [
+     "was",
+     "is",
+     "has",
+     "were"
+    ],
+    "answer": 3,
+    "explain": "A number of berarti banyak, jamak. Bedanya, kata kerja mengikuti subjek intinya, bukan kata benda terdekat di frasa sesudahnya; pengecoh terdekat salah karena tertipu kata yang paling dekat dengan kata kerja."
+   },
+   {
+    "q": "The number of students ___ increasing.",
+    "options": [
+     "is",
+     "are",
+     "were",
+     "have"
+    ],
+    "answer": 0,
+    "explain": "The number tunggal. Bedanya, kata kerja mengikuti subjek intinya, bukan kata benda terdekat di frasa sesudahnya; pengecoh terdekat salah karena tertipu kata yang paling dekat dengan kata kerja."
+   },
+   {
+    "q": "Half of the cake ___ gone.",
+    "options": [
+     "are",
+     "were",
+     "have",
+     "is"
+    ],
+    "answer": 3,
+    "explain": "Half of cake uncountable tunggal. Bedanya, kata kerja mengikuti subjek intinya, bukan kata benda terdekat di frasa sesudahnya; pengecoh terdekat salah karena tertipu kata yang paling dekat dengan kata kerja."
+   },
+   {
+    "q": "Half of the students ___ present.",
+    "options": [
+     "is",
+     "are",
+     "was",
+     "has"
+    ],
+    "answer": 1,
+    "explain": "Half of students jamak. Bedanya, kata kerja mengikuti subjek intinya, bukan kata benda terdekat di frasa sesudahnya; pengecoh terdekat salah karena tertipu kata yang paling dekat dengan kata kerja."
+   },
+   {
+    "q": "Reading books ___ vocabulary.",
+    "options": [
+     "improve",
+     "improves",
+     "are improve",
+     "have improve"
+    ],
+    "answer": 1,
+    "explain": "Subjek gerund reading tunggal, improves. Bedanya, kata kerja mengikuti subjek intinya, bukan kata benda terdekat di frasa sesudahnya; pengecoh terdekat salah karena tertipu kata yang paling dekat dengan kata kerja."
+   },
+   {
+    "q": "To learn a language ___ time.",
+    "options": [
+     "take",
+     "are take",
+     "takes",
+     "have take"
+    ],
+    "answer": 2,
+    "explain": "Subjek infinitive tunggal, takes. Bedanya, kata kerja mengikuti subjek intinya, bukan kata benda terdekat di frasa sesudahnya; pengecoh terdekat salah karena tertipu kata yang paling dekat dengan kata kerja."
+   },
+   {
+    "q": "What she said ___ true.",
+    "options": [
+     "is",
+     "are",
+     "were",
+     "have"
+    ],
+    "answer": 0,
+    "explain": "Klausa subjek tunggal, is. Bedanya, kata kerja mengikuti subjek intinya, bukan kata benda terdekat di frasa sesudahnya; pengecoh terdekat salah karena tertipu kata yang paling dekat dengan kata kerja."
+   },
+   {
+    "q": "Ten years ___ a long time.",
+    "options": [
+     "are",
+     "were",
+     "have",
+     "is"
+    ],
+    "answer": 3,
+    "explain": "Jangka waktu dianggap satu kesatuan. Bedanya, kata kerja mengikuti subjek intinya, bukan kata benda terdekat di frasa sesudahnya; pengecoh terdekat salah karena tertipu kata yang paling dekat dengan kata kerja."
+   },
+   {
+    "q": "Five kilometers ___ far to walk.",
+    "options": [
+     "are",
+     "were",
+     "is",
+     "have"
+    ],
+    "answer": 2,
+    "explain": "Jarak sebagai satu kesatuan. Bedanya, kata kerja mengikuti subjek intinya, bukan kata benda terdekat di frasa sesudahnya; pengecoh terdekat salah karena tertipu kata yang paling dekat dengan kata kerja."
+   },
+   {
+    "q": "The United States ___ a large country.",
+    "options": [
+     "are",
+     "is",
+     "were",
+     "have"
+    ],
+    "answer": 1,
+    "explain": "Nama negara tunggal. Bedanya, kata kerja mengikuti subjek intinya, bukan kata benda terdekat di frasa sesudahnya; pengecoh terdekat salah karena tertipu kata yang paling dekat dengan kata kerja."
+   },
+   {
+    "q": "Bread and butter ___ his breakfast.",
+    "options": [
+     "are",
+     "were",
+     "have",
+     "is"
+    ],
+    "answer": 3,
+    "explain": "Bread and butter satu menu kesatuan. Bedanya, kata kerja mengikuti subjek intinya, bukan kata benda terdekat di frasa sesudahnya; pengecoh terdekat salah karena tertipu kata yang paling dekat dengan kata kerja."
+   },
+   {
+    "q": "The teacher and the student ___ here.",
+    "options": [
+     "are",
+     "is",
+     "was",
+     "has"
+    ],
+    "answer": 0,
+    "explain": "Dua subjek dihubungkan and jadi jamak. Bedanya, kata kerja mengikuti subjek intinya, bukan kata benda terdekat di frasa sesudahnya; pengecoh terdekat salah karena tertipu kata yang paling dekat dengan kata kerja."
+   },
+   {
+    "q": "Neither the teacher nor the students ___ late.",
+    "options": [
+     "was",
+     "is",
+     "has",
+     "were"
+    ],
+    "answer": 3,
+    "explain": "Subjek terdekat students jamak. Bedanya, kata kerja mengikuti subjek intinya, bukan kata benda terdekat di frasa sesudahnya; pengecoh terdekat salah karena tertipu kata yang paling dekat dengan kata kerja."
+   },
+   {
+    "q": "Either the students or the teacher ___ responsible.",
+    "options": [
+     "are",
+     "is",
+     "were",
+     "have"
+    ],
+    "answer": 1,
+    "explain": "Subjek terdekat teacher tunggal. Bedanya, kata kerja mengikuti subjek intinya, bukan kata benda terdekat di frasa sesudahnya; pengecoh terdekat salah karena tertipu kata yang paling dekat dengan kata kerja."
+   },
+   {
+    "q": "The list of names ___ on the board.",
+    "options": [
+     "were",
+     "are",
+     "have been",
+     "is"
+    ],
+    "answer": 3,
+    "explain": "Subjeknya the list yang tunggal, bukan names yang hanya penjelas sesudah of. Jadi is, bukan are atau were yang mengikuti kata jamak terdekat."
+   },
+   {
+    "q": "The quality of these products ___ improved.",
+    "options": [
+     "has",
+     "have",
+     "were",
+     "are"
+    ],
+    "answer": 0,
+    "explain": "Subjek the quality tunggal, products hanya penjelas, jadi has improved. Have akan cocok bila subjeknya products, tetapi subjek sebenarnya quality."
+   },
+   {
+    "q": "Each of the answers ___ checked carefully.",
+    "options": [
+     "were",
+     "are",
+     "was",
+     "have"
+    ],
+    "answer": 2,
+    "explain": "Each selalu tunggal walau diikuti of the answers yang jamak, jadi was. Were dan are tertipu oleh kata answers di dekatnya."
+   },
+   {
+    "q": "Every one of the students ___ a locker.",
+    "options": [
+     "has",
+     "are",
+     "have",
+     "were"
+    ],
+    "answer": 0,
+    "explain": "Every one menekankan satu per satu sehingga tunggal dan memakai has. Have cocok untuk students sebagai kelompok, bukan untuk every one."
+   },
+   {
+    "q": "Neither of the two methods ___ perfect.",
+    "options": [
+     "have",
+     "were",
+     "is",
+     "are"
+    ],
+    "answer": 2,
+    "explain": "Neither of berarti tidak satu pun dari keduanya dan diperlakukan tunggal, jadi is. Are dan were mengikuti kesan jamak dari two methods."
+   },
+   {
+    "q": "One of my friends ___ in Canada.",
+    "options": [
+     "live",
+     "have lived",
+     "lives",
+     "are living"
+    ],
+    "answer": 2,
+    "explain": "Subjeknya one, bukan friends, jadi lives. Live dan are living akan benar bila subjeknya friends, tetapi one yang menentukan kata kerja."
+   },
+   {
+    "q": "The number of visitors ___ every year.",
+    "options": [
+     "are increasing",
+     "increase",
+     "have increased",
+     "increases"
+    ],
+    "answer": 3,
+    "explain": "The number of adalah subjek tunggal yang berarti jumlahnya, jadi increases. Beda dengan a number of yang berarti banyak dan memakai kata kerja jamak."
+   },
+   {
+    "q": "A number of visitors ___ waiting outside.",
+    "options": [
+     "are",
+     "was",
+     "has",
+     "is"
+    ],
+    "answer": 0,
+    "explain": "A number of berarti sejumlah atau banyak, jadi kata kerjanya jamak: are. Ini kebalikan the number of yang tunggal."
+   },
+   {
+    "q": "Half of the money ___ spent on books.",
+    "options": [
+     "are",
+     "was",
+     "were",
+     "have"
+    ],
+    "answer": 1,
+    "explain": "Half of diikuti money yang tidak terhitung, jadi tunggal was. Kata kerja mengikuti benda sesudah of pada pola pecahan seperti ini."
+   },
+   {
+    "q": "Most of the students ___ present today.",
+    "options": [
+     "was",
+     "is",
+     "has",
+     "are"
+    ],
+    "answer": 3,
+    "explain": "Most of diikuti students yang jamak terhitung, jadi are. Bila sesudahnya benda tak terhitung, kata kerjanya tunggal."
+   },
+   {
+    "q": "Some of the water ___ spilled.",
+    "options": [
+     "have",
+     "was",
+     "were",
+     "are"
+    ],
+    "answer": 1,
+    "explain": "Some of water, dan water tak terhitung, jadi was. Were dan are hanya untuk subjek jamak."
+   },
+   {
+    "q": "Two thirds of the cake ___ eaten.",
+    "options": [
+     "are",
+     "were",
+     "was",
+     "have"
+    ],
+    "answer": 2,
+    "explain": "Pecahan two thirds mengikuti cake yang dianggap satu kesatuan tak terhitung di sini, jadi was. Kata kerja ditentukan benda sesudah of, bukan pecahannya."
+   },
+   {
+    "q": "The majority of voters ___ the plan.",
+    "options": [
+     "has supported",
+     "support",
+     "is supporting",
+     "supports"
+    ],
+    "answer": 1,
+    "explain": "Majority of diikuti voters yang jamak dan maknanya para pemilih, jadi support. Supports akan cocok bila majority dipandang satu blok tunggal tanpa of voters."
+   },
+   {
+    "q": "The committee ___ its decision tomorrow.",
+    "options": [
+     "announce",
+     "are announcing",
+     "have announced",
+     "announces"
+    ],
+    "answer": 3,
+    "explain": "Committee sebagai satu kesatuan yang mengambil keputusan memakai kata kerja tunggal announces, sejalan dengan its. Announce dipakai bila anggota-anggotanya yang ditekankan."
+   },
+   {
+    "q": "The audience ___ clapping loudly.",
+    "options": [
+     "were",
+     "was",
+     "have",
+     "are"
+    ],
+    "answer": 1,
+    "explain": "Audience dipandang satu kelompok penonton dalam kalimat ini, jadi was. Dalam bahasa Inggris Amerika, kata benda kolektif umumnya tunggal bila bertindak sebagai kesatuan."
+   },
+   {
+    "q": "My trousers ___ too long.",
+    "options": [
+     "has",
+     "are",
+     "is",
+     "was"
+    ],
+    "answer": 1,
+    "explain": "Trousers adalah benda berpasangan yang selalu jamak, jadi are. Is dan was salah walau celananya hanya satu potong."
+   },
+   {
+    "q": "The scissors ___ on the desk.",
+    "options": [
+     "was",
+     "has",
+     "is",
+     "are"
+    ],
+    "answer": 3,
+    "explain": "Scissors selalu jamak secara gramatika, jadi are. Untuk tunggal harus memakai a pair of scissors is."
+   },
+   {
+    "q": "Economics ___ my favorite subject.",
+    "options": [
+     "were",
+     "have",
+     "is",
+     "are"
+    ],
+    "answer": 2,
+    "explain": "Economics sebagai nama mata pelajaran tunggal walau berakhiran -s, jadi is. Are tertipu oleh akhiran -s saja."
+   },
+   {
+    "q": "The measles ___ a serious disease.",
+    "options": [
+     "have",
+     "were",
+     "is",
+     "are"
+    ],
+    "answer": 2,
+    "explain": "Nama penyakit measles diperlakukan tunggal, jadi is. Akhiran -s pada nama penyakit tidak membuatnya jamak."
+   },
+   {
+    "q": "Athletics ___ popular at this school.",
+    "options": [
+     "are",
+     "were",
+     "have",
+     "is"
+    ],
+    "answer": 3,
+    "explain": "Athletics sebagai bidang olahraga tunggal, jadi is. Beda dengan athletes yang berarti para atlet dan jamak."
+   },
+   {
+    "q": "Five dollars ___ enough for lunch.",
+    "options": [
+     "is",
+     "are",
+     "have",
+     "were"
+    ],
+    "answer": 0,
+    "explain": "Jumlah uang five dollars dipandang satu jumlah, jadi is. Are dipakai bila lembaran uangnya yang dibicarakan satu-satu."
+   },
+   {
+    "q": "Three hours ___ enough for the trip.",
+    "options": [
+     "are",
+     "have",
+     "is",
+     "were"
+    ],
+    "answer": 2,
+    "explain": "Rentang waktu three hours dianggap satu kesatuan durasi, jadi is. Ini sama seperti ten years is a long time."
+   },
+   {
+    "q": "Reading and writing ___ essential skills.",
+    "options": [
+     "was",
+     "has",
+     "are",
+     "is"
+    ],
+    "answer": 2,
+    "explain": "Dua kegiatan berbeda yang digabung and menjadi subjek jamak, jadi are. Is hanya bila keduanya dianggap satu paket tunggal seperti bread and butter."
+   },
+   {
+    "q": "The singer and songwriter ___ performing tonight.",
+    "options": [
+     "is",
+     "are",
+     "have",
+     "were"
+    ],
+    "answer": 0,
+    "explain": "The singer and songwriter tanpa the kedua berarti satu orang dengan dua peran, jadi is. Bila the diulang, the singer and the songwriter, barulah dua orang dan are."
+   },
+   {
+    "q": "Each boy and girl ___ a uniform.",
+    "options": [
+     "wear",
+     "wears",
+     "have worn",
+     "are wearing"
+    ],
+    "answer": 1,
+    "explain": "Each di depan membuat subjek tunggal walau ada and, jadi wears. Wear akan cocok tanpa each, misalnya boys and girls wear."
+   },
+   {
+    "q": "Every teacher and student ___ invited.",
+    "options": [
+     "were",
+     "are",
+     "have",
+     "was"
+    ],
+    "answer": 3,
+    "explain": "Every membuat gabungan teacher and student diperlakukan satu per satu, jadi was. Were salah karena every mengalahkan kesan jamak dari and."
+   },
+   {
+    "q": "Neither the manager nor the workers ___ informed.",
+    "options": [
+     "has",
+     "were",
+     "was",
+     "is"
+    ],
+    "answer": 1,
+    "explain": "Pada neither-nor, kata kerja mengikuti subjek terdekat, yaitu workers yang jamak, jadi were. Was akan benar bila urutannya dibalik dan subjek terdekatnya tunggal."
+   },
+   {
+    "q": "Either the workers or the manager ___ responsible.",
+    "options": [
+     "is",
+     "have",
+     "were",
+     "are"
+    ],
+    "answer": 0,
+    "explain": "Pada either-or, subjek terdekat manager tunggal, jadi is. Are tertipu oleh workers yang lebih jauh dari kata kerja."
+   },
+   {
+    "q": "There ___ several reasons for this.",
+    "options": [
+     "are",
+     "is",
+     "was",
+     "has"
+    ],
+    "answer": 0,
+    "explain": "Sesudah there, kata kerja mengikuti subjek sebenarnya several reasons yang jamak, jadi are. Is hanya untuk subjek tunggal sesudah there."
+   },
+   {
+    "q": "There ___ a problem and two solutions.",
+    "options": [
+     "were",
+     "have",
+     "is",
+     "are"
+    ],
+    "answer": 2,
+    "explain": "Subjek pertama sesudah there adalah a problem yang tunggal, jadi is dalam pemakaian baku. Are sering terdengar lisan, tetapi bentuk tertulis yang rapi mengikuti unsur pertama."
+   },
+   {
+    "q": "What we need ___ more time.",
+    "options": [
+     "is",
+     "were",
+     "have",
+     "are"
+    ],
+    "answer": 0,
+    "explain": "Klausa what we need sebagai subjek dianggap satu hal, jadi is. Are tidak cocok walau need berbentuk dasar."
+   },
+   {
+    "q": "What the students need ___ more practice.",
+    "options": [
+     "are",
+     "is",
+     "were",
+     "have"
+    ],
+    "answer": 1,
+    "explain": "Subjeknya klausa what the students need, yaitu satu kebutuhan, jadi is. Students di dalam klausa tidak menentukan kata kerja utama."
+   },
+   {
+    "q": "Learning languages ___ patience.",
+    "options": [
+     "are requiring",
+     "have required",
+     "require",
+     "requires"
+    ],
+    "answer": 3,
+    "explain": "Gerund learning sebagai subjek tunggal, jadi requires. Require akan cocok untuk subjek jamak seperti languages saja."
+   },
+   {
+    "q": "To forgive ___ not always easy.",
+    "options": [
+     "are",
+     "have",
+     "were",
+     "is"
+    ],
+    "answer": 3,
+    "explain": "Infinitive to forgive sebagai subjek tunggal, jadi is. Are dan were hanya untuk subjek jamak."
+   },
+   {
+    "q": "That he passed the exam ___ everyone.",
+    "options": [
+     "surprised",
+     "have surprised",
+     "surprise",
+     "are surprising"
+    ],
+    "answer": 0,
+    "explain": "Klausa that he passed sebagai subjek tunggal dan kejadiannya lampau, jadi surprised. Surprise tanpa -d tidak cocok sebagai predikat lampau di sini."
+   },
+   {
+    "q": "The data ___ collected yesterday.",
+    "options": [
+     "have",
+     "are",
+     "were",
+     "was"
+    ],
+    "answer": 3,
+    "explain": "Dalam pemakaian umum data sebagai kumpulan informasi diperlakukan tak terhitung dan tunggal, jadi was. Were adalah pemakaian sangat formal yang makin jarang."
+   },
+   {
+    "q": "None of the money ___ returned.",
+    "options": [
+     "were",
+     "was",
+     "have",
+     "are"
+    ],
+    "answer": 1,
+    "explain": "None of diikuti money tak terhitung, jadi was. Kata kerja mengikuti benda sesudah of pada none of."
+   },
+   {
+    "q": "None of the students ___ absent today.",
+    "options": [
+     "is",
+     "are",
+     "has",
+     "was"
+    ],
+    "answer": 1,
+    "explain": "None of the students dalam pemakaian modern berarti tidak ada satu pun dari mereka dan kata kerja jamak are diterima baku. Is juga terdengar, tetapi are sejalan dengan students sebagai kelompok."
+   },
+   {
+    "q": "All of the information ___ useful.",
+    "options": [
+     "have",
+     "is",
+     "were",
+     "are"
+    ],
+    "answer": 1,
+    "explain": "Information tak terhitung, jadi all of the information memakai is. Are salah karena information tidak pernah jamak."
+   },
+   {
+    "q": "All of the books ___ on the shelf.",
+    "options": [
+     "was",
+     "are",
+     "is",
+     "has"
+    ],
+    "answer": 1,
+    "explain": "All of the books jamak terhitung, jadi are. Ini berlawanan dengan all of the information yang tunggal."
+   },
+   {
+    "q": "The teacher, together with her students, ___ going on a trip.",
+    "options": [
+     "is",
+     "were",
+     "are",
+     "have"
+    ],
+    "answer": 0,
+    "explain": "Frasa together with her students hanya penjelas, subjeknya the teacher tunggal, jadi is. Are tertipu oleh students di dekat kata kerja."
+   },
+   {
+    "q": "The students, along with their teacher, ___ going on a trip.",
+    "options": [
+     "is",
+     "has",
+     "was",
+     "are"
+    ],
+    "answer": 3,
+    "explain": "Subjeknya the students jamak, frasa along with their teacher tidak mengubahnya, jadi are. Is tertipu oleh teacher yang tunggal di dekatnya."
+   },
+   {
+    "q": "A box of chocolates ___ on the table.",
+    "options": [
+     "have",
+     "were",
+     "is",
+     "are"
+    ],
+    "answer": 2,
+    "explain": "Subjeknya a box tunggal, chocolates hanya isi penjelas, jadi is. Are mengikuti kata terdekat yang salah."
+   },
+   {
+    "q": "The price of the tickets ___ too high.",
+    "options": [
+     "were",
+     "is",
+     "have",
+     "are"
+    ],
+    "answer": 1,
+    "explain": "Subjek the price tunggal, tickets penjelas sesudah of, jadi is. Are akan benar bila subjeknya the tickets."
+   },
+   {
+    "q": "One of the books that ___ on the shelf is mine.",
+    "options": [
+     "is",
+     "was",
+     "are",
+     "has"
+    ],
+    "answer": 2,
+    "explain": "Klausa relatif that mengacu ke books yang jamak, jadi are, sedangkan kata kerja utama is mengacu ke one. Dua kata kerja ini punya subjek berbeda."
+   },
+   {
+    "q": "She is one of the students who ___ hard.",
+    "options": [
+     "study",
+     "studies",
+     "is studying",
+     "has studied"
+    ],
+    "answer": 0,
+    "explain": "Who mengacu ke the students yang jamak, jadi study. Studies akan benar untuk she is the only one of the students who studies."
+   },
+   {
+    "q": "The only one of the answers that ___ correct is B.",
+    "options": [
+     "is",
+     "were",
+     "are",
+     "have"
+    ],
+    "answer": 0,
+    "explain": "The only one membuat klausa relatif mengacu ke satu jawaban, jadi is. Are salah karena only one menekankan ketunggalan."
+   },
+   {
+    "q": "Nobody in the classes ___ the answer.",
+    "options": [
+     "knows",
+     "have known",
+     "are knowing",
+     "know"
+    ],
+    "answer": 0,
+    "explain": "Nobody selalu tunggal walau diikuti classes yang jamak, jadi knows. Know tertipu oleh kata classes."
+   },
+   {
+    "q": "Somebody ___ left a bag here.",
+    "options": [
+     "have",
+     "are",
+     "were",
+     "has"
+    ],
+    "answer": 3,
+    "explain": "Somebody tunggal, jadi has left. Have hanya untuk subjek jamak atau I dan you."
+   },
+   {
+    "q": "Everybody in the office ___ busy today.",
+    "options": [
+     "were",
+     "are",
+     "is",
+     "have"
+    ],
+    "answer": 2,
+    "explain": "Everybody tunggal walau maknanya banyak orang, jadi is. Are salah karena everybody secara gramatika tunggal."
+   },
+   {
+    "q": "The collection of rare coins ___ displayed in the main hall.",
+    "options": [
+     "are",
+     "is",
+     "were",
+     "have"
+    ],
+    "answer": 1,
+    "explain": "Subjek inti adalah collection yang tunggal, jadi is yang benar. Are dan were tertipu oleh coins yang jamak tetapi hanya bagian dari frasa of."
+   },
+   {
+    "q": "Each of the committee members ___ a vote.",
+    "options": [
+     "have",
+     "are",
+     "has",
+     "were"
+    ],
+    "answer": 2,
+    "explain": "Each selalu tunggal walau diikuti members yang jamak, jadi has yang benar. Have salah karena kata kerja mengikuti each, bukan kata benda terdekat."
+   },
+   {
+    "q": "Neither the captain nor the players ___ ready yet.",
+    "options": [
+     "are",
+     "is",
+     "was",
+     "has"
+    ],
+    "answer": 0,
+    "explain": "Dalam neither ... nor, kata kerja mengikuti subjek terdekat, yaitu players yang jamak, jadi are. Is dan was akan cocok bila subjek terdekatnya tunggal."
+   },
+   {
+    "q": "Either the documents or the report ___ missing.",
+    "options": [
+     "are",
+     "were",
+     "have",
+     "is"
+    ],
+    "answer": 3,
+    "explain": "Dalam either ... or, subjek terdekat adalah report yang tunggal, jadi is. Are tertipu oleh documents yang lebih jauh dari kata kerja."
+   },
+   {
+    "q": "The majority of the information ___ accurate.",
+    "options": [
+     "are",
+     "is",
+     "were",
+     "have"
+    ],
+    "answer": 1,
+    "explain": "Information tidak dapat dihitung dan diperlakukan tunggal, jadi is yang benar. Are salah karena majority di sini merujuk pada massa informasi, bukan orang atau benda jamak."
+   },
+   {
+    "q": "Two-thirds of the students ___ passed the test.",
+    "options": [
+     "has",
+     "is",
+     "have",
+     "was"
+    ],
+    "answer": 2,
+    "explain": "Pecahan two-thirds merujuk pada students yang jamak, jadi have yang benar. Has akan dipakai bila pecahan itu merujuk pada benda tunggal atau tidak dapat dihitung."
+   },
+   {
+    "q": "A pair of shoes ___ by the door.",
+    "options": [
+     "is",
+     "are",
+     "were",
+     "have"
+    ],
+    "answer": 0,
+    "explain": "Subjek inti adalah pair yang tunggal, jadi is yang benar. Are tertipu oleh shoes, padahal shoes berada dalam frasa of sesudah pair."
+   },
+   {
+    "q": "The police ___ (choose the best form) investigating the case.",
+    "options": [
+     "is",
+     "was",
+     "has",
+     "are"
+    ],
+    "answer": 3,
+    "explain": "Police diperlakukan sebagai jamak dalam bahasa Inggris, jadi are yang benar. Is dan was salah karena police tidak mempunyai bentuk tunggal dengan makna petugas kepolisian."
+   },
+   {
+    "q": "Linguistics ___ the study of language.",
+    "options": [
+     "are",
+     "is",
+     "were",
+     "have"
+    ],
+    "answer": 1,
+    "explain": "Linguistics adalah nama bidang ilmu dan diperlakukan tunggal, jadi is. Akhiran -s pada linguistics tidak membuatnya jamak."
+   },
+   {
+    "q": "The furniture in these rooms ___ new.",
+    "options": [
+     "are",
+     "were",
+     "is",
+     "have"
+    ],
+    "answer": 2,
+    "explain": "Furniture adalah kata benda tidak dapat dihitung dan tunggal, jadi is. Are tertipu oleh rooms yang jamak dalam frasa sesudah subjek."
+   },
+   {
+    "q": "Every book and magazine ___ catalogued in the system.",
+    "options": [
+     "is",
+     "are",
+     "were",
+     "have"
+    ],
+    "answer": 0,
+    "explain": "Every membuat rangkaian book and magazine diperlakukan tunggal, jadi is. Are akan benar tanpa every bila dua benda itu dipandang sebagai subjek jamak biasa."
+   },
+   {
+    "q": "The teacher, in addition to the students, ___ attending the ceremony.",
+    "options": [
+     "are",
+     "were",
+     "have",
+     "is"
+    ],
+    "answer": 3,
+    "explain": "Frasa in addition to the students hanya tambahan, jadi subjeknya tetap teacher yang tunggal. Karena itu is benar, bukan are yang tertipu oleh students."
+   },
+   {
+    "q": "The students, in addition to the teacher, ___ attending the ceremony.",
+    "options": [
+     "is",
+     "are",
+     "was",
+     "has"
+    ],
+    "answer": 1,
+    "explain": "Subjek inti adalah students yang jamak, sedangkan in addition to the teacher hanya tambahan. Jadi are benar dan is salah karena mengikuti kata tambahan."
+   },
+   {
+    "q": "There ___ a pen and two notebooks on the desk.",
+    "options": [
+     "are",
+     "were",
+     "is",
+     "have"
+    ],
+    "answer": 2,
+    "explain": "Dalam pola there, kata kerja formal mengikuti benda pertama sesudahnya, yaitu a pen yang tunggal, jadi is. Are akan cocok bila benda pertama yang disebut berbentuk jamak."
+   },
+   {
+    "q": "There ___ two notebooks and a pen on the desk.",
+    "options": [
+     "are",
+     "is",
+     "was",
+     "has"
+    ],
+    "answer": 0,
+    "explain": "Benda pertama sesudah there adalah two notebooks yang jamak, jadi are yang benar. Is tertipu oleh a pen yang disebut belakangan."
+   },
+   {
+    "q": "What matters most ___ honesty.",
+    "options": [
+     "are",
+     "were",
+     "have",
+     "is"
+    ],
+    "answer": 3,
+    "explain": "Klausa what matters most berfungsi sebagai subjek tunggal, jadi is. Are salah karena what di sini merujuk pada satu hal yang paling penting."
+   },
+   {
+    "q": "Collecting stamps ___ his favorite hobby.",
+    "options": [
+     "are",
+     "is",
+     "were",
+     "have"
+    ],
+    "answer": 1,
+    "explain": "Frasa gerund collecting stamps adalah satu kegiatan sebagai subjek, jadi is. Are salah karena stamps jamak tetapi bukan subjek inti kalimat."
+   },
+   {
+    "q": "To travel alone ___ courage.",
+    "options": [
+     "require",
+     "are requiring",
+     "requires",
+     "have required"
+    ],
+    "answer": 2,
+    "explain": "Frasa infinitive to travel alone adalah subjek tunggal, jadi requires. Require berbentuk jamak atau dasar dan tidak cocok dengan subjek tunggal itu."
+   },
+   {
+    "q": "That the plan succeeded ___ everyone.",
+    "options": [
+     "surprised",
+     "surprise",
+     "are surprising",
+     "have surprised"
+    ],
+    "answer": 0,
+    "explain": "Klausa that the plan succeeded adalah subjek tunggal, jadi surprised yang benar. Surprise tidak cocok sebagai kata kerja lampau untuk subjek klausa tersebut."
+   },
+   {
+    "q": "The criteria ___ clearly stated in the guide.",
+    "options": [
+     "is",
+     "was",
+     "has",
+     "are"
+    ],
+    "answer": 3,
+    "explain": "Criteria adalah bentuk jamak dari criterion, jadi are yang benar. Is akan dipakai untuk criterion yang tunggal."
+   },
+   {
+    "q": "This phenomenon ___ further study.",
+    "options": [
+     "require",
+     "requires",
+     "are requiring",
+     "have required"
+    ],
+    "answer": 1,
+    "explain": "Phenomenon adalah bentuk tunggal, jadi requires. Require akan cocok untuk phenomena yang jamak."
+   },
+   {
+    "q": "These phenomena ___ difficult to explain.",
+    "options": [
+     "is",
+     "was",
+     "are",
+     "has"
+    ],
+    "answer": 2,
+    "explain": "Phenomena adalah bentuk jamak, jadi are yang benar. Is salah karena these juga menandai subjek jamak."
+   },
+   {
+    "q": "The analysis of the results ___ complete.",
+    "options": [
+     "is",
+     "are",
+     "were",
+     "have"
+    ],
+    "answer": 0,
+    "explain": "Subjek inti adalah analysis yang tunggal, jadi is. Are tertipu oleh results yang jamak dalam frasa of."
+   },
+   {
+    "q": "Analyses of the samples ___ conducted last week.",
+    "options": [
+     "was",
+     "is",
+     "has",
+     "were"
+    ],
+    "answer": 3,
+    "explain": "Analyses adalah bentuk jamak dari analysis, jadi were yang benar. Was akan dipakai untuk analysis yang tunggal."
+   },
+   {
+    "q": "A number of applicants ___ qualified for the job.",
+    "options": [
+     "is",
+     "are",
+     "was",
+     "has"
+    ],
+    "answer": 1,
+    "explain": "A number of berarti banyak dan diikuti subjek jamak applicants, jadi are. Is akan dipakai dalam pola the number of yang merujuk pada jumlahnya."
+   },
+   {
+    "q": "The number of applicants ___ risen this year.",
+    "options": [
+     "have",
+     "are",
+     "has",
+     "were"
+    ],
+    "answer": 2,
+    "explain": "The number merujuk pada jumlah sebagai satu angka tunggal, jadi has. Have tertipu oleh applicants yang jamak sesudah of."
+   },
+   {
+    "q": "Half of the bread ___ stale.",
+    "options": [
+     "is",
+     "are",
+     "were",
+     "have"
+    ],
+    "answer": 0,
+    "explain": "Half merujuk pada bread yang tidak dapat dihitung, jadi is. Are akan dipakai bila half merujuk pada benda jamak yang dapat dihitung."
+   },
+   {
+    "q": "Half of the loaves ___ stale.",
+    "options": [
+     "is",
+     "was",
+     "has",
+     "are"
+    ],
+    "answer": 3,
+    "explain": "Half merujuk pada loaves yang jamak, jadi are yang benar. Is akan cocok untuk half of the bread yang tidak dapat dihitung."
+   },
+   {
+    "q": "Most of the work ___ finished.",
+    "options": [
+     "are",
+     "is",
+     "were",
+     "have"
+    ],
+    "answer": 1,
+    "explain": "Work adalah kata benda tidak dapat dihitung, jadi most of the work diperlakukan tunggal dengan is. Are salah karena work tidak berbentuk jamak dalam makna pekerjaan ini."
+   },
+   {
+    "q": "Most of the tasks ___ finished.",
+    "options": [
+     "is",
+     "was",
+     "are",
+     "has"
+    ],
+    "answer": 2,
+    "explain": "Most merujuk pada tasks yang jamak, jadi are yang benar. Is akan dipakai bila most merujuk pada benda tunggal atau tidak dapat dihitung."
+   },
+   {
+    "q": "None of the equipment ___ damaged in the fire.",
+    "options": [
+     "was",
+     "were",
+     "are",
+     "have"
+    ],
+    "answer": 0,
+    "explain": "Equipment tidak dapat dihitung dan tunggal, jadi none of the equipment memakai was. Were akan cocok bila none merujuk pada benda jamak."
+   },
+   {
+    "q": "None of the machines ___ damaged in the fire.",
+    "options": [
+     "was",
+     "is",
+     "has",
+     "were"
+    ],
+    "answer": 3,
+    "explain": "None di sini merujuk pada machines yang jamak, jadi were yang benar. Was akan lebih cocok bila none merujuk pada satu benda atau massa tunggal."
+   },
+   {
+    "q": "Each student and teacher ___ an ID card.",
+    "options": [
+     "have",
+     "has",
+     "are",
+     "were"
+    ],
+    "answer": 1,
+    "explain": "Each membuat student and teacher diperlakukan sebagai subjek tunggal, jadi has. Have akan benar untuk rangkaian jamak tanpa each."
+   },
+   {
+    "q": "Bread and butter ___ served for breakfast.",
+    "options": [
+     "are",
+     "were",
+     "is",
+     "have"
+    ],
+    "answer": 2,
+    "explain": "Bread and butter dipandang sebagai satu hidangan, jadi is yang benar. Are akan dipakai bila keduanya disebut sebagai dua benda terpisah."
+   },
+   {
+    "q": "The singer and composer ___ arriving tonight.",
+    "options": [
+     "is",
+     "are",
+     "were",
+     "have"
+    ],
+    "answer": 0,
+    "explain": "The singer and composer tanpa the kedua merujuk pada satu orang dengan dua peran, jadi is. Are akan benar bila ada dua orang berbeda."
+   },
+   {
+    "q": "The singer and the composer ___ arriving tonight.",
+    "options": [
+     "is",
+     "was",
+     "has",
+     "are"
+    ],
+    "answer": 3,
+    "explain": "Pengulangan the menunjukkan singer dan composer adalah dua orang, jadi are. Is akan cocok bila kedua peran itu milik satu orang yang sama."
+   },
+   {
+    "q": "Ten dollars ___ the price of the ticket.",
+    "options": [
+     "are",
+     "is",
+     "were",
+     "have"
+    ],
+    "answer": 1,
+    "explain": "Ten dollars dipandang sebagai satu jumlah uang, jadi is yang benar. Are akan dipakai bila dolar-dolar itu dibicarakan sebagai benda terpisah."
+   },
+   {
+    "q": "Twenty minutes ___ enough time for the quiz.",
+    "options": [
+     "are",
+     "were",
+     "is",
+     "have"
+    ],
+    "answer": 2,
+    "explain": "Twenty minutes dipandang sebagai satu rentang waktu, jadi is. Are salah karena jumlah waktu sebagai kesatuan diperlakukan tunggal."
+   },
+   {
+    "q": "The United Nations ___ headquartered in New York.",
+    "options": [
+     "is",
+     "are",
+     "were",
+     "have"
+    ],
+    "answer": 0,
+    "explain": "The United Nations adalah nama satu organisasi, jadi is yang benar. Nations berbentuk jamak tetapi nama organisasinya diperlakukan tunggal."
+   },
+   {
+    "q": "The Philippines ___ an archipelago in Southeast Asia.",
+    "options": [
+     "are",
+     "were",
+     "have",
+     "is"
+    ],
+    "answer": 3,
+    "explain": "The Philippines adalah nama satu negara, jadi is yang benar. Are tertipu oleh akhiran jamak pada nama negara tersebut."
+   },
+   {
+    "q": "My glasses ___ on the desk.",
+    "options": [
+     "is",
+     "are",
+     "was",
+     "has"
+    ],
+    "answer": 1,
+    "explain": "Glasses sebagai alat bantu penglihatan diperlakukan jamak, jadi are. Is akan dipakai dalam pola a pair of glasses karena pair tunggal."
+   },
+   {
+    "q": "This pair of glasses ___ expensive.",
+    "options": [
+     "are",
+     "were",
+     "is",
+     "have"
+    ],
+    "answer": 2,
+    "explain": "Subjek inti adalah pair yang tunggal, jadi is. Are tertipu oleh glasses yang jamak dalam frasa of."
+   },
+   {
+    "q": "The jury ___ reached its verdict.",
+    "options": [
+     "has",
+     "have",
+     "are",
+     "were"
+    ],
+    "answer": 0,
+    "explain": "Kata its menunjukkan jury dipandang sebagai satu kesatuan, jadi has yang benar. Have akan memberi kesan anggota juri bertindak terpisah dan tidak selaras dengan its."
+   },
+   {
+    "q": "The children, together with their mother, ___ waiting outside.",
+    "options": [
+     "is",
+     "was",
+     "has",
+     "are"
+    ],
+    "answer": 3,
+    "explain": "Subjek inti adalah children yang jamak, sedangkan together with their mother hanya tambahan. Jadi are benar dan is salah karena mengikuti frasa tambahan."
+   },
+   {
+    "q": "One of the students who ___ late was asked to wait.",
+    "options": [
+     "was",
+     "were",
+     "is",
+     "has"
+    ],
+    "answer": 1,
+    "explain": "Who merujuk pada students yang jamak dalam one of the students who, jadi were. Was akan benar dalam pola the only one of the students who."
+   },
+   {
+    "q": "The only one of the students who ___ late was asked to wait.",
+    "options": [
+     "were",
+     "are",
+     "was",
+     "have"
+    ],
+    "answer": 2,
+    "explain": "The only one membuat who merujuk pada satu siswa, jadi was yang benar. Were akan dipakai tanpa only karena who merujuk pada students."
+   },
+   {
+    "q": "A box of tools ___ missing from the garage.",
+    "options": [
+     "is",
+     "are",
+     "were",
+     "have"
+    ],
+    "answer": 0,
+    "explain": "Subjek inti adalah box yang tunggal, jadi is. Are tertipu oleh tools yang jamak dalam frasa of."
+   },
+   {
+    "q": "Boxes of tools ___ missing from the garage.",
+    "options": [
+     "is",
+     "was",
+     "has",
+     "are"
+    ],
+    "answer": 3,
+    "explain": "Subjek inti adalah boxes yang jamak, jadi are yang benar. Is akan dipakai untuk a box yang tunggal."
+   },
+   {
+    "q": "Either of these answers ___ acceptable.",
+    "options": [
+     "are",
+     "is",
+     "were",
+     "have"
+    ],
+    "answer": 1,
+    "explain": "Either berarti salah satu dari dua dan diperlakukan tunggal, jadi is. Are tertipu oleh answers yang jamak sesudah of."
+   },
+   {
+    "q": "Neither of these answers ___ acceptable.",
+    "options": [
+     "are",
+     "were",
+     "is",
+     "have"
+    ],
+    "answer": 2,
+    "explain": "Neither of berarti tidak satu pun dan diperlakukan tunggal dalam pola formal, jadi is. Are salah karena answers bukan subjek inti kalimat."
+   }
+  ]
+ }
+}

@@ -1,0 +1,716 @@
+{
+  "id": "dasar-reading-utama",
+  "section": "Reading Dasar",
+  "title": "Reading: Ide Utama & Detail",
+  "subtitle": "Menemukan gagasan utama, detail pendukung, struktur organisasi, dan ringkasan bacaan akademik",
+  "minutes": 25,
+  "lesson": {
+    "intro": "Bacaan akademik TOEFL selalu punya satu gagasan utama yang didukung detail. Keterampilan dasarnya adalah membedakan inti bacaan dari contoh, lalu membuktikan jawaban dengan kalimat di teks, bukan dengan pengetahuan umum.",
+    "points": [
+      {
+        "h": "Ide utama adalah payung bacaan",
+        "body": "Ide utama mencakup seluruh paragraf, bukan hanya satu contoh. Uji dengan bertanya: apakah kalimat ini masih benar untuk paragraf pertama sampai terakhir? Bila hanya cocok untuk satu paragraf, itu detail, bukan ide utama.",
+        "example": "Mangroves protect coasts and wildlife, but they are threatened."
+      },
+      {
+        "h": "Detail dicari dengan kata kunci",
+        "body": "Untuk soal detail, ambil kata kunci dari pertanyaan, cari kata itu atau sinonimnya di bacaan, lalu baca kalimat sebelum dan sesudahnya. Jawaban benar biasanya parafrase, bukan salinan persis kalimat teks.",
+        "example": "Why do mangroves have pores? Because the ground contains little oxygen."
+      },
+      {
+        "h": "Pengecoh sering terlalu mutlak atau terbalik",
+        "body": "Opsi dengan always, only, never, atau completely sering salah bila teks memakai usually, often, atau may. Pengecoh lain membalik sebab-akibat atau mengambil detail benar tetapi tidak menjawab pertanyaan.",
+        "example": "Sleep usually helps memory. It does not always preserve every detail."
+      },
+      {
+        "h": "Kenali struktur organisasi",
+        "body": "Perhatikan urutan ide: sebab-akibat, kronologis, masalah-solusi, atau manfaat lalu ancaman. Kata penghubung seperti however, therefore, first, dan finally adalah petunjuk struktur yang dipakai soal organisasi.",
+        "example": "First the island grows underwater. Finally, it rises above the waves."
+      },
+      {
+        "h": "Ringkasan hanya memuat ide besar",
+        "body": "Ringkasan yang benar menggabungkan ide utama tiap paragraf tanpa contoh kecil, angka rinci, atau informasi baru. Buang opsi yang hanya menyebut satu detail menarik atau yang bertentangan dengan kesimpulan bacaan.",
+        "example": "Currents connect the oceans and influence climate and fisheries."
+      }
+    ],
+    "tips": [
+      "Baca pertanyaan ide utama terakhir bila ragu: jawab soal detail dulu, pemahamanmu tentang bacaan akan terbentuk sendiri.",
+      "Coret opsi yang bertentangan dengan teks sebelum memilih; biasanya dua opsi gugur dengan cepat.",
+      "Jangan memilih opsi hanya karena kata-katanya sama persis dengan bacaan; pengecoh sering menyalin kata teks tetapi mengubah maknanya."
+    ],
+    "comparisons": [
+      {
+        "title": "Ide utama vs detail",
+        "left": "Ide utama: Trees can help cool hot cities.",
+        "right": "Detail: A park may feel cooler than a parking lot.",
+        "note": "Ide utama mencakup seluruh bacaan, detail hanya satu bukti pendukung di satu paragraf."
+      },
+      {
+        "title": "Parafrase benar vs salinan pengecoh",
+        "left": "Benar: Protected bacteria survive and multiply.",
+        "right": "Pengecoh: Sensitive bacteria multiply fastest during treatment.",
+        "note": "Jawaban benar mengubah kata tetapi menjaga makna; pengecoh menyalin kata teks lalu membalik maknanya."
+      },
+      {
+        "title": "Struktur kronologis vs masalah-solusi",
+        "left": "Kronologis: first, then, over thousands of years, eventually",
+        "right": "Masalah-solusi: cities overheat; trees provide shade and cooling",
+        "note": "Kronologis mengikuti urutan waktu, sedangkan masalah-solusi mulai dari kesulitan lalu menawarkan cara mengatasinya."
+      },
+      {
+        "title": "Ringkasan vs contoh",
+        "left": "Ringkasan: Trade routes carried goods, ideas, and risks.",
+        "right": "Contoh: Silk, glass, and spices moved between cities.",
+        "note": "Ringkasan memuat gagasan besar semua paragraf; contoh hanya menyebut sebagian barang dari satu paragraf."
+      }
+    ]
+  },
+  "test": {
+    "kind": "reading",
+    "instructions": "Baca setiap bacaan dengan cermat, lalu jawab langsung berdasarkan isi bacaan. Pilih satu jawaban terbaik untuk tiap soal.",
+    "passages": [
+      {
+        "title": "Mangroves Between Land and Sea",
+        "text": "Mangrove forests grow where rivers meet the sea and where salty water covers the mud twice each day. Their trees have roots that rise above the surface like bent knees. These roots slow down waves, trap soil, and give young fish a sheltered place to hide from larger predators. Because the ground contains little oxygen, many mangroves also breathe through small pores in their roots.\n\nPeople living near the coast benefit from these forests in direct ways. A wide belt of mangroves can reduce the force of storm waves before they reach houses and farms. Fallen leaves feed tiny organisms, which in turn support shrimp, crabs, and fish that local families catch and sell. Mangroves also store large amounts of carbon in their wood and in the deep mud below them.\n\nDespite their value, mangroves are often cleared for shrimp ponds, ports, and new housing. When the trees disappear, coastlines erode faster and nursery areas for fish are lost. Restoration projects therefore replant native species and protect natural water flow. Scientists warn, however, that planting alone is not enough. Young trees survive best when the tides, mud, and salt levels resemble the conditions of a healthy natural forest."
+      },
+      {
+        "title": "Sleep and the Making of Memory",
+        "text": "During the day, the brain receives far more information than it can keep. A student may hear new words, see diagrams, and solve problems, yet only some of these experiences become lasting memories. Research on sleep suggests that the night is not simply a period of rest. While a person sleeps, the brain quietly sorts and strengthens selected traces from the day.\n\nIn one common experiment, volunteers learn pairs of words in the evening. Some then sleep, while others stay awake for the same number of hours. The next morning, the group that slept usually remembers more pairs, especially when their sleep included long periods of deep, slow-wave sleep. Brain recordings during this stage show patterns that resemble activity from the original learning session, as if the material were being replayed.\n\nSleep does not preserve everything equally. Emotional events and information that people expect to need later are often remembered better than neutral details. Regular short naps can also help, although they do not fully replace a complete night of sleep. For students, the practical lesson is clear. Studying in several sessions and sleeping well before an examination supports memory more reliably than studying all night without rest."
+      },
+      {
+        "title": "How Volcanic Islands Are Born",
+        "text": "Some islands begin deep below the ocean, far from any continent. Hot rock rises from inside the Earth and melts as pressure falls near the surface. This molten rock, called magma, may break through cracks in the ocean floor. When it meets cold seawater, it hardens quickly, building layers of dark volcanic rock over many eruptions.\n\nAt first, the growing mountain remains underwater, and only its shape on sonar maps reveals its presence. If eruptions continue, the summit may finally rise above the waves, producing steam, ash, and new black beaches. Rain then collects in low areas, seeds arrive on wind or in bird droppings, and insects and plants slowly colonize the bare ground. Over thousands of years, soil forms and forests may cover the slopes.\n\nNot every volcanic island keeps growing. When the hot spot below it moves away, eruptions stop, and rain and waves begin to wear the island down. It may shrink, sink, and eventually become a flat-topped underwater mountain. The Hawaiian Islands illustrate different stages of this process, from active volcanoes on the youngest island to older, deeply eroded islands farther along the chain."
+      },
+      {
+        "title": "Roads That Connected Ancient Cities",
+        "text": "Long before modern highways, merchants moved goods along networks of paths that linked distant cities. In Central Asia, routes later called the Silk Road carried silk, glass, spices, metal objects, and ideas between China, Persia, and the Mediterranean world. Few travelers completed the entire journey. Instead, goods changed hands many times, passing from one local trader to the next.\n\nThese routes were not single smooth roads. They were webs of desert tracks, mountain passes, river crossings, and oasis towns where caravans could find water and food. Political stability mattered greatly. When large empires protected the roads and maintained resting stations, trade increased and cities grew rich. When wars broke out or taxes became too heavy, merchants searched for safer routes or turned to travel by sea.\n\nThe exchange was never only about luxury products. Paper-making techniques, musical instruments, religious beliefs, astronomical knowledge, and new crops also moved along the routes. Diseases traveled as well, sometimes spreading faster than goods. Historians therefore describe the Silk Road not as one road at all, but as a changing system of connections that linked societies while also exposing them to new risks."
+      },
+      {
+        "title": "The Quiet Work of Honeybees",
+        "text": "A honeybee colony may contain tens of thousands of workers, yet it operates without a single leader giving orders. Each bee responds to chemical signals, touch, and the behavior of nearby bees. Young workers clean cells and feed larvae inside the hive. Older workers guard the entrance or fly out to collect nectar, pollen, and water from flowers.\n\nWhen a forager finds a rich source of nectar, she returns and performs a waggle dance on the comb. The direction of the dance relates to the position of the sun, while its duration gives information about distance. Other bees follow the dancer closely and then leave the hive to search in the indicated area. This communication allows the colony to direct many workers toward the best flowers available.\n\nHoneybees also provide a service that farmers depend on. As bees move from flower to flower, pollen sticks to their bodies and is carried to other plants, making fertilization possible. Many fruits, nuts, and vegetables produce larger harvests when bees are present. Pesticides, disease, and loss of wild flowers threaten colonies, so planting diverse flowers and reducing chemical use can help protect both bees and crops."
+      },
+      {
+        "title": "Trees in the Hot City",
+        "text": "Cities are often several degrees warmer than the countryside around them. Roads and roofs absorb sunlight during the day and release heat slowly at night. Tall buildings can block cooling winds, while engines and air conditioners add still more heat. This pattern, known as the urban heat island, raises energy use and can make heat waves dangerous, especially for older residents.\n\nStreet trees reduce this problem in two main ways. Their leaves provide shade, so pavements and walls absorb less sunlight. Trees also release water vapor through tiny openings in their leaves, a process that cools the surrounding air much as sweat cools human skin. A park with mature trees may feel noticeably cooler than a nearby open parking lot on a summer afternoon.\n\nPlanting trees is not simply a matter of putting seedlings in any empty space. Species must suit the local climate, roots need room to grow, and young trees require water during their first years. Poorly chosen trees can damage sidewalks or suffer from disease. Cities that plan carefully, however, gain cleaner air, quieter streets, habitat for birds, and cooler neighborhoods at the same time."
+      },
+      {
+        "title": "Rivers in the Ocean",
+        "text": "Ocean water does not sit still. Large currents move like slow rivers through the seas, carrying warm water toward the poles and cold water back toward the equator. Surface currents are driven mainly by wind, while the rotation of the Earth bends their paths. The Gulf Stream, for example, carries warm water from the Gulf of Mexico along the east coast of North America and across the Atlantic.\n\nThese currents shape climates far from the equator. Western Europe is milder in winter than other regions at similar latitudes, partly because warm Atlantic water releases heat into the air. Cold currents have the opposite effect. Along the western coast of South America, cold water rising from the deep brings nutrients that support enormous numbers of fish, even though the nearby land is very dry.\n\nDeep below the surface, another circulation moves much more slowly. Cold, salty water sinks near the poles and travels along the ocean floor, returning to the surface centuries later. This deep movement carries oxygen and nutrients around the planet. Scientists monitor both surface and deep currents because changes in their strength could alter rainfall, sea level, fisheries, and regional temperatures."
+      },
+      {
+        "title": "How Children Learn Two Languages",
+        "text": "Many children grow up hearing two languages at home, at school, or in their neighborhood. Parents sometimes worry that this will confuse the child or delay speech. Studies generally find a different result. Bilingual children may know fewer words in each single language than monolingual children of the same age, but when words from both languages are counted together, their total vocabulary is often similar.\n\nChildren also learn early when to use each language. A toddler may speak one language with a grandmother and another with a teacher, and may mix words within a sentence when a needed word is missing. Such mixing is normal and usually follows the grammar rules of at least one of the languages. It does not mean that the child cannot tell the two systems apart.\n\nLearning two languages can bring lasting advantages, including easier communication with family members and access to more books, jobs, and communities. Some studies also link bilingual experience with stronger attention control, although the size of this effect is debated. What matters most is rich, regular interaction. Children need people who talk, read, and play with them in each language, not merely background television."
+      },
+      {
+        "title": "Bacteria Learn to Resist Medicine",
+        "text": "Antibiotics transformed medicine by making many once-deadly bacterial infections treatable. A drug may kill bacteria by damaging their cell walls, blocking protein production, or preventing them from copying their DNA. When a patient takes an antibiotic, most susceptible bacteria die, and the immune system can clear the remaining infection. For decades, new drugs appeared faster than serious resistance problems.\n\nResistance develops through natural selection. In a large population of bacteria, a few cells may already carry genes that protect them from a drug. Those cells survive treatment and multiply, while sensitive cells disappear. Bacteria can also share resistance genes with neighbors, even across different species. Misuse of antibiotics, such as taking them for viral colds or stopping a prescribed course without medical advice, increases the chance that resistant cells will spread.\n\nHospitals and farms both play a role in controlling resistance. Doctors can test which drug works against a specific infection instead of prescribing broad medicines automatically. Farmers can reduce routine antibiotic use in healthy animals, and everyone can lower infection rates through hand washing and vaccination. New antibiotics are still needed, but preserving the power of existing drugs is equally important for future patients."
+      },
+      {
+        "title": "Terraces That Hold the Mountain",
+        "text": "On steep hillsides, heavy rain can wash away soil before crops have a chance to grow. For centuries, farmers in parts of Asia, Africa, and South America have solved this problem by cutting flat steps into slopes. These terraces slow the flow of water, trap soil, and create level fields where rice, maize, potatoes, or vegetables can be planted safely.\n\nBuilding a terrace requires careful knowledge of the land. Stone or earth walls must hold back the soil, and channels must guide excess water away without breaking the walls. In wet regions, flooded rice terraces also store water and provide habitat for fish and frogs. Families often maintain the same terraces for generations, repairing walls after storms and sharing water according to local rules.\n\nTerraces can fail when labor becomes scarce or when intense storms exceed their design. Young people who move to cities may leave fields untended, and broken walls can trigger erosion downhill. Yet many communities now see terraces as valuable heritage as well as farmland. They protect watersheds, preserve local crop varieties, and show how patient engineering can make difficult landscapes productive for centuries."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What is the main idea of the passage about mangroves?",
+        "options": [
+          "Mangroves protect coasts and wildlife, but they are threatened and need careful restoration.",
+          "Shrimp ponds are the best use of coastal land.",
+          "Young fish hide from predators in deep ocean water.",
+          "Mangrove trees grow only in salty water."
+        ],
+        "answer": 0,
+        "explain": "Bacaan membahas fungsi mangrove bagi pantai, ikan, dan karbon, lalu ancaman penebangan serta syarat pemulihan. Opsi D hanya detail tempat tumbuh, sedangkan C justru bertentangan dengan isi bacaan.",
+        "passage": 0
+      },
+      {
+        "q": "According to the passage, why do many mangroves have pores in their roots?",
+        "options": [
+          "To attract young fish",
+          "To breathe in ground with little oxygen",
+          "To release salt into the mud",
+          "To trap soil carried by rivers"
+        ],
+        "answer": 1,
+        "explain": "Paragraf pertama menyatakan tanah mengandung sedikit oksigen sehingga mangrove bernapas melalui pori kecil di akar. Opsi D adalah fungsi akar menahan tanah, bukan fungsi pori.",
+        "passage": 0
+      },
+      {
+        "q": "What happens when mangroves are cleared, according to the passage?",
+        "options": [
+          "More carbon is stored in deep mud.",
+          "Shrimp and crabs increase in number.",
+          "Coastlines erode faster and fish nursery areas are lost.",
+          "Storm waves become weaker near farms."
+        ],
+        "answer": 2,
+        "explain": "Paragraf ketiga menyebut penebangan membuat pantai lebih cepat terkikis dan area pembibitan ikan hilang. Opsi D dan C adalah manfaat mangrove yang masih hidup, bukan akibat penebangan.",
+        "passage": 0
+      },
+      {
+        "q": "How is the passage about mangroves mainly organized?",
+        "options": [
+          "It presents a problem and rejects every solution.",
+          "It compares two kinds of shrimp ponds.",
+          "It lists events in the life of one fish.",
+          "It describes benefits first and then discusses threats and restoration."
+        ],
+        "answer": 3,
+        "explain": "Strukturnya bergerak dari ciri dan manfaat mangrove menuju ancaman dan upaya pemulihan. Opsi A salah karena pemulihan dibahas sebagai solusi yang mungkin, bukan ditolak semua.",
+        "passage": 0
+      },
+      {
+        "q": "According to the passage, restoration is most successful when",
+        "options": [
+          "waves are completely blocked from the shore",
+          "only one native species is planted",
+          "tides, mud, and salt levels resemble a natural forest",
+          "shrimp ponds remain beside young trees"
+        ],
+        "answer": 2,
+        "explain": "Kalimat terakhir menekankan bibit bertahan bila pasang, lumpur, dan kadar garam mirip hutan alami. Opsi B terlalu sempit karena bacaan menyebut menanam spesies asli, bukan hanya satu spesies.",
+        "passage": 0
+      },
+      {
+        "q": "What is the main idea of the passage about sleep and memory?",
+        "options": [
+          "Deep sleep is the only stage of sleep that matters.",
+          "Volunteers remember word pairs better in the evening.",
+          "Students should study all night before examinations.",
+          "Sleep helps the brain select and strengthen memories from the day."
+        ],
+        "answer": 3,
+        "explain": "Seluruh bacaan menjelaskan tidur menyortir dan memperkuat ingatan, didukung eksperimen pasangan kata. Opsi C bertentangan dengan saran akhir, sedangkan C terlalu mutlak.",
+        "passage": 1
+      },
+      {
+        "q": "In the experiment described, the group that slept usually",
+        "options": [
+          "remembered more word pairs the next morning",
+          "learned the pairs during deep sleep",
+          "needed no study session in the evening",
+          "forgot more word pairs than the awake group"
+        ],
+        "answer": 0,
+        "explain": "Bacaan menyatakan kelompok yang tidur mengingat lebih banyak pasangan kata keesokan paginya. Opsi B salah karena belajar terjadi sebelum tidur, bukan selama tidur.",
+        "passage": 1
+      },
+      {
+        "q": "What do brain recordings during deep sleep suggest?",
+        "options": [
+          "The brain stops processing information completely.",
+          "Patterns resemble activity from the original learning session.",
+          "Emotional events are erased first.",
+          "Word pairs are changed into diagrams."
+        ],
+        "answer": 1,
+        "explain": "Rekaman menunjukkan pola mirip aktivitas belajar awal, seolah materi diputar ulang. Opsi A bertentangan karena otak tetap aktif memproses ingatan saat tidur.",
+        "passage": 1
+      },
+      {
+        "q": "Which kind of information is often remembered better after sleep?",
+        "options": [
+          "Details from background television",
+          "Neutral details with no future use",
+          "Information expected to be needed later",
+          "Information heard only once at high speed"
+        ],
+        "answer": 2,
+        "explain": "Paragraf ketiga menyebut peristiwa emosional dan informasi yang diperkirakan dibutuhkan nanti lebih diingat. Opsi B adalah kebalikannya, yaitu detail netral yang kurang dipertahankan.",
+        "passage": 1
+      },
+      {
+        "q": "Which statement best summarizes the passage about sleep and memory?",
+        "options": [
+          "Memory depends only on how long a student studies.",
+          "Sleep is passive rest with no effect on learning.",
+          "Naps fully replace a complete night of sleep.",
+          "Sleep supports memory, but it preserves some information more than others."
+        ],
+        "answer": 3,
+        "explain": "Ringkasan ini mencakup manfaat tidur dan sifat selektifnya. Opsi C salah karena tidur siang singkat tidak sepenuhnya menggantikan tidur malam penuh.",
+        "passage": 1
+      },
+      {
+        "q": "What is the main idea of the passage about volcanic islands?",
+        "options": [
+          "Seeds cannot reach new islands.",
+          "Volcanic islands form, develop life, and may eventually wear away.",
+          "Sonar maps are the best way to study islands.",
+          "Hawaii is the only volcanic island chain."
+        ],
+        "answer": 1,
+        "explain": "Bacaan mengikuti tahap pembentukan, kolonisasi makhluk hidup, lalu pengikisan pulau vulkanik. Opsi C hanya detail alat, dan D bertentangan dengan penjelasan biji terbawa angin atau burung.",
+        "passage": 2
+      },
+      {
+        "q": "What happens when magma meets cold seawater?",
+        "options": [
+          "It stops all future eruptions.",
+          "It becomes soil immediately.",
+          "It hardens quickly and builds layers of rock.",
+          "It turns into fresh water."
+        ],
+        "answer": 2,
+        "explain": "Paragraf pertama menyatakan magma mengeras cepat saat bertemu air laut dingin dan membentuk lapisan batuan. Opsi B salah karena tanah baru terbentuk jauh kemudian setelah pulau muncul dan ditumbuhi tumbuhan.",
+        "passage": 2
+      },
+      {
+        "q": "According to the passage, how do plants first reach a new island?",
+        "options": [
+          "Rain creates seeds in low areas.",
+          "Insects carry trees across the ocean.",
+          "Farmers plant forests on the first day.",
+          "Seeds arrive by wind or in bird droppings."
+        ],
+        "answer": 3,
+        "explain": "Bacaan menyebut biji tiba melalui angin atau kotoran burung setelah hujan terkumpul. Opsi A mencampur peran hujan yang menyediakan air, bukan menciptakan biji.",
+        "passage": 2
+      },
+      {
+        "q": "Why does a volcanic island eventually shrink?",
+        "options": [
+          "Its hot spot moves away and erosion wears it down.",
+          "Its beaches become too black for plants.",
+          "Sonar maps push it underwater.",
+          "Forests cover the slopes too quickly."
+        ],
+        "answer": 0,
+        "explain": "Paragraf terakhir menjelaskan letusan berhenti saat titik panas menjauh, lalu hujan dan ombak mengikis pulau. Opsi D adalah tahap perkembangan, bukan penyebab penyusutan.",
+        "passage": 2
+      },
+      {
+        "q": "How is the passage about volcanic islands mainly organized?",
+        "options": [
+          "By comparing Hawaii with Central Asia",
+          "In chronological stages of an island's life",
+          "By listing types of sonar equipment",
+          "As an argument against visiting volcanoes"
+        ],
+        "answer": 1,
+        "explain": "Urutan bacaan bersifat kronologis dari magma di bawah laut sampai pulau tua yang terkikis. Contoh Hawaii hanya ilustrasi tahap, bukan perbandingan utama seperti opsi A.",
+        "passage": 2
+      },
+      {
+        "q": "What is the main idea of the passage about ancient trade roads?",
+        "options": [
+          "Luxury goods were the only items exchanged.",
+          "The Silk Road was a single smooth highway.",
+          "Ancient trade routes connected societies and carried goods, ideas, and risks.",
+          "Merchants usually traveled the whole route alone."
+        ],
+        "answer": 2,
+        "explain": "Bacaan menekankan jaringan rute yang mengangkut barang, pengetahuan, keyakinan, dan juga penyakit. Opsi B dan D secara langsung dibantah oleh teks.",
+        "passage": 3
+      },
+      {
+        "q": "According to the passage, how did most goods travel?",
+        "options": [
+          "They moved only by sea.",
+          "They were sent through resting stations without merchants.",
+          "One merchant carried them from China to the Mediterranean.",
+          "They changed hands many times among local traders."
+        ],
+        "answer": 3,
+        "explain": "Paragraf pertama menyatakan sedikit pelancong menyelesaikan seluruh perjalanan dan barang berganti tangan berkali-kali. Opsi C adalah kebalikan dari bukti tersebut.",
+        "passage": 3
+      },
+      {
+        "q": "What helped trade increase along the routes?",
+        "options": [
+          "Empires protecting roads and maintaining resting stations",
+          "Closing oasis towns",
+          "Avoiding mountain passes completely",
+          "Heavy taxes and frequent wars"
+        ],
+        "answer": 0,
+        "explain": "Stabilitas politik, perlindungan jalan, dan stasiun istirahat membuat perdagangan meningkat. Opsi D justru disebut membuat pedagang mencari rute lain.",
+        "passage": 3
+      },
+      {
+        "q": "Which of the following also moved along the routes?",
+        "options": [
+          "Only silk and glass",
+          "Paper-making techniques and astronomical knowledge",
+          "Printing presses and steam engines",
+          "Modern highways and ports"
+        ],
+        "answer": 1,
+        "explain": "Paragraf ketiga menyebut teknik membuat kertas, pengetahuan astronomi, tanaman, dan keyakinan ikut berpindah. Opsi A salah karena pertukaran tidak terbatas pada barang mewah.",
+        "passage": 3
+      },
+      {
+        "q": "Which statement best summarizes the passage about ancient trade roads?",
+        "options": [
+          "The routes formed a changing network linking societies in helpful and harmful ways.",
+          "Sea travel completely replaced land trade.",
+          "Oasis towns prevented cultural exchange.",
+          "Ancient routes were fixed roads used only for silk."
+        ],
+        "answer": 0,
+        "explain": "Ringkasan ini menangkap sifat jaringan yang berubah serta manfaat dan risikonya. Opsi D salah karena bacaan menegaskan rute itu bukan satu jalan tetap dan bukan hanya untuk sutra.",
+        "passage": 3
+      },
+      {
+        "q": "What is the main idea of the passage about honeybees?",
+        "options": [
+          "A queen bee gives orders to every worker.",
+          "Bees collect only water from flowers.",
+          "Farmers do not need bees for crops.",
+          "Honeybee colonies work through signals and provide important pollination."
+        ],
+        "answer": 3,
+        "explain": "Bacaan menjelaskan koloni tanpa pemimpin pemberi perintah, komunikasi tarian, dan peran penyerbukan. Opsi A bertentangan langsung dengan kalimat pembuka.",
+        "passage": 4
+      },
+      {
+        "q": "What do young worker bees do inside the hive?",
+        "options": [
+          "Guard the entrance and collect nectar",
+          "Clean cells and feed larvae",
+          "Perform waggle dances for farmers",
+          "Carry pollen to distant farms"
+        ],
+        "answer": 1,
+        "explain": "Paragraf pertama membedakan pekerja muda yang membersihkan sel dan memberi makan larva dari pekerja tua. Opsi A adalah tugas pekerja yang lebih tua.",
+        "passage": 4
+      },
+      {
+        "q": "In the waggle dance, what does the duration indicate?",
+        "options": [
+          "The distance to the food source",
+          "The age of the dancer",
+          "The number of bees in the colony",
+          "The color of the flowers"
+        ],
+        "answer": 0,
+        "explain": "Bacaan menyatakan arah tarian terkait posisi matahari dan durasinya memberi informasi jarak. Opsi D tidak disebutkan sebagai informasi tarian.",
+        "passage": 4
+      },
+      {
+        "q": "Why are honeybees important to farmers?",
+        "options": [
+          "They guard crops from wild animals.",
+          "They eat insects that damage fruit.",
+          "They carry pollen between plants, helping fertilization.",
+          "They produce rain for dry fields."
+        ],
+        "answer": 2,
+        "explain": "Pollen menempel di tubuh lebah dan terbawa ke tanaman lain sehingga pembuahan terjadi. Opsi B tidak dibahas; peran lebah di sini adalah penyerbukan, bukan memangsa hama.",
+        "passage": 4
+      },
+      {
+        "q": "According to the passage, colonies are threatened by",
+        "options": [
+          "diverse wild flowers",
+          "pesticides, disease, and loss of wild flowers",
+          "too much pollination",
+          "bees following dancers"
+        ],
+        "answer": 1,
+        "explain": "Paragraf terakhir menyebut pestisida, penyakit, dan hilangnya bunga liar sebagai ancaman. Opsi A justru dianjurkan sebagai cara membantu lebah.",
+        "passage": 4
+      },
+      {
+        "q": "What is the main idea of the passage about trees in hot cities?",
+        "options": [
+          "Urban heat is a problem that well-planned trees can help reduce.",
+          "Air conditioners are the only cause of city heat.",
+          "Parking lots are cooler than parks.",
+          "Cities should remove trees to cool streets."
+        ],
+        "answer": 0,
+        "explain": "Bacaan menjelaskan pulau panas kota lalu cara pohon mendinginkan dan syarat penanaman yang baik. Opsi C bertentangan dengan perbandingan taman dan lahan parkir.",
+        "passage": 5
+      },
+      {
+        "q": "According to the passage, why are cities warmer than the countryside?",
+        "options": [
+          "Winds always cool tall buildings.",
+          "Engines produce cold air at night.",
+          "Roads and roofs absorb sunlight and release heat slowly.",
+          "Trees release too much water vapor."
+        ],
+        "answer": 2,
+        "explain": "Paragraf pertama menyebut permukaan kota menyerap sinar matahari dan melepaskan panas perlahan. Opsi D adalah mekanisme pendinginan pohon, bukan penyebab panas kota.",
+        "passage": 5
+      },
+      {
+        "q": "How do trees cool the air besides providing shade?",
+        "options": [
+          "They absorb heat from engines directly.",
+          "They make pavements release heat faster.",
+          "They block all sunlight from the city.",
+          "They release water vapor through openings in leaves."
+        ],
+        "answer": 3,
+        "explain": "Pelepasan uap air dari daun mendinginkan udara seperti keringat mendinginkan kulit. Opsi C terlalu mutlak dan bukan mekanisme kedua yang dijelaskan.",
+        "passage": 5
+      },
+      {
+        "q": "What must cities consider when planting trees?",
+        "options": [
+          "Only the color of the leaves",
+          "Species suited to climate, root space, and early watering",
+          "Planting seedlings in any empty space",
+          "Removing sidewalks everywhere"
+        ],
+        "answer": 1,
+        "explain": "Paragraf terakhir menekankan kesesuaian spesies, ruang akar, dan penyiraman tahun awal. Opsi C justru diperingatkan sebagai cara yang tidak cukup.",
+        "passage": 5
+      },
+      {
+        "q": "How is the passage about trees in hot cities mainly organized?",
+        "options": [
+          "It compares two species of street tree.",
+          "It argues that heat waves are harmless.",
+          "It defines a problem, explains a solution, and notes conditions for success.",
+          "It tells the history of one park."
+        ],
+        "answer": 2,
+        "explain": "Strukturnya mulai dari masalah panas kota, lanjut ke manfaat pohon, lalu syarat perencanaan. Opsi A salah karena tidak ada perbandingan dua spesies tertentu.",
+        "passage": 5
+      },
+      {
+        "q": "What is the main idea of the passage about ocean currents?",
+        "options": [
+          "The Gulf Stream is the only ocean current.",
+          "Cold currents always make land fertile.",
+          "Deep water returns to the surface within days.",
+          "Ocean currents move heat and nutrients and influence climate and fisheries."
+        ],
+        "answer": 3,
+        "explain": "Bacaan membahas arus permukaan dan dalam serta dampaknya pada iklim, ikan, dan nutrisi. Opsi C salah karena sirkulasi dalam membutuhkan berabad-abad.",
+        "passage": 6
+      },
+      {
+        "q": "What mainly drives surface currents?",
+        "options": [
+          "Wind, with paths bent by Earth's rotation",
+          "Sinking salty water near the poles",
+          "Rain falling on the ocean",
+          "Fish moving in large groups"
+        ],
+        "answer": 0,
+        "explain": "Paragraf pertama menyebut angin sebagai penggerak utama arus permukaan dan rotasi Bumi membelokkan jalurnya. Opsi B menjelaskan sirkulasi dalam, bukan arus permukaan.",
+        "passage": 6
+      },
+      {
+        "q": "Why is western Europe milder in winter than similar latitudes?",
+        "options": [
+          "Deep currents bring warm air from the poles.",
+          "Cold water rises along its coast.",
+          "Warm Atlantic water releases heat into the air.",
+          "The Gulf Stream blocks all winter storms."
+        ],
+        "answer": 2,
+        "explain": "Air hangat Atlantik melepaskan panas ke udara sehingga Eropa barat lebih sejuk sedang di musim dingin. Opsi B menggambarkan arus dingin yang efeknya berlawanan.",
+        "passage": 6
+      },
+      {
+        "q": "What does cold rising water bring to the coast of South America?",
+        "options": [
+          "Oxygen only for deep currents",
+          "Nutrients that support huge numbers of fish",
+          "Warm rain for dry land",
+          "Salt that stops fishing"
+        ],
+        "answer": 1,
+        "explain": "Bacaan menyatakan air dingin yang naik membawa nutrisi pendukung ikan dalam jumlah besar. Opsi C salah karena daratan dekatnya tetap sangat kering.",
+        "passage": 6
+      },
+      {
+        "q": "Which statement best summarizes the passage about ocean currents?",
+        "options": [
+          "Scientists no longer monitor ocean currents.",
+          "Currents move warm water toward the equator only.",
+          "Currents affect only the surface of the ocean.",
+          "Surface and deep currents connect oceans and can affect weather, sea level, and fisheries."
+        ],
+        "answer": 3,
+        "explain": "Ringkasan mencakup dua lapisan sirkulasi dan dampak luasnya. Opsi C mengabaikan sirkulasi dalam yang dibahas di paragraf terakhir.",
+        "passage": 6
+      },
+      {
+        "q": "What is the main idea of the passage about bilingual children?",
+        "options": [
+          "Two languages usually confuse young children.",
+          "Bilingual children can develop both languages well with rich interaction.",
+          "Television is enough to teach a second language.",
+          "Children should use only one language at home."
+        ],
+        "answer": 1,
+        "explain": "Bacaan membantah kekhawatiran kebingungan dan menekankan interaksi kaya dalam tiap bahasa. Opsi C bertentangan dengan kalimat penutup tentang televisi latar.",
+        "passage": 7
+      },
+      {
+        "q": "How does bilingual children's vocabulary compare with monolingual children's?",
+        "options": [
+          "It is larger in every single language.",
+          "It cannot be measured.",
+          "It is always smaller in total.",
+          "It may be smaller in each language, but similar when both are counted."
+        ],
+        "answer": 3,
+        "explain": "Paragraf pertama membedakan kosakata per bahasa dan total gabungan kedua bahasa. Opsi C mengabaikan hitungan gabungan yang menjadi poin utama.",
+        "passage": 7
+      },
+      {
+        "q": "What does mixing words in a sentence usually indicate?",
+        "options": [
+          "Normal behavior when a needed word is missing",
+          "A serious speech delay in every case",
+          "That grammar rules are being ignored completely",
+          "The child cannot separate the two languages."
+        ],
+        "answer": 0,
+        "explain": "Pencampuran disebut normal dan biasanya mengikuti aturan tata bahasa salah satu bahasa. Opsi D justru dibantah oleh bacaan.",
+        "passage": 7
+      },
+      {
+        "q": "According to the passage, what do children need most to learn each language?",
+        "options": [
+          "Silence until school begins",
+          "Background television in both languages",
+          "People who talk, read, and play with them",
+          "Only formal grammar lessons"
+        ],
+        "answer": 2,
+        "explain": "Kalimat terakhir menekankan interaksi langsung yang kaya, bukan televisi latar. Opsi D terlalu sempit karena bacaan menyebut bicara, membaca, dan bermain bersama.",
+        "passage": 7
+      },
+      {
+        "q": "Which statement about bilingual advantages is accurate according to the passage?",
+        "options": [
+          "Some studies link bilingual experience with stronger attention control, but the effect size is debated.",
+          "Bilingual children never gain job advantages.",
+          "Family communication is not affected.",
+          "Attention benefits are certain and huge."
+        ],
+        "answer": 0,
+        "explain": "Bacaan menyajikan kaitan dengan kontrol perhatian secara hati-hati dan menyebut besar efeknya diperdebatkan. Opsi D menghilangkan kehati-hatian ilmiah tersebut.",
+        "passage": 7
+      },
+      {
+        "q": "What is the main idea of the passage about antibiotic resistance?",
+        "options": [
+          "Bacteria cannot share genes.",
+          "Antibiotics cure viral colds.",
+          "Bacterial resistance grows through selection and must be controlled in several ways.",
+          "New drugs alone will solve resistance forever."
+        ],
+        "answer": 2,
+        "explain": "Bacaan menjelaskan cara kerja antibiotik, seleksi alam resistensi, dan langkah pengendalian. Opsi A bertentangan karena bakteri dapat berbagi gen resistensi.",
+        "passage": 8
+      },
+      {
+        "q": "How do some antibiotics kill bacteria?",
+        "options": [
+          "By damaging cell walls or blocking protein production",
+          "By strengthening bacterial DNA",
+          "By feeding the immune system directly",
+          "By turning bacteria into viruses"
+        ],
+        "answer": 0,
+        "explain": "Paragraf pertama memberi contoh merusak dinding sel, menghambat produksi protein, atau mencegah penyalinan DNA. Opsi B adalah kebalikan dari mekanisme yang disebut.",
+        "passage": 8
+      },
+      {
+        "q": "How does resistance develop during treatment?",
+        "options": [
+          "Sensitive bacteria multiply fastest.",
+          "Protected cells survive and multiply while sensitive cells disappear.",
+          "The drug creates a new species instantly.",
+          "All bacteria die, so resistance cannot spread."
+        ],
+        "answer": 1,
+        "explain": "Seleksi alam membuat sel yang terlindungi bertahan dan berkembang biak. Opsi A terbalik karena sel sensitif justru mati oleh obat.",
+        "passage": 8
+      },
+      {
+        "q": "Which action can increase the spread of resistant bacteria?",
+        "options": [
+          "Testing which drug fits an infection",
+          "Vaccination against infections",
+          "Washing hands regularly",
+          "Taking antibiotics for a viral cold"
+        ],
+        "answer": 3,
+        "explain": "Penggunaan antibiotik untuk pilek virus disebut penyalahgunaan yang meningkatkan peluang penyebaran sel resisten. Opsi lain adalah langkah pengendalian yang dianjurkan.",
+        "passage": 8
+      },
+      {
+        "q": "How is the passage about antibiotic resistance mainly organized?",
+        "options": [
+          "It compares farms with schools.",
+          "It argues against all medicine.",
+          "It explains a benefit, then a problem's cause, then ways to control it.",
+          "It lists hospital names in order."
+        ],
+        "answer": 2,
+        "explain": "Strukturnya bergerak dari manfaat antibiotik ke mekanisme resistensi lalu pengendalian di rumah sakit, peternakan, dan masyarakat. Opsi B salah karena obat baru tetap disebut dibutuhkan.",
+        "passage": 8
+      },
+      {
+        "q": "What is the main idea of the passage about mountain terraces?",
+        "options": [
+          "Rice is the only crop grown on terraces.",
+          "Heavy rain improves hillside soil.",
+          "Terraces are only tourist attractions.",
+          "Terraces make steep land farmable and protect soil, but they need continued care."
+        ],
+        "answer": 3,
+        "explain": "Bacaan menjelaskan fungsi teras, cara membangun dan merawatnya, serta risiko bila ditinggalkan. Opsi A salah karena disebut juga jagung, kentang, dan sayuran.",
+        "passage": 9
+      },
+      {
+        "q": "What do terraces do on steep hillsides?",
+        "options": [
+          "Prevent all storms",
+          "Speed up water flow",
+          "Slow water, trap soil, and create level fields",
+          "Remove the need for walls"
+        ],
+        "answer": 2,
+        "explain": "Paragraf pertama menyebut teras memperlambat air, menahan tanah, dan membuat lahan datar. Opsi B adalah kebalikan dari fungsi utamanya.",
+        "passage": 9
+      },
+      {
+        "q": "Why must terrace channels be built carefully?",
+        "options": [
+          "To guide excess water away without breaking walls",
+          "To flood every field all year",
+          "To carry crops to cities",
+          "To stop fish and frogs from entering"
+        ],
+        "answer": 0,
+        "explain": "Saluran harus membuang kelebihan air tanpa merusak dinding penahan. Opsi D salah karena ikan dan katak justru disebut mendapat habitat di teras sawah.",
+        "passage": 9
+      },
+      {
+        "q": "What can happen when young people leave terrace fields untended?",
+        "options": [
+          "Walls always become stronger.",
+          "Broken walls can trigger erosion downhill.",
+          "Water sharing rules improve automatically.",
+          "Local crop varieties multiply."
+        ],
+        "answer": 1,
+        "explain": "Paragraf terakhir mengaitkan lahan tak terawat dan dinding rusak dengan erosi ke bawah lereng. Opsi A bertentangan dengan kebutuhan perawatan turun-temurun.",
+        "passage": 9
+      },
+      {
+        "q": "Which statement best summarizes the passage about mountain terraces?",
+        "options": [
+          "Terraces should be abandoned everywhere.",
+          "Terraces exist only in Asia.",
+          "Terraces are simple steps that need no knowledge.",
+          "Terraces combine engineering, cooperation, and heritage to farm difficult slopes sustainably."
+        ],
+        "answer": 3,
+        "explain": "Ringkasan mencakup teknik, aturan berbagi air, dan nilai warisan teras. Opsi B salah karena bacaan menyebut Asia, Afrika, dan Amerika Selatan.",
+        "passage": 9
+      }
+    ]
+  }
+}

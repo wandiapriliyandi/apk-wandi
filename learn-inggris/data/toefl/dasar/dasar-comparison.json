@@ -1,0 +1,1724 @@
+{
+ "id": "dasar-comparison",
+ "section": "Grammar Dasar",
+ "title": "Comparison",
+ "subtitle": "Comparative dan superlative",
+ "minutes": 20,
+ "lesson": {
+  "intro": "Comparison membandingkan tingkat sifat. Dua hal memakai comparative, satu teratas memakai superlative.",
+  "points": [
+   {
+    "h": "Comparative dua hal",
+    "body": "Kata pendek tambah -er, kata panjang memakai more, lalu than.",
+    "example": "taller than, more useful than"
+   },
+   {
+    "h": "Superlative satu teratas",
+    "body": "Kata pendek tambah -est, kata panjang memakai most, dengan the.",
+    "example": "the tallest, the most useful"
+   },
+   {
+    "h": "Tidak beraturan",
+    "body": "Good menjadi better dan best; bad menjadi worse dan worst.",
+    "example": "better result, the worst day"
+   },
+   {
+    "h": "Sama tingkat",
+    "body": "As...as menyatakan tingkat yang sama.",
+    "example": "as tall as her mother"
+   },
+   {
+    "h": "Penguat comparative",
+    "body": "Much, far, dan a lot memperkuat comparative, bukan superlative.",
+    "example": "much better, far harder"
+   }
+  ],
+  "tips": [
+   "Hitung yang dibandingkan: dua atau teratas?",
+   "Kata pendek -er/-est, kata panjang more/most.",
+   "Jangan dobel: more better salah."
+  ],
+  "comparisons": [
+   {
+    "title": "Comparative vs superlative",
+    "left": "taller than his brother = lebih tinggi dari saudaranya",
+    "right": "the tallest in class = paling tinggi di kelas",
+    "note": "Comparative untuk dua hal dengan than; superlative untuk satu teratas dengan the."
+   },
+   {
+    "title": "-er vs more",
+    "left": "bigger, easier = kata sifat pendek",
+    "right": "more useful, more careful = kata sifat panjang",
+    "note": "Kata pendek memakai -er, kata panjang memakai more. More bigger adalah dobel dan salah."
+   },
+   {
+    "title": "as...as vs comparative",
+    "left": "as tall as his father = sama tinggi",
+    "right": "taller than his father = lebih tinggi",
+    "note": "As...as menyatakan sama; comparative menyatakan beda tingkat. Tertukar mengubah hasil perbandingan."
+   },
+   {
+    "title": "good/well vs better/best",
+    "left": "good result, well done = baik",
+    "right": "better result, the best result = lebih baik, terbaik",
+    "note": "Good dan well tidak beraturan: better dan best, bukan gooder atau more good."
+   }
+  ]
+ },
+ "test": {
+  "kind": "mcq",
+  "instructions": "Pilih jawaban yang paling tepat. Soal tersusun dalam paket 10 soal bertingkat dari mudah ke sulit; kunci dan penjelasan tampil sesudah menjawab.",
+  "questions": [
+   {
+    "q": "She is ___ than her sister.",
+    "options": [
+     "more tall",
+     "taller",
+     "tallest",
+     "tall"
+    ],
+    "answer": 1,
+    "explain": "Tall kata sifat pendek, comparative-nya taller dan diikuti than, bukan more tall atau superlative tallest. Bedanya, comparative membandingkan dua hal dan diikuti than, sedangkan superlative memilih satu yang paling di antara tiga atau lebih dan memakai the; pengecoh terdekat salah tingkat perbandingannya."
+   },
+   {
+    "q": "This bag is ___ than that one.",
+    "options": [
+     "more big",
+     "biggest",
+     "bigger",
+     "big"
+    ],
+    "answer": 2,
+    "explain": "Big kata sifat pendek, comparative-nya bigger dan diikuti than, bukan more big atau superlative biggest. Bedanya, comparative membandingkan dua hal dan diikuti than, sedangkan superlative memilih satu yang paling di antara tiga atau lebih dan memakai the; pengecoh terdekat salah tingkat perbandingannya."
+   },
+   {
+    "q": "This exercise is ___ than the last one.",
+    "options": [
+     "easier",
+     "more easy",
+     "easiest",
+     "easy"
+    ],
+    "answer": 0,
+    "explain": "Easy kata sifat pendek, comparative-nya easier dan diikuti than, bukan more easy atau superlative easiest. Bedanya, comparative membandingkan dua hal dan diikuti than, sedangkan superlative memilih satu yang paling di antara tiga atau lebih dan memakai the; pengecoh terdekat salah tingkat perbandingannya."
+   },
+   {
+    "q": "He runs ___ than his friend.",
+    "options": [
+     "more fast",
+     "fastest",
+     "fast",
+     "faster"
+    ],
+    "answer": 3,
+    "explain": "Fast kata sifat pendek, comparative-nya faster dan diikuti than, bukan more fast atau superlative fastest. Bedanya, comparative membandingkan dua hal dan diikuti than, sedangkan superlative memilih satu yang paling di antara tiga atau lebih dan memakai the; pengecoh terdekat salah tingkat perbandingannya."
+   },
+   {
+    "q": "She is ___ than her brother.",
+    "options": [
+     "more young",
+     "youngest",
+     "younger",
+     "young"
+    ],
+    "answer": 2,
+    "explain": "Young kata sifat pendek, comparative-nya younger dan diikuti than, bukan more young atau superlative youngest. Bedanya, comparative membandingkan dua hal dan diikuti than, sedangkan superlative memilih satu yang paling di antara tiga atau lebih dan memakai the; pengecoh terdekat salah tingkat perbandingannya."
+   },
+   {
+    "q": "She feels ___ today than yesterday.",
+    "options": [
+     "more happy",
+     "happier",
+     "happiest",
+     "happy"
+    ],
+    "answer": 1,
+    "explain": "Happy kata sifat pendek, comparative-nya happier dan diikuti than, bukan more happy atau superlative happiest. Bedanya, comparative membandingkan dua hal dan diikuti than, sedangkan superlative memilih satu yang paling di antara tiga atau lebih dan memakai the; pengecoh terdekat salah tingkat perbandingannya."
+   },
+   {
+    "q": "This room is ___ than the other room.",
+    "options": [
+     "more small",
+     "smallest",
+     "small",
+     "smaller"
+    ],
+    "answer": 3,
+    "explain": "Small kata sifat pendek, comparative-nya smaller dan diikuti than, bukan more small atau superlative smallest. Bedanya, comparative membandingkan dua hal dan diikuti than, sedangkan superlative memilih satu yang paling di antara tiga atau lebih dan memakai the; pengecoh terdekat salah tingkat perbandingannya."
+   },
+   {
+    "q": "He is ___ than his teammate.",
+    "options": [
+     "stronger",
+     "more strong",
+     "strongest",
+     "strong"
+    ],
+    "answer": 0,
+    "explain": "Strong kata sifat pendek, comparative-nya stronger dan diikuti than, bukan more strong atau superlative strongest. Bedanya, comparative membandingkan dua hal dan diikuti than, sedangkan superlative memilih satu yang paling di antara tiga atau lebih dan memakai the; pengecoh terdekat salah tingkat perbandingannya."
+   },
+   {
+    "q": "This phone is ___ than that model.",
+    "options": [
+     "more cheap",
+     "cheapest",
+     "cheap",
+     "cheaper"
+    ],
+    "answer": 3,
+    "explain": "Cheap kata sifat pendek, comparative-nya cheaper dan diikuti than, bukan more cheap atau superlative cheapest. Bedanya, comparative membandingkan dua hal dan diikuti than, sedangkan superlative memilih satu yang paling di antara tiga atau lebih dan memakai the; pengecoh terdekat salah tingkat perbandingannya."
+   },
+   {
+    "q": "This street is ___ than that street.",
+    "options": [
+     "more clean",
+     "cleaner",
+     "cleanest",
+     "clean"
+    ],
+    "answer": 1,
+    "explain": "Clean kata sifat pendek, comparative-nya cleaner dan diikuti than, bukan more clean atau superlative cleanest. Bedanya, comparative membandingkan dua hal dan diikuti than, sedangkan superlative memilih satu yang paling di antara tiga atau lebih dan memakai the; pengecoh terdekat salah tingkat perbandingannya."
+   },
+   {
+    "q": "He is the ___ student in the class.",
+    "options": [
+     "taller",
+     "tallest",
+     "more tall",
+     "tall"
+    ],
+    "answer": 1,
+    "explain": "Superlative tallest dengan the untuk satu yang paling, bukan comparative taller yang butuh than. Bedanya, comparative membandingkan dua hal dan diikuti than, sedangkan superlative memilih satu yang paling di antara tiga atau lebih dan memakai the; pengecoh terdekat salah tingkat perbandingannya."
+   },
+   {
+    "q": "This is the ___ bag in the store.",
+    "options": [
+     "bigger",
+     "more big",
+     "biggest",
+     "big"
+    ],
+    "answer": 2,
+    "explain": "Superlative biggest dengan the untuk satu yang paling, bukan comparative bigger yang butuh than. Bedanya, comparative membandingkan dua hal dan diikuti than, sedangkan superlative memilih satu yang paling di antara tiga atau lebih dan memakai the; pengecoh terdekat salah tingkat perbandingannya."
+   },
+   {
+    "q": "It was the ___ question on the test.",
+    "options": [
+     "easiest",
+     "easier",
+     "more easy",
+     "easy"
+    ],
+    "answer": 0,
+    "explain": "Superlative easiest dengan the untuk satu yang paling, bukan comparative easier yang butuh than. Bedanya, comparative membandingkan dua hal dan diikuti than, sedangkan superlative memilih satu yang paling di antara tiga atau lebih dan memakai the; pengecoh terdekat salah tingkat perbandingannya."
+   },
+   {
+    "q": "She is the ___ runner on the team.",
+    "options": [
+     "faster",
+     "more fast",
+     "fast",
+     "fastest"
+    ],
+    "answer": 3,
+    "explain": "Superlative fastest dengan the untuk satu yang paling, bukan comparative faster yang butuh than. Bedanya, comparative membandingkan dua hal dan diikuti than, sedangkan superlative memilih satu yang paling di antara tiga atau lebih dan memakai the; pengecoh terdekat salah tingkat perbandingannya."
+   },
+   {
+    "q": "He is the ___ child in the family.",
+    "options": [
+     "younger",
+     "more young",
+     "youngest",
+     "young"
+    ],
+    "answer": 2,
+    "explain": "Superlative youngest dengan the untuk satu yang paling, bukan comparative younger yang butuh than. Bedanya, comparative membandingkan dua hal dan diikuti than, sedangkan superlative memilih satu yang paling di antara tiga atau lebih dan memakai the; pengecoh terdekat salah tingkat perbandingannya."
+   },
+   {
+    "q": "She is the ___ student in the group.",
+    "options": [
+     "happier",
+     "happiest",
+     "more happy",
+     "happy"
+    ],
+    "answer": 1,
+    "explain": "Superlative happiest dengan the untuk satu yang paling, bukan comparative happier yang butuh than. Bedanya, comparative membandingkan dua hal dan diikuti than, sedangkan superlative memilih satu yang paling di antara tiga atau lebih dan memakai the; pengecoh terdekat salah tingkat perbandingannya."
+   },
+   {
+    "q": "This is the ___ room in the building.",
+    "options": [
+     "smaller",
+     "more small",
+     "small",
+     "smallest"
+    ],
+    "answer": 3,
+    "explain": "Superlative smallest dengan the untuk satu yang paling, bukan comparative smaller yang butuh than. Bedanya, comparative membandingkan dua hal dan diikuti than, sedangkan superlative memilih satu yang paling di antara tiga atau lebih dan memakai the; pengecoh terdekat salah tingkat perbandingannya."
+   },
+   {
+    "q": "He is the ___ athlete on the team.",
+    "options": [
+     "strongest",
+     "stronger",
+     "more strong",
+     "strong"
+    ],
+    "answer": 0,
+    "explain": "Superlative strongest dengan the untuk satu yang paling, bukan comparative stronger yang butuh than. Bedanya, comparative membandingkan dua hal dan diikuti than, sedangkan superlative memilih satu yang paling di antara tiga atau lebih dan memakai the; pengecoh terdekat salah tingkat perbandingannya."
+   },
+   {
+    "q": "This is the ___ phone in the shop.",
+    "options": [
+     "cheaper",
+     "more cheap",
+     "cheap",
+     "cheapest"
+    ],
+    "answer": 3,
+    "explain": "Superlative cheapest dengan the untuk satu yang paling, bukan comparative cheaper yang butuh than. Bedanya, comparative membandingkan dua hal dan diikuti than, sedangkan superlative memilih satu yang paling di antara tiga atau lebih dan memakai the; pengecoh terdekat salah tingkat perbandingannya."
+   },
+   {
+    "q": "This is the ___ classroom in the school.",
+    "options": [
+     "cleaner",
+     "cleanest",
+     "more clean",
+     "clean"
+    ],
+    "answer": 1,
+    "explain": "Superlative cleanest dengan the untuk satu yang paling, bukan comparative cleaner yang butuh than. Bedanya, comparative membandingkan dua hal dan diikuti than, sedangkan superlative memilih satu yang paling di antara tiga atau lebih dan memakai the; pengecoh terdekat salah tingkat perbandingannya."
+   },
+   {
+    "q": "This approach is ___ than the old one for beginners.",
+    "options": [
+     "usefuler",
+     "more useful",
+     "most useful",
+     "useful"
+    ],
+    "answer": 1,
+    "explain": "Useful kata sifat panjang, comparative memakai more useful, bukan usefuler. Bedanya, comparative membandingkan dua hal dan diikuti than, sedangkan superlative memilih satu yang paling di antara tiga atau lebih dan memakai the; pengecoh terdekat salah tingkat perbandingannya."
+   },
+   {
+    "q": "This approach is ___ than the old one in this study.",
+    "options": [
+     "carefuler",
+     "most careful",
+     "more careful",
+     "careful"
+    ],
+    "answer": 2,
+    "explain": "Careful kata sifat panjang, comparative memakai more careful, bukan carefuler. Bedanya, comparative membandingkan dua hal dan diikuti than, sedangkan superlative memilih satu yang paling di antara tiga atau lebih dan memakai the; pengecoh terdekat salah tingkat perbandingannya."
+   },
+   {
+    "q": "This approach is ___ than the old one for the exam.",
+    "options": [
+     "more important",
+     "importanter",
+     "most important",
+     "important"
+    ],
+    "answer": 0,
+    "explain": "Important kata sifat panjang, comparative memakai more important, bukan importanter. Bedanya, comparative membandingkan dua hal dan diikuti than, sedangkan superlative memilih satu yang paling di antara tiga atau lebih dan memakai the; pengecoh terdekat salah tingkat perbandingannya."
+   },
+   {
+    "q": "This approach is ___ than the old one than expected.",
+    "options": [
+     "difficulter",
+     "most difficult",
+     "difficult",
+     "more difficult"
+    ],
+    "answer": 3,
+    "explain": "Difficult kata sifat panjang, comparative memakai more difficult, bukan difficulter. Bedanya, comparative membandingkan dua hal dan diikuti than, sedangkan superlative memilih satu yang paling di antara tiga atau lebih dan memakai the; pengecoh terdekat salah tingkat perbandingannya."
+   },
+   {
+    "q": "This approach is ___ than the old one in the city.",
+    "options": [
+     "expensiveer",
+     "most expensive",
+     "more expensive",
+     "expensive"
+    ],
+    "answer": 2,
+    "explain": "Expensive kata sifat panjang, comparative memakai more expensive, bukan expensiveer. Bedanya, comparative membandingkan dua hal dan diikuti than, sedangkan superlative memilih satu yang paling di antara tiga atau lebih dan memakai the; pengecoh terdekat salah tingkat perbandingannya."
+   },
+   {
+    "q": "This approach is ___ than the old one for young readers.",
+    "options": [
+     "interestinger",
+     "more interesting",
+     "most interesting",
+     "interesting"
+    ],
+    "answer": 1,
+    "explain": "Interesting kata sifat panjang, comparative memakai more interesting, bukan interestinger. Bedanya, comparative membandingkan dua hal dan diikuti than, sedangkan superlative memilih satu yang paling di antara tiga atau lebih dan memakai the; pengecoh terdekat salah tingkat perbandingannya."
+   },
+   {
+    "q": "This approach is ___ than the old one for long trips.",
+    "options": [
+     "comfortableer",
+     "most comfortable",
+     "comfortable",
+     "more comfortable"
+    ],
+    "answer": 3,
+    "explain": "Comfortable kata sifat panjang, comparative memakai more comfortable, bukan comfortableer. Bedanya, comparative membandingkan dua hal dan diikuti than, sedangkan superlative memilih satu yang paling di antara tiga atau lebih dan memakai the; pengecoh terdekat salah tingkat perbandingannya."
+   },
+   {
+    "q": "This approach is ___ than the old one among students.",
+    "options": [
+     "more popular",
+     "popularer",
+     "most popular",
+     "popular"
+    ],
+    "answer": 0,
+    "explain": "Popular kata sifat panjang, comparative memakai more popular, bukan popularer. Bedanya, comparative membandingkan dua hal dan diikuti than, sedangkan superlative memilih satu yang paling di antara tiga atau lebih dan memakai the; pengecoh terdekat salah tingkat perbandingannya."
+   },
+   {
+    "q": "This approach is ___ than the old one than we thought.",
+    "options": [
+     "seriouser",
+     "most serious",
+     "serious",
+     "more serious"
+    ],
+    "answer": 3,
+    "explain": "Serious kata sifat panjang, comparative memakai more serious, bukan seriouser. Bedanya, comparative membandingkan dua hal dan diikuti than, sedangkan superlative memilih satu yang paling di antara tiga atau lebih dan memakai the; pengecoh terdekat salah tingkat perbandingannya."
+   },
+   {
+    "q": "This approach is ___ than the old one for daily practice.",
+    "options": [
+     "effectiveer",
+     "more effective",
+     "most effective",
+     "effective"
+    ],
+    "answer": 1,
+    "explain": "Effective kata sifat panjang, comparative memakai more effective, bukan effectiveer. Bedanya, comparative membandingkan dua hal dan diikuti than, sedangkan superlative memilih satu yang paling di antara tiga atau lebih dan memakai the; pengecoh terdekat salah tingkat perbandingannya."
+   },
+   {
+    "q": "Of all the options for beginners, this is the ___ one.",
+    "options": [
+     "more useful",
+     "most useful",
+     "usefulest",
+     "useful"
+    ],
+    "answer": 1,
+    "explain": "Superlative kata panjang memakai the most useful, bukan more useful untuk dua hal. Bedanya, comparative membandingkan dua hal dan diikuti than, sedangkan superlative memilih satu yang paling di antara tiga atau lebih dan memakai the; pengecoh terdekat salah tingkat perbandingannya."
+   },
+   {
+    "q": "Of all the options in this study, this is the ___ one.",
+    "options": [
+     "more careful",
+     "carefulest",
+     "most careful",
+     "careful"
+    ],
+    "answer": 2,
+    "explain": "Superlative kata panjang memakai the most careful, bukan more careful untuk dua hal. Bedanya, comparative membandingkan dua hal dan diikuti than, sedangkan superlative memilih satu yang paling di antara tiga atau lebih dan memakai the; pengecoh terdekat salah tingkat perbandingannya."
+   },
+   {
+    "q": "Of all the options for the exam, this is the ___ one.",
+    "options": [
+     "most important",
+     "more important",
+     "importantest",
+     "important"
+    ],
+    "answer": 0,
+    "explain": "Superlative kata panjang memakai the most important, bukan more important untuk dua hal. Bedanya, comparative membandingkan dua hal dan diikuti than, sedangkan superlative memilih satu yang paling di antara tiga atau lebih dan memakai the; pengecoh terdekat salah tingkat perbandingannya."
+   },
+   {
+    "q": "Of all the options than expected, this is the ___ one.",
+    "options": [
+     "more difficult",
+     "difficultest",
+     "difficult",
+     "most difficult"
+    ],
+    "answer": 3,
+    "explain": "Superlative kata panjang memakai the most difficult, bukan more difficult untuk dua hal. Bedanya, comparative membandingkan dua hal dan diikuti than, sedangkan superlative memilih satu yang paling di antara tiga atau lebih dan memakai the; pengecoh terdekat salah tingkat perbandingannya."
+   },
+   {
+    "q": "Of all the options in the city, this is the ___ one.",
+    "options": [
+     "more expensive",
+     "expensiveest",
+     "most expensive",
+     "expensive"
+    ],
+    "answer": 2,
+    "explain": "Superlative kata panjang memakai the most expensive, bukan more expensive untuk dua hal. Bedanya, comparative membandingkan dua hal dan diikuti than, sedangkan superlative memilih satu yang paling di antara tiga atau lebih dan memakai the; pengecoh terdekat salah tingkat perbandingannya."
+   },
+   {
+    "q": "Of all the options for young readers, this is the ___ one.",
+    "options": [
+     "more interesting",
+     "most interesting",
+     "interestingest",
+     "interesting"
+    ],
+    "answer": 1,
+    "explain": "Superlative kata panjang memakai the most interesting, bukan more interesting untuk dua hal. Bedanya, comparative membandingkan dua hal dan diikuti than, sedangkan superlative memilih satu yang paling di antara tiga atau lebih dan memakai the; pengecoh terdekat salah tingkat perbandingannya."
+   },
+   {
+    "q": "Of all the options for long trips, this is the ___ one.",
+    "options": [
+     "more comfortable",
+     "comfortableest",
+     "comfortable",
+     "most comfortable"
+    ],
+    "answer": 3,
+    "explain": "Superlative kata panjang memakai the most comfortable, bukan more comfortable untuk dua hal. Bedanya, comparative membandingkan dua hal dan diikuti than, sedangkan superlative memilih satu yang paling di antara tiga atau lebih dan memakai the; pengecoh terdekat salah tingkat perbandingannya."
+   },
+   {
+    "q": "Of all the options among students, this is the ___ one.",
+    "options": [
+     "most popular",
+     "more popular",
+     "popularest",
+     "popular"
+    ],
+    "answer": 0,
+    "explain": "Superlative kata panjang memakai the most popular, bukan more popular untuk dua hal. Bedanya, comparative membandingkan dua hal dan diikuti than, sedangkan superlative memilih satu yang paling di antara tiga atau lebih dan memakai the; pengecoh terdekat salah tingkat perbandingannya."
+   },
+   {
+    "q": "Of all the options than we thought, this is the ___ one.",
+    "options": [
+     "more serious",
+     "seriousest",
+     "serious",
+     "most serious"
+    ],
+    "answer": 3,
+    "explain": "Superlative kata panjang memakai the most serious, bukan more serious untuk dua hal. Bedanya, comparative membandingkan dua hal dan diikuti than, sedangkan superlative memilih satu yang paling di antara tiga atau lebih dan memakai the; pengecoh terdekat salah tingkat perbandingannya."
+   },
+   {
+    "q": "Of all the options for daily practice, this is the ___ one.",
+    "options": [
+     "more effective",
+     "most effective",
+     "effectiveest",
+     "effective"
+    ],
+    "answer": 1,
+    "explain": "Superlative kata panjang memakai the most effective, bukan more effective untuk dua hal. Bedanya, comparative membandingkan dua hal dan diikuti than, sedangkan superlative memilih satu yang paling di antara tiga atau lebih dan memakai the; pengecoh terdekat salah tingkat perbandingannya."
+   },
+   {
+    "q": "She is as tall ___ her mother.",
+    "options": [
+     "than",
+     "as",
+     "then",
+     "so"
+    ],
+    "answer": 1,
+    "explain": "Pola sama tingkat as...as."
+   },
+   {
+    "q": "This result is better ___ the previous one.",
+    "options": [
+     "as",
+     "then",
+     "than",
+     "from"
+    ],
+    "answer": 2,
+    "explain": "Comparative better diikuti than. Bedanya, comparative membandingkan dua hal dan diikuti than, sedangkan superlative memilih satu yang paling di antara tiga atau lebih dan memakai the; pengecoh terdekat salah tingkat perbandingannya."
+   },
+   {
+    "q": "He is the best ___ in the group.",
+    "options": [
+     "student",
+     "students",
+     "than student",
+     "as student"
+    ],
+    "answer": 0,
+    "explain": "Superlative the best diikuti kata benda tunggal. Bedanya, comparative membandingkan dua hal dan diikuti than, sedangkan superlative memilih satu yang paling di antara tiga atau lebih dan memakai the; pengecoh terdekat salah tingkat perbandingannya."
+   },
+   {
+    "q": "The harder you study, the ___ you learn.",
+    "options": [
+     "most",
+     "many",
+     "much",
+     "more"
+    ],
+    "answer": 3,
+    "explain": "Pola the comparative, the comparative. Bedanya, comparative membandingkan dua hal dan diikuti than, sedangkan superlative memilih satu yang paling di antara tiga atau lebih dan memakai the; pengecoh terdekat salah tingkat perbandingannya."
+   },
+   {
+    "q": "This book is much ___ than that one.",
+    "options": [
+     "good",
+     "best",
+     "better",
+     "well"
+    ],
+    "answer": 2,
+    "explain": "Much memperkuat comparative better. Bedanya, comparative membandingkan dua hal dan diikuti than, sedangkan superlative memilih satu yang paling di antara tiga atau lebih dan memakai the; pengecoh terdekat salah tingkat perbandingannya."
+   },
+   {
+    "q": "She speaks English ___ than before.",
+    "options": [
+     "fluentlyer",
+     "more fluently",
+     "most fluently",
+     "fluent"
+    ],
+    "answer": 1,
+    "explain": "Comparative kata keterangan panjang more fluently. Bedanya, comparative membandingkan dua hal dan diikuti than, sedangkan superlative memilih satu yang paling di antara tiga atau lebih dan memakai the; pengecoh terdekat salah tingkat perbandingannya."
+   },
+   {
+    "q": "He is less ___ than his brother.",
+    "options": [
+     "patienter",
+     "patientest",
+     "more patiently",
+     "patient"
+    ],
+    "answer": 3,
+    "explain": "Less untuk perbandingan lebih sedikit. Bedanya, comparative membandingkan dua hal dan diikuti than, sedangkan superlative memilih satu yang paling di antara tiga atau lebih dan memakai the; pengecoh terdekat salah tingkat perbandingannya."
+   },
+   {
+    "q": "That was the worst ___ of my life.",
+    "options": [
+     "day",
+     "days",
+     "than day",
+     "as day"
+    ],
+    "answer": 0,
+    "explain": "Worst superlative tidak beraturan dari bad. Bedanya, comparative membandingkan dua hal dan diikuti than, sedangkan superlative memilih satu yang paling di antara tiga atau lebih dan memakai the; pengecoh terdekat salah tingkat perbandingannya."
+   },
+   {
+    "q": "She arrived earlier ___ expected.",
+    "options": [
+     "as",
+     "then",
+     "from",
+     "than"
+    ],
+    "answer": 3,
+    "explain": "Earlier comparative diikuti than. Bedanya, comparative membandingkan dua hal dan diikuti than, sedangkan superlative memilih satu yang paling di antara tiga atau lebih dan memakai the; pengecoh terdekat salah tingkat perbandingannya."
+   },
+   {
+    "q": "This is far ___ than I thought.",
+    "options": [
+     "hard",
+     "harder",
+     "hardest",
+     "more hard"
+    ],
+    "answer": 1,
+    "explain": "Far memperkuat comparative harder. Bedanya, comparative membandingkan dua hal dan diikuti than, sedangkan superlative memilih satu yang paling di antara tiga atau lebih dan memakai the; pengecoh terdekat salah tingkat perbandingannya."
+   },
+   {
+    "q": "This route is ___ than the one we took yesterday.",
+    "options": [
+     "more short",
+     "shortest",
+     "shorter",
+     "short"
+    ],
+    "answer": 2,
+    "explain": "Short kata sifat pendek, comparative-nya shorter diikuti than. More short salah, shortest untuk yang paling di antara tiga atau lebih."
+   },
+   {
+    "q": "Of the three sisters, Rina is the ___.",
+    "options": [
+     "more young",
+     "younger",
+     "young",
+     "youngest"
+    ],
+    "answer": 3,
+    "explain": "Ada tiga orang dan kata the menandai superlative youngest. Younger hanya membandingkan dua, more young tidak baku."
+   },
+   {
+    "q": "This problem is ___ than I expected.",
+    "options": [
+     "more difficult",
+     "most difficult",
+     "difficulter",
+     "difficult"
+    ],
+    "answer": 0,
+    "explain": "Difficult kata sifat panjang, comparative memakai more difficult. Difficulter tidak ada, most difficult superlative tanpa than."
+   },
+   {
+    "q": "He speaks French ___ than his brother.",
+    "options": [
+     "fluent",
+     "more fluently",
+     "most fluently",
+     "fluentlyer"
+    ],
+    "answer": 1,
+    "explain": "Fluently kata keterangan panjang, comparative-nya more fluently. Fluentlyer tidak baku, most fluently superlative."
+   },
+   {
+    "q": "She arrived ___ than everyone else.",
+    "options": [
+     "more early",
+     "earliest",
+     "earlier",
+     "early"
+    ],
+    "answer": 2,
+    "explain": "Early berubah menjadi earlier untuk comparative dua pihak. Earliest superlative, more early tidak baku."
+   },
+   {
+    "q": "That was the ___ day of my life.",
+    "options": [
+     "worse",
+     "more bad",
+     "bad",
+     "worst"
+    ],
+    "answer": 3,
+    "explain": "Bad tidak beraturan: bad, worse, worst. The dan of my life menuntut superlative worst, worse hanya untuk dua."
+   },
+   {
+    "q": "His second book is ___ than his first.",
+    "options": [
+     "better",
+     "best",
+     "more good",
+     "good"
+    ],
+    "answer": 0,
+    "explain": "Good comparative-nya better, bukan more good. Best superlative untuk tiga atau lebih."
+   },
+   {
+    "q": "This is the ___ restaurant in town.",
+    "options": [
+     "better",
+     "best",
+     "good",
+     "more good"
+    ],
+    "answer": 1,
+    "explain": "The dan in town menunjukkan paling di antara semua, jadi best. Better hanya membandingkan dua restoran."
+   },
+   {
+    "q": "She is not as ___ as her sister.",
+    "options": [
+     "more tall",
+     "taller",
+     "tall",
+     "tallest"
+    ],
+    "answer": 2,
+    "explain": "Pola as ... as memakai kata sifat dasar tall. Taller dan tallest tidak masuk pola kesetaraan ini."
+   },
+   {
+    "q": "This bag is not so heavy ___ that one.",
+    "options": [
+     "then",
+     "from",
+     "than",
+     "as"
+    ],
+    "answer": 3,
+    "explain": "Pola negatif so ... as memakai as kedua. Than untuk comparative, then berarti kemudian."
+   },
+   {
+    "q": "The ___ you practice, the better you become.",
+    "options": [
+     "more",
+     "much",
+     "many",
+     "most"
+    ],
+    "answer": 0,
+    "explain": "Pola the more ... the better menunjukkan makin ... makin. Most superlative tidak masuk pola ini."
+   },
+   {
+    "q": "The older he gets, the ___ he becomes.",
+    "options": [
+     "wise",
+     "wiser",
+     "wisest",
+     "more wise"
+    ],
+    "answer": 1,
+    "explain": "Sesudah the dalam pola berpasangan dipakai comparative wiser. Wise dasar dan wisest superlative salah pola."
+   },
+   {
+    "q": "This phone is much ___ than my old one.",
+    "options": [
+     "expensive",
+     "most expensive",
+     "more expensive",
+     "expensiver"
+    ],
+    "answer": 2,
+    "explain": "Much memperkuat comparative more expensive. Expensive dasar tidak membandingkan, most expensive superlative."
+   },
+   {
+    "q": "She feels a bit ___ today than yesterday.",
+    "options": [
+     "more good",
+     "best",
+     "good",
+     "better"
+    ],
+    "answer": 3,
+    "explain": "A bit memperkuat comparative better. Best superlative, more good tidak baku."
+   },
+   {
+    "q": "That exam was far ___ than the previous one.",
+    "options": [
+     "harder",
+     "hardest",
+     "hard",
+     "more hard"
+    ],
+    "answer": 0,
+    "explain": "Far memperkuat comparative harder. Hardest superlative, more hard salah untuk kata pendek."
+   },
+   {
+    "q": "He is ___ than any other student in the class.",
+    "options": [
+     "tall",
+     "taller",
+     "tallest",
+     "more tall"
+    ],
+    "answer": 1,
+    "explain": "Than any other memakai comparative taller walaupun maknanya paling. Tallest tidak diikuti than any other."
+   },
+   {
+    "q": "She is the tallest ___ all the students.",
+    "options": [
+     "than",
+     "from",
+     "of",
+     "as"
+    ],
+    "answer": 2,
+    "explain": "Superlative diikuti of untuk kelompok, the tallest of all. Than untuk comparative, as untuk kesetaraan."
+   },
+   {
+    "q": "This is the most interesting book ___ I have ever read.",
+    "options": [
+     "than",
+     "as",
+     "from",
+     "that"
+    ],
+    "answer": 3,
+    "explain": "Superlative sering diikuti that I have ever read. Than dan as tidak cocok sesudah most interesting di sini."
+   },
+   {
+    "q": "He runs faster ___ I do.",
+    "options": [
+     "than",
+     "from",
+     "then",
+     "as"
+    ],
+    "answer": 0,
+    "explain": "Comparative faster wajib diikuti than. Then berarti kemudian, sering tertukar bunyinya dengan than."
+   },
+   {
+    "q": "She is more patient ___ her brother.",
+    "options": [
+     "as",
+     "than",
+     "from",
+     "then"
+    ],
+    "answer": 1,
+    "explain": "More patient comparative diikuti than. Then salah eja makna, as untuk pola as ... as."
+   },
+   {
+    "q": "This house is ___ than that one, but it is cheaper.",
+    "options": [
+     "smallest",
+     "small",
+     "smaller",
+     "more small"
+    ],
+    "answer": 2,
+    "explain": "Membandingkan dua rumah memakai smaller than. Smallest superlative, more small tidak baku."
+   },
+   {
+    "q": "Of all the houses here, this one is the ___.",
+    "options": [
+     "cheap",
+     "cheaper",
+     "more cheap",
+     "cheapest"
+    ],
+    "answer": 3,
+    "explain": "Of all menandai superlative cheapest. Cheaper hanya untuk dua rumah."
+   },
+   {
+    "q": "He is less ___ than his father.",
+    "options": [
+     "tall",
+     "taller",
+     "tallest",
+     "more tall"
+    ],
+    "answer": 0,
+    "explain": "Less diikuti kata sifat dasar tall dalam less tall than. Taller dan tallest tidak sesudah less."
+   },
+   {
+    "q": "This method is the least ___ of all.",
+    "options": [
+     "most effective",
+     "effective",
+     "effectiver",
+     "more effective"
+    ],
+    "answer": 1,
+    "explain": "Least diikuti kata sifat dasar effective untuk superlative negatif. Most effective lawannya, effectiver tidak baku."
+   },
+   {
+    "q": "There are ___ students today than yesterday.",
+    "options": [
+     "more few",
+     "fewest",
+     "fewer",
+     "less"
+    ],
+    "answer": 2,
+    "explain": "Students countable, jadi fewer students. Less untuk uncountable seperti less time."
+   },
+   {
+    "q": "We have ___ time than we thought.",
+    "options": [
+     "more few",
+     "fewest",
+     "fewer",
+     "less"
+    ],
+    "answer": 3,
+    "explain": "Time uncountable memakai less time. Fewer untuk countable seperti fewer hours."
+   },
+   {
+    "q": "She lives ___ from school than I do.",
+    "options": [
+     "farther",
+     "far",
+     "more far",
+     "farthest"
+    ],
+    "answer": 0,
+    "explain": "Farther untuk jarak fisik yang lebih jauh dan diikuti than. Farthest superlative, more far tidak baku."
+   },
+   {
+    "q": "We need ___ information before deciding.",
+    "options": [
+     "more far",
+     "further",
+     "farther",
+     "farthest"
+    ],
+    "answer": 1,
+    "explain": "Further berarti tambahan untuk hal abstrak seperti information. Farther khusus jarak fisik."
+   },
+   {
+    "q": "My ___ brother is two years older than me.",
+    "options": [
+     "oldest",
+     "more old",
+     "elder",
+     "eldest"
+    ],
+    "answer": 2,
+    "explain": "Elder dipakai untuk saudara yang lebih tua dalam keluarga. Eldest superlative, oldest umum untuk benda atau orang tertua."
+   },
+   {
+    "q": "She is the ___ of the two sisters.",
+    "options": [
+     "eldest",
+     "old",
+     "more old",
+     "elder"
+    ],
+    "answer": 3,
+    "explain": "Untuk dua saudara dipakai elder, bukan eldest. Eldest untuk tiga atau lebih dalam keluarga."
+   },
+   {
+    "q": "The ___ train leaves at six, not the earlier one.",
+    "options": [
+     "later",
+     "latest",
+     "latter",
+     "late"
+    ],
+    "answer": 0,
+    "explain": "Later berarti lebih kemudian waktunya. Latter berarti yang kedua dari dua hal yang disebut."
+   },
+   {
+    "q": "Of the two options, I prefer the ___.",
+    "options": [
+     "latest",
+     "latter",
+     "later",
+     "late"
+    ],
+    "answer": 1,
+    "explain": "Latter menunjuk pilihan kedua dari dua yang disebut. Later menunjuk waktu yang lebih kemudian."
+   },
+   {
+    "q": "He arrived ___ than expected.",
+    "options": [
+     "latest",
+     "late",
+     "later",
+     "latter"
+    ],
+    "answer": 2,
+    "explain": "Than expected menuntut comparative later. Latter bukan comparative waktu, latest superlative."
+   },
+   {
+    "q": "This is the ___ news from the office.",
+    "options": [
+     "later",
+     "more late",
+     "latter",
+     "latest"
+    ],
+    "answer": 3,
+    "explain": "Latest berarti paling baru untuk berita. Later comparative waktu, latter yang kedua dari dua."
+   },
+   {
+    "q": "She is ___ beautiful than her sister.",
+    "options": [
+     "more",
+     "much",
+     "most",
+     "many"
+    ],
+    "answer": 0,
+    "explain": "Beautiful panjang, comparative more beautiful than. Most beautiful superlative tanpa than."
+   },
+   {
+    "q": "He is the ___ careful driver I know.",
+    "options": [
+     "much",
+     "most",
+     "more",
+     "many"
+    ],
+    "answer": 1,
+    "explain": "The dan I know menuntut superlative most careful. More careful comparative untuk dua orang."
+   },
+   {
+    "q": "This road is ___ dangerous than that one.",
+    "options": [
+     "most",
+     "much",
+     "more",
+     "many"
+    ],
+    "answer": 2,
+    "explain": "Dangerous panjang, jadi more dangerous than. Most dangerous superlative."
+   },
+   {
+    "q": "That was the ___ difficult exam of the year.",
+    "options": [
+     "more",
+     "many",
+     "much",
+     "most"
+    ],
+    "answer": 3,
+    "explain": "Of the year menuntut superlative most difficult. More difficult hanya membandingkan dua ujian."
+   },
+   {
+    "q": "She sings ___ than anyone in the choir.",
+    "options": [
+     "more beautifully",
+     "beautifullyer",
+     "most beautifully",
+     "beautiful"
+    ],
+    "answer": 0,
+    "explain": "Than anyone memakai comparative more beautifully. Most beautifully superlative tanpa than."
+   },
+   {
+    "q": "He answered ___ than his classmates.",
+    "options": [
+     "quicklyer",
+     "more quickly",
+     "quick",
+     "most quickly"
+    ],
+    "answer": 1,
+    "explain": "Quickly kata keterangan, comparative more quickly than. Quicklyer tidak baku."
+   },
+   {
+    "q": "This fabric is ___ than silk.",
+    "options": [
+     "soft",
+     "more soft",
+     "softer",
+     "softest"
+    ],
+    "answer": 2,
+    "explain": "Soft pendek, comparative softer than. Softest superlative, more soft tidak baku."
+   },
+   {
+    "q": "Winter here is ___ than in my hometown.",
+    "options": [
+     "more cold",
+     "coldest",
+     "cold",
+     "colder"
+    ],
+    "answer": 3,
+    "explain": "Membandingkan dua tempat memakai colder than. Coldest superlative untuk paling dingin."
+   },
+   {
+    "q": "She is ___ in English than in mathematics.",
+    "options": [
+     "better",
+     "best",
+     "more good",
+     "good"
+    ],
+    "answer": 0,
+    "explain": "Than menuntut comparative better. Best superlative, more good tidak baku."
+   },
+   {
+    "q": "He did ___ in the final test than in the midterm.",
+    "options": [
+     "bad",
+     "worse",
+     "more bad",
+     "worst"
+    ],
+    "answer": 1,
+    "explain": "Than menuntut comparative worse dari bad. Worst superlative, more bad tidak baku."
+   },
+   {
+    "q": "This is by far the ___ solution we have found.",
+    "options": [
+     "better",
+     "more good",
+     "best",
+     "good"
+    ],
+    "answer": 2,
+    "explain": "By far memperkuat superlative best. Better comparative tidak sesudah the ... by far."
+   },
+   {
+    "q": "She is much ___ than she looks.",
+    "options": [
+     "strongest",
+     "strong",
+     "more strong",
+     "stronger"
+    ],
+    "answer": 3,
+    "explain": "Much memperkuat comparative stronger than. Strongest superlative, more strong salah."
+   },
+   {
+    "q": "The new office is slightly ___ than the old one.",
+    "options": [
+     "bigger",
+     "big",
+     "biggest",
+     "more big"
+    ],
+    "answer": 0,
+    "explain": "Slightly memperkuat comparative bigger. Biggest superlative, more big tidak baku."
+   },
+   {
+    "q": "He is no ___ than his brother.",
+    "options": [
+     "more tall",
+     "taller",
+     "tall",
+     "tallest"
+    ],
+    "answer": 1,
+    "explain": "No taller than berarti sama tinggi, memakai comparative taller. Tall dasar salah sesudah no dalam pola ini."
+   },
+   {
+    "q": "She is as ___ as a professional singer.",
+    "options": [
+     "better",
+     "more good",
+     "good",
+     "best"
+    ],
+    "answer": 2,
+    "explain": "As ... as memakai kata dasar good. Better dan best tidak masuk pola kesetaraan."
+   },
+   {
+    "q": "This coffee is ___ than the one at home.",
+    "options": [
+     "bitterer",
+     "most bitter",
+     "bitter",
+     "more bitter"
+    ],
+    "answer": 3,
+    "explain": "Bitter comparative baku more bitter than dalam pemakaian umum. Most bitter superlative, bitter dasar tidak membandingkan."
+   },
+   {
+    "q": "This bag is ___ heavier than mine.",
+    "options": [
+     "much",
+     "more",
+     "most",
+     "many"
+    ],
+    "answer": 0,
+    "explain": "Much memperkuat comparative heavier untuk menunjukkan perbedaan besar. Bedanya, more tidak diletakkan sebelum comparative yang sudah berakhiran -er."
+   },
+   {
+    "q": "The new classroom is slightly ___ than the old one.",
+    "options": [
+     "more big",
+     "bigger",
+     "big",
+     "biggest"
+    ],
+    "answer": 1,
+    "explain": "Slightly memperkuat comparative bigger untuk perbedaan kecil. Bedanya, biggest adalah superlative untuk yang paling besar di antara banyak."
+   },
+   {
+    "q": "She is a lot ___ than she was last year.",
+    "options": [
+     "happiest",
+     "more happy",
+     "happier",
+     "happy"
+    ],
+    "answer": 2,
+    "explain": "A lot memperkuat comparative happier. Bedanya, happy adalah bentuk dasar dan happiest superlative, sedangkan than menuntut comparative."
+   },
+   {
+    "q": "He is far ___ than his younger brother.",
+    "options": [
+     "tall",
+     "tallest",
+     "more tall",
+     "taller"
+    ],
+    "answer": 3,
+    "explain": "Far memperkuat comparative taller. Bedanya, far tidak mengubah tall menjadi superlative; than tetap menuntut taller."
+   },
+   {
+    "q": "This exercise is a bit ___ than the previous one.",
+    "options": [
+     "more hard",
+     "harder",
+     "hard",
+     "hardest"
+    ],
+    "answer": 1,
+    "explain": "A bit berarti sedikit dan mendampingi comparative harder. Bedanya, hardest dipakai dengan the untuk yang paling sulit."
+   },
+   {
+    "q": "The more you read, the ___ your vocabulary becomes.",
+    "options": [
+     "rich",
+     "richest",
+     "most rich",
+     "richer"
+    ],
+    "answer": 3,
+    "explain": "Pola the more..., the richer... menunjukkan dua hal naik bersama. Bedanya, richest adalah superlative dan tidak cocok dalam pola sejajar ini."
+   },
+   {
+    "q": "The less sugar you eat, the ___ you will feel.",
+    "options": [
+     "healthier",
+     "healthy",
+     "healthiest",
+     "more healthy"
+    ],
+    "answer": 0,
+    "explain": "The less... diikuti the healthier... dalam pola perbandingan sejajar. Bedanya, healthiest menunjuk yang paling sehat di antara kelompok."
+   },
+   {
+    "q": "She is becoming more and ___ confident every day.",
+    "options": [
+     "much",
+     "many",
+     "more",
+     "most"
+    ],
+    "answer": 2,
+    "explain": "More and more confident menunjukkan perubahan bertahap. Bedanya, most and most tidak dipakai; polanya comparative yang diulang."
+   },
+   {
+    "q": "The road became narrower and ___ as we climbed.",
+    "options": [
+     "narrow",
+     "narrowest",
+     "most narrow",
+     "narrower"
+    ],
+    "answer": 3,
+    "explain": "Narrower and narrower menekankan makin sempit secara bertahap. Bedanya, narrowest adalah yang paling sempit, bukan proses perubahan."
+   },
+   {
+    "q": "He speaks English ___ than he did two years ago.",
+    "options": [
+     "more confidently",
+     "confidentlyer",
+     "most confidently",
+     "confident"
+    ],
+    "answer": 0,
+    "explain": "Kata keterangan confidently panjang, jadi comparative-nya more confidently. Bedanya, most confidently adalah superlative untuk yang paling percaya diri."
+   },
+   {
+    "q": "Of all the singers, she sang the ___.",
+    "options": [
+     "beautifullyer",
+     "beautiful",
+     "most beautifully",
+     "more beautifully"
+    ],
+    "answer": 2,
+    "explain": "Of all menuntut superlative most beautifully. Bedanya, more beautifully membandingkan dua penyanyi dan biasanya diikuti than."
+   },
+   {
+    "q": "He answered the questions ___ than anyone else.",
+    "options": [
+     "quick",
+     "more quickly",
+     "quicklyer",
+     "most quickly"
+    ],
+    "answer": 1,
+    "explain": "Than anyone else menuntut comparative more quickly. Bedanya, most quickly dipakai untuk yang tercepat di antara semua tanpa than."
+   },
+   {
+    "q": "This is one of the ___ cities in the country.",
+    "options": [
+     "largest",
+     "larger",
+     "large",
+     "more large"
+    ],
+    "answer": 0,
+    "explain": "One of the diikuti superlative jamak cities, jadi largest. Bedanya, larger membandingkan dua kota dan diikuti than."
+   },
+   {
+    "q": "Jakarta is the second ___ city in the region.",
+    "options": [
+     "more large",
+     "largest",
+     "larger",
+     "large"
+    ],
+    "answer": 1,
+    "explain": "Second largest adalah urutan superlative kedua. Bedanya, larger hanya membandingkan dua hal, bukan memberi peringkat."
+   },
+   {
+    "q": "This is the best film ___ I have ever seen.",
+    "options": [
+     "as",
+     "from",
+     "that",
+     "than"
+    ],
+    "answer": 2,
+    "explain": "Sesudah superlative the best, that sering dipakai sebelum klausa I have ever seen. Bedanya, than dipakai sesudah comparative, bukan superlative."
+   },
+   {
+    "q": "She is taller than ___ in her class.",
+    "options": [
+     "everyone else",
+     "anyone",
+     "all students",
+     "anyone else"
+    ],
+    "answer": 3,
+    "explain": "Taller than anyone else berarti ia lebih tinggi dari setiap orang lain. Bedanya, taller than everyone else tanpa else terdengar janggal karena ia termasuk kelompok itu."
+   },
+   {
+    "q": "He is ___ than ever after the training.",
+    "options": [
+     "most strong",
+     "stronger",
+     "strong",
+     "strongest"
+    ],
+    "answer": 1,
+    "explain": "Than ever menuntut comparative stronger. Bedanya, strongest memerlukan the dan kelompok pembanding, bukan than ever."
+   },
+   {
+    "q": "This problem is ___ difficult than it looks.",
+    "options": [
+     "most",
+     "much",
+     "many",
+     "more"
+    ],
+    "answer": 3,
+    "explain": "Difficult kata sifat panjang, jadi more difficult. Bedanya, most difficult adalah superlative dan memakai the."
+   },
+   {
+    "q": "That was the ___ difficult test of the semester.",
+    "options": [
+     "most",
+     "more",
+     "much",
+     "many"
+    ],
+    "answer": 0,
+    "explain": "The dan of the year menuntut superlative most difficult. Bedanya, more difficult membandingkan dua ujian dan diikuti than."
+   },
+   {
+    "q": "She prefers tea ___ coffee.",
+    "options": [
+     "as",
+     "from",
+     "to",
+     "than"
+    ],
+    "answer": 2,
+    "explain": "Prefer memakai to, bukan than: prefer tea to coffee. Bedanya, comparative biasa seperti better memakai than."
+   },
+   {
+    "q": "His new job is superior ___ his old one.",
+    "options": [
+     "than",
+     "as",
+     "from",
+     "to"
+    ],
+    "answer": 3,
+    "explain": "Superior termasuk kata Latin yang diikuti to, bukan than. Bedanya, better than memakai than, tetapi superior to adalah pola tetap."
+   },
+   {
+    "q": "This bag is different ___ that one.",
+    "options": [
+     "from",
+     "than",
+     "as",
+     "to"
+    ],
+    "answer": 0,
+    "explain": "Different from adalah pasangan baku dalam bahasa Inggris formal. Bedanya, similar to dan the same as memakai kata depan yang berbeda."
+   },
+   {
+    "q": "Your answer is similar ___ mine.",
+    "options": [
+     "as",
+     "from",
+     "to",
+     "than"
+    ],
+    "answer": 2,
+    "explain": "Similar selalu diikuti to. Bedanya, different from memakai from, sedangkan the same as memakai as."
+   },
+   {
+    "q": "This room is the same size ___ that room.",
+    "options": [
+     "from",
+     "as",
+     "than",
+     "to"
+    ],
+    "answer": 1,
+    "explain": "The same...as adalah pola tetap untuk kesamaan. Bedanya, similar to tidak memakai the same, dan than untuk comparative."
+   },
+   {
+    "q": "He is twice as ___ as his brother.",
+    "options": [
+     "tall",
+     "taller",
+     "tallest",
+     "more tall"
+    ],
+    "answer": 0,
+    "explain": "Sesudah as...as dipakai bentuk dasar tall, walaupun ada twice di depan. Bedanya, taller dipakai dengan than, bukan di antara as dan as."
+   },
+   {
+    "q": "This bag is half as ___ as that one.",
+    "options": [
+     "more heavy",
+     "heavy",
+     "heavier",
+     "heaviest"
+    ],
+    "answer": 1,
+    "explain": "Half as heavy as menunjukkan setengah beratnya dan memakai bentuk dasar. Bedanya, heavier than membandingkan langsung tanpa as...as."
+   },
+   {
+    "q": "She earns three times as ___ as I do.",
+    "options": [
+     "more",
+     "most",
+     "much",
+     "many"
+    ],
+    "answer": 2,
+    "explain": "Money yang tersirat tak terhitung, jadi as much as. Bedanya, as many as untuk benda countable jamak."
+   },
+   {
+    "q": "There are twice as ___ students here as last year.",
+    "options": [
+     "much",
+     "more",
+     "most",
+     "many"
+    ],
+    "answer": 3,
+    "explain": "Students countable jamak, jadi as many as. Bedanya, as much as untuk jumlah tak terhitung seperti money atau time."
+   },
+   {
+    "q": "He is no ___ than his father.",
+    "options": [
+     "more tall",
+     "taller",
+     "tall",
+     "tallest"
+    ],
+    "answer": 1,
+    "explain": "No taller than berarti tidak lebih tinggi. Bedanya, no di sini memperkuat comparative, bukan menggantinya dengan bentuk dasar."
+   },
+   {
+    "q": "She is not any ___ than before.",
+    "options": [
+     "good",
+     "best",
+     "more good",
+     "better"
+    ],
+    "answer": 3,
+    "explain": "Not any better than berarti tidak lebih baik sama sekali. Bedanya, best adalah superlative dan tidak diikuti than."
+   },
+   {
+    "q": "The ___ of the two brothers is a doctor.",
+    "options": [
+     "elder",
+     "eldest",
+     "older",
+     "oldest"
+    ],
+    "answer": 0,
+    "explain": "Elder dipakai untuk saudara yang lebih tua di antara dua dalam keluarga. Bedanya, eldest untuk yang tertua di antara tiga atau lebih."
+   },
+   {
+    "q": "She is the ___ of the three sisters.",
+    "options": [
+     "older",
+     "more old",
+     "eldest",
+     "elder"
+    ],
+    "answer": 2,
+    "explain": "Di antara tiga saudara perempuan dipakai eldest. Bedanya, elder hanya untuk perbandingan dua saudara."
+   },
+   {
+    "q": "This is the ___ post office to our house.",
+    "options": [
+     "next",
+     "nearer",
+     "more near",
+     "nearest"
+    ],
+    "answer": 3,
+    "explain": "Nearest berarti jaraknya paling dekat. Bedanya, next berarti berikutnya dalam urutan atau waktu, bukan jarak terdekat."
+   },
+   {
+    "q": "The ___ train to Bandung leaves in ten minutes.",
+    "options": [
+     "next",
+     "nearest",
+     "nearer",
+     "near"
+    ],
+    "answer": 0,
+    "explain": "Next train berarti kereta berikutnya menurut jadwal. Bedanya, nearest station berarti stasiun yang jaraknya paling dekat."
+   },
+   {
+    "q": "He arrived at the ___ minute before the exam.",
+    "options": [
+     "later",
+     "latter",
+     "last",
+     "latest"
+    ],
+    "answer": 2,
+    "explain": "Last minute adalah ungkapan tetap untuk saat terakhir. Bedanya, latest news berarti berita paling baru."
+   },
+   {
+    "q": "Have you heard the ___ news about the school?",
+    "options": [
+     "latter",
+     "latest",
+     "last",
+     "later"
+    ],
+    "answer": 1,
+    "explain": "Latest berarti paling baru atau terkini. Bedanya, last bisa berarti terakhir dan tidak selalu paling baru."
+   },
+   {
+    "q": "This is the ___ point we reached on the trip.",
+    "options": [
+     "farthest",
+     "farther",
+     "further",
+     "more far"
+    ],
+    "answer": 0,
+    "explain": "Farthest untuk jarak fisik terjauh. Bedanya, further sering untuk tambahan atau kelanjutan abstrak."
+   },
+   {
+    "q": "We need ___ discussion before making a decision.",
+    "options": [
+     "more far",
+     "further",
+     "farther",
+     "farthest"
+    ],
+    "answer": 1,
+    "explain": "Further discussion berarti diskusi tambahan, bukan jarak. Bedanya, farther dipakai untuk jarak fisik yang lebih jauh."
+   },
+   {
+    "q": "She has the ___ patience of anyone I know.",
+    "options": [
+     "less",
+     "fewer",
+     "least",
+     "fewest"
+    ],
+    "answer": 2,
+    "explain": "Patience uncountable, jadi superlative-nya least. Bedanya, fewest untuk countable jamak seperti fewest students."
+   },
+   {
+    "q": "He made the ___ mistakes in the class.",
+    "options": [
+     "least",
+     "less",
+     "fewer",
+     "fewest"
+    ],
+    "answer": 3,
+    "explain": "Mistakes countable jamak, jadi fewest untuk jumlah paling sedikit. Bedanya, least untuk uncountable seperti least time."
+   },
+   {
+    "q": "We have ___ money than we need.",
+    "options": [
+     "least",
+     "less",
+     "fewer",
+     "fewest"
+    ],
+    "answer": 1,
+    "explain": "Money uncountable, jadi less money. Bedanya, fewer dipakai untuk countable seperti fewer coins."
+   },
+   {
+    "q": "There are ___ cars on the road today.",
+    "options": [
+     "less",
+     "least",
+     "fewest",
+     "fewer"
+    ],
+    "answer": 3,
+    "explain": "Cars countable jamak dan ada than, jadi fewer. Bedanya, fewest adalah superlative tanpa than."
+   },
+   {
+    "q": "This jacket is ___ than the blue one.",
+    "options": [
+     "more expensive",
+     "expensiver",
+     "most expensive",
+     "expensive"
+    ],
+    "answer": 0,
+    "explain": "Expensive panjang, jadi more expensive untuk comparative. Bedanya, most expensive adalah yang paling mahal."
+   },
+   {
+    "q": "Of the two jackets, this one is ___.",
+    "options": [
+     "expensiver",
+     "expensive",
+     "more expensive",
+     "most expensive"
+    ],
+    "answer": 2,
+    "explain": "Di antara dua benda dipakai comparative more expensive, bukan superlative. Bedanya, most expensive untuk tiga atau lebih."
+   },
+   {
+    "q": "She is the ___ of the two candidates.",
+    "options": [
+     "best",
+     "good",
+     "more good",
+     "better"
+    ],
+    "answer": 3,
+    "explain": "Di antara dua kandidat dipakai comparative better. Bedanya, best untuk yang terbaik di antara tiga atau lebih."
+   },
+   {
+    "q": "He drives ___ carefully than his sister.",
+    "options": [
+     "more",
+     "most",
+     "much",
+     "many"
+    ],
+    "answer": 0,
+    "explain": "Carefully kata keterangan panjang, jadi more carefully. Bedanya, most carefully adalah superlative."
+   },
+   {
+    "q": "This is by far the ___ route to the airport.",
+    "options": [
+     "short",
+     "more short",
+     "shortest",
+     "shorter"
+    ],
+    "answer": 2,
+    "explain": "By far memperkuat superlative shortest. Bedanya, shorter membandingkan dua rute dan diikuti than."
+   },
+   {
+    "q": "She looks ___ than her age.",
+    "options": [
+     "more young",
+     "younger",
+     "young",
+     "youngest"
+    ],
+    "answer": 1,
+    "explain": "Than menuntut comparative younger. Bedanya, youngest adalah yang paling muda di antara kelompok."
+   },
+   {
+    "q": "The soup tastes ___ than yesterday.",
+    "options": [
+     "better",
+     "good",
+     "best",
+     "well"
+    ],
+    "answer": 0,
+    "explain": "Better adalah comparative tidak beraturan dari good. Bedanya, best superlative dan well biasanya kata keterangan."
+   },
+   {
+    "q": "He felt ___ after taking the medicine.",
+    "options": [
+     "goodly",
+     "better",
+     "best",
+     "more good"
+    ],
+    "answer": 1,
+    "explain": "Better menunjukkan keadaan membaik dibanding sebelumnya. Bedanya, best berarti paling baik dan memerlukan konteks superlative."
+   }
+  ]
+ }
+}

@@ -1,0 +1,163 @@
+{
+  "id": "vocab-collocation",
+  "section": "Kosakata Akademik",
+  "title": "Kolokasi & Frasa Akademik",
+  "subtitle": "Pasangan kata tetap yang membuat bahasa Inggris terdengar alami",
+  "minutes": 18,
+  "lesson": {
+    "intro": "Kolokasi adalah pasangan kata yang secara alami dipakai bersama, seperti conduct research dan make a decision. Memilih pasangan yang salah, misalnya do a decision, langsung terdengar janggal bagi penilai Writing dan Speaking.",
+    "points": [
+      {
+        "h": "Conduct, carry out, perform",
+        "body": "Untuk penelitian dan eksperimen, kata kerja yang alami adalah conduct atau carry out. Perform dipakai untuk tugas, operasi, dan pertunjukan.",
+        "example": "conduct research, carry out an experiment, perform a task."
+      },
+      {
+        "h": "Make dan do",
+        "body": "Make dipakai untuk menghasilkan sesuatu: make a decision, make progress, make an effort. Do dipakai untuk aktivitas: do homework, do research dalam percakapan umum, dan do your best.",
+        "example": "make a decision, make progress; do homework, do your best."
+      },
+      {
+        "h": "Draw, reach, come to a conclusion",
+        "body": "Kesimpulan ditarik dengan draw a conclusion atau dicapai dengan reach a conclusion. Frasa ini sangat berguna untuk menutup paragraf Writing.",
+        "example": "Based on the data, we can draw a conclusion."
+      },
+      {
+        "h": "Play a role, have an effect",
+        "body": "Pengaruh diungkapkan dengan have an effect on, play an important role in, dan lead to untuk akibat. Frasa ini lebih akademik daripada kata affect yang berdiri sendiri.",
+        "example": "Exercise plays an important role in health. Smoking leads to disease."
+      },
+      {
+        "h": "Raise, pose, address a problem",
+        "body": "Masalah diajukan dengan raise a question, ditimbulkan dengan pose a problem, dan ditangani dengan address an issue. Tiga frasa ini sering muncul di bacaan akademik.",
+        "example": "The study raises an important question. The policy addresses the issue."
+      },
+      {
+        "h": "Take into account dan take advantage of",
+        "body": "Mempertimbangkan adalah take into account atau take into consideration. Memanfaatkan kesempatan adalah take advantage of. Keduanya frasa tetap yang tidak bisa diganti kata per kata.",
+        "example": "We must take cost into account. Take advantage of the library facilities."
+      }
+    ],
+    "tips": [
+      "Hafal frasa sebagai satu kesatuan, bukan kata per kata.",
+      "Gunakan draw a conclusion dan play a role dalam Writing agar terdengar akademik.",
+      "Perhatikan preposisi tetapnya: effect on, role in, advantage of."
+    ]
+  },
+  "test": {
+    "kind": "mcq",
+    "instructions": "Pilih kata yang membentuk kolokasi yang benar.",
+    "questions": [
+      {
+        "q": "The team will ____ research on water quality next semester.",
+        "options": [
+          "do a",
+          "make",
+          "build",
+          "conduct"
+        ],
+        "answer": 3,
+        "explain": "Kolokasi alaminya conduct research."
+      },
+      {
+        "q": "After a long discussion, the committee finally ____ a decision.",
+        "options": [
+          "took a",
+          "did",
+          "gave",
+          "made"
+        ],
+        "answer": 3,
+        "explain": "Pasangan tetapnya make a decision."
+      },
+      {
+        "q": "Based on these findings, we can ____ a conclusion.",
+        "options": [
+          "pull",
+          "draw",
+          "paint",
+          "write a"
+        ],
+        "answer": 1,
+        "explain": "Draw a conclusion adalah frasa tetap untuk menarik kesimpulan."
+      },
+      {
+        "q": "Regular reading plays an important ____ in vocabulary growth.",
+        "options": [
+          "part job",
+          "role",
+          "job",
+          "work"
+        ],
+        "answer": 1,
+        "explain": "Frasa tetapnya play an important role in."
+      },
+      {
+        "q": "Lack of sleep can ____ to poor concentration.",
+        "options": [
+          "put",
+          "bring",
+          "lead",
+          "carry"
+        ],
+        "answer": 2,
+        "explain": "Lead to berarti mengakibatkan atau menyebabkan."
+      },
+      {
+        "q": "The report ____ an important question about funding.",
+        "options": [
+          "raises",
+          "grows",
+          "lifts",
+          "picks"
+        ],
+        "answer": 0,
+        "explain": "Raise a question berarti mengajukan pertanyaan penting."
+      },
+      {
+        "q": "We must take the cost ____ account before deciding.",
+        "options": [
+          "for",
+          "to",
+          "into",
+          "in"
+        ],
+        "answer": 2,
+        "explain": "Frasa tetapnya take into account."
+      },
+      {
+        "q": "Students should take advantage ____ the free tutoring program.",
+        "options": [
+          "of",
+          "on",
+          "with",
+          "from"
+        ],
+        "answer": 0,
+        "explain": "Take advantage of berarti memanfaatkan."
+      },
+      {
+        "q": "The new policy will have a positive ____ on small businesses.",
+        "options": [
+          "affect",
+          "resulting",
+          "effect",
+          "effort"
+        ],
+        "answer": 2,
+        "explain": "Have an effect on adalah kolokasi yang benar; effect kata benda."
+      },
+      {
+        "q": "She has made great ____ in her English this year.",
+        "options": [
+          "proceed",
+          "progress",
+          "process",
+          "progression job"
+        ],
+        "answer": 1,
+        "explain": "Make progress berarti menunjukkan kemajuan."
+      }
+    ]
+  }
+}

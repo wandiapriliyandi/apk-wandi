@@ -1,0 +1,1724 @@
+{
+ "id": "dasar-modal-verbs",
+ "section": "Grammar Dasar",
+ "title": "Modal Verbs",
+ "subtitle": "Can, must, should, may, dan kawan-kawannya",
+ "minutes": 25,
+ "lesson": {
+  "intro": "Modal verbs menambah makna kemampuan, izin, kewajiban, saran, dan kemungkinan. Modal diikuti kata kerja dasar tanpa to, kecuali have to dan ought to.",
+  "points": [
+   {
+    "h": "Can dan could",
+    "body": "Can untuk kemampuan dan izin sekarang; could untuk kemampuan lampau dan permintaan sopan.",
+    "example": "She can swim well. (Dia bisa berenang dengan baik.)"
+   },
+   {
+    "h": "Must dan have to",
+    "body": "Must adalah kewajiban kuat dari pembicara atau aturan; have to kewajiban dari keadaan luar. Must not berarti dilarang, do not have to berarti tidak wajib.",
+    "example": "You must not smoke here. (Kamu dilarang merokok di sini.)"
+   },
+   {
+    "h": "Should dan ought to",
+    "body": "Untuk saran dan hal yang sebaiknya dilakukan.",
+    "example": "You should rest. (Kamu sebaiknya istirahat.)"
+   },
+   {
+    "h": "May dan might",
+    "body": "Untuk kemungkinan dan izin formal. Might biasanya kemungkinan lebih kecil atau lebih ragu.",
+    "example": "It may rain later. (Mungkin hujan nanti.)"
+   },
+   {
+    "h": "Modal perfect",
+    "body": "Modal + have + bentuk ketiga membicarakan dugaan atau penyesalan tentang masa lampau.",
+    "example": "You should have studied. (Kamu seharusnya sudah belajar.)"
+   }
+  ],
+  "tips": [
+   "Modal tidak ditambah -s dan tidak diikuti to.",
+   "Must not beda jauh dari do not have to.",
+   "Should have adalah penyesalan lampau."
+  ],
+  "comparisons": [
+   {
+    "title": "Must not vs do not have to",
+    "left": "You must not enter. (dilarang masuk)",
+    "right": "You do not have to enter. (tidak wajib masuk, boleh saja)",
+    "note": "Must not adalah larangan; do not have to hanya meniadakan kewajiban."
+   },
+   {
+    "title": "Must vs have to",
+    "left": "I must finish this today. (tekad/kewajiban dari saya)",
+    "right": "I have to wear a uniform. (aturan dari luar)",
+    "note": "Keduanya wajib, tetapi sumber kewajibannya berbeda."
+   },
+   {
+    "title": "May vs might",
+    "left": "It may rain. (kemungkinan cukup nyata)",
+    "right": "It might rain. (kemungkinan lebih kecil/ragu)",
+    "note": "Might terdengar lebih tidak pasti daripada may."
+   },
+   {
+    "title": "Should vs must",
+    "left": "You should sleep early. (saran)",
+    "right": "You must sleep early. (kewajiban kuat)",
+    "note": "Should tidak sekeras must; melanggar should bukan melanggar aturan."
+   }
+  ]
+ },
+ "test": {
+  "kind": "mcq",
+  "instructions": "Pilih jawaban yang paling tepat. Soal bertingkat dari dasar ke lebih sulit.",
+  "questions": [
+   {
+    "q": "She ___ swim very well.",
+    "options": [
+     "is can",
+     "can to",
+     "cans",
+     "can"
+    ],
+    "answer": 3,
+    "explain": "Kemampuan memakai can + kata kerja dasar. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "___ you help me, please?",
+    "options": [
+     "Are could",
+     "Could to",
+     "Cans",
+     "Could"
+    ],
+    "answer": 3,
+    "explain": "Permintaan sopan memakai Could. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "You ___ stop at a red light.",
+    "options": [
+     "must to",
+     "musts",
+     "are must",
+     "must"
+    ],
+    "answer": 3,
+    "explain": "Kewajiban aturan memakai must. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "Students ___ wear uniforms at this school.",
+    "options": [
+     "has to for all",
+     "are have to",
+     "have to",
+     "have to to"
+    ],
+    "answer": 2,
+    "explain": "Students jamak memakai have to. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "She ___ wear a uniform at work.",
+    "options": [
+     "have to to",
+     "has to",
+     "are has to",
+     "have to"
+    ],
+    "answer": 1,
+    "explain": "She memakai has to. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "You look tired. You ___ rest.",
+    "options": [
+     "are should",
+     "shoulds",
+     "should",
+     "should to"
+    ],
+    "answer": 2,
+    "explain": "Saran memakai should. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "It ___ rain later; take an umbrella.",
+    "options": [
+     "is may",
+     "may to",
+     "may",
+     "mays"
+    ],
+    "answer": 2,
+    "explain": "Kemungkinan memakai may. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "He ___ be at home; I am not sure.",
+    "options": [
+     "is might",
+     "might",
+     "mights",
+     "might to"
+    ],
+    "answer": 1,
+    "explain": "Keraguan memakai might. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "You ___ smoke in the hospital.",
+    "options": [
+     "do not have to",
+     "need not",
+     "should to not",
+     "must not"
+    ],
+    "answer": 3,
+    "explain": "Larangan memakai must not. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "It is Sunday, so I ___ go to work.",
+    "options": [
+     "do not have to",
+     "must not",
+     "should to",
+     "must"
+    ],
+    "answer": 0,
+    "explain": "Tidak wajib memakai do not have to. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "When I was five, I ___ read.",
+    "options": [
+     "could",
+     "must to",
+     "may",
+     "can"
+    ],
+    "answer": 0,
+    "explain": "Kemampuan lampau memakai could. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "___ I come in, Sir?",
+    "options": [
+     "May",
+     "May to",
+     "Am may",
+     "Mays"
+    ],
+    "answer": 0,
+    "explain": "Izin formal memakai May I. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "You ___ be quiet in the library.",
+    "options": [
+     "must",
+     "must to",
+     "musts",
+     "are must"
+    ],
+    "answer": 0,
+    "explain": "Aturan memakai must. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "He ___ speak three languages.",
+    "options": [
+     "can to",
+     "can",
+     "cans",
+     "is can"
+    ],
+    "answer": 1,
+    "explain": "Can tidak ditambah -s. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "She should ___ more vegetables.",
+    "options": [
+     "eat",
+     "to eat",
+     "eating",
+     "eats"
+    ],
+    "answer": 0,
+    "explain": "Should + kata kerja dasar. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "We ought ___ respect our teachers.",
+    "options": [
+     "for",
+     "to",
+     "at",
+     "with"
+    ],
+    "answer": 1,
+    "explain": "Ought diikuti to. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "You ___ have studied harder for the exam.",
+    "options": [
+     "shoulds",
+     "are should",
+     "should to",
+     "should"
+    ],
+    "answer": 3,
+    "explain": "Penyesalan lampau: should have studied. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "He must ___ left early; his bag is gone.",
+    "options": [
+     "have",
+     "having",
+     "has",
+     "to have"
+    ],
+    "answer": 0,
+    "explain": "Dugaan lampau: must have left. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "She cannot ___ the answer; she was absent.",
+    "options": [
+     "knowing",
+     "knows",
+     "know",
+     "to know"
+    ],
+    "answer": 2,
+    "explain": "Cannot + kata kerja dasar. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "They ___ arrive by noon, but the traffic is bad.",
+    "options": [
+     "might to",
+     "mights",
+     "might",
+     "are might"
+    ],
+    "answer": 2,
+    "explain": "Kemungkinan ragu memakai might. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "You ___ not touch that wire; it is dangerous.",
+    "options": [
+     "musts",
+     "must to",
+     "are must",
+     "must"
+    ],
+    "answer": 3,
+    "explain": "Larangan kuat: must not. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "I ___ to finish this report today.",
+    "options": [
+     "have",
+     "has",
+     "having",
+     "am have"
+    ],
+    "answer": 0,
+    "explain": "I have to adalah kewajiban. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "He had ___ work yesterday.",
+    "options": [
+     "at",
+     "with",
+     "to",
+     "for"
+    ],
+    "answer": 2,
+    "explain": "Kewajiban lampau: had to. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "Will you ___ help me tomorrow?",
+    "options": [
+     "can to",
+     "be able to",
+     "able",
+     "cans"
+    ],
+    "answer": 1,
+    "explain": "Kemampuan mendatang memakai be able to. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "She was able ___ finish on time.",
+    "options": [
+     "with",
+     "to",
+     "for",
+     "at"
+    ],
+    "answer": 1,
+    "explain": "Was able to adalah pola baku. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "You ___ drive slowly in the rain.",
+    "options": [
+     "are should",
+     "should",
+     "shoulds",
+     "should to"
+    ],
+    "answer": 1,
+    "explain": "Saran keselamatan memakai should. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "This answer ___ be correct; let us check.",
+    "options": [
+     "may",
+     "may to",
+     "is may",
+     "mays"
+    ],
+    "answer": 0,
+    "explain": "Kemungkinan memakai may. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "He ___ be tired after such a long trip.",
+    "options": [
+     "musts",
+     "are must",
+     "must to",
+     "must"
+    ],
+    "answer": 3,
+    "explain": "Kesimpulan kuat memakai must. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "She ___ be ill; she looks pale.",
+    "options": [
+     "mights",
+     "might to",
+     "might",
+     "is might"
+    ],
+    "answer": 2,
+    "explain": "Dugaan tidak pasti memakai might. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "You need not ___; I can do it myself.",
+    "options": [
+     "to come yesterday",
+     "comes",
+     "come",
+     "coming"
+    ],
+    "answer": 2,
+    "explain": "Need not + kata kerja dasar berarti tidak perlu. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "___ we leave now?",
+    "options": [
+     "Shalls",
+     "Shall to",
+     "Shall",
+     "Are shall"
+    ],
+    "answer": 2,
+    "explain": "Usulan memakai Shall we. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "Let us go, ___ we?",
+    "options": [
+     "can to",
+     "musts",
+     "shall",
+     "will to"
+    ],
+    "answer": 2,
+    "explain": "Tag untuk let us adalah shall we. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "He would ___ tea than coffee.",
+    "options": [
+     "rathers",
+     "rather",
+     "is rather",
+     "rather to"
+    ],
+    "answer": 1,
+    "explain": "Would rather + kata kerja dasar. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "I would rather ___ at home tonight.",
+    "options": [
+     "stays",
+     "to stay",
+     "stay",
+     "staying after of"
+    ],
+    "answer": 2,
+    "explain": "Would rather diikuti kata kerja dasar. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "She had better ___ now or she will be late.",
+    "options": [
+     "to leave",
+     "leaves",
+     "leaving",
+     "leave"
+    ],
+    "answer": 3,
+    "explain": "Had better + kata kerja dasar. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "You had better not ___ that again.",
+    "options": [
+     "does",
+     "to do",
+     "do",
+     "doing"
+    ],
+    "answer": 2,
+    "explain": "Had better not + kata kerja dasar. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "It ___ be true; the evidence is weak.",
+    "options": [
+     "mights not",
+     "is might not",
+     "might not to",
+     "might not"
+    ],
+    "answer": 3,
+    "explain": "Kemungkinan negatif memakai might not. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "He cannot have ___ the money; he was with us.",
+    "options": [
+     "takes",
+     "taking",
+     "take",
+     "taken"
+    ],
+    "answer": 3,
+    "explain": "Cannot have + bentuk ketiga untuk dugaan lampau negatif. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "She should not have ___ that secret.",
+    "options": [
+     "telling",
+     "tells",
+     "tell",
+     "told"
+    ],
+    "answer": 3,
+    "explain": "Should not have + bentuk ketiga. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "They must have ___ the train.",
+    "options": [
+     "misses",
+     "miss",
+     "missed",
+     "missing"
+    ],
+    "answer": 2,
+    "explain": "Must have + bentuk ketiga. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "You ___ ask permission before entering.",
+    "options": [
+     "are should",
+     "should to",
+     "should",
+     "shoulds"
+    ],
+    "answer": 2,
+    "explain": "Saran/kesopanan memakai should. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "Children ___ play near the road.",
+    "options": [
+     "should to not",
+     "must not",
+     "need not",
+     "do not have to"
+    ],
+    "answer": 1,
+    "explain": "Larangan demi keselamatan: must not. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "I ___ not go to the office tomorrow; it is a holiday.",
+    "options": [
+     "done",
+     "does for I",
+     "did yesterday",
+     "do"
+    ],
+    "answer": 3,
+    "explain": "I do not have to berarti tidak wajib. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "She does not have ___ cook tonight.",
+    "options": [
+     "to",
+     "with",
+     "for",
+     "at"
+    ],
+    "answer": 0,
+    "explain": "Does not have to adalah pola baku. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "Can she ___ the piano?",
+    "options": [
+     "plays",
+     "play",
+     "playing",
+     "to play"
+    ],
+    "answer": 1,
+    "explain": "Can + kata kerja dasar. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "Could you ___ the window, please?",
+    "options": [
+     "opening",
+     "opens",
+     "open",
+     "to open"
+    ],
+    "answer": 2,
+    "explain": "Could + kata kerja dasar. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "We ___ protect the environment.",
+    "options": [
+     "are should",
+     "should",
+     "should to",
+     "shoulds"
+    ],
+    "answer": 1,
+    "explain": "Saran umum memakai should. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "He may ___ absent today.",
+    "options": [
+     "been",
+     "be",
+     "is",
+     "to be"
+    ],
+    "answer": 1,
+    "explain": "May + kata kerja dasar be. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "You must ___ your homework before playing.",
+    "options": [
+     "finish",
+     "finishing",
+     "finishes",
+     "to finish"
+    ],
+    "answer": 0,
+    "explain": "Must + kata kerja dasar. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "She might have ___ the bus.",
+    "options": [
+     "missing",
+     "missed",
+     "miss",
+     "misses"
+    ],
+    "answer": 1,
+    "explain": "Might have + bentuk ketiga untuk kemungkinan lampau. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "When he was young, he ___ lift very heavy boxes.",
+    "options": [
+     "may",
+     "can",
+     "could",
+     "must"
+    ],
+    "answer": 2,
+    "explain": "Kemampuan di masa lalu memakai could. Can untuk kemampuan sekarang, jadi tidak cocok dengan when he was young."
+   },
+   {
+    "q": "After this course, you ___ speak English more confidently.",
+    "options": [
+     "can to",
+     "could to",
+     "will be able to",
+     "will can"
+    ],
+    "answer": 2,
+    "explain": "Kemampuan masa depan memakai will be able to karena can tidak punya bentuk will can. Will can adalah kesalahan umum yang harus dihindari."
+   },
+   {
+    "q": "___ I borrow your dictionary, please?",
+    "options": [
+     "Must",
+     "Will to",
+     "May",
+     "Should to"
+    ],
+    "answer": 2,
+    "explain": "May dipakai untuk meminta izin secara sopan dan formal. Must berarti wajib, jadi maknanya berlawanan dengan permintaan izin."
+   },
+   {
+    "q": "I ___ finish this today; I promised myself.",
+    "options": [
+     "might",
+     "may",
+     "could",
+     "must"
+    ],
+    "answer": 3,
+    "explain": "Must menunjukkan kewajiban dari diri sendiri atau tekad. May dan might hanya kemungkinan, terlalu lemah untuk janji pada diri sendiri."
+   },
+   {
+    "q": "Passengers ___ wear seat belts by law.",
+    "options": [
+     "may",
+     "can",
+     "might",
+     "have to"
+    ],
+    "answer": 3,
+    "explain": "Have to menunjukkan kewajiban dari aturan luar, yaitu hukum. Can dan may berarti boleh, bukan wajib."
+   },
+   {
+    "q": "You ___ park here; it is forbidden.",
+    "options": [
+     "do not have to",
+     "might not",
+     "need not",
+     "must not"
+    ],
+    "answer": 3,
+    "explain": "Must not berarti dilarang. Need not dan do not have to berarti tidak wajib, yang maknanya sangat berbeda dari larangan."
+   },
+   {
+    "q": "You ___ bring an umbrella; the sky is clear and I have a spare.",
+    "options": [
+     "need not",
+     "must",
+     "must not",
+     "cannot"
+    ],
+    "answer": 0,
+    "explain": "Need not berarti tidak perlu. Must not berarti dilarang membawa, padahal kalimat ini hanya mengatakan tidak diperlukan."
+   },
+   {
+    "q": "You look ill. You ___ see a doctor.",
+    "options": [
+     "should",
+     "must have",
+     "cannot have",
+     "would have"
+    ],
+    "answer": 0,
+    "explain": "Should dipakai untuk nasihat. Must have dan cannot have adalah kesimpulan tentang masa lalu, bukan nasihat."
+   },
+   {
+    "q": "He skipped lunch, so he ___ be hungry now.",
+    "options": [
+     "cannot",
+     "need not",
+     "must",
+     "shall"
+    ],
+    "answer": 2,
+    "explain": "Must be menunjukkan kesimpulan yang hampir pasti: pasti lapar. Cannot be berarti mustahil, berlawanan dengan bukti tidak makan siang."
+   },
+   {
+    "q": "That story ___ be true; it makes no sense.",
+    "options": [
+     "cannot",
+     "must",
+     "should",
+     "shall"
+    ],
+    "answer": 0,
+    "explain": "Cannot be menunjukkan kesimpulan negatif yang kuat: tidak mungkin benar. Must be justru berarti pasti benar."
+   },
+   {
+    "q": "She ___ come to the party, but she is not sure yet.",
+    "options": [
+     "shall",
+     "cannot",
+     "might",
+     "must"
+    ],
+    "answer": 2,
+    "explain": "Might menunjukkan kemungkinan yang belum pasti. Must terlalu pasti, sedangkan cannot berarti mustahil datang."
+   },
+   {
+    "q": "The train ___ arrive at six according to the schedule.",
+    "options": [
+     "cannot",
+     "should",
+     "need not",
+     "must not"
+    ],
+    "answer": 1,
+    "explain": "Should menunjukkan harapan berdasarkan jadwal: seharusnya tiba pukul enam. Must terlalu mutlak untuk jadwal yang bisa berubah."
+   },
+   {
+    "q": "___ I open the window for you?",
+    "options": [
+     "Should to",
+     "Shall",
+     "Must",
+     "Will to"
+    ],
+    "answer": 1,
+    "explain": "Shall I dipakai untuk menawarkan bantuan. Must I berarti menanyakan kewajiban, bukan tawaran."
+   },
+   {
+    "q": "___ we start the meeting now?",
+    "options": [
+     "Will to",
+     "Shall",
+     "Must to",
+     "Can to"
+    ],
+    "answer": 1,
+    "explain": "Shall we dipakai untuk ajakan atau usulan bersama. Bentuk lain tidak gramatikal dalam pola ini."
+   },
+   {
+    "q": "___ you pass the salt, please?",
+    "options": [
+     "Shall to",
+     "Will",
+     "Can to",
+     "Must to"
+    ],
+    "answer": 1,
+    "explain": "Will you dipakai untuk permintaan. Must to dan can to salah karena modal tidak diikuti to."
+   },
+   {
+    "q": "___ you mind waiting a moment?",
+    "options": [
+     "Would",
+     "Must",
+     "Shall",
+     "Can to"
+    ],
+    "answer": 0,
+    "explain": "Would you mind adalah ungkapan sopan tetap untuk meminta. Must you mind tidak dipakai dalam bahasa Inggris."
+   },
+   {
+    "q": "Every summer, we ___ visit our grandmother in the village.",
+    "options": [
+     "must",
+     "can",
+     "will",
+     "would"
+    ],
+    "answer": 3,
+    "explain": "Would menunjukkan kebiasaan masa lalu yang berulang. Will untuk masa depan, jadi tidak cocok dengan cerita kebiasaan dulu."
+   },
+   {
+    "q": "He ___ be a smoker, but he quit five years ago.",
+    "options": [
+     "can",
+     "used to",
+     "would",
+     "must"
+    ],
+    "answer": 1,
+    "explain": "Used to bisa untuk keadaan masa lalu: used to be a smoker. Would hanya untuk tindakan berulang, tidak untuk keadaan be."
+   },
+   {
+    "q": "I ___ have apologized yesterday, but I stayed silent.",
+    "options": [
+     "can",
+     "must",
+     "should",
+     "shall"
+    ],
+    "answer": 2,
+    "explain": "Should have menunjukkan penyesalan atas yang tidak dilakukan. Must have adalah kesimpulan pasti, bukan penyesalan."
+   },
+   {
+    "q": "You ___ have bought so much food; we already had plenty.",
+    "options": [
+     "shall not",
+     "must not",
+     "cannot",
+     "need not"
+    ],
+    "answer": 3,
+    "explain": "Need not have berarti sudah terlanjur membeli padahal tidak perlu. Must not have tidak dipakai untuk makna ini."
+   },
+   {
+    "q": "I ___ buy milk because there was already some, so I left it at the shop.",
+    "options": [
+     "did not need to",
+     "cannot have",
+     "need not have",
+     "must not"
+    ],
+    "answer": 0,
+    "explain": "Did not need to berarti tidak perlu dan memang tidak membeli. Need not have berarti sudah membeli padahal tidak perlu, berlawanan dengan cerita."
+   },
+   {
+    "q": "She is late. She ___ have forgotten the meeting.",
+    "options": [
+     "need not",
+     "shall",
+     "cannot",
+     "must"
+    ],
+    "answer": 3,
+    "explain": "Must have menunjukkan kesimpulan kuat tentang masa lalu: pasti lupa. Cannot have berarti mustahil lupa."
+   },
+   {
+    "q": "He ___ have seen us; he was looking the other way.",
+    "options": [
+     "should to",
+     "must",
+     "shall",
+     "cannot"
+    ],
+    "answer": 3,
+    "explain": "Cannot have menunjukkan mustahil terjadi di masa lalu. Must have justru berarti pasti melihat kami."
+   },
+   {
+    "q": "They ___ have missed the bus; I am not sure.",
+    "options": [
+     "cannot",
+     "shall",
+     "must",
+     "might"
+    ],
+    "answer": 3,
+    "explain": "Might have menunjukkan kemungkinan masa lalu yang belum pasti. Must have terlalu pasti untuk kata not sure."
+   },
+   {
+    "q": "You ___ have helped us, but you chose not to.",
+    "options": [
+     "could",
+     "shall",
+     "must",
+     "need"
+    ],
+    "answer": 0,
+    "explain": "Could have menunjukkan kemampuan masa lalu yang tidak dipakai. Must have adalah kesimpulan, bukan kemampuan yang terlewat."
+   },
+   {
+    "q": "The class ___ start at eight, but the teacher is often late.",
+    "options": [
+     "is supposed to",
+     "must to",
+     "can to",
+     "supposes"
+    ],
+    "answer": 0,
+    "explain": "Be supposed to berarti seharusnya menurut jadwal atau aturan. Must to dan can to salah karena modal tidak diikuti to."
+   },
+   {
+    "q": "I have ___ go now; my train leaves soon.",
+    "options": [
+     "get to",
+     "got",
+     "getting",
+     "got to"
+    ],
+    "answer": 3,
+    "explain": "Have got to berarti harus, sama seperti have to. Have get to tidak gramatikal."
+   },
+   {
+    "q": "You ___ apologize for being rude.",
+    "options": [
+     "should to",
+     "ought to",
+     "ought",
+     "must to"
+    ],
+    "answer": 1,
+    "explain": "Ought to berarti seharusnya, mirip should. Ought tanpa to salah, dan should to juga salah karena should tidak diikuti to."
+   },
+   {
+    "q": "We had better ___ now or we will miss the bus.",
+    "options": [
+     "hurried",
+     "to hurry",
+     "hurrying",
+     "hurry"
+    ],
+    "answer": 3,
+    "explain": "Had better diikuti kata kerja dasar: had better hurry. To hurry salah dalam ungkapan tetap ini."
+   },
+   {
+    "q": "I would rather ___ than drive in this traffic.",
+    "options": [
+     "walk",
+     "to walk",
+     "walked",
+     "walking"
+    ],
+    "answer": 0,
+    "explain": "Would rather diikuti kata kerja dasar: would rather walk. To walk salah; yang memakai to adalah would like to walk."
+   },
+   {
+    "q": "She ___ tell him the truth; she is too afraid.",
+    "options": [
+     "not dare",
+     "must not to",
+     "dare not",
+     "dare to not"
+    ],
+    "answer": 2,
+    "explain": "Dare not berarti tidak berani. Must not to salah bentuk dan maknanya larangan, bukan keberanian."
+   },
+   {
+    "q": "You ___ wait for me; go ahead.",
+    "options": [
+     "should to",
+     "cannot to",
+     "need not",
+     "must not to"
+    ],
+    "answer": 2,
+    "explain": "Need not berarti tidak perlu menunggu. Bentuk dengan to sesudah modal salah semua."
+   },
+   {
+    "q": "The room ___ before the guests arrive.",
+    "options": [
+     "must cleaned",
+     "must clean",
+     "must be cleaned",
+     "must to clean"
+    ],
+    "answer": 2,
+    "explain": "Modal pasif memakai modal plus be plus kata kerja bentuk ketiga: must be cleaned. Must clean berarti ruangan yang membersihkan, salah makna."
+   },
+   {
+    "q": "The form ___ by Friday.",
+    "options": [
+     "should submit",
+     "should be submitted",
+     "should submitted",
+     "should to submit"
+    ],
+    "answer": 1,
+    "explain": "Should be submitted adalah modal pasif: formulir yang diserahkan. Should submit berarti formulir yang menyerahkan, tidak masuk akal."
+   },
+   {
+    "q": "This problem ___ easily.",
+    "options": [
+     "can to solve",
+     "can solved",
+     "can be solved",
+     "can solve"
+    ],
+    "answer": 2,
+    "explain": "Can be solved berarti dapat diselesaikan. Can solve berarti masalah yang menyelesaikan, salah arah makna."
+   },
+   {
+    "q": "He ___ now; do not knock on his door.",
+    "options": [
+     "may be sleeping",
+     "may to sleep",
+     "may slept",
+     "may sleep to"
+    ],
+    "answer": 0,
+    "explain": "May be sleeping menunjukkan kemungkinan sedang berlangsung sekarang. May slept salah bentuk untuk makna sedang tidur."
+   },
+   {
+    "q": "She ___ at the office; her car is outside.",
+    "options": [
+     "must be working",
+     "must to work",
+     "must work to",
+     "must worked"
+    ],
+    "answer": 0,
+    "explain": "Must be working adalah kesimpulan kuat tentang kegiatan yang sedang berlangsung. Must worked salah bentuk."
+   },
+   {
+    "q": "She ___ come tonight; she has not decided yet.",
+    "options": [
+     "shall not to",
+     "might not",
+     "must not",
+     "cannot"
+    ],
+    "answer": 1,
+    "explain": "Might not menunjukkan kemungkinan tidak datang. Must not berarti dilarang datang, jauh lebih kuat dan berbeda makna."
+   },
+   {
+    "q": "Attendance is optional, so you ___ attend.",
+    "options": [
+     "do not have to",
+     "shall not",
+     "must not",
+     "cannot"
+    ],
+    "answer": 0,
+    "explain": "Do not have to berarti tidak wajib hadir. Must not berarti dilarang hadir, berlawanan dengan optional."
+   },
+   {
+    "q": "You ___ wear a helmet; it is the law.",
+    "options": [
+     "must",
+     "may",
+     "could",
+     "might"
+    ],
+    "answer": 0,
+    "explain": "Must menunjukkan kewajiban hukum yang kuat. Might, could, dan may hanya kemungkinan atau izin, terlalu lemah untuk aturan hukum."
+   },
+   {
+    "q": "You ___ park here; it is allowed.",
+    "options": [
+     "must not",
+     "cannot",
+     "can",
+     "need not"
+    ],
+    "answer": 2,
+    "explain": "Can menunjukkan izin dalam percakapan sehari-hari. Must not dan cannot berarti dilarang, berlawanan dengan allowed."
+   },
+   {
+    "q": "I ___ help you tomorrow, I promise.",
+    "options": [
+     "can to",
+     "will",
+     "shall to",
+     "would to"
+    ],
+    "answer": 1,
+    "explain": "Will dipakai untuk janji. Bentuk would to, shall to, dan can to salah karena modal tidak diikuti to."
+   },
+   {
+    "q": "You can swim, ___ you?",
+    "options": [
+     "cannot",
+     "must",
+     "shall",
+     "can"
+    ],
+    "answer": 0,
+    "explain": "Tag question untuk kalimat positif memakai bentuk negatif: can menjadi cannot. Can saja akan membuat tag-nya salah arah."
+   },
+   {
+    "q": "Must I go now? No, you ___.",
+    "options": [
+     "must not",
+     "cannot",
+     "should not",
+     "need not"
+    ],
+    "answer": 3,
+    "explain": "Jawaban negatif untuk must adalah need not, artinya tidak perlu pergi. Must not berarti dilarang pergi, berbeda makna."
+   },
+   {
+    "q": "I cannot sing, but she ___.",
+    "options": [
+     "cans",
+     "is can",
+     "can to",
+     "can"
+    ],
+    "answer": 3,
+    "explain": "Modal bisa berdiri sendiri di akhir kalimat: she can. Cans dan can to salah karena modal tidak berubah bentuk."
+   },
+   {
+    "q": "The letter should have ___ yesterday.",
+    "options": [
+     "sends",
+     "been sent",
+     "send",
+     "sending"
+    ],
+    "answer": 1,
+    "explain": "Modal perfect pasif memakai should have been sent. Send dan sending salah karena surat yang dikirim, bukan mengirim."
+   },
+   {
+    "q": "I would like ___ a cup of tea, please.",
+    "options": [
+     "ordered",
+     "to order",
+     "order",
+     "ordering"
+    ],
+    "answer": 1,
+    "explain": "Would like diikuti infinitive: would like to order. Bedakan dengan would rather order yang tanpa to."
+   },
+   {
+    "q": "___ you repeat that, please?",
+    "options": [
+     "Shall to",
+     "Could",
+     "Can to",
+     "Must to"
+    ],
+    "answer": 1,
+    "explain": "Could you adalah permintaan yang lebih sopan daripada can you. Bentuk dengan to sesudah modal salah semua."
+   },
+   {
+    "q": "He ___ have left already; his coat is gone.",
+    "options": [
+     "must to",
+     "shall to",
+     "may",
+     "can to"
+    ],
+    "answer": 2,
+    "explain": "May have menunjukkan kemungkinan masa lalu. Must to, can to, dan shall to salah bentuk."
+   },
+   {
+    "q": "After running ten kilometers, she ___ have been exhausted.",
+    "options": [
+     "shall to",
+     "must",
+     "need to",
+     "cannot to"
+    ],
+    "answer": 1,
+    "explain": "Must have been menunjukkan kesimpulan kuat tentang keadaan masa lalu: pasti kelelahan. Cannot to dan shall to salah bentuk."
+   },
+   {
+    "q": "You need not have ___ so early; the meeting starts at ten.",
+    "options": [
+     "come",
+     "came",
+     "coming",
+     "to come"
+    ],
+    "answer": 0,
+    "explain": "Need not have come berarti kamu sudah datang terlalu awal padahal tidak perlu. Did not need to come hanya menyatakan tidak perlu, tanpa memastikan tindakannya terjadi."
+   },
+   {
+    "q": "I did not need to ___ an umbrella because the rain had stopped.",
+    "options": [
+     "took",
+     "take",
+     "taking",
+     "taken"
+    ],
+    "answer": 1,
+    "explain": "Did not need to take berarti tidak perlu membawa dan biasanya tindakannya tidak dilakukan. Need not have taken akan berarti payung sudah dibawa padahal tidak perlu."
+   },
+   {
+    "q": "She must have been ___ for hours; she looks exhausted.",
+    "options": [
+     "work",
+     "worked",
+     "working",
+     "works"
+    ],
+    "answer": 2,
+    "explain": "Must have been working adalah kesimpulan kuat tentang kegiatan yang berlangsung sebelum sekarang. Must have worked menekankan hasil atau selesainya pekerjaan."
+   },
+   {
+    "q": "They should have been ___ instead of playing games.",
+    "options": [
+     "study",
+     "studied",
+     "studies",
+     "studying"
+    ],
+    "answer": 3,
+    "explain": "Should have been studying mengkritik kegiatan yang seharusnya sedang berlangsung pada waktu lampau. Should have studied menekankan kewajiban belajar yang tidak dipenuhi."
+   },
+   {
+    "q": "He cannot have been ___ at midnight; he was on a flight.",
+    "options": [
+     "sleeping",
+     "sleep",
+     "slept",
+     "sleeps"
+    ],
+    "answer": 0,
+    "explain": "Cannot have been sleeping menyatakan mustahil dia sedang tidur pada waktu itu. Cannot have slept lebih umum tentang tidurnya, kurang tepat dengan at midnight."
+   },
+   {
+    "q": "The lights are off, so they might have ___ to bed.",
+    "options": [
+     "go",
+     "gone",
+     "went",
+     "going"
+    ],
+    "answer": 1,
+    "explain": "Might have gone adalah dugaan kemungkinan tentang kejadian lampau. Might go akan membicarakan kemungkinan sekarang atau masa depan."
+   },
+   {
+    "q": "You could have ___ me earlier; I would have helped.",
+    "options": [
+     "tell",
+     "telling",
+     "told",
+     "tells"
+    ],
+    "answer": 2,
+    "explain": "Could have told menunjukkan kesempatan lampau yang tidak dipakai. Could tell akan membicarakan kemampuan atau kemungkinan sekarang."
+   },
+   {
+    "q": "He ought to have ___ before making the decision.",
+    "options": [
+     "think",
+     "thinking",
+     "thinks",
+     "thought"
+    ],
+    "answer": 3,
+    "explain": "Ought to have thought berarti seharusnya sudah berpikir, kritik atas masa lalu. Ought to think adalah nasihat untuk sekarang atau masa depan."
+   },
+   {
+    "q": "The parcel was supposed to have ___ yesterday.",
+    "options": [
+     "arrived",
+     "arrive",
+     "arriving",
+     "arrives"
+    ],
+    "answer": 0,
+    "explain": "Was supposed to have arrived berarti dijadwalkan tiba kemarin tetapi kenyataannya belum tentu terjadi. Supposed to arrive lebih cocok untuk jadwal sekarang atau mendatang."
+   },
+   {
+    "q": "Should you ___ any help, please call me.",
+    "options": [
+     "needed",
+     "need",
+     "needing",
+     "needs"
+    ],
+    "answer": 1,
+    "explain": "Should you need adalah inversi formal pengganti if you should need. Kata kerja sesudah should tetap bentuk dasar need."
+   },
+   {
+    "q": "Were she ___ the truth, we would know what happened.",
+    "options": [
+     "tell",
+     "telling",
+     "to tell",
+     "told"
+    ],
+    "answer": 2,
+    "explain": "Were she to tell adalah pengandaian formal tentang kemungkinan masa depan. Pola were plus subjek plus to infinitive berbeda dari were telling yang berkelanjutan."
+   },
+   {
+    "q": "I would rather you ___ here tonight.",
+    "options": [
+     "stay",
+     "to stay",
+     "staying",
+     "stayed"
+    ],
+    "answer": 3,
+    "explain": "Would rather you stayed memakai bentuk lampau untuk keinginan tentang orang lain pada masa sekarang atau mendatang. Would rather stay dipakai bila subjeknya sama."
+   },
+   {
+    "q": "It is time you ___ to bed.",
+    "options": [
+     "went",
+     "go",
+     "to go",
+     "going"
+    ],
+    "answer": 0,
+    "explain": "It is time you went memakai bentuk lampau untuk menyatakan sesuatu sudah seharusnya dilakukan sekarang. It is time to go adalah pola lain tanpa subjek kedua."
+   },
+   {
+    "q": "You may as well ___ now; there is nothing else to do.",
+    "options": [
+     "leaving",
+     "leave",
+     "to leave",
+     "left"
+    ],
+    "answer": 1,
+    "explain": "May as well leave berarti sebaiknya pergi saja karena tidak ada pilihan lebih baik. Sesudah may as well kata kerja berbentuk dasar."
+   },
+   {
+    "q": "We might as well ___ the bus since it is raining.",
+    "options": [
+     "taking",
+     "to take",
+     "take",
+     "took"
+    ],
+    "answer": 2,
+    "explain": "Might as well take menyatakan pilihan yang masuk akal dalam keadaan itu. Might take saja hanya menyatakan kemungkinan, tanpa nuansa sebaiknya saja."
+   },
+   {
+    "q": "He cannot but ___ at her strange hat.",
+    "options": [
+     "laughing",
+     "to laugh",
+     "laughed",
+     "laugh"
+    ],
+    "answer": 3,
+    "explain": "Cannot but laugh adalah ungkapan tetap berarti tidak bisa tidak tertawa. Sesudah but dalam pola ini kata kerja berbentuk dasar."
+   },
+   {
+    "q": "Need I ___ the form again?",
+    "options": [
+     "fill",
+     "filling",
+     "to fill",
+     "filled"
+    ],
+    "answer": 0,
+    "explain": "Need sebagai modal dalam pertanyaan formal diikuti kata kerja dasar tanpa to. Do I need to fill adalah bentuk kata kerja utama yang juga benar dalam konteks lain."
+   },
+   {
+    "q": "He dare not ___ the manager.",
+    "options": [
+     "questioning",
+     "question",
+     "to question",
+     "questioned"
+    ],
+    "answer": 1,
+    "explain": "Dare not sebagai modal diikuti bare infinitive question. He does not dare to question adalah pola kata kerja utama."
+   },
+   {
+    "q": "Does he dare ___ such a risk?",
+    "options": [
+     "take",
+     "taking",
+     "to take",
+     "took"
+    ],
+    "answer": 2,
+    "explain": "Sesudah does, dare menjadi kata kerja utama sehingga diikuti to infinitive. Dare he take adalah bentuk modal yang lebih formal dan jarang."
+   },
+   {
+    "q": "The students are to ___ their essays by Monday.",
+    "options": [
+     "submitting",
+     "to submit",
+     "submitted",
+     "submit"
+    ],
+    "answer": 3,
+    "explain": "Be to submit menyatakan kewajiban atau jadwal resmi. Bentuk ini lebih formal daripada have to submit."
+   },
+   {
+    "q": "We were to have ___ last week, but the trip was cancelled.",
+    "options": [
+     "left",
+     "leave",
+     "leaving",
+     "leaves"
+    ],
+    "answer": 0,
+    "explain": "Were to have left berarti direncanakan berangkat minggu lalu tetapi tidak terjadi. Were to leave hanya menyatakan rencana lampau tanpa penekanan gagal."
+   },
+   {
+    "q": "By now, they will have ___ at the hotel.",
+    "options": [
+     "arrive",
+     "arrived",
+     "arriving",
+     "arrives"
+    ],
+    "answer": 1,
+    "explain": "Will have arrived menyatakan dugaan atau kepastian bahwa kedatangan sudah selesai sebelum sekarang. Will arrive membicarakan kedatangan masa depan."
+   },
+   {
+    "q": "If you had asked, I would have ___ you.",
+    "options": [
+     "help",
+     "helping",
+     "helped",
+     "helps"
+    ],
+    "answer": 2,
+    "explain": "Would have helped adalah hasil pengandaian lampau yang tidak terjadi. Would help adalah hasil pengandaian sekarang atau masa depan."
+   },
+   {
+    "q": "She will not ___ to anyone when she is angry.",
+    "options": [
+     "listening",
+     "to listen",
+     "listened",
+     "listen"
+    ],
+    "answer": 3,
+    "explain": "Will not listen di sini menunjukkan penolakan atau kebiasaan keras kepala, bukan sekadar masa depan. Sesudah will kata kerja berbentuk dasar."
+   },
+   {
+    "q": "Every morning, he will ___ by the window and read the paper.",
+    "options": [
+     "sit",
+     "sitting",
+     "to sit",
+     "sat"
+    ],
+    "answer": 0,
+    "explain": "Will sit dapat menyatakan kebiasaan yang khas pada masa sekarang. Would sit lebih sering untuk kebiasaan masa lalu."
+   },
+   {
+    "q": "Visitors shall ___ their names at the entrance.",
+    "options": [
+     "writing",
+     "write",
+     "to write",
+     "wrote"
+    ],
+    "answer": 1,
+    "explain": "Shall dalam aturan resmi berarti wajib. Maknanya lebih formal dan tegas daripada should write yang berupa anjuran."
+   },
+   {
+    "q": "You should not have ___ that without asking.",
+    "options": [
+     "do",
+     "doing",
+     "done",
+     "does"
+    ],
+    "answer": 2,
+    "explain": "Should not have done adalah kritik karena perbuatan lampau itu seharusnya tidak dilakukan. Should not do adalah nasihat untuk sekarang atau masa depan."
+   },
+   {
+    "q": "He must not have ___ the instructions; his answer is completely wrong.",
+    "options": [
+     "reading",
+     "to read",
+     "reads",
+     "read"
+    ],
+    "answer": 3,
+    "explain": "Must not have read dalam bahasa sehari hari berarti pasti tidak membaca, kesimpulan negatif. Untuk larangan masa lalu, bentuknya bukan pola ini."
+   },
+   {
+    "q": "The baby might have been ___ all night.",
+    "options": [
+     "crying",
+     "cry",
+     "cried",
+     "cries"
+    ],
+    "answer": 0,
+    "explain": "Might have been crying adalah dugaan kegiatan berkelanjutan pada masa lalu. Might have cried menekankan kejadian menangisnya secara umum."
+   },
+   {
+    "q": "You need not ___ if you do not want to.",
+    "options": [
+     "coming",
+     "come",
+     "to come",
+     "came"
+    ],
+    "answer": 1,
+    "explain": "Need not sebagai modal diikuti bare infinitive come. You do not need to come adalah pola kata kerja utama dengan makna sama."
+   },
+   {
+    "q": "Must we ___ uniforms tomorrow?",
+    "options": [
+     "wearing",
+     "to wear",
+     "wear",
+     "wore"
+    ],
+    "answer": 2,
+    "explain": "Must dalam pertanyaan kewajiban diikuti kata kerja dasar. Jawaban negatifnya biasanya need not, bukan must not, bila berarti tidak wajib."
+   },
+   {
+    "q": "She could not have ___ the prize; she did not enter.",
+    "options": [
+     "win",
+     "winning",
+     "wins",
+     "won"
+    ],
+    "answer": 3,
+    "explain": "Could not have won berarti mustahil dia memenangkan hadiah itu. Could not win akan membicarakan ketidakmampuan umum atau masa depan."
+   },
+   {
+    "q": "They may have ___ the wrong train.",
+    "options": [
+     "taken",
+     "take",
+     "taking",
+     "takes"
+    ],
+    "answer": 0,
+    "explain": "May have taken adalah kemungkinan tentang kejadian lampau. May take adalah kemungkinan sekarang atau mendatang."
+   },
+   {
+    "q": "He would have ___ the job, but he moved abroad.",
+    "options": [
+     "accept",
+     "accepted",
+     "accepting",
+     "accepts"
+    ],
+    "answer": 1,
+    "explain": "Would have accepted menunjukkan tindakan yang akan terjadi dalam pengandaian lampau. Would accept adalah kesediaan sekarang atau pengandaian masa depan."
+   },
+   {
+    "q": "You had better have ___ your homework before the teacher checks.",
+    "options": [
+     "finish",
+     "finishing",
+     "finished",
+     "finishes"
+    ],
+    "answer": 2,
+    "explain": "Had better have finished memberi peringatan bahwa pekerjaan harus sudah selesai sebelum pemeriksaan. Had better finish hanya menekankan tindakan menyelesaikannya."
+   },
+   {
+    "q": "The door will not ___; something is blocking it.",
+    "options": [
+     "opening",
+     "to open",
+     "opened",
+     "open"
+    ],
+    "answer": 3,
+    "explain": "Will not open dapat menyatakan benda menolak berfungsi atau tidak mau terbuka. Maknanya berbeda dari will not be opened yang pasif oleh seseorang."
+   },
+   {
+    "q": "Can I ___ you with those bags?",
+    "options": [
+     "help",
+     "helping",
+     "to help",
+     "helped"
+    ],
+    "answer": 0,
+    "explain": "Can I help you adalah tawaran bantuan. Could I help juga sopan, tetapi can di sini pilihan yang tersedia dan tepat."
+   },
+   {
+    "q": "Would you mind ___ the door?",
+    "options": [
+     "close",
+     "closing",
+     "to close",
+     "closed"
+    ],
+    "answer": 1,
+    "explain": "Would you mind closing adalah permintaan sopan dengan gerund. Would you mind to close bukan pola baku."
+   },
+   {
+    "q": "I shall ___ you at the station at six.",
+    "options": [
+     "meeting",
+     "to meet",
+     "meet",
+     "met"
+    ],
+    "answer": 2,
+    "explain": "Shall meet dengan I adalah pernyataan masa depan formal atau janji. Shall to meet tidak benar karena shall adalah modal."
+   },
+   {
+    "q": "She ought not to ___ so much coffee.",
+    "options": [
+     "drinking",
+     "to drink",
+     "drank",
+     "drink"
+    ],
+    "answer": 3,
+    "explain": "Ought not to drink berarti sebaiknya tidak minum. Berbeda dari ought to yang memakai to, kata kerja sesudah to tetap bentuk dasar."
+   },
+   {
+    "q": "He is obliged to ___ the rules.",
+    "options": [
+     "follow",
+     "following",
+     "to follow",
+     "followed"
+    ],
+    "answer": 0,
+    "explain": "Be obliged to follow berarti wajib mengikuti aturan. Pola ini mirip have to, tetapi lebih formal."
+   },
+   {
+    "q": "Students are allowed to ___ dictionaries in this exam.",
+    "options": [
+     "using",
+     "use",
+     "to use",
+     "used"
+    ],
+    "answer": 1,
+    "explain": "Be allowed to use berarti diizinkan menggunakan. Berbeda dari allow students to use yang aktif, pola ini pasif."
+   },
+   {
+    "q": "Are we permitted to ___ here?",
+    "options": [
+     "parking",
+     "to park",
+     "park",
+     "parked"
+    ],
+    "answer": 2,
+    "explain": "Be permitted to park adalah bentuk formal untuk diizinkan parkir. Can we park lebih sehari hari."
+   },
+   {
+    "q": "She managed to ___ the deadline despite the delay.",
+    "options": [
+     "meeting",
+     "to meet",
+     "met",
+     "meet"
+    ],
+    "answer": 3,
+    "explain": "Managed to meet berarti berhasil memenuhi tenggat, hasil nyata. Could meet hanya menyatakan kemampuan atau kemungkinan, belum tentu berhasil."
+   },
+   {
+    "q": "He was able to ___ the heavy box alone.",
+    "options": [
+     "lift",
+     "lifting",
+     "to lift",
+     "lifted"
+    ],
+    "answer": 0,
+    "explain": "Was able to lift menekankan keberhasilan pada kejadian lampau tertentu. Could lift lebih umum untuk kemampuan masa lalu."
+   },
+   {
+    "q": "You must be ___ after travelling all day.",
+    "options": [
+     "tire",
+     "tired",
+     "tiring",
+     "tires"
+    ],
+    "answer": 1,
+    "explain": "Must be tired adalah kesimpulan kuat tentang keadaan sekarang. Must be tiring akan berarti dia membuat orang lain lelah."
+   },
+   {
+    "q": "She cannot be ___ the truth; her story keeps changing.",
+    "options": [
+     "tell",
+     "told",
+     "telling",
+     "tells"
+    ],
+    "answer": 2,
+    "explain": "Cannot be telling menyatakan mustahil dia sedang mengatakan kebenaran sekarang. Cannot tell berarti tidak mampu atau tidak boleh memberi tahu."
+   },
+   {
+    "q": "The work should be ___ by tomorrow.",
+    "options": [
+     "finish",
+     "finishing",
+     "finishes",
+     "finished"
+    ],
+    "answer": 3,
+    "explain": "Should be finished berarti pekerjaan diharapkan sudah selesai besok, bentuk pasif. Should finish memerlukan pelaku manusia sebagai subjek."
+   },
+   {
+    "q": "You will be ___ to speak English fluently after more practice.",
+    "options": [
+     "able",
+     "can",
+     "could",
+     "must"
+    ],
+    "answer": 0,
+    "explain": "Will be able to adalah bentuk masa depan kemampuan karena will can tidak ada. Able adalah kata sifat sesudah be."
+   },
+   {
+    "q": "He should have ___ more careful with the glass.",
+    "options": [
+     "be",
+     "been",
+     "being",
+     "is"
+    ],
+    "answer": 1,
+    "explain": "Should have been more careful adalah kritik atas keadaan lampau yang seharusnya berbeda. Should be more careful adalah nasihat untuk sekarang atau masa depan."
+   }
+  ]
+ }
+}

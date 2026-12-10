@@ -1,0 +1,268 @@
+{
+  "app": "Learn English",
+  "track": "toefl",
+  "version": "1.7.12",
+  "materials": [
+    {
+      "id": "pengantar",
+      "file": "pengantar.json",
+      "section": "Pengantar",
+      "title": "Pengantar TOEFL & Strategi",
+      "subtitle": "Format iBT dan ITP, cara skor dihitung, dan strategi waktu",
+      "kind": "mcq",
+      "questions": 10
+    },
+    {
+      "id": "reading-main-idea",
+      "file": "reading-main-idea.json",
+      "section": "Reading",
+      "title": "Main Idea",
+      "subtitle": "Menemukan gagasan utama bacaan dan paragraf",
+      "kind": "reading",
+      "questions": 10
+    },
+    {
+      "id": "reading-detail",
+      "file": "reading-detail.json",
+      "section": "Reading",
+      "title": "Detail Questions",
+      "subtitle": "Menemukan informasi yang dinyatakan langsung dalam bacaan",
+      "kind": "reading",
+      "questions": 10
+    },
+    {
+      "id": "reading-inference",
+      "file": "reading-inference.json",
+      "section": "Reading",
+      "title": "Inference",
+      "subtitle": "Menarik kesimpulan yang didukung bukti bacaan",
+      "kind": "reading",
+      "questions": 10
+    },
+    {
+      "id": "reading-vocabulary",
+      "file": "reading-vocabulary.json",
+      "section": "Reading",
+      "title": "Vocabulary in Context",
+      "subtitle": "Menentukan arti kata dari konteks kalimat",
+      "kind": "reading",
+      "questions": 10
+    },
+    {
+      "id": "reading-reference",
+      "file": "reading-reference.json",
+      "section": "Reading",
+      "title": "Reference Questions",
+      "subtitle": "Menentukan rujukan kata ganti seperti it, they, dan this",
+      "kind": "reading",
+      "questions": 10
+    },
+    {
+      "id": "reading-summary",
+      "file": "reading-summary.json",
+      "section": "Reading",
+      "title": "Summary & Organization",
+      "subtitle": "Meringkas bacaan dan mengenali struktur teks",
+      "kind": "reading",
+      "questions": 10
+    },
+    {
+      "id": "listening-main-idea",
+      "file": "listening-main-idea.json",
+      "section": "Listening",
+      "title": "Main Idea",
+      "subtitle": "Menangkap gagasan utama percakapan dan kuliah",
+      "kind": "listening",
+      "questions": 10
+    },
+    {
+      "id": "listening-detail",
+      "file": "listening-detail.json",
+      "section": "Listening",
+      "title": "Detail Questions",
+      "subtitle": "Menemukan fakta spesifik dari audio",
+      "kind": "listening",
+      "questions": 10
+    },
+    {
+      "id": "listening-inference",
+      "file": "listening-inference.json",
+      "section": "Listening",
+      "title": "Inference",
+      "subtitle": "Menyimpulkan makna yang tidak dikatakan langsung",
+      "kind": "listening",
+      "questions": 10
+    },
+    {
+      "id": "listening-attitude",
+      "file": "listening-attitude.json",
+      "section": "Listening",
+      "title": "Attitude & Purpose",
+      "subtitle": "Membaca sikap dan tujuan pembicara",
+      "kind": "listening",
+      "questions": 10
+    },
+    {
+      "id": "listening-organization",
+      "file": "listening-organization.json",
+      "section": "Listening",
+      "title": "Organization",
+      "subtitle": "Mengikuti susunan dan alur audio",
+      "kind": "listening",
+      "questions": 10
+    },
+    {
+      "id": "listening-connecting",
+      "file": "listening-connecting.json",
+      "section": "Listening",
+      "title": "Connecting Content",
+      "subtitle": "Menghubungkan isi ke kategori, tabel, dan akibat",
+      "kind": "listening",
+      "questions": 10
+    },
+    {
+      "id": "speaking-independent",
+      "file": "speaking-independent.json",
+      "section": "Speaking",
+      "title": "Independent Speaking",
+      "subtitle": "Menyatakan pendapat dan alasan dalam 45 detik",
+      "kind": "speaking",
+      "questions": 5
+    },
+    {
+      "id": "speaking-campus",
+      "file": "speaking-campus.json",
+      "section": "Speaking",
+      "title": "Integrated Campus",
+      "subtitle": "Merangkum pengumuman kampus dan pendapat mahasiswa",
+      "kind": "speaking",
+      "questions": 5
+    },
+    {
+      "id": "speaking-academic",
+      "file": "speaking-academic.json",
+      "section": "Speaking",
+      "title": "Integrated Academic",
+      "subtitle": "Menjelaskan konsep akademik dengan contoh dari kuliah",
+      "kind": "speaking",
+      "questions": 5
+    },
+    {
+      "id": "speaking-delivery",
+      "file": "speaking-delivery.json",
+      "section": "Speaking",
+      "title": "Delivery: Fluency, Pronunciation & Grammar",
+      "subtitle": "Berbicara lancar, jelas, dan dengan tata bahasa yang aman",
+      "kind": "speaking",
+      "questions": 5
+    },
+    {
+      "id": "writing-integrated",
+      "file": "writing-integrated.json",
+      "section": "Writing",
+      "title": "Integrated Writing",
+      "subtitle": "Merangkum hubungan bacaan dan kuliah dalam 20 menit",
+      "kind": "writing",
+      "questions": 5
+    },
+    {
+      "id": "writing-discussion",
+      "file": "writing-discussion.json",
+      "section": "Writing",
+      "title": "Academic Discussion",
+      "subtitle": "Menulis kontribusi diskusi kelas dalam 10 menit",
+      "kind": "writing",
+      "questions": 5
+    },
+    {
+      "id": "writing-structure",
+      "file": "writing-structure.json",
+      "section": "Writing",
+      "title": "Struktur Esai & Koherensi",
+      "subtitle": "Menyusun paragraf yang runtut dan saling terhubung",
+      "kind": "writing",
+      "questions": 5
+    },
+    {
+      "id": "writing-grammar",
+      "file": "writing-grammar.json",
+      "section": "Writing",
+      "title": "Grammar & Word Choice untuk Writing",
+      "subtitle": "Kalimat bervariasi, tepat, dan pilihan kata akademik",
+      "kind": "writing",
+      "questions": 5
+    },
+    {
+      "id": "structure-sva",
+      "file": "structure-sva.json",
+      "section": "Structure & Grammar",
+      "title": "Subject-Verb Agreement",
+      "subtitle": "Kesesuaian subjek dan kata kerja dalam kalimat akademik",
+      "kind": "mcq",
+      "questions": 10
+    },
+    {
+      "id": "structure-verbs",
+      "file": "structure-verbs.json",
+      "section": "Structure & Grammar",
+      "title": "Verb Forms & Tenses",
+      "subtitle": "Bentuk kata kerja, tenses, dan pola modal dalam kalimat formal",
+      "kind": "mcq",
+      "questions": 10
+    },
+    {
+      "id": "structure-clauses",
+      "file": "structure-clauses.json",
+      "section": "Structure & Grammar",
+      "title": "Clauses",
+      "subtitle": "Noun clause, adjective clause, adverb clause, dan reduced clause",
+      "kind": "mcq",
+      "questions": 10
+    },
+    {
+      "id": "structure-parallel",
+      "file": "structure-parallel.json",
+      "section": "Structure & Grammar",
+      "title": "Parallel Structure",
+      "subtitle": "Kesetaraan bentuk dalam daftar, pasangan kata, dan perbandingan",
+      "kind": "mcq",
+      "questions": 10
+    },
+    {
+      "id": "structure-wordforms",
+      "file": "structure-wordforms.json",
+      "section": "Structure & Grammar",
+      "title": "Word Forms",
+      "subtitle": "Memilih bentuk kata benda, kerja, sifat, dan keterangan yang tepat",
+      "kind": "mcq",
+      "questions": 10
+    },
+    {
+      "id": "vocab-core",
+      "file": "vocab-core.json",
+      "section": "Kosakata Akademik",
+      "title": "Kata Akademik Inti",
+      "subtitle": "Kata kerja dan kata sifat akademik yang paling sering muncul di TOEFL",
+      "kind": "mcq",
+      "questions": 10
+    },
+    {
+      "id": "vocab-collocation",
+      "file": "vocab-collocation.json",
+      "section": "Kosakata Akademik",
+      "title": "Kolokasi & Frasa Akademik",
+      "subtitle": "Pasangan kata tetap yang membuat bahasa Inggris terdengar alami",
+      "kind": "mcq",
+      "questions": 10
+    },
+    {
+      "id": "vocab-synonym",
+      "file": "vocab-synonym.json",
+      "section": "Kosakata Akademik",
+      "title": "Sinonim Gaya TOEFL",
+      "subtitle": "Memilih sinonim terdekat sesuai konteks kalimat",
+      "kind": "mcq",
+      "questions": 10
+    }
+  ]
+}

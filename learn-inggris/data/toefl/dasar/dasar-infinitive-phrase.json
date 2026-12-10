@@ -1,0 +1,1724 @@
+{
+ "id": "dasar-infinitive-phrase",
+ "section": "Phrases",
+ "title": "Infinitive Phrase",
+ "subtitle": "To + verb dasar: tujuan, objek, pelengkap kata sifat",
+ "minutes": 15,
+ "lesson": {
+  "intro": "Infinitive phrase diawali to + verb dasar. Ia menyatakan tujuan, menjadi objek kata kerja tertentu, atau melengkapi kata sifat.",
+  "points": [
+   {
+    "h": "Tujuan",
+    "body": "To + verb dasar menjawab mengapa; bentuk tegas in order to. Bukan for + verb dasar.",
+    "example": "She studied hard to pass the exam. (Dia belajar keras untuk lulus ujian.)"
+   },
+   {
+    "h": "Kata kerja + to infinitive",
+    "body": "Want, decide, hope, plan, agree, refuse, promise, learn, need, expect wajib to infinitive.",
+    "example": "They decided to move to a new city. (Mereka memutuskan pindah ke kota baru.)"
+   },
+   {
+    "h": "Kata sifat + to infinitive",
+    "body": "Sesudah happy, ready, difficult, important, easy, glad polanya to + verb dasar.",
+    "example": "It is important to review your notes. (Penting meninjau catatanmu.)"
+   },
+   {
+    "h": "Objek + to infinitive",
+    "body": "Ask/tell/want/expect/allow someone to do something.",
+    "example": "The teacher asked us to submit the task. (Guru meminta kami menyerahkan tugas.)"
+   },
+   {
+    "h": "Bare infinitive",
+    "body": "Sesudah modal, make, let, help: verb dasar tanpa to.",
+    "example": "Let me help you carry the bag. (Biar saya bantu membawa tasnya.)"
+   }
+  ],
+  "tips": [
+   "Tujuan = to + verb dasar.",
+   "Want, decide, hope, plan, agree wajib to infinitive.",
+   "Sesudah modal, make, let tanpa to."
+  ],
+  "comparisons": [
+   {
+    "title": "Tujuan vs kegiatan",
+    "left": "came to learn (tujuan)",
+    "right": "enjoys learning (kegiatan)",
+    "note": "To + verb dasar menjawab mengapa; gerund menamai kegiatan. For + verb dasar untuk tujuan salah."
+   },
+   {
+    "title": "Kata kerja pengunci bentuk",
+    "left": "decided to leave",
+    "right": "avoided leaving",
+    "note": "Decide/want/hope to infinitive; avoid/enjoy/finish gerund. Kata kerja utama menentukan."
+   },
+   {
+    "title": "Bare vs to infinitive",
+    "left": "must go / let me help / made him cry",
+    "right": "want to go / asked me to help",
+    "note": "Sesudah modal/make/let tanpa to. Menambah atau menghilangkan to di pola yang salah sama-sama keliru."
+   },
+   {
+    "title": "Objek + to infinitive vs that",
+    "left": "told us to be quiet (perintah)",
+    "right": "told that we were quiet (laporan isi)",
+    "note": "Tell/ask + objek + to infinitive permintaan. Tell that melaporkan ucapan."
+   }
+  ]
+ },
+ "test": {
+  "kind": "mcq",
+  "instructions": "Langsung soal: pilih jawaban paling tepat, bertingkat mudah ke sulit. Kunci dan penjelasan perbedaan tampil sesudah menjawab.",
+  "questions": [
+   {
+    "q": "'She wants ___ a doctor.'",
+    "options": [
+     "become",
+     "to become",
+     "becoming",
+     "becomes"
+    ],
+    "answer": 1,
+    "explain": "Want wajib to become. Becoming pola enjoy."
+   },
+   {
+    "q": "'He went to the library ___ some books.'",
+    "options": [
+     "borrow",
+     "borrowing",
+     "to borrow",
+     "borrows"
+    ],
+    "answer": 2,
+    "explain": "Tujuan: to borrow. Borrowing menamai kegiatan, bukan tujuan pergi."
+   },
+   {
+    "q": "Choose the correct sentence (case 2):",
+    "options": [
+     "They decided to leave early.",
+     "They decided leaving early.",
+     "They decided leave early.",
+     "They decided leaves early."
+    ],
+    "answer": 0,
+    "explain": "Decide wajib to leave. Leaving pola avoid."
+   },
+   {
+    "q": "'It is difficult ___ this problem.'",
+    "options": [
+     "solve",
+     "solving yesterday",
+     "solves",
+     "to solve"
+    ],
+    "answer": 3,
+    "explain": "Sesudah difficult: to solve. Kata sifat ini tidak diikuti verb dasar."
+   },
+   {
+    "q": "'The teacher told us ___ quiet.'",
+    "options": [
+     "be",
+     "being",
+     "to be",
+     "are"
+    ],
+    "answer": 2,
+    "explain": "Tell someone to do: to be. Being gerund salah di pola ini."
+   },
+   {
+    "q": "Which is infinitive of purpose?",
+    "options": [
+     "I need to rest.",
+     "She came here to learn English.",
+     "To learn is fun.",
+     "He wants to go home."
+    ],
+    "answer": 1,
+    "explain": "To learn menjawab mengapa datang. Lainnya objek want/need atau subjek."
+   },
+   {
+    "q": "'I hope ___ you again soon.'",
+    "options": [
+     "see",
+     "seeing yesterday",
+     "sees",
+     "to see"
+    ],
+    "answer": 3,
+    "explain": "Hope wajib to see. Seeing pola enjoy."
+   },
+   {
+    "q": "'She is ready ___ the presentation.'",
+    "options": [
+     "to start",
+     "start",
+     "starts",
+     "started"
+    ],
+    "answer": 0,
+    "explain": "Sesudah ready: to start. Starts predikat orang ketiga."
+   },
+   {
+    "q": "'You must ___ your homework tonight.'",
+    "options": [
+     "to finish",
+     "finishing",
+     "finishes",
+     "finish"
+    ],
+    "answer": 3,
+    "explain": "Sesudah must verb dasar finish tanpa to. To finish tertukar pola want."
+   },
+   {
+    "q": "Choose the correct sentence (case 3):",
+    "options": [
+     "Let me to help you.",
+     "Let me help you.",
+     "Let me helps you.",
+     "Let me helping you."
+    ],
+    "answer": 1,
+    "explain": "Let + objek + verb dasar help. To help salah sesudah let."
+   },
+   {
+    "q": "'They plan ___ abroad next year.'",
+    "options": [
+     "to study",
+     "study",
+     "studying yesterday",
+     "studies"
+    ],
+    "answer": 0,
+    "explain": "Plan wajib to study. Studying pola enjoy."
+   },
+   {
+    "q": "'He refused ___ the offer.'",
+    "options": [
+     "accept",
+     "accepting yesterday",
+     "to accept",
+     "accepts"
+    ],
+    "answer": 2,
+    "explain": "Refuse wajib to accept. Accepting pola admit."
+   },
+   {
+    "q": "'We need ___ more information.'",
+    "options": [
+     "get",
+     "to get",
+     "gets",
+     "got"
+    ],
+    "answer": 1,
+    "explain": "Need + to get. Got lampau tidak cocok."
+   },
+   {
+    "q": "'She was happy ___ the good news.'",
+    "options": [
+     "hear",
+     "hears",
+     "heard",
+     "to hear"
+    ],
+    "answer": 3,
+    "explain": "Sesudah happy: to hear. Hears predikat."
+   },
+   {
+    "q": "'The boss made him ___ the report again.'",
+    "options": [
+     "write",
+     "to write",
+     "writing",
+     "writes"
+    ],
+    "answer": 0,
+    "explain": "Make + objek + verb dasar write tanpa to. To write tertukar pola ask."
+   },
+   {
+    "q": "Which is correct (case 3)?",
+    "options": [
+     "I agree helping you.",
+     "I agree help you.",
+     "I agree to help you.",
+     "I agree helps you."
+    ],
+    "answer": 2,
+    "explain": "Agree wajib to help. Helping pola suggest."
+   },
+   {
+    "q": "'He saved money ___ a new bicycle.'",
+    "options": [
+     "buy",
+     "buying yesterday",
+     "buys",
+     "to buy"
+    ],
+    "answer": 3,
+    "explain": "Tujuan menabung: to buy. Buying menamai kegiatan."
+   },
+   {
+    "q": "'She promised ___ me tomorrow.'",
+    "options": [
+     "call",
+     "to call",
+     "calls",
+     "called"
+    ],
+    "answer": 1,
+    "explain": "Promise wajib to call. Calls predikat."
+   },
+   {
+    "q": "'It is easy ___ mistakes when you are tired.'",
+    "options": [
+     "make",
+     "makes",
+     "to make",
+     "made"
+    ],
+    "answer": 2,
+    "explain": "Sesudah easy: to make. Makes predikat orang ketiga."
+   },
+   {
+    "q": "'They expect us ___ on time.'",
+    "options": [
+     "to arrive",
+     "arrive",
+     "arrives",
+     "arrived"
+    ],
+    "answer": 0,
+    "explain": "Expect someone to do: to arrive. Arrives predikat."
+   },
+   {
+    "q": "Which sentence is correct (case 3)?",
+    "options": [
+     "She can to swim fast.",
+     "She can swim fast.",
+     "She can swims fast.",
+     "She can swimming fast."
+    ],
+    "answer": 1,
+    "explain": "Modal can + swim dasar. To swim salah sesudah modal."
+   },
+   {
+    "q": "'I went to the shop ___ some milk.'",
+    "options": [
+     "buy",
+     "buys",
+     "bought",
+     "to buy"
+    ],
+    "answer": 3,
+    "explain": "Tujuan pergi: to buy. Bought lampau merusak maksud tujuan."
+   },
+   {
+    "q": "'He learned ___ the guitar last year.'",
+    "options": [
+     "play",
+     "plays",
+     "to play",
+     "played"
+    ],
+    "answer": 2,
+    "explain": "Learn + to play. Playing pola practice."
+   },
+   {
+    "q": "'She asked me ___ the window.'",
+    "options": [
+     "to close",
+     "close",
+     "closes",
+     "closed"
+    ],
+    "answer": 0,
+    "explain": "Ask someone to do: to close. Closed lampau salah pola."
+   },
+   {
+    "q": "'To master a language, you need ___ every day.'",
+    "options": [
+     "practice",
+     "to practice",
+     "practices",
+     "practiced"
+    ],
+    "answer": 1,
+    "explain": "Need + to practice. Practice dasar saja kurang to."
+   },
+   {
+    "q": "She agreed ___ us at noon.",
+    "options": [
+     "meet",
+     "to meet",
+     "meeting",
+     "meets"
+    ],
+    "answer": 1,
+    "explain": "Agree diikuti to infinitive untuk kesediaan melakukan sesuatu. Meeting tidak dipakai sesudah agreed dalam pola ini."
+   },
+   {
+    "q": "He offered ___ my bag.",
+    "options": [
+     "carry",
+     "carrying",
+     "carries",
+     "to carry"
+    ],
+    "answer": 3,
+    "explain": "Offer diikuti to infinitive untuk tawaran melakukan tindakan. Carrying tidak mengikuti offered."
+   },
+   {
+    "q": "They managed ___ the train.",
+    "options": [
+     "catch",
+     "to catch",
+     "catching",
+     "catches"
+    ],
+    "answer": 1,
+    "explain": "Manage diikuti to infinitive dan berarti berhasil melakukan sesuatu yang sulit. Catching tidak sesuai sesudah managed."
+   },
+   {
+    "q": "She failed ___ the deadline.",
+    "options": [
+     "to meet",
+     "meet",
+     "meeting",
+     "meets"
+    ],
+    "answer": 0,
+    "explain": "Fail diikuti to infinitive untuk kegagalan melakukan sesuatu. Meeting tidak menjadi objek fail."
+   },
+   {
+    "q": "He pretended ___ asleep.",
+    "options": [
+     "be",
+     "being",
+     "is",
+     "to be"
+    ],
+    "answer": 3,
+    "explain": "Pretend diikuti to infinitive, termasuk to be untuk berpura-pura dalam keadaan tertentu. Being tidak mengikuti pretended."
+   },
+   {
+    "q": "She seems ___ tired today.",
+    "options": [
+     "to be",
+     "be",
+     "being",
+     "is"
+    ],
+    "answer": 0,
+    "explain": "Seem diikuti to infinitive untuk kesan keadaan. To be menghubungkan seem dengan kata sifat tired."
+   },
+   {
+    "q": "Prices tend ___ in December.",
+    "options": [
+     "rise",
+     "rising",
+     "to rise",
+     "rises"
+    ],
+    "answer": 2,
+    "explain": "Tend diikuti to infinitive untuk kecenderungan. Rising tidak dipakai sesudah tend."
+   },
+   {
+    "q": "He threatened ___ the police.",
+    "options": [
+     "call",
+     "to call",
+     "calling",
+     "calls"
+    ],
+    "answer": 1,
+    "explain": "Threaten diikuti to infinitive untuk ancaman tindakan. Calling tidak mengikuti threatened."
+   },
+   {
+    "q": "She deserves ___ a prize.",
+    "options": [
+     "win",
+     "winning",
+     "to win",
+     "wins"
+    ],
+    "answer": 2,
+    "explain": "Deserve diikuti to infinitive untuk hal yang pantas diterima atau dilakukan. Winning tidak sesuai sesudah deserves."
+   },
+   {
+    "q": "They arranged ___ at the station.",
+    "options": [
+     "meet",
+     "meeting",
+     "to meet",
+     "meets"
+    ],
+    "answer": 2,
+    "explain": "Arrange diikuti to infinitive untuk rencana pertemuan. Meeting tidak dipakai sesudah arranged."
+   },
+   {
+    "q": "He chose ___ at home.",
+    "options": [
+     "stay",
+     "staying",
+     "to stay",
+     "stays"
+    ],
+    "answer": 2,
+    "explain": "Choose diikuti to infinitive untuk pilihan tindakan. Staying tidak menjadi objek chose."
+   },
+   {
+    "q": "She learned ___ carefully.",
+    "options": [
+     "listen",
+     "listening",
+     "to listen",
+     "listens"
+    ],
+    "answer": 2,
+    "explain": "Learn diikuti to infinitive untuk keterampilan yang dipelajari. Listening saja tidak mengikuti learned dalam pola ini."
+   },
+   {
+    "q": "We hope ___ the results soon.",
+    "options": [
+     "receive",
+     "receiving",
+     "to receive",
+     "receives"
+    ],
+    "answer": 2,
+    "explain": "Hope diikuti to infinitive untuk harapan tindakan atau kejadian. Receiving tidak sesuai sesudah hope."
+   },
+   {
+    "q": "He decided ___ his job.",
+    "options": [
+     "to leave",
+     "leave",
+     "leaving",
+     "leaves"
+    ],
+    "answer": 0,
+    "explain": "Decide diikuti to infinitive untuk keputusan. Leaving tidak dipakai sesudah decided."
+   },
+   {
+    "q": "She promised ___ early.",
+    "options": [
+     "to arrive",
+     "arrive",
+     "arriving",
+     "arrives"
+    ],
+    "answer": 0,
+    "explain": "Promise diikuti to infinitive untuk janji tindakan. Arriving tidak mengikuti promised."
+   },
+   {
+    "q": "They refused ___ the contract.",
+    "options": [
+     "to sign",
+     "sign",
+     "signing",
+     "signs"
+    ],
+    "answer": 0,
+    "explain": "Refuse diikuti to infinitive untuk penolakan melakukan sesuatu. Signing tidak sesuai sesudah refused."
+   },
+   {
+    "q": "He asked ___ a question.",
+    "options": [
+     "ask",
+     "asking",
+     "to ask",
+     "asks"
+    ],
+    "answer": 2,
+    "explain": "Ask dapat diikuti to infinitive saat meminta izin atau kesempatan bertindak. Asking tidak mengikuti pola ini."
+   },
+   {
+    "q": "She wanted ___ the manager.",
+    "options": [
+     "see",
+     "to see",
+     "seeing",
+     "sees"
+    ],
+    "answer": 1,
+    "explain": "Want diikuti to infinitive untuk keinginan. Seeing tidak menjadi objek wanted."
+   },
+   {
+    "q": "We need ___ a decision today.",
+    "options": [
+     "to make",
+     "make",
+     "making",
+     "makes"
+    ],
+    "answer": 0,
+    "explain": "Need diikuti to infinitive bila subjek melakukan tindakan. Making tidak mengikuti need dalam pola aktif ini."
+   },
+   {
+    "q": "He planned ___ abroad.",
+    "options": [
+     "work",
+     "working",
+     "works",
+     "to work"
+    ],
+    "answer": 3,
+    "explain": "Plan diikuti to infinitive untuk rencana. Working tidak sesuai sesudah planned."
+   },
+   {
+    "q": "The teacher advised us ___ regularly.",
+    "options": [
+     "practise",
+     "practising",
+     "to practise",
+     "practises"
+    ],
+    "answer": 2,
+    "explain": "Advise diikuti objek dan to infinitive untuk nasihat tindakan. Practising tidak mengikuti pola advise us."
+   },
+   {
+    "q": "She allowed him ___ early.",
+    "options": [
+     "to leave",
+     "leave",
+     "leaving",
+     "leaves"
+    ],
+    "answer": 0,
+    "explain": "Allow diikuti objek dan to infinitive untuk izin. Leave saja tanpa to tidak cocok sesudah allowed him."
+   },
+   {
+    "q": "They encouraged her ___ again.",
+    "options": [
+     "try",
+     "to try",
+     "trying",
+     "tries"
+    ],
+    "answer": 1,
+    "explain": "Encourage diikuti objek dan to infinitive untuk dorongan tindakan. Trying tidak mengikuti pola ini."
+   },
+   {
+    "q": "He forced them ___ the room.",
+    "options": [
+     "leave",
+     "leaving",
+     "leaves",
+     "to leave"
+    ],
+    "answer": 3,
+    "explain": "Force diikuti objek dan to infinitive. Bentuk leave tanpa to dipakai sesudah make, bukan force."
+   },
+   {
+    "q": "She invited me ___ dinner.",
+    "options": [
+     "have",
+     "having",
+     "has",
+     "to have"
+    ],
+    "answer": 3,
+    "explain": "Invite diikuti objek dan to infinitive untuk ajakan. Having tidak sesuai sesudah invited me."
+   },
+   {
+    "q": "He reminded us ___ our tickets.",
+    "options": [
+     "bring",
+     "bringing",
+     "to bring",
+     "brings"
+    ],
+    "answer": 2,
+    "explain": "Remind diikuti objek dan to infinitive untuk mengingatkan tindakan. Bringing tidak mengikuti reminded us."
+   },
+   {
+    "q": "She warned him ___ careful.",
+    "options": [
+     "be",
+     "to be",
+     "being",
+     "is"
+    ],
+    "answer": 1,
+    "explain": "Warn diikuti objek dan to infinitive, termasuk to be careful. Being tidak cocok dalam peringatan ini."
+   },
+   {
+    "q": "They persuaded him ___ his mind.",
+    "options": [
+     "to change",
+     "change",
+     "changing",
+     "changes"
+    ],
+    "answer": 0,
+    "explain": "Persuade diikuti objek dan to infinitive untuk membujuk tindakan. Changing tidak mengikuti pola persuade him."
+   },
+   {
+    "q": "He taught her ___ the piano.",
+    "options": [
+     "play",
+     "playing",
+     "to play",
+     "plays"
+    ],
+    "answer": 2,
+    "explain": "Teach diikuti objek dan to infinitive untuk keterampilan. Playing tidak sesuai sesudah taught her."
+   },
+   {
+    "q": "She told him ___ outside.",
+    "options": [
+     "wait",
+     "to wait",
+     "waiting",
+     "waits"
+    ],
+    "answer": 1,
+    "explain": "Tell diikuti objek dan to infinitive untuk perintah tidak langsung. Wait saja dipakai dalam perintah langsung, bukan sesudah told him."
+   },
+   {
+    "q": "It is important ___ on time.",
+    "options": [
+     "arrive",
+     "to arrive",
+     "arriving",
+     "arrives"
+    ],
+    "answer": 1,
+    "explain": "Sesudah it is important, to infinitive menjadi subjek sebenarnya. Arriving juga bisa dalam kalimat lain, tetapi pola it is important to arrive adalah yang baku di sini."
+   },
+   {
+    "q": "It was kind of you ___ me.",
+    "options": [
+     "to help",
+     "help",
+     "helping",
+     "helps"
+    ],
+    "answer": 0,
+    "explain": "Pola it was kind of you diikuti to infinitive untuk menilai tindakan seseorang. Helping tidak mengikuti of you dalam pola ini."
+   },
+   {
+    "q": "She was surprised ___ the news.",
+    "options": [
+     "hear",
+     "hearing",
+     "hears",
+     "to hear"
+    ],
+    "answer": 3,
+    "explain": "Kata sifat perasaan seperti surprised dapat diikuti to infinitive untuk sebab reaksi. Hearing tidak cocok sesudah surprised dalam pola ini."
+   },
+   {
+    "q": "He was glad ___ you again.",
+    "options": [
+     "see",
+     "to see",
+     "seeing",
+     "sees"
+    ],
+    "answer": 1,
+    "explain": "Glad diikuti to infinitive untuk kegembiraan atas kejadian. Seeing tidak mengikuti was glad."
+   },
+   {
+    "q": "They were ready ___ the journey.",
+    "options": [
+     "begin",
+     "beginning",
+     "begins",
+     "to begin"
+    ],
+    "answer": 3,
+    "explain": "Ready diikuti to infinitive untuk kesiapan tindakan. Beginning tidak sesuai sesudah ready."
+   },
+   {
+    "q": "She is too young ___ alone.",
+    "options": [
+     "to travel",
+     "travel",
+     "travelling",
+     "travels"
+    ],
+    "answer": 0,
+    "explain": "Pola too young diikuti to infinitive untuk batas kemampuan. Travelling tidak mengikuti too young."
+   },
+   {
+    "q": "He is old enough ___ a car.",
+    "options": [
+     "to drive",
+     "drive",
+     "driving",
+     "drives"
+    ],
+    "answer": 0,
+    "explain": "Enough sesudah kata sifat diikuti to infinitive. Driving tidak cocok dalam pola old enough."
+   },
+   {
+    "q": "She ran ___ the bus.",
+    "options": [
+     "catch",
+     "catching",
+     "catches",
+     "to catch"
+    ],
+    "answer": 3,
+    "explain": "To catch menyatakan tujuan berlari. Catching tidak menunjukkan tujuan dengan cara yang sama."
+   },
+   {
+    "q": "He whispered ___ wake the baby.",
+    "options": [
+     "not",
+     "not to",
+     "no to",
+     "never to"
+    ],
+    "answer": 1,
+    "explain": "Bentuk negatif infinitive adalah not to. No to dan never to tidak membentuk pola tujuan negatif yang benar."
+   },
+   {
+    "q": "They left early ___ traffic.",
+    "options": [
+     "avoid",
+     "avoiding",
+     "to avoid",
+     "avoids"
+    ],
+    "answer": 2,
+    "explain": "To avoid menyatakan tujuan pergi lebih awal. Avoiding tidak menandai tujuan sesudah left early."
+   },
+   {
+    "q": "She studied hard ___ the scholarship.",
+    "options": [
+     "win",
+     "to win",
+     "winning",
+     "wins"
+    ],
+    "answer": 1,
+    "explain": "To win adalah infinitive tujuan sesudah studied hard. Winning tidak menunjukkan tujuan secara langsung."
+   },
+   {
+    "q": "He opened the window ___ fresh air in.",
+    "options": [
+     "let",
+     "letting",
+     "to let",
+     "lets"
+    ],
+    "answer": 2,
+    "explain": "To let menyatakan tujuan membuka jendela. Letting tidak mengikuti pola tujuan ini."
+   },
+   {
+    "q": "We stopped at a cafe ___ coffee.",
+    "options": [
+     "drink",
+     "to drink",
+     "drinking",
+     "drinks"
+    ],
+    "answer": 1,
+    "explain": "Stop to drink berarti berhenti untuk minum. Stop drinking berarti berhenti dari kegiatan minum, maknanya berbeda."
+   },
+   {
+    "q": "She remembered ___ the door tonight.",
+    "options": [
+     "lock",
+     "locking",
+     "locks",
+     "to lock"
+    ],
+    "answer": 3,
+    "explain": "Remember to lock berarti ingat untuk mengunci nanti. Remember locking berarti ingat sudah mengunci, tidak cocok dengan tonight sebagai tugas."
+   },
+   {
+    "q": "He forgot ___ his keys.",
+    "options": [
+     "bring",
+     "bringing",
+     "brings",
+     "to bring"
+    ],
+    "answer": 3,
+    "explain": "Forgot to bring berarti lupa melakukan tindakan membawa. Forgot bringing tidak dipakai untuk makna lupa tugas ini."
+   },
+   {
+    "q": "She tried ___ the heavy box.",
+    "options": [
+     "to lift",
+     "lift",
+     "lifting",
+     "lifts"
+    ],
+    "answer": 0,
+    "explain": "Try to lift menekankan usaha mengangkat benda berat. Try lifting berarti mencoba cara mengangkat, konteks heavy box memilih usaha."
+   },
+   {
+    "q": "He went on ___ about his trip.",
+    "options": [
+     "talk",
+     "talking",
+     "talks",
+     "to talk"
+    ],
+    "answer": 3,
+    "explain": "Go on to talk berarti lanjut ke topik berikutnya. Go on talking berarti terus berbicara tanpa berhenti, nuansanya berbeda."
+   },
+   {
+    "q": "She was afraid ___ the dog.",
+    "options": [
+     "touch",
+     "to touch",
+     "touching",
+     "touches"
+    ],
+    "answer": 1,
+    "explain": "Afraid to touch berarti takut melakukan tindakan menyentuh. Afraid of touching juga ada, tetapi tanpa of pola yang benar adalah to touch."
+   },
+   {
+    "q": "He is sorry ___ late.",
+    "options": [
+     "be",
+     "being",
+     "is",
+     "to be"
+    ],
+    "answer": 3,
+    "explain": "Sorry to be late dipakai saat meminta maaf atas keadaan saat ini. Sorry for being late juga bisa, tetapi tanpa for harus to be."
+   },
+   {
+    "q": "They asked where ___ the tickets.",
+    "options": [
+     "to buy",
+     "buy",
+     "buying",
+     "buys"
+    ],
+    "answer": 0,
+    "explain": "Kata tanya where dapat diikuti to infinitive untuk menanyakan tempat melakukan sesuatu. Buying tidak mengikuti where dalam pola ringkas ini."
+   },
+   {
+    "q": "Rina took a taxi to the station ___ the first train to Bandung.",
+    "options": [
+     "to catch",
+     "for catch",
+     "catches",
+     "caught"
+    ],
+    "answer": 0,
+    "explain": "Infinitive tujuan memakai to + verb dasar, jadi to catch menyatakan alasan naik taksi. For catch salah karena for tidak diikuti verb dasar untuk tujuan."
+   },
+   {
+    "q": "Choose the sentence with a purpose infinitive made more emphatic with 'in order to':",
+    "options": [
+     "He saved every week in order buy a laptop for school.",
+     "He saved every week in order to buy a laptop for school.",
+     "He saved every week in order buying a laptop for school.",
+     "He saved every week in order bought a laptop for school."
+    ],
+    "answer": 1,
+    "explain": "In order to wajib diikuti verb dasar, sehingga in order to buy adalah bentuk lengkapnya. In order buy kehilangan to, sedangkan buying dan bought tidak mengikuti pola tujuan ini."
+   },
+   {
+    "q": "The librarian spoke softly ___ the students who were reading.",
+    "options": [
+     "so as not disturb",
+     "so as not disturbing",
+     "so as not to disturb",
+     "so as not disturbed"
+    ],
+    "answer": 2,
+    "explain": "Tujuan negatif memakai so as not to + verb dasar, jadi so as not to disturb tepat. Bentuk tanpa to atau dengan disturbing tidak membentuk infinitive tujuan negatif."
+   },
+   {
+    "q": "Dimas turned off his phone ___ during the meeting.",
+    "options": [
+     "in order not be interrupted",
+     "in order not interrupting",
+     "in order not interrupt him",
+     "in order not to be interrupted"
+    ],
+    "answer": 3,
+    "explain": "In order not to be interrupted adalah infinitive pasif negatif yang menyatakan tujuan. In order not interrupt him mengubah makna dan kehilangan be yang dibutuhkan bentuk pasif."
+   },
+   {
+    "q": "Which infinitive phrase shows purpose in 'Nadia joined the cooking class to learn how to bake bread'?",
+    "options": [
+     "to learn how to bake bread",
+     "Nadia joined",
+     "the cooking class",
+     "how to bake"
+    ],
+    "answer": 0,
+    "explain": "Frasa to learn how to bake bread menjawab mengapa Nadia ikut kelas, jadi itu infinitive tujuan. Pilihan lain hanya potongan subjek, objek, atau bagian dari frasa tersebut."
+   },
+   {
+    "q": "They put a fence around the garden ___ the goats out.",
+    "options": [
+     "for keep",
+     "to keep",
+     "keeps",
+     "keeping yesterday"
+    ],
+    "answer": 1,
+    "explain": "To keep menyatakan tujuan memasang pagar, sesuai pola to + verb dasar. For keep salah karena tujuan tidak dinyatakan dengan for + verb dasar."
+   },
+   {
+    "q": "Choose the correct sentence about purpose:",
+    "options": [
+     "We left home early for avoid the morning traffic jam.",
+     "We left home early to avoids the morning traffic jam.",
+     "We left home early to avoid the morning traffic jam.",
+     "We left home early avoid the morning traffic jam."
+    ],
+    "answer": 2,
+    "explain": "Tujuan dinyatakan dengan to avoid, yaitu to + verb dasar. To avoids salah karena sesudah to verb tidak diberi akhiran -s."
+   },
+   {
+    "q": "Sari wrote the address on paper ___ it.",
+    "options": [
+     "so as not forget",
+     "so as not forgetting",
+     "so as not forgot",
+     "so as not to forget"
+    ],
+    "answer": 3,
+    "explain": "So as not to forget berarti supaya tidak lupa dan mengikuti pola so as not to + verb dasar. Forgot adalah bentuk lampau sehingga tidak bisa mengikuti to."
+   },
+   {
+    "q": "The students were glad ___ that the field trip was not cancelled.",
+    "options": [
+     "to hear",
+     "hear",
+     "hearing yesterday",
+     "hears"
+    ],
+    "answer": 0,
+    "explain": "Sesudah kata sifat glad dipakai to-infinitive, jadi glad to hear tepat. Hear tanpa to tidak melengkapi kata sifat dalam pola ini."
+   },
+   {
+    "q": "Are you ready ___ your project to the class now?",
+    "options": [
+     "present",
+     "to present",
+     "presents",
+     "presented"
+    ],
+    "answer": 1,
+    "explain": "Ready diikuti to + verb dasar, sehingga ready to present adalah pola yang benar. Present tanpa to hanya cocok sesudah modal atau make dan let."
+   },
+   {
+    "q": "This puzzle is easy ___ if you read the clues carefully.",
+    "options": [
+     "solve",
+     "solves",
+     "to solve",
+     "solved yesterday"
+    ],
+    "answer": 2,
+    "explain": "Kata sifat easy dilengkapi to-infinitive, jadi easy to solve tepat. Solve tanpa to tidak berfungsi sebagai pelengkap kata sifat di sini."
+   },
+   {
+    "q": "Bima is willing ___ his classmates with the science experiment.",
+    "options": [
+     "help",
+     "helps",
+     "helped",
+     "to help"
+    ],
+    "answer": 3,
+    "explain": "Willing selalu diikuti to-infinitive, maka willing to help benar. Helps adalah verb berkonjugasi dan tidak bisa mengikuti willing secara langsung."
+   },
+   {
+    "q": "The new bridge is likely ___ next month, according to the mayor.",
+    "options": [
+     "to open",
+     "open",
+     "opens",
+     "opening yesterday"
+    ],
+    "answer": 0,
+    "explain": "Likely diikuti to-infinitive untuk menyatakan kemungkinan, jadi likely to open tepat. Opens adalah klausa verb utama dan tidak melengkapi likely."
+   },
+   {
+    "q": "Which sentence correctly uses an adjective + to-infinitive?",
+    "options": [
+     "It is important for students review their notes before a test.",
+     "It is important for students to review their notes before a test.",
+     "It is important for students reviews their notes before a test.",
+     "It is important for students reviewed their notes before a test."
+    ],
+    "answer": 1,
+    "explain": "Pola it is important for + objek + to-infinitive menuntut to review. Review tanpa to kehilangan penanda infinitive sesudah objek students."
+   },
+   {
+    "q": "Laras was the first student ___ the difficult question correctly.",
+    "options": [
+     "answer",
+     "answers",
+     "to answer",
+     "answered"
+    ],
+    "answer": 2,
+    "explain": "Sesudah kata urutan first, to-infinitive menerangkan student, jadi the first student to answer tepat. Answered akan memerlukan klausa relatif seperti who answered."
+   },
+   {
+    "q": "He is careful ___ the same mistake in his report.",
+    "options": [
+     "not repeat",
+     "no repeat",
+     "not repeating yesterday",
+     "not to repeat"
+    ],
+    "answer": 3,
+    "explain": "Bentuk negatif sesudah kata sifat adalah not to + verb dasar, jadi careful not to repeat benar. Not repeat kehilangan to yang menandai infinitive."
+   },
+   {
+    "q": "The coach wants the players ___ at the field before sunrise.",
+    "options": [
+     "to arrive",
+     "arrive",
+     "arrives",
+     "arriving yesterday"
+    ],
+    "answer": 0,
+    "explain": "Pola want + objek + to-infinitive menghasilkan wants the players to arrive. Arrive tanpa to adalah pola make atau let, bukan want."
+   },
+   {
+    "q": "Please ask the guard ___ the gate for the delivery truck.",
+    "options": [
+     "open",
+     "to open",
+     "opens",
+     "opened"
+    ],
+    "answer": 1,
+    "explain": "Ask memakai pola ask + objek + to-infinitive, jadi ask the guard to open tepat. Open tanpa to tidak mengikuti pola ask dalam kalimat ini."
+   },
+   {
+    "q": "The doctor told the patient ___ spicy food for two weeks.",
+    "options": [
+     "not eat",
+     "no eat",
+     "not to eat",
+     "not eating yesterday"
+    ],
+    "answer": 2,
+    "explain": "Tell + objek + not to-infinitive menyatakan perintah negatif, sehingga not to eat benar. Not eat kehilangan to sesudah objek the patient."
+   },
+   {
+    "q": "The school allows students ___ the library during the lunch break.",
+    "options": [
+     "use",
+     "uses",
+     "used",
+     "to use"
+    ],
+    "answer": 3,
+    "explain": "Allow wajib memakai objek + to-infinitive, jadi allows students to use tepat. Use tanpa to adalah pola let, bukan allow."
+   },
+   {
+    "q": "We expect the price of rice ___ stable this month.",
+    "options": [
+     "to remain",
+     "remain",
+     "remains",
+     "remained yesterday"
+    ],
+    "answer": 0,
+    "explain": "Expect + objek + to-infinitive memberi expect the price to remain. Remains akan membentuk klausa baru tanpa kata penghubung yang tepat."
+   },
+   {
+    "q": "The manager ordered the workers ___ the machines before leaving.",
+    "options": [
+     "check",
+     "to check",
+     "checks",
+     "checking yesterday"
+    ],
+    "answer": 1,
+    "explain": "Order memakai pola order + objek + to-infinitive, jadi ordered the workers to check benar. Check tanpa to hanya tepat sesudah make atau have kausatif."
+   },
+   {
+    "q": "This application enables users ___ documents without an internet connection.",
+    "options": [
+     "edit",
+     "edits",
+     "to edit",
+     "edited"
+    ],
+    "answer": 2,
+    "explain": "Enable diikuti objek + to-infinitive, sehingga enables users to edit tepat. Edits adalah verb berkonjugasi dan tidak bisa menjadi pelengkap users di sini."
+   },
+   {
+    "q": "The scholarship requires applicants ___ two recommendation letters.",
+    "options": [
+     "submit",
+     "submits",
+     "submitted",
+     "to submit"
+    ],
+    "answer": 3,
+    "explain": "Require + objek + to-infinitive menghasilkan requires applicants to submit. Submit tanpa to tidak memenuhi pola require dengan objek."
+   },
+   {
+    "q": "Can you get your brother ___ me with this heavy suitcase?",
+    "options": [
+     "to help",
+     "help",
+     "helps",
+     "helping yesterday"
+    ],
+    "answer": 0,
+    "explain": "Kausatif get memakai get + objek + to-infinitive, jadi get your brother to help benar. Help tanpa to adalah pola have kausatif, bukan get."
+   },
+   {
+    "q": "Choose the correct sentence with verb + object + to-infinitive:",
+    "options": [
+     "She reminded her son lock the front door.",
+     "She reminded her son to lock the front door.",
+     "She reminded her son locks the front door.",
+     "She reminded her son locked the front door."
+    ],
+    "answer": 1,
+    "explain": "Remind memakai pola remind + objek + to-infinitive, sehingga to lock tepat. Lock tanpa to meniru pola make, padahal remind menuntut to."
+   },
+   {
+    "q": "After months of discussion, they decided ___ the old office building.",
+    "options": [
+     "renovate",
+     "renovating yesterday",
+     "to renovate",
+     "renovates"
+    ],
+    "answer": 2,
+    "explain": "Decide wajib diikuti to-infinitive, jadi decided to renovate benar. Renovating adalah gerund yang cocok sesudah avoid atau enjoy, bukan decide."
+   },
+   {
+    "q": "I hope ___ my cousins at the family gathering next week.",
+    "options": [
+     "meet",
+     "meets",
+     "met",
+     "to meet"
+    ],
+    "answer": 3,
+    "explain": "Hope diikuti to + verb dasar, sehingga hope to meet tepat. Meet tanpa to tidak bisa menjadi objek hope dalam pola ini."
+   },
+   {
+    "q": "Rudi promised ___ the borrowed camera on Monday.",
+    "options": [
+     "to return",
+     "return",
+     "returns",
+     "returned"
+    ],
+    "answer": 0,
+    "explain": "Promise wajib to-infinitive, maka promised to return benar. Returns adalah bentuk present berkonjugasi dan tidak mengikuti promised."
+   },
+   {
+    "q": "The witness refused ___ questions about the accident.",
+    "options": [
+     "answer",
+     "to answer",
+     "answers",
+     "answered"
+    ],
+    "answer": 1,
+    "explain": "Refuse diikuti to-infinitive, jadi refused to answer tepat. Answer tanpa to hanya muncul sesudah modal, make, atau let."
+   },
+   {
+    "q": "We plan ___ a small vegetable garden behind the school.",
+    "options": [
+     "build",
+     "builds",
+     "to build",
+     "built"
+    ],
+    "answer": 2,
+    "explain": "Plan memakai to-infinitive untuk rencana, sehingga plan to build benar. Builds tidak bisa mengikuti plan karena verb sesudah to harus bentuk dasar."
+   },
+   {
+    "q": "The two schools agreed ___ a joint sports competition.",
+    "options": [
+     "hold",
+     "holds",
+     "holding yesterday",
+     "to hold"
+    ],
+    "answer": 3,
+    "explain": "Agree diikuti to-infinitive, jadi agreed to hold tepat. Holding adalah gerund dan tidak mengikuti agree dalam pola baku ini."
+   },
+   {
+    "q": "Which sentence correctly uses 'offer'?",
+    "options": [
+     "She offered to drive us to the airport.",
+     "She offered drive us to the airport.",
+     "She offered drives us to the airport.",
+     "She offered drove us to the airport."
+    ],
+    "answer": 0,
+    "explain": "Offer wajib diikuti to-infinitive, sehingga offered to drive adalah satu-satunya bentuk benar. Drive tanpa to kehilangan penanda infinitive sesudah offered."
+   },
+   {
+    "q": "The climbers managed ___ the summit before the storm arrived.",
+    "options": [
+     "reach",
+     "to reach",
+     "reaches",
+     "reached yesterday"
+    ],
+    "answer": 1,
+    "explain": "Manage diikuti to-infinitive untuk menyatakan berhasil melakukan sesuatu, jadi managed to reach tepat. Reach tanpa to tidak melengkapi managed."
+   },
+   {
+    "q": "You should ___ your name at the top of the answer sheet.",
+    "options": [
+     "to write",
+     "writes",
+     "write",
+     "writing"
+    ],
+    "answer": 2,
+    "explain": "Sesudah modal should dipakai bare infinitive, jadi should write benar. To write dipakai sesudah want atau decide, bukan sesudah modal."
+   },
+   {
+    "q": "The funny story made the children ___ loudly.",
+    "options": [
+     "to laugh",
+     "laughs",
+     "laughed",
+     "laugh"
+    ],
+    "answer": 3,
+    "explain": "Make kausatif aktif memakai objek + bare infinitive, sehingga made the children laugh tepat. To laugh adalah pola ask atau tell, bukan make aktif."
+   },
+   {
+    "q": "Let me ___ the window because the room feels hot.",
+    "options": [
+     "open",
+     "to open",
+     "opens",
+     "opened"
+    ],
+    "answer": 0,
+    "explain": "Let diikuti objek + bare infinitive, jadi let me open benar. To open akan tepat sesudah ask me, tetapi let menolak to."
+   },
+   {
+    "q": "Which sentence uses a bare infinitive after 'help'?",
+    "options": [
+     "Could you help me to carries these boxes upstairs?",
+     "Could you help me carry these boxes upstairs?",
+     "Could you help me carries these boxes upstairs?",
+     "Could you help me carried these boxes upstairs?"
+    ],
+    "answer": 1,
+    "explain": "Help me carry memakai bare infinitive carry sesudah objek me. Carries dan carried salah karena verb sesudah help harus bentuk dasar."
+   },
+   {
+    "q": "We had better ___ now or we will miss the last bus.",
+    "options": [
+     "to leave",
+     "leaves",
+     "leave",
+     "leaving yesterday"
+    ],
+    "answer": 2,
+    "explain": "Had better diikuti bare infinitive, jadi had better leave tepat. To leave tidak dipakai sesudah had better dalam pola baku."
+   },
+   {
+    "q": "She would rather ___ tea than coffee in the morning.",
+    "options": [
+     "to drink",
+     "drinks",
+     "drank",
+     "drink"
+    ],
+    "answer": 3,
+    "explain": "Would rather diikuti bare infinitive, sehingga would rather drink benar. To drink dipakai sesudah prefer dalam pola lain, bukan would rather."
+   },
+   {
+    "q": "The teacher had the students ___ the dialogue in pairs.",
+    "options": [
+     "practise",
+     "to practise",
+     "practises",
+     "practised"
+    ],
+    "answer": 0,
+    "explain": "Have kausatif memakai objek + bare infinitive, jadi had the students practise tepat. To practise adalah pola get kausatif, bukan have."
+   },
+   {
+    "q": "Choose the correct sentence with a modal:",
+    "options": [
+     "They might to visit the museum after lunch.",
+     "They might visit the museum after lunch.",
+     "They might visits the museum after lunch.",
+     "They might visited the museum after lunch."
+    ],
+    "answer": 1,
+    "explain": "Modal might wajib diikuti bare infinitive visit. To visit menambah to yang tidak boleh muncul sesudah modal."
+   },
+   {
+    "q": "This broken chair needs ___ before the guests arrive.",
+    "options": [
+     "to repair it yesterday",
+     "to repairing",
+     "to be repaired",
+     "repair"
+    ],
+    "answer": 2,
+    "explain": "Kursi menerima tindakan, jadi infinitive pasif to be repaired tepat. To repair akan berarti kursi yang memperbaiki sesuatu."
+   },
+   {
+    "q": "The report is expected ___ by the director tomorrow morning.",
+    "options": [
+     "to sign it yesterday",
+     "to signing",
+     "sign",
+     "to be signed"
+    ],
+    "answer": 3,
+    "explain": "Laporan ditandatangani orang lain, sehingga to be signed adalah infinitive pasif yang benar. To sign membuat report seolah pelaku penandatanganan."
+   },
+   {
+    "q": "He seems ___ the village early this morning, because his house is empty.",
+    "options": [
+     "to have left",
+     "to leave tomorrow",
+     "to leaving",
+     "leave"
+    ],
+    "answer": 0,
+    "explain": "To have left adalah perfect infinitive untuk peristiwa yang sudah terjadi sebelum seems. To leave tomorrow bertentangan dengan keterangan early this morning."
+   },
+   {
+    "q": "She claimed ___ the famous singer at the airport last year.",
+    "options": [
+     "to meet tomorrow",
+     "to have met",
+     "to meeting",
+     "meets"
+    ],
+    "answer": 1,
+    "explain": "Klaim tentang pengalaman lampau memakai perfect infinitive to have met. To meet tomorrow menempatkan pertemuan di masa depan, bukan last year."
+   },
+   {
+    "q": "The baby appears ___ peacefully in the next room now.",
+    "options": [
+     "to sleep yesterday",
+     "to slept",
+     "to be sleeping",
+     "sleeps"
+    ],
+    "answer": 2,
+    "explain": "To be sleeping adalah continuous infinitive untuk kegiatan yang sedang berlangsung sekarang. To slept salah karena sesudah to harus verb dasar be."
+   },
+   {
+    "q": "Which sentence contains a perfect infinitive?",
+    "options": [
+     "They seem to finish the project tomorrow.",
+     "They seem finishing the project already.",
+     "They seem finished the project already.",
+     "They seem to have finished the project already."
+    ],
+    "answer": 3,
+    "explain": "To have finished adalah perfect infinitive karena have + past participle sesudah to. To finish tomorrow adalah infinitive biasa untuk masa depan."
+   },
+   {
+    "q": "The documents ought ___ to the office before Friday.",
+    "options": [
+     "to be sent",
+     "to send them yesterday",
+     "to sending",
+     "sends"
+    ],
+    "answer": 0,
+    "explain": "Dokumen menerima tindakan pengiriman, jadi infinitive pasif to be sent tepat. To sending salah karena sesudah to tidak langsung memakai bentuk -ing."
+   },
+   {
+    "q": "He was sorry ___ the meeting because of the heavy rain.",
+    "options": [
+     "to miss tomorrow",
+     "to have missed",
+     "to missing",
+     "misses"
+    ],
+    "answer": 1,
+    "explain": "Penyesalan atas peristiwa yang sudah lewat memakai to have missed. To miss tomorrow tidak cocok dengan sebab hujan yang sudah membuat ia absen."
+   },
+   {
+    "q": "It is necessary for every participant ___ an identity card.",
+    "options": [
+     "bring",
+     "brings",
+     "to bring",
+     "brought"
+    ],
+    "answer": 2,
+    "explain": "Pola for + objek + to-infinitive menuntut for every participant to bring. Bring tanpa to kehilangan penanda infinitive sesudah objek."
+   },
+   {
+    "q": "For the team ___ the match, every player must stay focused.",
+    "options": [
+     "win",
+     "wins",
+     "won",
+     "to win"
+    ],
+    "answer": 3,
+    "explain": "For the team to win adalah frasa for + objek + to-infinitive yang membuka kalimat. Win tanpa to tidak membentuk frasa tersebut."
+   },
+   {
+    "q": "The teacher prepared extra exercises for the students ___ at home.",
+    "options": [
+     "to practise",
+     "practise",
+     "practises",
+     "practised"
+    ],
+    "answer": 0,
+    "explain": "For the students to practise menunjukkan siapa yang melakukan latihan. Practise tanpa to tidak bisa mengikuti objek students dalam pola ini."
+   },
+   {
+    "q": "Choose the correct sentence with 'for her':",
+    "options": [
+     "It was difficult for her understand the instructions.",
+     "It was difficult for her to understand the instructions.",
+     "It was difficult for her understands the instructions.",
+     "It was difficult for her understood the instructions."
+    ],
+    "answer": 1,
+    "explain": "Sesudah for her wajib to-infinitive, jadi for her to understand benar. Understand tanpa to meniru bare infinitive yang tidak berlaku di sini."
+   },
+   {
+    "q": "There is enough space for ten people ___ comfortably in this room.",
+    "options": [
+     "sit",
+     "sits",
+     "to sit",
+     "sat"
+    ],
+    "answer": 2,
+    "explain": "For ten people to sit mengikuti pola for + objek + to-infinitive. Sits adalah verb berkonjugasi dan tidak melengkapi frasa for tersebut."
+   },
+   {
+    "q": "The road is too narrow for two buses ___ each other safely.",
+    "options": [
+     "pass",
+     "passes",
+     "passed",
+     "to pass"
+    ],
+    "answer": 3,
+    "explain": "Pola too + kata sifat + for + objek + to-infinitive menghasilkan for two buses to pass. Pass tanpa to tidak membentuk infinitive sesudah objek buses."
+   },
+   {
+    "q": "I do not know what ___ with this old computer.",
+    "options": [
+     "to do",
+     "do",
+     "does",
+     "did"
+    ],
+    "answer": 0,
+    "explain": "Question word what diikuti to-infinitive, jadi what to do tepat. Do tanpa to tidak membentuk frasa tanya ringkas ini."
+   },
+   {
+    "q": "Can you show me how ___ this washing machine?",
+    "options": [
+     "operate",
+     "to operate",
+     "operates",
+     "operated"
+    ],
+    "answer": 1,
+    "explain": "How + to-infinitive menyatakan cara, sehingga how to operate benar. Operate tanpa to hanya tepat sesudah modal atau let."
+   },
+   {
+    "q": "They are still deciding whether ___ the house or rent it out.",
+    "options": [
+     "sell",
+     "sells",
+     "to sell",
+     "sold"
+    ],
+    "answer": 2,
+    "explain": "Whether dapat diikuti to-infinitive untuk pilihan, jadi whether to sell tepat. Sell tanpa to kehilangan penanda infinitive sesudah whether."
+   },
+   {
+    "q": "The tourists asked where ___ tickets for the night train.",
+    "options": [
+     "buy",
+     "buys",
+     "bought",
+     "to buy"
+    ],
+    "answer": 3,
+    "explain": "Where + to-infinitive menanyakan tempat melakukan tindakan, sehingga where to buy benar. Bought adalah bentuk lampau dan tidak mengikuti pola ini."
+   },
+   {
+    "q": "She wondered who ___ for help with the leaking roof.",
+    "options": [
+     "to ask",
+     "ask",
+     "asks",
+     "asked"
+    ],
+    "answer": 0,
+    "explain": "Who + to-infinitive membentuk who to ask untuk menanyakan orang yang dimintai bantuan. Ask tanpa to tidak melengkapi wondered dalam pola ringkas ini."
+   },
+   {
+    "q": "Choose the correct sentence with 'when':",
+    "options": [
+     "He explained when submit the application form.",
+     "He explained when to submit the application form.",
+     "He explained when submits the application form.",
+     "He explained when submitted the application form."
+    ],
+    "answer": 1,
+    "explain": "When + to-infinitive menyatakan waktu tindakan, jadi when to submit tepat. Submit tanpa to tidak membentuk frasa question word + infinitive."
+   },
+   {
+    "q": "This suitcase is too heavy for me ___ alone.",
+    "options": [
+     "lift",
+     "lifts",
+     "to lift",
+     "lifted"
+    ],
+    "answer": 2,
+    "explain": "Pola too + kata sifat + to-infinitive menghasilkan too heavy to lift. Lift tanpa to tidak melengkapi too heavy."
+   },
+   {
+    "q": "Dina is tall enough ___ the book on the top shelf.",
+    "options": [
+     "reach",
+     "reaches",
+     "reached",
+     "to reach"
+    ],
+    "answer": 3,
+    "explain": "Enough sesudah kata sifat diikuti to-infinitive, jadi tall enough to reach benar. Reach tanpa to hanya cocok sesudah modal atau make."
+   },
+   {
+    "q": "We do not have enough time ___ every museum in the city.",
+    "options": [
+     "to visit",
+     "visit",
+     "visits",
+     "visited"
+    ],
+    "answer": 0,
+    "explain": "Enough + kata benda + to-infinitive memberi enough time to visit. Visits adalah verb berkonjugasi dan tidak mengikuti time dalam pola ini."
+   },
+   {
+    "q": "The coffee is too hot ___ right now.",
+    "options": [
+     "drink",
+     "to drink",
+     "drinks",
+     "drank"
+    ],
+    "answer": 1,
+    "explain": "Too hot dilengkapi to-infinitive to drink untuk menyatakan akibat terlalu panas. Drink tanpa to tidak membentuk pelengkap too hot."
+   },
+   {
+    "q": "Choose the correct sentence with 'enough':",
+    "options": [
+     "He spoke loudly enough for everyone hear him.",
+     "He spoke loudly enough for everyone hears him.",
+     "He spoke loudly enough for everyone to hear him.",
+     "He spoke loudly enough for everyone heard him."
+    ],
+    "answer": 2,
+    "explain": "Pola enough + for + objek + to-infinitive menuntut for everyone to hear. Hear tanpa to kehilangan penanda infinitive sesudah everyone."
+   },
+   {
+    "q": "On his way home, he stopped ___ some bread at the bakery. (He stopped in order to buy bread.)",
+    "options": [
+     "buying",
+     "buys",
+     "bought",
+     "to buy"
+    ],
+    "answer": 3,
+    "explain": "Stop + to-infinitive berarti berhenti untuk melakukan hal lain, jadi stopped to buy tepat. Stopped buying berarti berhenti dari kegiatan membeli."
+   },
+   {
+    "q": "She stopped ___ sugar in her tea last month. (She quit the habit.)",
+    "options": [
+     "putting",
+     "to put",
+     "puts",
+     "put yesterday"
+    ],
+    "answer": 0,
+    "explain": "Stop + gerund berarti menghentikan kebiasaan, sehingga stopped putting benar. Stopped to put berarti berhenti sejenak untuk menaruh gula."
+   },
+   {
+    "q": "Please remember ___ the lights before you leave the classroom. (Do not forget the future task.)",
+    "options": [
+     "turning off",
+     "to turn off",
+     "turns off",
+     "turned off"
+    ],
+    "answer": 1,
+    "explain": "Remember + to-infinitive mengingatkan tugas yang belum dilakukan, jadi remember to turn off tepat. Remember turning off berarti mengingat pengalaman masa lalu."
+   },
+   {
+    "q": "I remember ___ that mountain when I was ten years old. (I recall the past experience.)",
+    "options": [
+     "to climb",
+     "climbs",
+     "climbing",
+     "climb tomorrow"
+    ],
+    "answer": 2,
+    "explain": "Remember + gerund berarti mengingat pengalaman lampau, sehingga remember climbing benar. Remember to climb berarti jangan lupa tugas yang akan datang."
+   },
+   {
+    "q": "He tried ___ the window, but it was stuck and would not move. (He made an effort.)",
+    "options": [
+     "opening it as an experiment",
+     "opens",
+     "opened yesterday",
+     "to open"
+    ],
+    "answer": 3,
+    "explain": "Try + to-infinitive menekankan usaha yang sulit, jadi tried to open tepat. Try opening berarti mencoba cara itu sebagai eksperimen untuk melihat hasilnya."
+   },
+   {
+    "q": "If the soup tastes bland, try ___ a little salt. (Experiment with this method.)",
+    "options": [
+     "adding",
+     "to add it with great effort",
+     "adds",
+     "added"
+    ],
+    "answer": 0,
+    "explain": "Try + gerund berarti mencoba suatu cara sebagai eksperimen, sehingga try adding benar. Try to add menekankan usaha keras, bukan saran mencoba metode."
+   },
+   {
+    "q": "Which infinitive phrase modifies the noun 'book' in 'She bought a book to read on the train'?",
+    "options": [
+     "She bought",
+     "to read on the train",
+     "a book",
+     "on the train"
+    ],
+    "answer": 1,
+    "explain": "Frasa to read on the train menerangkan book, yaitu buku untuk dibaca. Pilihan lain adalah subjek dan verb, objek, atau keterangan tempat saja."
+   },
+   {
+    "q": "In 'To learn a new language takes patience', what is the function of the infinitive phrase?",
+    "options": [
+     "It shows purpose after a verb of movement.",
+     "It is the object of a modal verb.",
+     "It is the subject of the sentence.",
+     "It completes the adjective 'new'."
+    ],
+    "answer": 2,
+    "explain": "To learn a new language berada di awal dan menjadi subjek bagi takes. Frasa itu bukan tujuan sesudah verb gerak dan bukan pelengkap kata sifat new."
+   }
+  ]
+ }
+}

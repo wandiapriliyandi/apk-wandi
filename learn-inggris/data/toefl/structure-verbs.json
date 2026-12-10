@@ -1,0 +1,163 @@
+{
+  "id": "structure-verbs",
+  "section": "Structure & Grammar",
+  "title": "Verb Forms & Tenses",
+  "subtitle": "Bentuk kata kerja, tenses, dan pola modal dalam kalimat formal",
+  "minutes": 15,
+  "lesson": {
+    "intro": "Soal verb forms menguji apakah bentuk kata kerja sesuai dengan waktu dan pola kalimatnya. Kuncinya adalah penanda waktu seperti since, by the time, dan yesterday, serta pola tetap seperti modal diikuti kata kerja dasar.",
+    "points": [
+      {
+        "h": "Penanda waktu menentukan tense",
+        "body": "Yesterday dan last year menuntut past tense, sedangkan since dan for dengan titik awal di masa lalu menuntut present perfect. Every day menunjukkan kebiasaan dengan simple present. Baca penanda waktunya dulu sebelum melihat pilihan.",
+        "example": "She has worked here since 2020. She worked here in 2020."
+      },
+      {
+        "h": "Modal selalu diikuti kata kerja dasar",
+        "body": "Setelah can, could, must, should, will, dan may, kata kerja kembali ke bentuk dasar tanpa to dan tanpa akhiran s. Untuk makna lampau dipakai modal + have + past participle.",
+        "example": "Students must submit the form. They should have submitted it yesterday."
+      },
+      {
+        "h": "Passive voice: be + past participle",
+        "body": "Kalimat pasif dibentuk dengan be dalam tense yang sesuai ditambah past participle. Bentuk seperti is written, was built, dan has been approved sering muncul di teks akademik.",
+        "example": "The report was written by the committee."
+      },
+      {
+        "h": "Pola gerund dan infinitive",
+        "body": "Kata kerja tertentu diikuti gerund, misalnya enjoy, avoid, dan consider. Kata kerja lain diikuti to-infinitive, misalnya decide, hope, dan plan. Setelah preposisi, kata kerja selalu berbentuk gerund.",
+        "example": "He avoided making mistakes. She decided to apply. Thank you for helping."
+      },
+      {
+        "h": "Kondisional: if clause dan hasilnya",
+        "body": "Kondisional nyata memakai if + present, will + kata kerja dasar. Kondisional tidak nyata sekarang memakai if + past, would + kata kerja dasar. Kondisional lampau memakai if + had + past participle, would have + past participle.",
+        "example": "If it rains, we will stay. If I had known, I would have come."
+      },
+      {
+        "h": "Urutan dua kejadian lampau",
+        "body": "Kejadian yang lebih dulu di masa lalu memakai past perfect had + past participle, kejadian berikutnya simple past. Penanda seperti by the time dan before membantu menentukan urutannya.",
+        "example": "By the time we arrived, the meeting had already started."
+      }
+    ],
+    "tips": [
+      "Lingkari penanda waktu seperti since, yesterday, dan by the time.",
+      "Ingat pola modal + kata kerja dasar, tanpa to dan tanpa s.",
+      "Setelah preposisi, kata kerja berbentuk -ing."
+    ]
+  },
+  "test": {
+    "kind": "mcq",
+    "instructions": "Pilih kata atau frasa yang melengkapi kalimat dengan benar.",
+    "questions": [
+      {
+        "q": "The library ____ at eight o'clock every morning.",
+        "options": [
+          "opening",
+          "opens",
+          "opened",
+          "open"
+        ],
+        "answer": 1,
+        "explain": "Every morning menunjukkan kebiasaan dan subjek tunggal, jadi opens."
+      },
+      {
+        "q": "She has lived in this city ____ 2018.",
+        "options": [
+          "at",
+          "for",
+          "from",
+          "since"
+        ],
+        "answer": 3,
+        "explain": "Since dipakai dengan titik awal waktu, for dengan durasi."
+      },
+      {
+        "q": "All participants must ____ their identification cards.",
+        "options": [
+          "brings",
+          "bring",
+          "brought",
+          "to bring"
+        ],
+        "answer": 1,
+        "explain": "Setelah modal must, kata kerja berbentuk dasar: bring."
+      },
+      {
+        "q": "The new bridge ____ by a local company last year.",
+        "options": [
+          "builds",
+          "was built",
+          "built",
+          "building"
+        ],
+        "answer": 1,
+        "explain": "Jembatan menerima tindakan dan waktunya lampau, jadi pasif was built."
+      },
+      {
+        "q": "He avoided ____ the same mistake twice.",
+        "options": [
+          "make",
+          "made",
+          "to make",
+          "making"
+        ],
+        "answer": 3,
+        "explain": "Avoid diikuti gerund, sehingga making."
+      },
+      {
+        "q": "If the weather is fine tomorrow, we ____ the field survey.",
+        "options": [
+          "had conducted",
+          "conducted",
+          "will conduct",
+          "would conduct"
+        ],
+        "answer": 2,
+        "explain": "Kondisional nyata: if + present, will + kata kerja dasar."
+      },
+      {
+        "q": "By the time the guests arrived, dinner ____ already ____.",
+        "options": [
+          "has, served",
+          "is, serving",
+          "had, been served",
+          "will, serve"
+        ],
+        "answer": 2,
+        "explain": "Kejadian lebih dulu dan pasif: had been served."
+      },
+      {
+        "q": "You should ____ the instructions before starting the test.",
+        "options": [
+          "read",
+          "reading",
+          "to read",
+          "reads"
+        ],
+        "answer": 0,
+        "explain": "Setelah should, kata kerja dasar read."
+      },
+      {
+        "q": "The committee decided ____ the proposal until next week.",
+        "options": [
+          "to postpone",
+          "postponed",
+          "postponing",
+          "postpone"
+        ],
+        "answer": 0,
+        "explain": "Decide diikuti to-infinitive: to postpone."
+      },
+      {
+        "q": "If I had saved more money, I ____ a new laptop last month.",
+        "options": [
+          "would buy",
+          "will buy",
+          "would have bought",
+          "buy"
+        ],
+        "answer": 2,
+        "explain": "Kondisional lampau memakai would have + past participle."
+      }
+    ]
+  }
+}

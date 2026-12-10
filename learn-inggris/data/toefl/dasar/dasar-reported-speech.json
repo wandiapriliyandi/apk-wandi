@@ -1,0 +1,1724 @@
+{
+  "id": "dasar-reported-speech",
+  "section": "Grammar Dasar",
+  "title": "Reported Speech",
+  "subtitle": "Mengutip ucapan orang lain",
+  "minutes": 25,
+  "lesson": {
+    "intro": "Reported speech melaporkan ucapan tanpa tanda kutip. Tense biasanya mundur satu langkah, dan kata ganti serta keterangan waktu menyesuaikan.",
+    "points": [
+      {
+        "h": "Say dan tell",
+        "body": "Say tidak wajib objek orang; tell wajib objek orang. Say that, tell someone that.",
+        "example": "She said that she was tired. She told me that she was tired."
+      },
+      {
+        "h": "Tense mundur",
+        "body": "Present menjadi past, past menjadi past perfect, will menjadi would, can menjadi could.",
+        "example": "He said, I am busy. menjadi He said he was busy."
+      },
+      {
+        "h": "Kata ganti dan waktu",
+        "body": "I menjadi he/she, today menjadi that day, tomorrow menjadi the next day, yesterday menjadi the day before.",
+        "example": "She said she would come the next day."
+      },
+      {
+        "h": "Pertanyaan laporan",
+        "body": "Pertanyaan ya/tidak memakai if/whether; pertanyaan wh memakai kata tanya dan urutan kalimat berita.",
+        "example": "He asked if I was ready. He asked where I lived."
+      },
+      {
+        "h": "Perintah dan saran",
+        "body": "Tell/ask someone to do, tell someone not to do, suggest doing atau suggest that.",
+        "example": "The teacher told us to be quiet."
+      }
+    ],
+    "tips": [
+      "Tell selalu diikuti orang: tell me, tell him.",
+      "Dalam pertanyaan laporan tidak ada inversi dan tidak ada tanda tanya.",
+      "Fakta umum yang tetap benar boleh tidak mundur tense."
+    ],
+    "comparisons": [
+      {
+        "title": "Say vs tell",
+        "left": "She said that she was busy. (tanpa objek orang)",
+        "right": "She told me that she was busy. (tell + orang)",
+        "note": "She told that... salah karena tell wajib menyebut siapa yang diberi tahu."
+      },
+      {
+        "title": "Direct vs reported",
+        "left": "Direct: I will come tomorrow, he said.",
+        "right": "Reported: He said he would come the next day.",
+        "note": "Will mundur menjadi would dan tomorrow berubah menjadi the next day."
+      },
+      {
+        "title": "Ask if vs ask wh",
+        "left": "He asked if I was ready. (jawaban ya/tidak)",
+        "right": "He asked where I lived. (kata tanya dipertahankan)",
+        "note": "Keduanya memakai urutan berita, bukan urutan pertanyaan."
+      },
+      {
+        "title": "Tell to vs say to",
+        "left": "She told me to wait. (perintah kepada saya)",
+        "right": "She said to wait. (kurang baku untuk perintah)",
+        "note": "Perintah laporan memakai tell/ask + orang + to."
+      }
+    ]
+  },
+  "test": {
+    "kind": "mcq",
+    "instructions": "Pilih jawaban yang paling tepat. Soal bertingkat dari dasar ke lebih sulit.",
+    "questions": [
+      {
+        "q": "She said that she ___ tired.",
+        "options": [
+          "was",
+          "be",
+          "is yesterday",
+          "am"
+        ],
+        "answer": 0,
+        "explain": "Present mundur menjadi was. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "He told me that he ___ busy.",
+        "options": [
+          "was",
+          "am",
+          "is yesterday",
+          "be"
+        ],
+        "answer": 0,
+        "explain": "Told me + was. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "She said, I am happy. She said she ___ happy.",
+        "options": [
+          "am",
+          "was",
+          "be",
+          "is yesterday"
+        ],
+        "answer": 1,
+        "explain": "Am mundur menjadi was. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "He said he ___ come the next day.",
+        "options": [
+          "can yesterday",
+          "shall",
+          "would",
+          "will"
+        ],
+        "answer": 2,
+        "explain": "Will mundur menjadi would. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "She told ___ that she was ill.",
+        "options": [
+          "me",
+          "that me",
+          "say me",
+          "to me that"
+        ],
+        "answer": 0,
+        "explain": "Tell diikuti objek orang: told me. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "She ___ that she was ill.",
+        "options": [
+          "spoke me",
+          "talked me",
+          "told",
+          "said"
+        ],
+        "answer": 3,
+        "explain": "Tanpa objek orang memakai said. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "He asked if I ___ ready.",
+        "options": [
+          "was",
+          "am yesterday",
+          "be",
+          "is"
+        ],
+        "answer": 0,
+        "explain": "Pertanyaan laporan memakai if + was. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "She asked where I ___.",
+        "options": [
+          "did live",
+          "lived",
+          "do live",
+          "live yesterday"
+        ],
+        "answer": 1,
+        "explain": "Urutan berita: where I lived. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "The teacher told us ___ quiet.",
+        "options": [
+          "are",
+          "to be",
+          "be",
+          "being after of"
+        ],
+        "answer": 1,
+        "explain": "Tell someone to be. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "He asked me ___ him.",
+        "options": [
+          "to help",
+          "helps",
+          "helping after of",
+          "help"
+        ],
+        "answer": 0,
+        "explain": "Ask someone to help. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "She said she ___ finished the work.",
+        "options": [
+          "has yesterday",
+          "is",
+          "have",
+          "had"
+        ],
+        "answer": 3,
+        "explain": "Present perfect mundur menjadi had finished. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "He said he ___ the film the day before.",
+        "options": [
+          "see",
+          "saw",
+          "had seen",
+          "sees"
+        ],
+        "answer": 2,
+        "explain": "Past mundur menjadi past perfect had seen. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "She said she ___ swim well.",
+        "options": [
+          "can yesterday",
+          "shall",
+          "may yesterday",
+          "could"
+        ],
+        "answer": 3,
+        "explain": "Can mundur menjadi could. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "He told her ___ late.",
+        "options": [
+          "not be",
+          "not to be",
+          "to not be yesterday",
+          "no be"
+        ],
+        "answer": 1,
+        "explain": "Perintah negatif: not to be. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "She asked whether he ___ at home.",
+        "options": [
+          "was",
+          "is yesterday",
+          "am",
+          "be"
+        ],
+        "answer": 0,
+        "explain": "Whether + was. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "He asked what time the train ___.",
+        "options": [
+          "did leave",
+          "left",
+          "leave",
+          "does leave"
+        ],
+        "answer": 1,
+        "explain": "Urutan berita tanpa did. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "She said that the earth ___ round.",
+        "options": [
+          "am",
+          "was only yesterday",
+          "be",
+          "is"
+        ],
+        "answer": 3,
+        "explain": "Fakta tetap benar boleh tetap is. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "He said he ___ there the next week.",
+        "options": [
+          "will be yesterday",
+          "is",
+          "am",
+          "would be"
+        ],
+        "answer": 3,
+        "explain": "Would be untuk rencana laporan. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "She told him that she ___ him.",
+        "options": [
+          "loving",
+          "love",
+          "loves yesterday",
+          "loved"
+        ],
+        "answer": 3,
+        "explain": "Present mundur menjadi loved. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "He asked me if I ___ coffee.",
+        "options": [
+          "do like",
+          "did like",
+          "liked",
+          "like yesterday"
+        ],
+        "answer": 2,
+        "explain": "If + liked. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "She said she had ___ the letter.",
+        "options": [
+          "write",
+          "wrote",
+          "writes",
+          "written"
+        ],
+        "answer": 3,
+        "explain": "Had + bentuk ketiga written. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "He told us ___ the door.",
+        "options": [
+          "closing after of",
+          "close",
+          "to close",
+          "closes"
+        ],
+        "answer": 2,
+        "explain": "Tell us to close. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "She asked him ___ he was going.",
+        "options": [
+          "that where",
+          "if where",
+          "whether where",
+          "where"
+        ],
+        "answer": 3,
+        "explain": "Pertanyaan tempat memakai where. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "He said, I live here. He said he lived ___.",
+        "options": [
+          "this place now",
+          "here yesterday",
+          "here tomorrow",
+          "there"
+        ],
+        "answer": 3,
+        "explain": "Here berubah menjadi there. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "She said, I will call you tomorrow. She said she would call me ___.",
+        "options": [
+          "yesterday",
+          "tomorrow",
+          "today",
+          "the next day"
+        ],
+        "answer": 3,
+        "explain": "Tomorrow menjadi the next day. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "He said he had arrived ___ day before.",
+        "options": [
+          "a tomorrow",
+          "that yesterday only",
+          "this",
+          "the"
+        ],
+        "answer": 3,
+        "explain": "The day before adalah padanan yesterday. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "She asked if we ___ finished.",
+        "options": [
+          "had",
+          "are",
+          "has",
+          "have yesterday"
+        ],
+        "answer": 0,
+        "explain": "Had finished dalam laporan. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "He told me ___ worry.",
+        "options": [
+          "not",
+          "not to",
+          "no to",
+          "to not yesterday"
+        ],
+        "answer": 1,
+        "explain": "Not to worry. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "She suggested ___ by bus.",
+        "options": [
+          "go",
+          "going",
+          "to go yesterday",
+          "went"
+        ],
+        "answer": 1,
+        "explain": "Suggest + gerund. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "He suggested that we ___ early.",
+        "options": [
+          "leaves",
+          "left yesterday",
+          "leaving",
+          "leave"
+        ],
+        "answer": 3,
+        "explain": "Suggest that + kata kerja dasar. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "She said she ___ never been there.",
+        "options": [
+          "is",
+          "have",
+          "had",
+          "has yesterday"
+        ],
+        "answer": 2,
+        "explain": "Had never been. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "He asked why she ___ crying.",
+        "options": [
+          "is yesterday",
+          "was",
+          "am",
+          "be"
+        ],
+        "answer": 1,
+        "explain": "Why + was crying urutan berita. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "She told the children ___ in the garden.",
+        "options": [
+          "not play",
+          "no play",
+          "not to play",
+          "to not play yesterday"
+        ],
+        "answer": 2,
+        "explain": "Not to play. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "He said that he ___ a student.",
+        "options": [
+          "was",
+          "am",
+          "be",
+          "is yesterday"
+        ],
+        "answer": 0,
+        "explain": "Was untuk laporan lampau. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "She asked me ___ I wanted tea.",
+        "options": [
+          "whether that",
+          "if",
+          "that",
+          "what if"
+        ],
+        "answer": 1,
+        "explain": "Pertanyaan ya/tidak memakai if. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "He asked how old she ___.",
+        "options": [
+          "am",
+          "be",
+          "is yesterday",
+          "was"
+        ],
+        "answer": 3,
+        "explain": "How old she was. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "She said she would ___ us.",
+        "options": [
+          "helping",
+          "helps",
+          "help",
+          "to help"
+        ],
+        "answer": 2,
+        "explain": "Would + kata kerja dasar. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "He told her that he ___ busy that day.",
+        "options": [
+          "is yesterday",
+          "am",
+          "was",
+          "be"
+        ],
+        "answer": 2,
+        "explain": "Was busy that day. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "She said, I bought it yesterday. She said she had bought it ___.",
+        "options": [
+          "today",
+          "yesterday",
+          "tomorrow",
+          "the day before"
+        ],
+        "answer": 3,
+        "explain": "Yesterday menjadi the day before. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "He asked if the shop ___ open.",
+        "options": [
+          "am",
+          "was",
+          "is yesterday",
+          "be"
+        ],
+        "answer": 1,
+        "explain": "If the shop was open. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "She told me ___ careful.",
+        "options": [
+          "being after of",
+          "to be",
+          "be",
+          "are"
+        ],
+        "answer": 1,
+        "explain": "Told me to be careful. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "He said he ___ not come.",
+        "options": [
+          "shall",
+          "could",
+          "may yesterday",
+          "can yesterday"
+        ],
+        "answer": 1,
+        "explain": "Could not come. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "She asked where the station ___.",
+        "options": [
+          "was",
+          "is yesterday",
+          "be",
+          "am"
+        ],
+        "answer": 0,
+        "explain": "Where the station was. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "He said that they ___ waiting.",
+        "options": [
+          "be",
+          "were",
+          "are yesterday",
+          "is"
+        ],
+        "answer": 1,
+        "explain": "Were waiting. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "She told him ___ the truth.",
+        "options": [
+          "tell",
+          "tells",
+          "telling after of",
+          "to tell"
+        ],
+        "answer": 3,
+        "explain": "Told him to tell. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "He asked whether I ___ help him.",
+        "options": [
+          "may yesterday",
+          "shall",
+          "could",
+          "can yesterday"
+        ],
+        "answer": 2,
+        "explain": "Could dalam laporan. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "She said she ___ to school by bus.",
+        "options": [
+          "went",
+          "go",
+          "goes yesterday",
+          "going"
+        ],
+        "answer": 0,
+        "explain": "Present habit mundur menjadi went. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "He told us that the exam ___ difficult.",
+        "options": [
+          "is yesterday",
+          "be",
+          "was",
+          "am"
+        ],
+        "answer": 2,
+        "explain": "Was difficult. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "She asked what he ___ doing.",
+        "options": [
+          "is yesterday",
+          "was",
+          "am",
+          "be"
+        ],
+        "answer": 1,
+        "explain": "What he was doing. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "He said he would ___ there at five.",
+        "options": [
+          "is",
+          "to be",
+          "be",
+          "been"
+        ],
+        "answer": 2,
+        "explain": "Would be. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "She said, \"I am studying now.\" She said she ___ studying then.",
+        "options": [
+          "was",
+          "is",
+          "has",
+          "were"
+        ],
+        "answer": 0,
+        "explain": "Kata kerja pelaporan said berbentuk lampau, jadi am studying mundur menjadi was studying. Now juga berubah menjadi then karena waktunya sudah bergeser."
+      },
+      {
+        "q": "He said, \"I bought a car yesterday.\" He said he ___ a car the day before.",
+        "options": [
+          "has buy",
+          "had bought",
+          "bought",
+          "buys"
+        ],
+        "answer": 1,
+        "explain": "Past simple bought mundur satu langkah menjadi past perfect had bought dalam laporan. Yesterday berubah menjadi the day before."
+      },
+      {
+        "q": "They said, \"We will travel tomorrow.\" They said they ___ the next day.",
+        "options": [
+          "travel",
+          "will travel",
+          "would travel",
+          "travelled"
+        ],
+        "answer": 2,
+        "explain": "Will berubah menjadi would sesudah said, dan tomorrow menjadi the next day. Travelled akan mengubah makna menjadi sudah bepergian."
+      },
+      {
+        "q": "She asked, \"Do you like tea?\" She asked ___ I liked tea.",
+        "options": [
+          "that",
+          "did",
+          "what",
+          "if"
+        ],
+        "answer": 3,
+        "explain": "Pertanyaan ya/tidak dilaporkan dengan if atau whether, lalu urutan kalimat pernyataan. That dipakai untuk pernyataan, bukan pertanyaan ya/tidak."
+      },
+      {
+        "q": "He asked, \"Where do you work?\" He asked where I ___.",
+        "options": [
+          "worked",
+          "work",
+          "did work",
+          "working"
+        ],
+        "answer": 0,
+        "explain": "Pertanyaan wh- dilaporkan tanpa inversi dan tanpa do: where I worked. Did work mempertahankan bentuk pertanyaan langsung yang salah dalam laporan."
+      },
+      {
+        "q": "The teacher said, \"Open your books.\" The teacher told us ___ our books.",
+        "options": [
+          "open",
+          "to open",
+          "opening",
+          "opened"
+        ],
+        "answer": 1,
+        "explain": "Perintah dilaporkan dengan told + objek + to infinitive. Open tanpa to hanya cocok dalam kutipan langsung."
+      },
+      {
+        "q": "She said, \"Don't be late.\" She told me ___ late.",
+        "options": [
+          "not be",
+          "no to be",
+          "not to be",
+          "to not be late yesterday"
+        ],
+        "answer": 2,
+        "explain": "Larangan dilaporkan dengan not to + kata kerja dasar. Not diletakkan sebelum to, bukan sesudahnya dalam pola baku ini."
+      },
+      {
+        "q": "He said, \"I can swim.\" He said he ___ swim.",
+        "options": [
+          "will",
+          "can",
+          "may",
+          "could"
+        ],
+        "answer": 3,
+        "explain": "Can mundur menjadi could sesudah said. May berarti izin atau kemungkinan, bukan kemampuan seperti can di kalimat asal."
+      },
+      {
+        "q": "She said, \"I have finished.\" She said she ___ finished.",
+        "options": [
+          "had",
+          "was",
+          "have",
+          "has"
+        ],
+        "answer": 0,
+        "explain": "Present perfect have finished mundur menjadi past perfect had finished. Has tidak mundur dan tidak cocok dengan pelaporan lampau."
+      },
+      {
+        "q": "He asked, \"Are you ready?\" He asked if I ___ ready.",
+        "options": [
+          "are",
+          "was",
+          "am",
+          "be"
+        ],
+        "answer": 1,
+        "explain": "Are mundur menjadi was karena subjeknya I dan pelaporannya lampau. Am adalah bentuk langsung yang belum digeser."
+      },
+      {
+        "q": "She said, \"I live here.\" She said she lived ___.",
+        "options": [
+          "where",
+          "here",
+          "there",
+          "this place now"
+        ],
+        "answer": 2,
+        "explain": "Here berubah menjadi there bila tempat pelaporan berbeda dari tempat ucapan asal. Perubahan kata tempat ini sama pentingnya dengan perubahan tense."
+      },
+      {
+        "q": "He said, \"I saw her last week.\" He said he had seen her ___.",
+        "options": [
+          "next week",
+          "last week",
+          "this week",
+          "the week before"
+        ],
+        "answer": 3,
+        "explain": "Last week berubah menjadi the week before dalam laporan, dan saw mundur menjadi had seen. Next week berlawanan arah waktunya."
+      },
+      {
+        "q": "She suggested, \"Let's take a taxi.\" She suggested ___ a taxi.",
+        "options": [
+          "taking",
+          "take",
+          "took",
+          "to take"
+        ],
+        "answer": 0,
+        "explain": "Suggest diikuti gerund untuk usulan kegiatan: suggested taking. Suggested to take adalah pola yang salah untuk suggest."
+      },
+      {
+        "q": "He offered, \"I will help you.\" He offered ___ me.",
+        "options": [
+          "help",
+          "to help",
+          "helped",
+          "helping"
+        ],
+        "answer": 1,
+        "explain": "Offer diikuti to infinitive: offered to help. Helping sesudah offer tidak membentuk pola tawaran yang benar."
+      },
+      {
+        "q": "She promised, \"I won't be late.\" She promised ___ late.",
+        "options": [
+          "to not late",
+          "not be",
+          "not to be",
+          "no be"
+        ],
+        "answer": 2,
+        "explain": "Promise diikuti to infinitive, dan bentuk negatifnya not to be. Promise not be kehilangan to yang wajib dalam pola ini."
+      },
+      {
+        "q": "He apologized, \"I am sorry I broke it.\" He apologized ___ it.",
+        "options": [
+          "to break",
+          "of break",
+          "break",
+          "for breaking"
+        ],
+        "answer": 3,
+        "explain": "Apologize diikuti for + gerund untuk alasan permintaan maaf. To break akan terdengar seperti tujuan, bukan sebab."
+      },
+      {
+        "q": "She admitted, \"I took the money.\" She admitted ___ the money.",
+        "options": [
+          "taking",
+          "took",
+          "take",
+          "to take"
+        ],
+        "answer": 0,
+        "explain": "Admit diikuti gerund untuk mengakui perbuatan: admitted taking. Admitted to take salah karena admit tidak memakai to infinitive di sini."
+      },
+      {
+        "q": "He denied, \"I didn't steal it.\" He denied ___ it.",
+        "options": [
+          "stole",
+          "stealing",
+          "to steal",
+          "steal"
+        ],
+        "answer": 1,
+        "explain": "Deny diikuti gerund: denied stealing berarti menyangkal telah mencuri. Denied to steal bukan pola yang benar."
+      },
+      {
+        "q": "The doctor advised, \"You should rest.\" The doctor advised me ___ rest.",
+        "options": [
+          "that rest",
+          "resting yesterday",
+          "to",
+          "for"
+        ],
+        "answer": 2,
+        "explain": "Advise + objek + to infinitive adalah pola nasihat kepada orang tertentu. Advised me to rest lengkap dan alami."
+      },
+      {
+        "q": "She reminded, \"Don't forget your keys.\" She reminded me ___ my keys.",
+        "options": [
+          "forget not",
+          "no forget",
+          "to not forget yesterday",
+          "not to forget"
+        ],
+        "answer": 3,
+        "explain": "Remind + objek + to infinitive, dan larangannya not to forget. Pola ini berbeda dari remind me of yang berarti mengingatkan pada sesuatu."
+      },
+      {
+        "q": "He warned, \"The road is icy.\" He warned us that the road ___.",
+        "options": [
+          "was icy",
+          "icy",
+          "be icy",
+          "is icy yesterday"
+        ],
+        "answer": 0,
+        "explain": "Is mundur menjadi was sesudah warned dalam laporan lampau. Kalimat laporan tetap butuh kata kerja, jadi icy saja tidak cukup."
+      },
+      {
+        "q": "She accused him, \"You lied.\" She accused him ___ lying.",
+        "options": [
+          "for",
+          "of",
+          "to",
+          "with"
+        ],
+        "answer": 1,
+        "explain": "Accuse selalu berpasangan dengan of + gerund: accused him of lying. For dipakai sesudah apologize atau blame, bukan accuse."
+      },
+      {
+        "q": "He insisted, \"I will pay.\" He insisted ___ paying.",
+        "options": [
+          "for pay",
+          "to",
+          "on",
+          "that pay"
+        ],
+        "answer": 2,
+        "explain": "Insist on + gerund berarti bersikeras melakukan sesuatu. Insisted to pay bukan pasangan yang benar."
+      },
+      {
+        "q": "She said, \"The sun rises in the east.\" She said the sun ___ in the east.",
+        "options": [
+          "rose",
+          "rising",
+          "has rose",
+          "rises"
+        ],
+        "answer": 3,
+        "explain": "Fakta umum yang selalu benar tidak perlu mundur tense-nya, jadi rises tetap. Rose akan terdengar seolah kebenaran itu hanya berlaku dulu."
+      },
+      {
+        "q": "He said, \"I must leave now.\" He said he ___ leave then.",
+        "options": [
+          "had to",
+          "has to yesterday",
+          "musts",
+          "must to"
+        ],
+        "answer": 0,
+        "explain": "Must yang berarti kewajiban lampau dilaporkan menjadi had to. Must to tidak pernah benar karena must adalah modal."
+      },
+      {
+        "q": "She asked, \"Can you help me?\" She asked if I ___ help her.",
+        "options": [
+          "will",
+          "could",
+          "can",
+          "may"
+        ],
+        "answer": 1,
+        "explain": "Can dalam pertanyaan permintaan mundur menjadi could dalam laporan. May mengubah makna menjadi izin, bukan kemampuan membantu."
+      },
+      {
+        "q": "He asked, \"What time does it start?\" He asked what time it ___.",
+        "options": [
+          "starts yesterday",
+          "starting",
+          "started",
+          "did start"
+        ],
+        "answer": 2,
+        "explain": "Pertanyaan wh- dilaporkan dengan urutan pernyataan dan tense mundur: what time it started. Did start mempertahankan inversi pertanyaan langsung."
+      },
+      {
+        "q": "She said, \"I am going to call him.\" She said she ___ going to call him.",
+        "options": [
+          "is",
+          "be",
+          "are",
+          "was"
+        ],
+        "answer": 3,
+        "explain": "Am going to mundur menjadi was going to sesudah said. Rencana itu dilaporkan dari sudut pandang lampau."
+      },
+      {
+        "q": "He told her, \"Wait here.\" He told her ___ there.",
+        "options": [
+          "to wait",
+          "waited",
+          "waiting",
+          "wait"
+        ],
+        "answer": 0,
+        "explain": "Perintah menjadi told + objek + to infinitive, dan here berubah menjadi there. Wait tanpa to hanya untuk kutipan langsung."
+      },
+      {
+        "q": "She said, \"I have been working all day.\" She said she ___ been working all day.",
+        "options": [
+          "has",
+          "had",
+          "was",
+          "have"
+        ],
+        "answer": 1,
+        "explain": "Present perfect continuous mundur menjadi past perfect continuous: had been working. Has been tidak mundur mengikuti said."
+      },
+      {
+        "q": "He asked, \"Why are you crying?\" He asked why I ___ crying.",
+        "options": [
+          "be",
+          "am",
+          "was",
+          "are"
+        ],
+        "answer": 2,
+        "explain": "Are crying mundur menjadi was crying dan urutannya menjadi pernyataan. Why I was crying benar, bukan why was I crying dalam laporan."
+      },
+      {
+        "q": "She said, \"We were happy.\" She said they ___ happy.",
+        "options": [
+          "were being",
+          "are",
+          "be",
+          "had been"
+        ],
+        "answer": 3,
+        "explain": "Past simple were dapat mundur menjadi past perfect had been dalam laporan formal. Are tidak cocok karena ucapan asalnya sudah lampau."
+      },
+      {
+        "q": "He refused, \"I won't do it.\" He refused ___ it.",
+        "options": [
+          "to do",
+          "doing",
+          "do",
+          "did"
+        ],
+        "answer": 0,
+        "explain": "Refuse diikuti to infinitive: refused to do. Refused doing bukan pola baku untuk penolakan melakukan sesuatu."
+      },
+      {
+        "q": "She threatened, \"I will tell your mother.\" She threatened ___ my mother.",
+        "options": [
+          "telling",
+          "to tell",
+          "tell",
+          "told"
+        ],
+        "answer": 1,
+        "explain": "Threaten diikuti to infinitive untuk ancaman tindakan mendatang. Threatened telling tidak membentuk pola itu."
+      },
+      {
+        "q": "He said, \"I might come.\" He said he ___ come.",
+        "options": [
+          "will",
+          "must",
+          "might",
+          "may yesterday"
+        ],
+        "answer": 2,
+        "explain": "Might tidak berubah dalam laporan karena sudah bentuk lampau dari may. Menggantinya dengan will mengubah kemungkinan menjadi kepastian."
+      },
+      {
+        "q": "She asked, \"Have you eaten?\" She asked if I ___ eaten.",
+        "options": [
+          "have",
+          "did",
+          "has",
+          "had"
+        ],
+        "answer": 3,
+        "explain": "Present perfect have eaten mundur menjadi past perfect had eaten. Did eaten salah karena did harus diikuti kata kerja dasar."
+      },
+      {
+        "q": "He said, \"I don't like coffee.\" He said he ___ like coffee.",
+        "options": [
+          "didn't",
+          "not",
+          "don't",
+          "doesn't yesterday"
+        ],
+        "answer": 0,
+        "explain": "Don't mundur menjadi didn't sesudah said, dan kata kerja tetap dasar like. Doesn't adalah bentuk sekarang yang belum digeser."
+      },
+      {
+        "q": "She told him, \"You should see a doctor.\" She told him he ___ see a doctor.",
+        "options": [
+          "must to",
+          "should",
+          "shall yesterday",
+          "shoulds"
+        ],
+        "answer": 1,
+        "explain": "Should tidak berubah dalam reported speech karena sudah modal lampau. Must to salah karena modal tidak diikuti to."
+      },
+      {
+        "q": "He asked, \"Who broke the window?\" He asked who ___ the window.",
+        "options": [
+          "breaks",
+          "breaking",
+          "had broken",
+          "broke yesterday"
+        ],
+        "answer": 2,
+        "explain": "Broke mundur menjadi had broken dalam laporan, dan who tetap subjek sehingga tidak ada inversi. Breaking tidak lengkap sebagai kata kerja utama."
+      },
+      {
+        "q": "She said, \"I will be there at six.\" She said she ___ there at six.",
+        "options": [
+          "is",
+          "will be yesterday",
+          "be",
+          "would be"
+        ],
+        "answer": 3,
+        "explain": "Will be berubah menjadi would be sesudah said. Is akan menempatkan kejadian di masa sekarang, bukan janji lampau."
+      },
+      {
+        "q": "He said, \"I was reading when she called.\" He said he ___ reading when she called.",
+        "options": [
+          "had been",
+          "be",
+          "was being",
+          "is"
+        ],
+        "answer": 0,
+        "explain": "Past continuous was reading dapat mundur menjadi had been reading untuk menekankan urutan sebelum peristiwa lain. Is reading tidak mundur sama sekali."
+      },
+      {
+        "q": "She asked, \"Is the shop open?\" She asked if the shop ___.",
+        "options": [
+          "does open",
+          "was open",
+          "is open yesterday",
+          "open"
+        ],
+        "answer": 1,
+        "explain": "Is mundur menjadi was dan pertanyaan ya/tidak memakai if. Open saja tanpa kata kerja bantu tidak membentuk klausa lengkap."
+      },
+      {
+        "q": "He suggested, \"You should apply early.\" He suggested that I ___ early.",
+        "options": [
+          "applies",
+          "to apply",
+          "apply",
+          "applied yesterday"
+        ],
+        "answer": 2,
+        "explain": "Sesudah suggested that, kata kerja dasar apply dipakai dalam pola subjunctive. To apply tidak mengikuti klausa that."
+      },
+      {
+        "q": "She said, \"I needn't hurry.\" She said she ___ hurry.",
+        "options": [
+          "needn't to",
+          "needs not yesterday",
+          "mustn't to",
+          "needn't"
+        ],
+        "answer": 3,
+        "explain": "Needn't sebagai modal tidak berubah dan tidak diikuti to. Mustn't berarti dilarang, berbeda dari tidak perlu."
+      },
+      {
+        "q": "He asked, \"How long have you lived here?\" He asked how long I ___ there.",
+        "options": [
+          "had lived",
+          "living",
+          "live",
+          "have lived yesterday"
+        ],
+        "answer": 0,
+        "explain": "Have lived mundur menjadi had lived dan here menjadi there. Live saja menghilangkan aspek durasi sampai titik lampau itu."
+      },
+      {
+        "q": "She said, \"I bought this yesterday.\" She said she had bought ___ the day before.",
+        "options": [
+          "these now",
+          "that",
+          "it yesterday",
+          "this"
+        ],
+        "answer": 1,
+        "explain": "This berubah menjadi that dalam laporan karena jarak waktu dan tempat bergeser. Yesterday juga menjadi the day before."
+      },
+      {
+        "q": "He told us, \"The exam is tomorrow.\" He told us the exam ___ the next day.",
+        "options": [
+          "be",
+          "is yesterday",
+          "was",
+          "will"
+        ],
+        "answer": 2,
+        "explain": "Is mundur menjadi was dan tomorrow menjadi the next day. Will tidak bisa berdiri sendiri tanpa kata kerja utama."
+      },
+      {
+        "q": "She asked, \"Will you come?\" She asked if I ___ come.",
+        "options": [
+          "come",
+          "will yesterday",
+          "shall",
+          "would"
+        ],
+        "answer": 3,
+        "explain": "Will dalam pertanyaan mundur menjadi would sesudah asked if. Come saja menghilangkan modal yang menunjukkan kesediaan atau masa depan."
+      },
+      {
+        "q": "He said, \"I have to go now.\" He said he ___ go then.",
+        "options": [
+          "had to",
+          "have to",
+          "must to",
+          "has to yesterday"
+        ],
+        "answer": 0,
+        "explain": "Have to mundur menjadi had to dan now menjadi then. Must to salah karena must tidak memakai to."
+      },
+      {
+        "q": "She said, \"We are leaving tonight.\" She said they ___ leaving that night.",
+        "options": [
+          "is",
+          "were",
+          "are yesterday",
+          "be"
+        ],
+        "answer": 1,
+        "explain": "Are leaving mundur menjadi were leaving karena subjeknya they. Tonight berubah menjadi that night dalam laporan."
+      },
+      {
+        "q": "She said, \"I am leaving now.\" She said she ___ leaving then.",
+        "options": [
+          "was",
+          "am",
+          "be",
+          "is"
+        ],
+        "answer": 0,
+        "explain": "Am berubah menjadi was dalam reported speech lampau, dan now menjadi then. Is tidak mengalami backshift sesudah said."
+      },
+      {
+        "q": "He said, \"I have lost my keys.\" He said he ___ his keys.",
+        "options": [
+          "lost yesterday",
+          "had lost",
+          "loses",
+          "has lost"
+        ],
+        "answer": 1,
+        "explain": "Present perfect have lost mundur menjadi past perfect had lost. Has lost tidak berubah dari kalimat langsung."
+      },
+      {
+        "q": "They said, \"We were waiting outside.\" They said they ___ outside.",
+        "options": [
+          "were wait",
+          "wait",
+          "had been waiting",
+          "are waiting"
+        ],
+        "answer": 2,
+        "explain": "Past continuous were waiting mundur menjadi past perfect continuous had been waiting. Bentuk ini menunjukkan proses sebelum ucapan dilaporkan."
+      },
+      {
+        "q": "She asked, \"Where have you been?\" She asked where I ___.",
+        "options": [
+          "was be",
+          "am been",
+          "have been",
+          "had been"
+        ],
+        "answer": 3,
+        "explain": "Have been berubah menjadi had been, dan urutan pertanyaan menjadi pernyataan where I had been. Tidak ada tanda tanya atau inversi dalam reported question."
+      },
+      {
+        "q": "He asked, \"Did you see the film?\" He asked if I ___ the film.",
+        "options": [
+          "had seen",
+          "see",
+          "did saw",
+          "have see"
+        ],
+        "answer": 0,
+        "explain": "Pertanyaan yes no memakai if, dan did see mundur menjadi had seen. Did tidak dipertahankan dalam reported question."
+      },
+      {
+        "q": "She said, \"I will help you tomorrow.\" She said she ___ me the next day.",
+        "options": [
+          "will help",
+          "would help",
+          "helps",
+          "helped tomorrow"
+        ],
+        "answer": 1,
+        "explain": "Will berubah menjadi would dan tomorrow menjadi the next day. Will help mempertahankan bentuk langsung yang belum dilaporkan."
+      },
+      {
+        "q": "He said, \"I can speak French.\" He said he ___ speak French.",
+        "options": [
+          "may",
+          "can",
+          "could",
+          "will"
+        ],
+        "answer": 2,
+        "explain": "Can mundur menjadi could sesudah said. Can hanya tetap bila ucapan dilaporkan segera dan kemampuannya masih sangat relevan."
+      },
+      {
+        "q": "She asked, \"May I borrow your pen?\" She asked if she ___ borrow my pen.",
+        "options": [
+          "will",
+          "shall",
+          "may",
+          "might"
+        ],
+        "answer": 3,
+        "explain": "May untuk izin mundur menjadi might dalam reported speech formal. Might di sini tetap berarti izin, bukan kemungkinan."
+      },
+      {
+        "q": "The teacher said, \"You must finish today.\" The teacher said we ___ finish that day.",
+        "options": [
+          "had to",
+          "musts",
+          "have to yesterday",
+          "must to"
+        ],
+        "answer": 0,
+        "explain": "Must yang berarti kewajiban lampau berubah menjadi had to, dan today menjadi that day. Must to tidak pernah benar secara tata bahasa."
+      },
+      {
+        "q": "He said, \"I needn't wait.\" He said he ___ wait.",
+        "options": [
+          "needs not yesterday",
+          "needn't",
+          "needn't to",
+          "mustn't to"
+        ],
+        "answer": 1,
+        "explain": "Needn't tidak mempunyai bentuk lampau khusus dan tetap needn't dalam reported speech. Needn't to salah karena needn't diikuti kata kerja dasar langsung."
+      },
+      {
+        "q": "She said, \"Water boils at 100 degrees.\" She said water ___ at 100 degrees.",
+        "options": [
+          "has boil",
+          "boiled only",
+          "boils",
+          "boiling"
+        ],
+        "answer": 2,
+        "explain": "Fakta ilmiah yang selalu benar tidak perlu backshift, jadi boils tetap. Boiled akan terdengar seolah fakta itu hanya berlaku dahulu."
+      },
+      {
+        "q": "He said, \"I live in Jakarta.\" Reporting it in Jakarta the same day, he said he ___ in Jakarta.",
+        "options": [
+          "lived only yesterday",
+          "live",
+          "living",
+          "lives"
+        ],
+        "answer": 3,
+        "explain": "Bila keadaan masih benar saat dilaporkan, present tense lives dapat dipertahankan. Lived juga mungkin secara umum, tetapi lives menekankan ia masih tinggal di sana."
+      },
+      {
+        "q": "She told me, \"I saw him here.\" She told me she had seen him ___.",
+        "options": [
+          "there",
+          "this place",
+          "where",
+          "here now"
+        ],
+        "answer": 0,
+        "explain": "Here berubah menjadi there karena tempat pelaporan berbeda. Perubahan ini menunjukkan jarak dari pembicara asal."
+      },
+      {
+        "q": "He said, \"I bought this book.\" He said he had bought ___ book.",
+        "options": [
+          "this",
+          "that",
+          "these",
+          "it now"
+        ],
+        "answer": 1,
+        "explain": "This berubah menjadi that dalam reported speech. That menunjukkan benda yang dirujuk dari sudut pandang pelapor."
+      },
+      {
+        "q": "She said, \"These shoes are mine.\" She said ___ shoes were hers.",
+        "options": [
+          "them",
+          "these",
+          "those",
+          "this"
+        ],
+        "answer": 2,
+        "explain": "These berubah menjadi those, dan mine menjadi hers. Perubahan kata ganti mengikuti sudut pandang orang yang melaporkan."
+      },
+      {
+        "q": "He asked, \"What is your name?\" He asked what my name ___.",
+        "options": [
+          "be",
+          "am",
+          "is yesterday",
+          "was"
+        ],
+        "answer": 3,
+        "explain": "Is mundur menjadi was dan urutannya menjadi what my name was. Reported question tidak memakai inversi seperti pertanyaan langsung."
+      },
+      {
+        "q": "She asked, \"Who is coming?\" She asked who ___.",
+        "options": [
+          "was coming",
+          "is come",
+          "did coming",
+          "coming"
+        ],
+        "answer": 0,
+        "explain": "Who sebagai subjek diikuti was coming sesudah backshift. Tidak ditambah did karena who sendiri adalah subjek pertanyaan."
+      },
+      {
+        "q": "He asked, \"Which bus goes to the station?\" He asked which bus ___ to the station.",
+        "options": [
+          "goes yesterday",
+          "went",
+          "did go",
+          "go"
+        ],
+        "answer": 1,
+        "explain": "Goes mundur menjadi went dalam reported question. Did go tidak dipakai karena which bus adalah subjek."
+      },
+      {
+        "q": "The officer ordered, \"Stop!\" The officer ordered us ___ .",
+        "options": [
+          "stopped",
+          "stop",
+          "to stop",
+          "stopping"
+        ],
+        "answer": 2,
+        "explain": "Order someone to do adalah pola perintah yang dilaporkan, jadi ordered us to stop. Stop saja tidak mengikuti order dengan objek orang."
+      },
+      {
+        "q": "She begged, \"Please help me.\" She begged me ___ her.",
+        "options": [
+          "helping",
+          "helped",
+          "help",
+          "to help"
+        ],
+        "answer": 3,
+        "explain": "Beg someone to do menunjukkan permohonan, sehingga begged me to help her tepat. Help tanpa to tidak cocok sesudah objek me."
+      },
+      {
+        "q": "He reminded me, \"Call your mother.\" He reminded me ___ my mother.",
+        "options": [
+          "to call",
+          "calling",
+          "called",
+          "call"
+        ],
+        "answer": 0,
+        "explain": "Remind someone to do berarti mengingatkan agar melakukan sesuatu. To call menunjukkan tindakan yang harus saya lakukan."
+      },
+      {
+        "q": "She warned us, \"Don't swim here.\" She warned us ___ there.",
+        "options": [
+          "not swim",
+          "not to swim",
+          "to not swim yesterday",
+          "no swim"
+        ],
+        "answer": 1,
+        "explain": "Peringatan negatif memakai warn someone not to do, dan here menjadi there. Not to swim adalah urutan baku dalam reported speech."
+      },
+      {
+        "q": "He advised, \"You should save money.\" He advised me ___ money.",
+        "options": [
+          "saved",
+          "save",
+          "to save",
+          "saving yesterday"
+        ],
+        "answer": 2,
+        "explain": "Advise someone to do adalah pola nasihat yang diarahkan ke orang tertentu. To save menunjukkan tindakan yang disarankan kepada saya."
+      },
+      {
+        "q": "She suggested, \"Let's rest.\" She suggested ___ .",
+        "options": [
+          "to rest",
+          "rest yesterday",
+          "rested",
+          "resting"
+        ],
+        "answer": 3,
+        "explain": "Suggest diikuti gerund, jadi suggested resting. Suggest to rest adalah kesalahan umum karena suggest tidak memakai pola itu."
+      },
+      {
+        "q": "He suggested that we ___ a taxi.",
+        "options": [
+          "take",
+          "takes",
+          "took yesterday",
+          "taking"
+        ],
+        "answer": 0,
+        "explain": "Sesudah suggest that, kata kerja dasar take dipakai dalam subjunctive. Takes tidak cocok dengan subjek we dan pola saran ini."
+      },
+      {
+        "q": "She offered, \"Shall I carry your bag?\" She offered ___ my bag.",
+        "options": [
+          "carry",
+          "to carry",
+          "carrying yesterday",
+          "carried"
+        ],
+        "answer": 1,
+        "explain": "Offer to do menunjukkan kesediaan melakukan sesuatu untuk orang lain. To carry menangkap makna tawaran itu."
+      },
+      {
+        "q": "He promised, \"I will return it.\" He promised ___ it.",
+        "options": [
+          "returned",
+          "return",
+          "to return",
+          "returning yesterday"
+        ],
+        "answer": 2,
+        "explain": "Promise to do adalah pola janji, jadi promised to return it. Return tanpa to tidak mengikuti promise dalam makna ini."
+      },
+      {
+        "q": "She refused, \"I won't sign.\" She refused ___ .",
+        "options": [
+          "signing yesterday",
+          "signed",
+          "sign",
+          "to sign"
+        ],
+        "answer": 3,
+        "explain": "Refuse to do berarti menolak melakukan sesuatu. To sign menunjukkan tindakan yang ditolaknya."
+      },
+      {
+        "q": "He threatened, \"I will report you.\" He threatened ___ me.",
+        "options": [
+          "to report",
+          "reporting yesterday",
+          "reported",
+          "report"
+        ],
+        "answer": 0,
+        "explain": "Threaten to do dipakai untuk ancaman tindakan masa depan. To report sesuai dengan isi ancamannya."
+      },
+      {
+        "q": "She apologized, \"I was late.\" She apologized ___ late.",
+        "options": [
+          "be",
+          "for being",
+          "to be yesterday",
+          "of be"
+        ],
+        "answer": 1,
+        "explain": "Apologize for + gerund menunjukkan alasan permintaan maaf, jadi for being late. Apologize to diikuti orang yang dimintai maaf, bukan alasan."
+      },
+      {
+        "q": "He admitted, \"I made a mistake.\" He admitted ___ a mistake.",
+        "options": [
+          "made",
+          "make",
+          "making",
+          "to make yesterday"
+        ],
+        "answer": 2,
+        "explain": "Admit diikuti gerund untuk mengakui perbuatan, jadi admitted making. Admit to make bukan pola baku untuk pengakuan ini."
+      },
+      {
+        "q": "She denied, \"I took the money.\" She denied ___ the money.",
+        "options": [
+          "to take yesterday",
+          "took",
+          "take",
+          "taking"
+        ],
+        "answer": 3,
+        "explain": "Deny diikuti gerund, sehingga denied taking berarti menyangkal telah mengambil. Deny to take tidak menyampaikan penyangkalan perbuatan lampau."
+      },
+      {
+        "q": "He accused her, \"You cheated.\" He accused her ___ cheating.",
+        "options": [
+          "of",
+          "to",
+          "with",
+          "for"
+        ],
+        "answer": 0,
+        "explain": "Accuse someone of doing adalah pasangan tetap, jadi accused her of cheating. For dipakai sesudah blame, bukan accuse."
+      },
+      {
+        "q": "She blamed him, \"You broke it.\" She blamed him ___ breaking it.",
+        "options": [
+          "of",
+          "for",
+          "to",
+          "at"
+        ],
+        "answer": 1,
+        "explain": "Blame someone for doing menunjukkan menyalahkan seseorang atas perbuatan. Ini berbeda dari accuse someone of doing."
+      },
+      {
+        "q": "He insisted, \"I must pay.\" He insisted ___ paying.",
+        "options": [
+          "to",
+          "at",
+          "on",
+          "for pay"
+        ],
+        "answer": 2,
+        "explain": "Insist on + gerund berarti bersikeras melakukan sesuatu. Insist to pay bukan pola yang benar."
+      },
+      {
+        "q": "She complained, \"The room is noisy.\" She complained ___ the noise.",
+        "options": [
+          "for noise yesterday",
+          "to noise",
+          "at noise",
+          "about"
+        ],
+        "answer": 3,
+        "explain": "Complain about dipakai untuk hal yang dikeluhkan. About the noise merangkum isi keluhannya dengan tepat."
+      },
+      {
+        "q": "He explained, \"The train was late.\" He explained that the train ___ late.",
+        "options": [
+          "was",
+          "is yesterday",
+          "be",
+          "am"
+        ],
+        "answer": 0,
+        "explain": "Explain that diikuti klausa lengkap dengan backshift was. Explain tidak diikuti objek orang langsung seperti tell."
+      },
+      {
+        "q": "She told me, \"I am busy.\" She ___ me she was busy.",
+        "options": [
+          "said",
+          "told",
+          "spoke",
+          "talked"
+        ],
+        "answer": 1,
+        "explain": "Tell membutuhkan objek orang, jadi told me benar. Said tidak diikuti me langsung tanpa to."
+      },
+      {
+        "q": "He said to me, \"I am busy.\" He ___ that he was busy.",
+        "options": [
+          "talked me",
+          "told",
+          "said",
+          "spoke me"
+        ],
+        "answer": 2,
+        "explain": "Said that adalah pola tanpa objek orang langsung. Told harus diikuti orang, seperti told me that."
+      },
+      {
+        "q": "She asked me, \"Where is the bank?\" She asked me where the bank ___.",
+        "options": [
+          "is yesterday",
+          "be",
+          "am",
+          "was"
+        ],
+        "answer": 3,
+        "explain": "Is mundur menjadi was dan urutan kata menjadi where the bank was. Reported question memakai urutan pernyataan."
+      },
+      {
+        "q": "He wondered, \"Will she come?\" He wondered if she ___ come.",
+        "options": [
+          "would",
+          "shall",
+          "come",
+          "will yesterday"
+        ],
+        "answer": 0,
+        "explain": "Wonder if membuka pertanyaan tidak langsung, dan will mundur menjadi would. If di sini berarti apakah, bukan syarat."
+      },
+      {
+        "q": "She wanted to know, \"Are you tired?\" She wanted to know if I ___ tired.",
+        "options": [
+          "am",
+          "was",
+          "be",
+          "are yesterday"
+        ],
+        "answer": 1,
+        "explain": "Are berubah menjadi was untuk subjek I dalam reported question. If menandai pertanyaan yes no yang dilaporkan."
+      },
+      {
+        "q": "He asked, \"How much does it cost?\" He asked how much it ___.",
+        "options": [
+          "did cost",
+          "costing",
+          "cost",
+          "costs yesterday"
+        ],
+        "answer": 2,
+        "explain": "Does cost mundur menjadi cost sebagai past tense, dan urutannya how much it cost. Did tidak dipertahankan dalam reported question."
+      },
+      {
+        "q": "She said, \"I was reading at eight.\" She said she ___ reading at eight.",
+        "options": [
+          "is",
+          "were",
+          "be",
+          "had been"
+        ],
+        "answer": 3,
+        "explain": "Past continuous was reading mundur menjadi past perfect continuous had been reading. Bentuk ini menempatkan proses sebelum ucapan dilaporkan."
+      },
+      {
+        "q": "He said, \"I had finished before noon.\" He said he ___ before noon.",
+        "options": [
+          "had finished",
+          "finishes",
+          "finish",
+          "has finished"
+        ],
+        "answer": 0,
+        "explain": "Past perfect had finished tidak mundur lebih jauh dan tetap had finished. Tidak ada bentuk yang lebih lampau untuk pola ini."
+      },
+      {
+        "q": "She said, \"I would help if I could.\" She said she ___ help if she could.",
+        "options": [
+          "will",
+          "would",
+          "shall",
+          "helps"
+        ],
+        "answer": 1,
+        "explain": "Would dalam kalimat pengandaian tetap would dalam reported speech. Mengubahnya menjadi will akan mengubah makna syaratnya."
+      },
+      {
+        "q": "He said, \"If I were rich, I would travel.\" He said if he ___ rich, he would travel.",
+        "options": [
+          "be",
+          "was yesterday only",
+          "were",
+          "am"
+        ],
+        "answer": 2,
+        "explain": "Were dalam pengandaian tidak nyata tetap were sesudah reported speech. Bentuk ini menunjukkan keadaan yang berlawanan dengan kenyataan."
+      },
+      {
+        "q": "She asked, \"Shall we go?\" She asked if we ___ go.",
+        "options": [
+          "will yesterday",
+          "go",
+          "shall yesterday",
+          "should"
+        ],
+        "answer": 3,
+        "explain": "Shall we untuk ajakan dilaporkan menjadi should we dalam pertanyaan tidak langsung. Should di sini menanyakan usul, bukan kewajiban."
+      },
+      {
+        "q": "He said, \"Let us start.\" He suggested that we ___ .",
+        "options": [
+          "start",
+          "starts",
+          "started yesterday",
+          "starting"
+        ],
+        "answer": 0,
+        "explain": "Let us sebagai ajakan dapat dilaporkan dengan suggested that we start. Kata kerja dasar start mengikuti pola subjunctive sesudah suggest that."
+      },
+      {
+        "q": "She exclaimed, \"What a beautiful day!\" She exclaimed that it ___ a beautiful day.",
+        "options": [
+          "am",
+          "was",
+          "is yesterday",
+          "be"
+        ],
+        "answer": 1,
+        "explain": "Seruan dilaporkan sebagai klausa that dengan backshift was. Bentuk what a tidak dipertahankan dalam reported exclamation."
+      }
+    ]
+  }
+}

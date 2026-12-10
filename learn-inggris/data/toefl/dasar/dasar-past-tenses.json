@@ -1,0 +1,899 @@
+{
+  "id": "dasar-past-tenses",
+  "section": "Tenses",
+  "title": "Past Tenses",
+  "subtitle": "Simple, continuous, dan perfect di masa lampau",
+  "minutes": 15,
+  "lesson": {
+    "intro": "Past tenses menceritakan kejadian yang sudah lewat, baik yang selesai, sedang berlangsung, maupun yang terjadi lebih dulu dari kejadian lampau lain.",
+    "points": [
+      {
+        "h": "Simple past",
+        "body": "Untuk kejadian selesai pada waktu lampau tertentu. Kata kerja bentuk kedua, atau did + kata kerja dasar untuk tanya dan negatif.",
+        "example": "She visited the library yesterday. (Dia mengunjungi perpustakaan kemarin.)"
+      },
+      {
+        "h": "Past continuous",
+        "body": "Untuk kejadian yang sedang berlangsung pada momen lampau, sering disela kejadian lain. Polanya was/were + kata kerja -ing.",
+        "example": "I was reading when he called. (Saya sedang membaca ketika dia menelepon.)"
+      },
+      {
+        "h": "Past perfect",
+        "body": "Untuk kejadian yang sudah selesai sebelum kejadian lampau lain. Polanya had + kata kerja bentuk ketiga.",
+        "example": "The train had left before we arrived. (Kereta sudah berangkat sebelum kami tiba.)"
+      },
+      {
+        "h": "Past perfect continuous",
+        "body": "Untuk kegiatan yang berlangsung selama kurun waktu sebelum momen lampau. Polanya had been + kata kerja -ing.",
+        "example": "They had been waiting for an hour. (Mereka sudah menunggu selama satu jam.)"
+      },
+      {
+        "h": "Penanda waktu",
+        "body": "Yesterday, last night, dan ago memakai simple past. By the time dan before sering memicu past perfect untuk kejadian yang lebih dulu.",
+        "example": "By 2020, she had finished her degree. (Pada 2020, dia sudah menyelesaikan gelarnya.)"
+      }
+    ],
+    "tips": [
+      "Tentukan dulu urutan kejadiannya: yang lebih dulu sering past perfect.",
+      "Was untuk subjek tunggal, were untuk jamak dan you.",
+      "Jangan memakai did bersama kata kerja bentuk kedua."
+    ],
+    "comparisons": [
+      {
+        "title": "Simple past vs past continuous",
+        "left": "Simple past: The phone rang at nine. (kejadian selesai)",
+        "right": "Past continuous: I was sleeping at nine. (sedang berlangsung)",
+        "note": "Simple past menandai kejadian utuh/selesai; past continuous adalah latar yang sedang berjalan. Tertukar mengubah makna urutan kejadian."
+      },
+      {
+        "title": "Past continuous vs past perfect",
+        "left": "Past continuous: She was cooking when I arrived.",
+        "right": "Past perfect: She had cooked before I arrived.",
+        "note": "Was cooking berarti masih memasak saat saya tiba; had cooked berarti sudah selesai sebelum saya tiba."
+      },
+      {
+        "title": "Simple past vs past perfect",
+        "left": "Simple past: We arrived at seven.",
+        "right": "Past perfect: The film had started before we arrived.",
+        "note": "Past perfect hanya untuk kejadian yang lebih dulu dari kejadian lampau lain, bukan sekadar lampau biasa."
+      },
+      {
+        "title": "Did vs was/were",
+        "left": "Did you go? (pertanyaan kejadian)",
+        "right": "Were you sleeping? (pertanyaan keadaan sedang berlangsung)",
+        "note": "Did diikuti kata kerja dasar; was/were diikuti kata kerja -ing atau kata sifat."
+      }
+    ]
+  },
+  "test": {
+    "kind": "mcq",
+    "instructions": "Pilih jawaban yang paling tepat. Soal bertingkat dari dasar ke lebih sulit.",
+    "questions": [
+      {
+        "q": "She ___ to school by bus yesterday.",
+        "options": [
+          "went",
+          "gone",
+          "go",
+          "goes"
+        ],
+        "answer": 0,
+        "explain": "Yesterday menandai simple past: went. Bedakan dengan pengecoh terdekatnya: bentuk lain mengubah urutan atau status kejadian, misalnya selesai, sedang berlangsung, atau sudah selesai lebih dulu."
+      },
+      {
+        "q": "They ___ football last Sunday.",
+        "options": [
+          "play",
+          "played",
+          "playing",
+          "plays"
+        ],
+        "answer": 1,
+        "explain": "Last Sunday memakai simple past: played. Bedakan dengan pengecoh terdekatnya: bentuk lain mengubah urutan atau status kejadian, misalnya selesai, sedang berlangsung, atau sudah selesai lebih dulu."
+      },
+      {
+        "q": "I ___ my homework two hours ago.",
+        "options": [
+          "finishing",
+          "finish",
+          "finished",
+          "finishes"
+        ],
+        "answer": 2,
+        "explain": "Ago memakai simple past: finished. Bedakan dengan pengecoh terdekatnya: bentuk lain mengubah urutan atau status kejadian, misalnya selesai, sedang berlangsung, atau sudah selesai lebih dulu."
+      },
+      {
+        "q": "He ___ not come to the meeting last night.",
+        "options": [
+          "does",
+          "done",
+          "do",
+          "did"
+        ],
+        "answer": 3,
+        "explain": "Negatif simple past memakai did not. Bedakan dengan pengecoh terdekatnya: bentuk lain mengubah urutan atau status kejadian, misalnya selesai, sedang berlangsung, atau sudah selesai lebih dulu."
+      },
+      {
+        "q": "___ you see the announcement yesterday?",
+        "options": [
+          "Did",
+          "Do",
+          "Done",
+          "Does"
+        ],
+        "answer": 0,
+        "explain": "Pertanyaan simple past diawali Did. Bedakan dengan pengecoh terdekatnya: bentuk lain mengubah urutan atau status kejadian, misalnya selesai, sedang berlangsung, atau sudah selesai lebih dulu."
+      },
+      {
+        "q": "While I ___ dinner, the phone rang.",
+        "options": [
+          "cooked",
+          "was cooking",
+          "cook",
+          "am cooking"
+        ],
+        "answer": 1,
+        "explain": "Kejadian sedang berlangsung disela telepon: was cooking. Bedakan dengan pengecoh terdekatnya: bentuk lain mengubah urutan atau status kejadian, misalnya selesai, sedang berlangsung, atau sudah selesai lebih dulu."
+      },
+      {
+        "q": "At 9 p.m. last night, they ___ TV.",
+        "options": [
+          "watches",
+          "were watching",
+          "watched",
+          "watch"
+        ],
+        "answer": 1,
+        "explain": "Pada momen lampau tertentu sedang berlangsung: were watching. Bedakan dengan pengecoh terdekatnya: bentuk lain mengubah urutan atau status kejadian, misalnya selesai, sedang berlangsung, atau sudah selesai lebih dulu."
+      },
+      {
+        "q": "She was studying while her brother ___.",
+        "options": [
+          "was sleeping",
+          "sleeps",
+          "sleep",
+          "slept"
+        ],
+        "answer": 0,
+        "explain": "Dua kejadian bersamaan di masa lampau memakai past continuous. Bedakan dengan pengecoh terdekatnya: bentuk lain mengubah urutan atau status kejadian, misalnya selesai, sedang berlangsung, atau sudah selesai lebih dulu."
+      },
+      {
+        "q": "When the teacher entered, the students ___ noise.",
+        "options": [
+          "made yesterday",
+          "were making",
+          "make",
+          "makes"
+        ],
+        "answer": 1,
+        "explain": "Sedang berlangsung saat guru masuk: were making. Bedakan dengan pengecoh terdekatnya: bentuk lain mengubah urutan atau status kejadian, misalnya selesai, sedang berlangsung, atau sudah selesai lebih dulu."
+      },
+      {
+        "q": "It ___ heavily when we left the house.",
+        "options": [
+          "rain",
+          "rains",
+          "rained tomorrow",
+          "was raining"
+        ],
+        "answer": 3,
+        "explain": "Latar kejadian lampau memakai past continuous. Bedakan dengan pengecoh terdekatnya: bentuk lain mengubah urutan atau status kejadian, misalnya selesai, sedang berlangsung, atau sudah selesai lebih dulu."
+      },
+      {
+        "q": "The movie had started before we ___.",
+        "options": [
+          "arrived",
+          "arrives",
+          "arriving",
+          "arrive"
+        ],
+        "answer": 0,
+        "explain": "Kejadian kedua memakai simple past: arrived. Bedakan dengan pengecoh terdekatnya: bentuk lain mengubah urutan atau status kejadian, misalnya selesai, sedang berlangsung, atau sudah selesai lebih dulu."
+      },
+      {
+        "q": "She had finished the report before the deadline ___.",
+        "options": [
+          "coming",
+          "comes",
+          "come",
+          "came"
+        ],
+        "answer": 3,
+        "explain": "Sesudah before, kejadian berikutnya simple past. Bedakan dengan pengecoh terdekatnya: bentuk lain mengubah urutan atau status kejadian, misalnya selesai, sedang berlangsung, atau sudah selesai lebih dulu."
+      },
+      {
+        "q": "By the time I woke up, my mother ___ breakfast.",
+        "options": [
+          "makes",
+          "made already",
+          "had made",
+          "make"
+        ],
+        "answer": 2,
+        "explain": "Sarapan selesai sebelum bangun: had made. Bedakan dengan pengecoh terdekatnya: bentuk lain mengubah urutan atau status kejadian, misalnya selesai, sedang berlangsung, atau sudah selesai lebih dulu."
+      },
+      {
+        "q": "They had never ___ such a big city before 2022.",
+        "options": [
+          "see",
+          "saw",
+          "seeing",
+          "seen"
+        ],
+        "answer": 3,
+        "explain": "Had + bentuk ketiga: seen. Bedakan dengan pengecoh terdekatnya: bentuk lain mengubah urutan atau status kejadian, misalnya selesai, sedang berlangsung, atau sudah selesai lebih dulu."
+      },
+      {
+        "q": "He was tired because he ___ all day.",
+        "options": [
+          "work",
+          "working",
+          "had been working",
+          "works"
+        ],
+        "answer": 2,
+        "explain": "Kegiatan berlangsung sebelum momen lampau: had been working. Bedakan dengan pengecoh terdekatnya: bentuk lain mengubah urutan atau status kejadian, misalnya selesai, sedang berlangsung, atau sudah selesai lebih dulu."
+      },
+      {
+        "q": "The ground was wet because it ___ all night.",
+        "options": [
+          "rains",
+          "had been raining",
+          "rain",
+          "raining now"
+        ],
+        "answer": 1,
+        "explain": "Hujan berlangsung sebelum momen itu: had been raining. Bedakan dengan pengecoh terdekatnya: bentuk lain mengubah urutan atau status kejadian, misalnya selesai, sedang berlangsung, atau sudah selesai lebih dulu."
+      },
+      {
+        "q": "She ___ the letter before she went home.",
+        "options": [
+          "writing",
+          "write",
+          "writes",
+          "had written"
+        ],
+        "answer": 3,
+        "explain": "Menulis selesai lebih dulu: had written. Bedakan dengan pengecoh terdekatnya: bentuk lain mengubah urutan atau status kejadian, misalnya selesai, sedang berlangsung, atau sudah selesai lebih dulu."
+      },
+      {
+        "q": "We ___ each other for years before we became partners.",
+        "options": [
+          "had known",
+          "knowing",
+          "knows",
+          "know"
+        ],
+        "answer": 0,
+        "explain": "Keadaan sebelum momen lampau: had known. Bedakan dengan pengecoh terdekatnya: bentuk lain mengubah urutan atau status kejadian, misalnya selesai, sedang berlangsung, atau sudah selesai lebih dulu."
+      },
+      {
+        "q": "What ___ you doing at midnight last night?",
+        "options": [
+          "were",
+          "was",
+          "are",
+          "did do"
+        ],
+        "answer": 0,
+        "explain": "You memakai were dalam past continuous. Bedakan dengan pengecoh terdekatnya: bentuk lain mengubah urutan atau status kejadian, misalnya selesai, sedang berlangsung, atau sudah selesai lebih dulu."
+      },
+      {
+        "q": "He did not ___ the answer during the test.",
+        "options": [
+          "know",
+          "known",
+          "knowing",
+          "knew"
+        ],
+        "answer": 0,
+        "explain": "Sesudah did not, kata kerja dasar: know. Bedakan dengan pengecoh terdekatnya: bentuk lain mengubah urutan atau status kejadian, misalnya selesai, sedang berlangsung, atau sudah selesai lebih dulu."
+      },
+      {
+        "q": "The students ___ quiet when the exam began.",
+        "options": [
+          "was",
+          "is",
+          "were",
+          "be"
+        ],
+        "answer": 2,
+        "explain": "Students jamak memakai were. Bedakan dengan pengecoh terdekatnya: bentuk lain mengubah urutan atau status kejadian, misalnya selesai, sedang berlangsung, atau sudah selesai lebih dulu."
+      },
+      {
+        "q": "After she had eaten, she ___ for a walk.",
+        "options": [
+          "went",
+          "gone",
+          "goes",
+          "go"
+        ],
+        "answer": 0,
+        "explain": "Kejadian berikutnya simple past: went. Bedakan dengan pengecoh terdekatnya: bentuk lain mengubah urutan atau status kejadian, misalnya selesai, sedang berlangsung, atau sudah selesai lebih dulu."
+      },
+      {
+        "q": "I ___ in Jakarta in 2019, but now I live in Bogor.",
+        "options": [
+          "living",
+          "lived",
+          "live",
+          "lives"
+        ],
+        "answer": 1,
+        "explain": "Waktu lampau tertentu: lived. Bedakan dengan pengecoh terdekatnya: bentuk lain mengubah urutan atau status kejadian, misalnya selesai, sedang berlangsung, atau sudah selesai lebih dulu."
+      },
+      {
+        "q": "While the baby was sleeping, we ___ quietly.",
+        "options": [
+          "talk now",
+          "talking",
+          "were talking",
+          "talks"
+        ],
+        "answer": 2,
+        "explain": "Kejadian bersamaan: were talking. Bedakan dengan pengecoh terdekatnya: bentuk lain mengubah urutan atau status kejadian, misalnya selesai, sedang berlangsung, atau sudah selesai lebih dulu."
+      },
+      {
+        "q": "No sooner had he arrived than the meeting ___.",
+        "options": [
+          "start",
+          "started",
+          "starts",
+          "starting"
+        ],
+        "answer": 1,
+        "explain": "Pola no sooner had... than + simple past: started."
+      },
+      {
+        "q": "We ___ our grandmother last weekend.",
+        "options": [
+          "visited",
+          "visit",
+          "visits",
+          "visiting"
+        ],
+        "answer": 0,
+        "explain": "Last weekend adalah waktu lampau tertentu, jadi simple past visited yang tepat. Pengecoh visit adalah bentuk present untuk kebiasaan atau subjek jamak sekarang."
+      },
+      {
+        "q": "___ you enjoy the concert last night?",
+        "options": [
+          "Do",
+          "Did",
+          "Does",
+          "Done"
+        ],
+        "answer": 1,
+        "explain": "Pertanyaan kejadian lampau memakai Did you enjoy dengan kata kerja dasar. Pengecoh Do you enjoy menanyakan kesukaan umum, bukan konser tadi malam."
+      },
+      {
+        "q": "She did not ___ class yesterday because she was ill.",
+        "options": [
+          "attended",
+          "attends",
+          "attend",
+          "attending"
+        ],
+        "answer": 2,
+        "explain": "Sesudah did not, kata kerja harus bentuk dasar attend. Pengecoh attended adalah pengecoh terdekat, tetapi bentuk lampau tidak boleh diulang sesudah did."
+      },
+      {
+        "q": "While we ___ home, the rain suddenly started.",
+        "options": [
+          "walk",
+          "walks",
+          "are walking",
+          "were walking"
+        ],
+        "answer": 3,
+        "explain": "While menunjukkan latar yang sedang berlangsung ketika hujan mulai, jadi were walking tepat. Pengecoh are walking adalah present continuous, padahal started menempatkan cerita di masa lampau."
+      },
+      {
+        "q": "At eight last night, I ___ dinner in the kitchen.",
+        "options": [
+          "was cooking",
+          "cook",
+          "cooks",
+          "am cooking"
+        ],
+        "answer": 0,
+        "explain": "At eight last night adalah momen lampau ketika kegiatan sedang berlangsung, sehingga was cooking benar. Pengecoh am cooking menempatkan kegiatan itu sekarang."
+      },
+      {
+        "q": "When I arrived, the meeting ___ already begun.",
+        "options": [
+          "has",
+          "had",
+          "have",
+          "is"
+        ],
+        "answer": 1,
+        "explain": "Rapat mulai lebih dulu daripada kedatangan saya, jadi past perfect had already begun yang tepat. Pengecoh has already begun adalah present perfect dan tidak cocok dengan arrived yang lampau."
+      },
+      {
+        "q": "She ___ enough money before she bought the laptop.",
+        "options": [
+          "saves",
+          "is saving",
+          "had saved",
+          "save"
+        ],
+        "answer": 2,
+        "explain": "Menabung selesai sebelum membeli laptop, sehingga had saved menunjukkan urutan lebih dulu. Pengecoh saves adalah kebiasaan sekarang dan menghilangkan urutan lampau itu."
+      },
+      {
+        "q": "They ___ for hours before they finally stopped to rest.",
+        "options": [
+          "drive",
+          "drives",
+          "are driving",
+          "had been driving"
+        ],
+        "answer": 3,
+        "explain": "For hours sebelum berhenti menunjukkan proses lampau yang berlangsung lama, jadi had been driving tepat. Pengecoh are driving menempatkan prosesnya sekarang, bukan sebelum berhenti."
+      },
+      {
+        "q": "He broke his leg while he ___ football.",
+        "options": [
+          "was playing",
+          "plays",
+          "play",
+          "is playing"
+        ],
+        "answer": 0,
+        "explain": "Cedera terjadi di tengah kegiatan yang sedang berlangsung, sehingga was playing benar. Pengecoh is playing adalah bentuk sekarang dan bertentangan dengan broke."
+      },
+      {
+        "q": "We ___ an interesting film last night.",
+        "options": [
+          "watch",
+          "watched",
+          "watches",
+          "watching"
+        ],
+        "answer": 1,
+        "explain": "Last night memakai simple past watched untuk kejadian selesai. Pengecoh watch adalah present simple untuk kebiasaan."
+      },
+      {
+        "q": "Had you ever ___ a volcano before 2020?",
+        "options": [
+          "visit",
+          "visits",
+          "visited",
+          "visiting"
+        ],
+        "answer": 2,
+        "explain": "Had membutuhkan kata kerja bentuk ketiga visited untuk pengalaman sebelum 2020. Pengecoh visit adalah bentuk dasar dan tidak dapat mengikuti had."
+      },
+      {
+        "q": "She was reading when the lights suddenly ___.",
+        "options": [
+          "go out",
+          "goes out",
+          "gone out",
+          "went out"
+        ],
+        "answer": 3,
+        "explain": "Kejadian penyela yang singkat memakai simple past went out. Pengecoh go out adalah present, padahal was reading sudah menempatkan latar di masa lampau."
+      },
+      {
+        "q": "By noon, the workers ___ the road.",
+        "options": [
+          "had repaired",
+          "repair",
+          "repairs",
+          "are repairing"
+        ],
+        "answer": 0,
+        "explain": "By noon menunjukkan perbaikan selesai sebelum titik lampau itu, jadi had repaired tepat. Pengecoh are repairing berarti pekerjaan masih berlangsung sekarang."
+      },
+      {
+        "q": "I ___ before the exam, so I felt hungry during it.",
+        "options": [
+          "do not eat",
+          "had not eaten",
+          "am not eating",
+          "has not eaten"
+        ],
+        "answer": 1,
+        "explain": "Tidak makan terjadi sebelum ujian lampau, sehingga had not eaten menunjukkan urutan lebih dulu. Pengecoh has not eaten adalah present perfect dan tidak cocok dengan felt."
+      },
+      {
+        "q": "He ___ smoke, but he quit five years ago.",
+        "options": [
+          "uses to",
+          "is used smoke",
+          "used to",
+          "use to yesterday"
+        ],
+        "answer": 2,
+        "explain": "Used to menyatakan kebiasaan lampau yang sudah berhenti. Pengecoh uses to bukan pola untuk kebiasaan lampau dan bertentangan dengan quit."
+      },
+      {
+        "q": "___ she call you last night?",
+        "options": [
+          "Does",
+          "Do",
+          "Done",
+          "Did"
+        ],
+        "answer": 3,
+        "explain": "Last night membutuhkan pertanyaan simple past Did she call. Pengecoh Does she call menanyakan kebiasaan sekarang, bukan panggilan tadi malam."
+      },
+      {
+        "q": "The students ___ carefully while the teacher was explaining the lesson.",
+        "options": [
+          "were listening",
+          "listen now",
+          "listens",
+          "is listening"
+        ],
+        "answer": 0,
+        "explain": "Dua kegiatan berlangsung bersamaan di masa lampau, jadi were listening tepat. Pengecoh is listening salah subjek dan waktunya sekarang."
+      },
+      {
+        "q": "After he had finished his work, he ___ home.",
+        "options": [
+          "go",
+          "went",
+          "goes",
+          "gone"
+        ],
+        "answer": 1,
+        "explain": "Kejadian sesudah pekerjaan selesai memakai simple past went. Pengecoh gone adalah bentuk ketiga yang membutuhkan kata bantu seperti had atau has."
+      },
+      {
+        "q": "She ___ a long letter to her friend yesterday.",
+        "options": [
+          "write",
+          "writes",
+          "wrote",
+          "written"
+        ],
+        "answer": 2,
+        "explain": "Yesterday memakai bentuk lampau tidak beraturan wrote. Pengecoh written adalah bentuk ketiga dan membutuhkan had atau has di depannya."
+      },
+      {
+        "q": "They ___ at midnight; they were still studying.",
+        "options": [
+          "was not sleeping",
+          "are not sleeping",
+          "not sleep",
+          "were not sleeping"
+        ],
+        "answer": 3,
+        "explain": "Subjek they dalam past continuous memakai were not sleeping. Pengecoh was not sleeping dekat, tetapi was hanya untuk subjek tunggal, sedangkan they adalah jamak."
+      },
+      {
+        "q": "He ___ all night, so his eyes were red in the morning.",
+        "options": [
+          "had been studying",
+          "studies",
+          "is studying",
+          "study"
+        ],
+        "answer": 0,
+        "explain": "All night sebelum pagi menunjukkan proses lama sebelum momen lampau, jadi had been studying tepat. Pengecoh is studying menempatkan belajar itu sekarang."
+      },
+      {
+        "q": "When she saw him at the station, she ___ happily.",
+        "options": [
+          "smiles",
+          "smiled",
+          "smile",
+          "smiling"
+        ],
+        "answer": 1,
+        "explain": "Saw dan reaksi sesudahnya adalah rangkaian kejadian lampau selesai, sehingga smiled benar. Pengecoh smiles adalah present simple untuk kebiasaan."
+      },
+      {
+        "q": "I ___ a shower when the phone rang.",
+        "options": [
+          "take",
+          "takes",
+          "was taking",
+          "am taking"
+        ],
+        "answer": 2,
+        "explain": "Mandi adalah latar yang sedang berlangsung saat telepon berdering, jadi was taking tepat. Pengecoh am taking mengubah latar itu menjadi sekarang."
+      },
+      {
+        "q": "By the time we reached the station, the bus ___.",
+        "options": [
+          "departs",
+          "is departing",
+          "depart",
+          "had departed"
+        ],
+        "answer": 3,
+        "explain": "Bus berangkat sebelum kami tiba, sehingga had departed menunjukkan kejadian lebih dulu. Pengecoh departs adalah jadwal present dan tidak sesuai dengan reached."
+      },
+      {
+        "q": "She ___ sushi before that dinner.",
+        "options": [
+          "had never tried",
+          "never tries yesterday",
+          "is never try",
+          "has never tried"
+        ],
+        "answer": 0,
+        "explain": "Pengalaman yang belum pernah terjadi sebelum makan malam lampau memakai had never tried. Pengecoh has never tried adalah present perfect sampai sekarang, bukan sebelum titik lampau itu."
+      },
+      {
+        "q": "He did not ___ the address, so he asked a policeman.",
+        "options": [
+          "knew",
+          "know",
+          "known",
+          "knowing"
+        ],
+        "answer": 1,
+        "explain": "Sesudah did not harus kata kerja dasar know. Pengecoh knew adalah bentuk lampau yang tidak boleh mengikuti did."
+      },
+      {
+        "q": "We ___ in a small village when we were children.",
+        "options": [
+          "live now",
+          "lives",
+          "lived",
+          "living"
+        ],
+        "answer": 2,
+        "explain": "When we were children adalah masa lampau, jadi lived yang benar. Pengecoh live now bertentangan dengan were children."
+      },
+      {
+        "q": "While mother was cooking, father ___ the table.",
+        "options": [
+          "sets",
+          "setting",
+          "has set",
+          "set"
+        ],
+        "answer": 3,
+        "explain": "Kegiatan ayah adalah kejadian lampau yang selesai di sela latar memasak, sehingga set tepat. Pengecoh sets adalah present simple untuk rutinitas."
+      },
+      {
+        "q": "They ___ for a long time before the doctor called their names.",
+        "options": [
+          "had been waiting",
+          "wait now",
+          "waits",
+          "are waiting"
+        ],
+        "answer": 0,
+        "explain": "Menunggu berlangsung lama sebelum dokter memanggil, jadi had been waiting menunjukkan proses sebelum momen lampau. Pengecoh are waiting menempatkan penantian itu sekarang."
+      },
+      {
+        "q": "I ___ a new phone two days ago.",
+        "options": [
+          "buy",
+          "bought",
+          "buys",
+          "buying"
+        ],
+        "answer": 1,
+        "explain": "Two days ago memakai simple past tidak beraturan bought. Pengecoh buy adalah bentuk dasar present dan tidak cocok dengan ago."
+      },
+      {
+        "q": "___ she working at seven last night?",
+        "options": [
+          "Were",
+          "Is",
+          "Was",
+          "Did work"
+        ],
+        "answer": 2,
+        "explain": "Pertanyaan past continuous subjek she memakai Was she working. Pengecoh Were hanya untuk subjek jamak dan you."
+      },
+      {
+        "q": "By the time he left, he ___ the door.",
+        "options": [
+          "locks",
+          "is locking",
+          "lock",
+          "had locked"
+        ],
+        "answer": 3,
+        "explain": "Mengunci selesai sebelum ia pergi, sehingga had locked menunjukkan urutan lebih dulu. Pengecoh locks adalah kebiasaan present dan menghilangkan urutan lampau."
+      },
+      {
+        "q": "She was singing while her brother ___ the guitar.",
+        "options": [
+          "was playing",
+          "plays now",
+          "play",
+          "is playing"
+        ],
+        "answer": 0,
+        "explain": "While menghubungkan dua latar lampau yang bersamaan, jadi was playing tepat. Pengecoh is playing adalah present continuous."
+      },
+      {
+        "q": "No sooner had the picnic begun than the rain ___.",
+        "options": [
+          "starts",
+          "started",
+          "start",
+          "starting"
+        ],
+        "answer": 1,
+        "explain": "Pola no sooner had dan than diikuti simple past started. Pengecoh starts adalah present dan merusak pola urutan lampau itu."
+      },
+      {
+        "q": "Hardly had I sat down when the bell ___.",
+        "options": [
+          "rings",
+          "ring",
+          "rang",
+          "ringing"
+        ],
+        "answer": 2,
+        "explain": "Hardly had dan when memakai simple past rang untuk kejadian berikutnya. Pengecoh rings adalah present simple."
+      },
+      {
+        "q": "He ___ English at a junior high school in 2015.",
+        "options": [
+          "teach",
+          "teaches",
+          "teaching",
+          "taught"
+        ],
+        "answer": 3,
+        "explain": "In 2015 adalah waktu lampau tertentu, jadi bentuk tidak beraturan taught yang benar. Pengecoh teaches menyatakan pekerjaan sekarang."
+      },
+      {
+        "q": "We were driving home when we ___ an accident.",
+        "options": [
+          "saw",
+          "see now",
+          "sees",
+          "seen"
+        ],
+        "answer": 0,
+        "explain": "Melihat kecelakaan adalah kejadian penyela singkat dalam simple past saw. Pengecoh seen adalah bentuk ketiga yang membutuhkan had atau has."
+      },
+      {
+        "q": "Her eyes were red because she ___.",
+        "options": [
+          "cries now",
+          "had been crying",
+          "is crying",
+          "cry"
+        ],
+        "answer": 1,
+        "explain": "Mata merah adalah akibat proses menangis sebelumnya, sehingga had been crying tepat. Pengecoh is crying menempatkan tangisan itu sekarang dan tidak menjelaskan sebab lampau."
+      },
+      {
+        "q": "___ they finish the project on time last week?",
+        "options": [
+          "Do",
+          "Does",
+          "Did",
+          "Done"
+        ],
+        "answer": 2,
+        "explain": "Last week membutuhkan Did they finish dengan kata kerja dasar. Pengecoh Do they finish menanyakan kebiasaan atau jadwal sekarang."
+      },
+      {
+        "q": "I did not ___ him at the party last Saturday.",
+        "options": [
+          "saw",
+          "seen",
+          "seeing",
+          "see"
+        ],
+        "answer": 3,
+        "explain": "Sesudah did not, bentuk dasar see yang benar. Pengecoh saw adalah pengecoh terdekat, tetapi bentuk lampau tidak diulang sesudah did."
+      },
+      {
+        "q": "At that moment, the baby ___ peacefully.",
+        "options": [
+          "was sleeping",
+          "sleeps every night",
+          "sleep",
+          "is sleeping"
+        ],
+        "answer": 0,
+        "explain": "At that moment menunjuk momen lampau ketika bayi sedang tidur, jadi was sleeping tepat. Pengecoh sleeps every night adalah kebiasaan, bukan momen itu."
+      },
+      {
+        "q": "By the time she moved away, she ___ there for ten years.",
+        "options": [
+          "lives",
+          "had lived",
+          "live",
+          "living"
+        ],
+        "answer": 1,
+        "explain": "For ten years sebelum pindah menunjukkan keadaan yang sudah berlangsung sampai titik lampau, sehingga had lived benar. Pengecoh lives adalah keadaan sekarang."
+      },
+      {
+        "q": "He suddenly remembered that he ___ his wallet at home.",
+        "options": [
+          "leaves",
+          "is leaving",
+          "had left",
+          "leave"
+        ],
+        "answer": 2,
+        "explain": "Meninggalkan dompet terjadi sebelum ia ingat, jadi had left menunjukkan kejadian lebih dulu. Pengecoh leaves adalah present simple dan tidak sesuai dengan remembered."
+      },
+      {
+        "q": "While I was studying, my brother ___ television.",
+        "options": [
+          "watches now",
+          "watch",
+          "is watching",
+          "was watching"
+        ],
+        "answer": 3,
+        "explain": "Dua kegiatan lampau berlangsung bersamaan, sehingga was watching tepat. Pengecoh is watching adalah bentuk sekarang."
+      },
+      {
+        "q": "She ___ from university in 2021.",
+        "options": [
+          "graduated",
+          "graduate",
+          "graduates",
+          "graduating"
+        ],
+        "answer": 0,
+        "explain": "In 2021 adalah waktu lampau tertentu, jadi graduated yang benar. Pengecoh graduates adalah present simple untuk subjek tunggal sekarang."
+      },
+      {
+        "q": "They ___ the task before the manager returned.",
+        "options": [
+          "complete",
+          "had completed",
+          "completes",
+          "completing"
+        ],
+        "answer": 1,
+        "explain": "Tugas selesai sebelum manajer kembali, sehingga had completed menegaskan urutan lebih dulu. Pengecoh completes adalah present dan tidak cocok dengan returned."
+      },
+      {
+        "q": "During that trip, he ___ about the weather.",
+        "options": [
+          "always complain now",
+          "complains tomorrow",
+          "was always complaining",
+          "complaining"
+        ],
+        "answer": 2,
+        "explain": "Was always complaining menunjukkan keluhan berulang yang menyebalkan pada masa lampau itu. Pengecoh complaining saja tidak lengkap karena membutuhkan was."
+      },
+      {
+        "q": "I ___ there for five years when the company closed.",
+        "options": [
+          "work now",
+          "works",
+          "am working",
+          "had been working"
+        ],
+        "answer": 3,
+        "explain": "For five years sampai perusahaan tutup menunjukkan proses sebelum titik lampau, jadi had been working tepat. Pengecoh am working menempatkan pekerjaan itu sekarang."
+      },
+      {
+        "q": "When the teacher asked the question, nobody ___.",
+        "options": [
+          "answered",
+          "answers now",
+          "answer",
+          "answering"
+        ],
+        "answer": 0,
+        "explain": "Asked dan responsnya adalah kejadian lampau selesai, sehingga answered benar. Pengecoh answers now adalah present simple."
+      },
+      {
+        "q": "She ___ dinner when the guests arrived.",
+        "options": [
+          "just finishes",
+          "had just finished",
+          "is just finish",
+          "has just finished"
+        ],
+        "answer": 1,
+        "explain": "Makan malam selesai tepat sebelum tamu tiba, jadi had just finished menunjukkan urutan lebih dulu. Pengecoh has just finished adalah present perfect sampai sekarang, bukan sebelum arrived."
+      }
+    ]
+  }
+}

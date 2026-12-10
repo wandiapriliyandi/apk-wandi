@@ -1,0 +1,178 @@
+{
+  "id": "listening-organization",
+  "lesson": {
+    "intro": "Soal organization menanyakan bagaimana informasi disusun, misalnya masalah lalu solusi, sebab lalu akibat, atau urutan waktu. Mengenali pola membantu memprediksi isi berikutnya.",
+    "points": [
+      {
+        "body": "Pembicara menyebut kesulitan, lalu menawarkan cara mengatasinya. Catat masalah dan solusi secara terpisah.",
+        "example": "The room is noisy, so we added soft panels. Artinya: Ruangan bising, jadi kami menambah panel lembut.",
+        "h": "Masalah dan solusi"
+      },
+      {
+        "body": "Kata because, leads to, results in, dan therefore menunjukkan hubungan sebab akibat.",
+        "example": "Less snow leads to lower river levels. Artinya: Salju yang lebih sedikit menyebabkan permukaan sungai turun.",
+        "h": "Sebab dan akibat"
+      },
+      {
+        "body": "First, then, after that, dan finally menandai tahapan. Soal dapat menanyakan langkah sebelum atau sesudah tahap tertentu.",
+        "example": "After drying, the seeds are stored. Artinya: Setelah dikeringkan, biji disimpan.",
+        "h": "Urutan waktu atau proses"
+      },
+      {
+        "body": "However, unlike, whereas, dan similarly menunjukkan persamaan atau perbedaan dua hal.",
+        "example": "Unlike the old bridge, the new one has a walkway. Artinya: Berbeda dari jembatan lama, jembatan baru punya jalur pejalan kaki.",
+        "h": "Perbandingan"
+      },
+      {
+        "body": "For example dan for instance memperkenalkan contoh, bukan gagasan baru yang berdiri sendiri.",
+        "example": "Some animals store food; squirrels, for example, bury nuts. Artinya: Beberapa hewan menyimpan makanan; tupai misalnya mengubur kacang.",
+        "h": "Contoh untuk mendukung klaim"
+      }
+    ],
+    "tips": [
+      "Gambar panah sederhana untuk sebab dan akibat.",
+      "Tandai kata transisi dalam catatan.",
+      "Bedakan contoh dari kesimpulan utama."
+    ]
+  },
+  "minutes": 15,
+  "section": "Listening",
+  "subtitle": "Mengikuti susunan dan alur audio",
+  "test": {
+    "audios": [
+      {
+        "title": "Fixing the Club Website",
+        "transcript": "Woman: Our photography club website has a problem. New students can see the meeting time, but the sign-up form sends their names to an old email address. Man: That explains why nobody replied to me. What is the plan? Woman: First, we will replace the email address today. Next, we will add a confirmation message so students know the form worked. Then, on Friday, two members will test the form on their phones and computers. Man: What if the test finds another problem? Woman: We will keep the paper sign-up sheet at meetings until the website is reliable. Finally, once the test succeeds, we will post the link on the student notice board. Woman: And I will bring the updated password list to Thursday's meeting so more than one officer can maintain the site."
+      },
+      {
+        "title": "From Seed to Stored Grain",
+        "transcript": "Professor: Let us follow wheat from harvest to storage. First, farmers cut the plants when the grain is dry enough. Machines then separate the grain from the straw. After that, the grain is cleaned to remove dust and small stones. If it still contains too much moisture, warm air is passed through it. This drying step matters because damp grain can develop mold. Finally, the grain is placed in sealed bins. Farmers check the temperature inside the bins during storage. A rise in temperature can warn them that insects or moisture are creating a problem. The whole process is organized around one goal: keeping the grain dry, clean, and safe until it is sold or milled. Careful records of each step also help farmers trace a quality problem back to the stage where it began."
+      }
+    ],
+    "instructions": "Dengarkan audio dan jawab soal tentang susunan informasi, urutan, dan hubungan antarbagian.",
+    "kind": "listening",
+    "questions": [
+      {
+        "answer": 0,
+        "audio": 0,
+        "explain": "Percakapan mulai dari masalah formulir lalu menjelaskan rencana perbaikannya.",
+        "options": [
+          "A problem followed by a repair plan",
+          "Two opinions compared",
+          "A history of photography",
+          "A list of club members"
+        ],
+        "q": "How is the conversation mainly organized?"
+      },
+      {
+        "answer": 2,
+        "audio": 0,
+        "explain": "Langkah pertama adalah mengganti alamat email lama hari ini.",
+        "options": [
+          "Post the link",
+          "Test the form",
+          "Replace the email address",
+          "Remove the paper sheet"
+        ],
+        "q": "What is the first step in the plan?"
+      },
+      {
+        "answer": 1,
+        "audio": 0,
+        "explain": "Setelah pesan konfirmasi, dua anggota menguji formulir pada Jumat.",
+        "options": [
+          "The club will close the website",
+          "Members will test the form",
+          "Students will use paper only",
+          "The meeting time will change"
+        ],
+        "q": "What will happen after the confirmation message is added?"
+      },
+      {
+        "answer": 3,
+        "audio": 0,
+        "explain": "Lembar kertas dipertahankan sampai situs terbukti dapat diandalkan.",
+        "options": [
+          "The notice board is full",
+          "Phones cannot open websites",
+          "The club has no email",
+          "The website is not yet reliable"
+        ],
+        "q": "Why will the paper sheet remain for a while?"
+      },
+      {
+        "answer": 0,
+        "audio": 0,
+        "explain": "Tautan dipasang terakhir setelah pengujian berhasil.",
+        "options": [
+          "After the test succeeds",
+          "Before the email is replaced",
+          "At the first meeting",
+          "When paper sheets run out"
+        ],
+        "q": "When will the link be posted?"
+      },
+      {
+        "answer": 1,
+        "audio": 1,
+        "explain": "Kuliah mengikuti gandum melalui tahapan panen sampai penyimpanan.",
+        "options": [
+          "By comparing two grains",
+          "As a sequence of steps",
+          "As an argument against farming",
+          "By listing unrelated problems"
+        ],
+        "q": "How is the lecture organized?"
+      },
+      {
+        "answer": 2,
+        "audio": 1,
+        "explain": "Setelah dipisahkan dari jerami, gandum dibersihkan dari debu dan batu kecil.",
+        "options": [
+          "It is milled immediately",
+          "It is placed in bins",
+          "It is cleaned",
+          "It is planted again"
+        ],
+        "q": "What happens after grain is separated from straw?"
+      },
+      {
+        "answer": 0,
+        "audio": 1,
+        "explain": "Gandum lembap dapat berjamur, jadi pengeringan penting.",
+        "options": [
+          "Damp grain can develop mold",
+          "Dry grain weighs more",
+          "Warm air removes straw",
+          "Bins cannot be sealed otherwise"
+        ],
+        "q": "Why is drying important?"
+      },
+      {
+        "answer": 1,
+        "audio": 1,
+        "explain": "Selama penyimpanan, petani memeriksa suhu di dalam wadah tertutup.",
+        "options": [
+          "Cutting the plants",
+          "Checking bin temperature",
+          "Cleaning the grain",
+          "Passing warm air through it"
+        ],
+        "q": "What is the final storage step mentioned?"
+      },
+      {
+        "answer": 2,
+        "audio": 1,
+        "explain": "Seluruh proses diarahkan untuk menjaga gandum tetap kering, bersih, dan aman.",
+        "options": [
+          "Selling grain quickly",
+          "Making machines larger",
+          "Keeping grain dry, clean, and safe",
+          "Avoiding all storage"
+        ],
+        "q": "What unifying goal does the professor state at the end?"
+      }
+    ]
+  },
+  "title": "Organization"
+}

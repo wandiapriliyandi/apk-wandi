@@ -1,0 +1,1724 @@
+{
+ "id": "dasar-adverbial-phrase",
+ "section": "Phrases",
+ "title": "Adverbial Phrase",
+ "subtitle": "Frasa keterangan: cara, waktu, tempat, dan tujuan tindakan",
+ "minutes": 15,
+ "lesson": {
+  "intro": "Adverbial phrase adalah kelompok kata yang berfungsi seperti adverb: menjelaskan kata kerja, adjective, atau seluruh kalimat. Bentuknya bisa adverb + penguat, prepositional phrase, atau infinitive tujuan.",
+  "points": [
+   {
+    "h": "Menjawab bagaimana",
+    "body": "Adverb cara sering berakhiran -ly dan bisa diperkuat very, quite, extremely: very carefully, quite quickly.",
+    "example": "She answered very politely. (Dia menjawab dengan sangat sopan.)"
+   },
+   {
+    "h": "Menjawab kapan dan di mana",
+    "body": "Frasa preposisi waktu/tempat berfungsi adverbial: in the morning, at the station, after lunch.",
+    "example": "We will leave early in the morning. (Kami berangkat pagi-pagi.)"
+   },
+   {
+    "h": "Tujuan dengan to infinitive",
+    "body": "To + kata kerja dasar menunjukkan tujuan: He studied hard to pass the exam, menjawab untuk apa.",
+    "example": "She saved money to buy a laptop. (Dia menabung untuk membeli laptop.)"
+   },
+   {
+    "h": "Posisi fleksibel",
+    "body": "Adverbial phrase bisa di awal kalimat dengan koma, di tengah, atau di akhir, tanpa mengubah makna dasar.",
+    "example": "After the meeting, we went home. (Sesudah rapat, kami pulang.)"
+   },
+   {
+    "h": "Urutan akhir kalimat",
+    "body": "Bila ada cara, tempat, dan waktu sekaligus, urutan lazimnya cara - tempat - waktu: carefully at school yesterday.",
+    "example": "He worked carefully at school yesterday. (Dia bekerja dengan hati-hati di sekolah kemarin.)"
+   }
+  ],
+  "tips": [
+   "Tanya bagaimana, kapan, di mana, atau untuk apa; jawabannya adalah adverbial phrase.",
+   "Jangan letakkan adverb cara di antara kata kerja dan objeknya: read the book carefully, bukan read carefully the book.",
+   "Hard adalah adverb cara, hardly berarti hampir tidak; keduanya sangat berbeda."
+  ],
+  "comparisons": [
+   {
+    "title": "hard vs hardly",
+    "left": "He works hard. (bekerja keras)",
+    "right": "He hardly works. (hampir tidak bekerja)",
+    "note": "Hard tanpa -ly adalah adverb cara yang benar. Hardly mengubah makna menjadi hampir tidak, jebakan klasik tes."
+   },
+   {
+    "title": "late vs lately",
+    "left": "The train arrived late. (terlambat)",
+    "right": "I have been busy lately. (akhir-akhir ini)",
+    "note": "Late berarti terlambat, lately berarti belakangan ini dan dipakai dengan present perfect."
+   },
+   {
+    "title": "adverbial vs adjective phrase",
+    "left": "She sings beautifully. (menjelaskan sings)",
+    "right": "She has a beautiful voice. (menjelaskan voice)",
+    "note": "Beautifully menjelaskan tindakan, beautiful menjelaskan noun. Akhiran -ly menandai fungsi keterangan cara."
+   },
+   {
+    "title": "in order to vs so that",
+    "left": "He left early in order to catch the bus. (+ kata kerja dasar)",
+    "right": "He left early so that he could catch the bus. (+ klausa)",
+    "note": "In order to diikuti kata kerja dasar tanpa subjek baru; so that diikuti klausa lengkap dengan subjek."
+   }
+  ]
+ },
+ "test": {
+  "kind": "mcq",
+  "instructions": "Langsung soal: pilih jawaban yang paling tepat tentang adverbial phrase. Penjelasan perbedaan tampil sesudah kamu menjawab.",
+  "questions": [
+   {
+    "q": "Which group of words is an adverbial phrase?",
+    "options": [
+     "very carefully",
+     "the driver careful",
+     "a careful driver",
+     "careful and patient"
+    ],
+    "answer": 0,
+    "explain": "Very carefully menjelaskan bagaimana tindakan dilakukan, berkepala adverb carefully. A careful driver adalah noun phrase dengan adjective penjelas."
+   },
+   {
+    "q": "She speaks English ___.",
+    "options": [
+     "fluency",
+     "fluent",
+     "more fluent of",
+     "fluently"
+    ],
+    "answer": 3,
+    "explain": "Yang dijelaskan adalah speaks, jadi adverb fluently. Fluent adalah adjective untuk noun, misalnya fluent speaker."
+   },
+   {
+    "q": "He studied hard ___ pass the scholarship test.",
+    "options": [
+     "for to",
+     "so",
+     "because",
+     "to"
+    ],
+    "answer": 3,
+    "explain": "To pass menunjukkan tujuan belajar keras. Because harus diikuti klausa lengkap, bukan kata kerja dasar."
+   },
+   {
+    "q": "The baby slept ___ all night.",
+    "options": [
+     "soundly",
+     "sound",
+     "sound of",
+     "sounding"
+    ],
+    "answer": 0,
+    "explain": "Soundly adalah adverb cara untuk slept. Sound sebagai adjective berarti sehat/utuh dan tidak menjelaskan kata kerja di sini."
+   },
+   {
+    "q": "We arrived ___ the airport two hours early.",
+    "options": [
+     "at",
+     "on to",
+     "in to",
+     "to of"
+    ],
+    "answer": 0,
+    "explain": "Arrive at untuk titik tempat seperti bandara. Arrive in untuk kota/negara besar, dan arrive to tidak baku."
+   },
+   {
+    "q": "She drives ___ than her brother.",
+    "options": [
+     "most careful",
+     "more carefully",
+     "carefuler",
+     "carefully than of"
+    ],
+    "answer": 1,
+    "explain": "Perbandingan adverb panjang memakai more carefully than. Carefuler bukan bentuk yang ada."
+   },
+   {
+    "q": "He finished the report ___ midnight.",
+    "options": [
+     "before",
+     "until of",
+     "by of",
+     "from of"
+    ],
+    "answer": 0,
+    "explain": "Before midnight adalah frasa waktu yang jelas. Until juga bisa untuk batas, tetapi until of salah bentuk."
+   },
+   {
+    "q": "Please speak ___ so everyone can hear you.",
+    "options": [
+     "loudly",
+     "loud of",
+     "loudness",
+     "aloud of"
+    ],
+    "answer": 0,
+    "explain": "Loudly menjelaskan speak sebagai adverb cara. Loudness adalah noun dan tidak bisa menjelaskan kata kerja."
+   },
+   {
+    "q": "They moved to Jakarta ___ find better jobs.",
+    "options": [
+     "so",
+     "to",
+     "for to",
+     "in order that"
+    ],
+    "answer": 1,
+    "explain": "To find menunjukkan tujuan pindah. In order that harus diikuti klausa bersubjek, bukan kata kerja dasar."
+   },
+   {
+    "q": "She answered the questions ___ confidence.",
+    "options": [
+     "by of",
+     "from of",
+     "in of",
+     "with"
+    ],
+    "answer": 3,
+    "explain": "With confidence adalah frasa cara yang baku. Gabungan preposisi dengan of sesudahnya tidak gramatikal."
+   },
+   {
+    "q": "He runs ___ every morning before school.",
+    "options": [
+     "quick of",
+     "quickness",
+     "quick",
+     "quickly"
+    ],
+    "answer": 3,
+    "explain": "Quickly menjelaskan runs. Quick adalah adjective, misalnya a quick run."
+   },
+   {
+    "q": "The team celebrated ___ winning the final match.",
+    "options": [
+     "during of",
+     "since of",
+     "after",
+     "after of"
+    ],
+    "answer": 2,
+    "explain": "After + gerund winning membentuk frasa waktu. After of dan during of bukan bentuk yang benar."
+   },
+   {
+    "q": "She whispered ___ wake the baby.",
+    "options": [
+     "so not to of",
+     "in order not",
+     "for not",
+     "so as not to"
+    ],
+    "answer": 3,
+    "explain": "So as not to + kata kerja dasar menyatakan tujuan negatif. Bentuk lain tidak lengkap atau salah susun."
+   },
+   {
+    "q": "He treated his guests ___ kindness.",
+    "options": [
+     "in of",
+     "at of",
+     "by of",
+     "with"
+    ],
+    "answer": 3,
+    "explain": "With kindness adalah frasa cara. Preposisi lain dengan of tambahan tidak membentuk frasa yang benar."
+   },
+   {
+    "q": "We waited ___ the rain stopped.",
+    "options": [
+     "until",
+     "by",
+     "from",
+     "until of"
+    ],
+    "answer": 0,
+    "explain": "Until diikuti klausa the rain stopped untuk batas waktu menunggu. By/from tidak cocok dengan klausa itu di sini."
+   },
+   {
+    "q": "She completed the task ___ than expected.",
+    "options": [
+     "more fastly",
+     "faster",
+     "fastly",
+     "fastest"
+    ],
+    "answer": 1,
+    "explain": "Fast adalah adverb tidak beraturan: fast, faster, fastest. Fastly bukan kata baku."
+   },
+   {
+    "q": "He spoke ___ the meeting about the new plan.",
+    "options": [
+     "at during",
+     "while of",
+     "during",
+     "in during"
+    ],
+    "answer": 2,
+    "explain": "During + noun phrase the meeting. While harus diikuti klausa, bukan noun saja."
+   },
+   {
+    "q": "They built a bridge ___ connect the two villages.",
+    "options": [
+     "to",
+     "so that to",
+     "in order that",
+     "for to"
+    ],
+    "answer": 0,
+    "explain": "To connect adalah infinitive tujuan. So that dan in order that menuntut klausa lengkap."
+   },
+   {
+    "q": "She smiled ___ she heard the good news.",
+    "options": [
+     "during of",
+     "when",
+     "when of",
+     "at when"
+    ],
+    "answer": 1,
+    "explain": "When membuka klausa waktu she heard... During hanya diikuti noun, bukan klausa."
+   },
+   {
+    "q": "He works ___ to support his family.",
+    "options": [
+     "hardly ever of",
+     "hard",
+     "hard of",
+     "hardly"
+    ],
+    "answer": 1,
+    "explain": "Works hard berarti bekerja keras demi keluarga. Hardly berarti hampir tidak, berlawanan dengan maksud kalimat."
+   },
+   {
+    "q": "I have not seen him ___ lately.",
+    "options": [
+     "more of",
+     "very of",
+     "many",
+     "much"
+    ],
+    "answer": 3,
+    "explain": "Not much lately adalah ungkapan baku untuk akhir-akhir ini jarang. Many untuk noun yang bisa dihitung."
+   },
+   {
+    "q": "She placed the vase ___ the table carefully.",
+    "options": [
+     "on",
+     "at to",
+     "onto of",
+     "in to"
+    ],
+    "answer": 0,
+    "explain": "On the table menunjukkan posisi akhir vas di permukaan meja. Bentuk dengan of/to tambahan salah."
+   },
+   {
+    "q": "He left early ___ avoid the traffic.",
+    "options": [
+     "to",
+     "because of to",
+     "for to",
+     "so"
+    ],
+    "answer": 0,
+    "explain": "To avoid adalah tujuan berangkat awal. Because of harus diikuti noun/gerund, bukan to infinitive."
+   },
+   {
+    "q": "The students listened ___ the teacher's explanation.",
+    "options": [
+     "for of",
+     "to",
+     "with of",
+     "at of"
+    ],
+    "answer": 1,
+    "explain": "Listen to adalah pasangan tetap sebelum objek. Listen at/for mengubah makna atau tidak baku di sini."
+   },
+   {
+    "q": "She did the work ___ herself without any help.",
+    "options": [
+     "by",
+     "at of",
+     "from of",
+     "with of"
+    ],
+    "answer": 0,
+    "explain": "By herself berarti sendirian tanpa bantuan. With herself tidak menyatakan makna itu."
+   },
+   {
+    "q": "In 'She answered the question with great patience', which phrase shows manner?",
+    "options": [
+     "with great patience",
+     "the question",
+     "She answered",
+     "great"
+    ],
+    "answer": 0,
+    "explain": "Frasa 'with great patience' menerangkan cara ia menjawab, jadi berfungsi adverbial cara. 'The question' adalah objek, bukan keterangan cara."
+   },
+   {
+    "q": "He completed the assignment ___ than anyone else in class.",
+    "options": [
+     "quicklier",
+     "more quick",
+     "more quickly",
+     "most quickly"
+    ],
+    "answer": 2,
+    "explain": "Perbandingan kata keterangan 'quickly' memakai 'more quickly' sebelum 'than'. 'Most quickly' adalah superlatif untuk yang paling, bukan perbandingan dua pihak."
+   },
+   {
+    "q": "The train arrived ___, so we missed the opening speech.",
+    "options": [
+     "lately",
+     "late",
+     "latest",
+     "later of"
+    ],
+    "answer": 1,
+    "explain": "'Late' berarti terlambat, sesuai akibat ketinggalan pidato. 'Lately' berarti akhir-akhir ini dan tidak menerangkan kedatangan satu kali."
+   },
+   {
+    "q": "She has been working ___ to finish the project on time.",
+    "options": [
+     "hardly",
+     "hardness",
+     "hard of",
+     "hard"
+    ],
+    "answer": 3,
+    "explain": "'Hard' sebagai kata keterangan berarti dengan giat. 'Hardly' berarti hampir tidak, maknanya berlawanan dengan tujuan menyelesaikan proyek."
+   },
+   {
+    "q": "___ the heavy rain, the match continued.",
+    "options": [
+     "Although",
+     "Despite",
+     "Because of",
+     "In spite"
+    ],
+    "answer": 1,
+    "explain": "'Despite' diikuti frasa benda 'the heavy rain' dan menunjukkan pertentangan. 'Although' butuh klausa lengkap, sedangkan 'in spite' masih butuh 'of'."
+   },
+   {
+    "q": "He saved money ___ buy a motorcycle.",
+    "options": [
+     "in order to",
+     "for",
+     "because",
+     "so as"
+    ],
+    "answer": 0,
+    "explain": "Tujuan dengan kata kerja dasar memakai 'in order to buy'. 'So as' masih butuh 'to', dan 'because' menyatakan alasan, bukan tujuan."
+   },
+   {
+    "q": "She spoke slowly ___ everyone could understand her.",
+    "options": [
+     "in order to",
+     "for",
+     "so as to",
+     "so that"
+    ],
+    "answer": 3,
+    "explain": "Sesudah blank ada klausa 'everyone could understand', jadi penghubung tujuan yang tepat 'so that'. 'In order to' dan 'so as to' hanya diikuti kata kerja dasar."
+   },
+   {
+    "q": "The soup is ___ hot to eat right now.",
+    "options": [
+     "enough",
+     "very much",
+     "too",
+     "so as"
+    ],
+    "answer": 2,
+    "explain": "Pola 'too + kata sifat + to' berarti terlalu sehingga tidak bisa dilakukan. 'Enough' urutannya sesudah kata sifat, misalnya 'hot enough'."
+   },
+   {
+    "q": "He is old ___ to drive a car.",
+    "options": [
+     "too",
+     "very",
+     "enough",
+     "much"
+    ],
+    "answer": 2,
+    "explain": "'Old enough to' berarti cukup umur untuk melakukan sesuatu. 'Too old to drive' justru berarti terlalu tua sehingga tidak bisa menyetir."
+   },
+   {
+    "q": "She ran ___ to catch the bus.",
+    "options": [
+     "enough fast",
+     "fastly enough",
+     "enough fastly",
+     "fast enough"
+    ],
+    "answer": 3,
+    "explain": "'Enough' diletakkan sesudah kata keterangan 'fast', dan 'fast' sendiri sudah bentuk kata keterangan. 'Fastly' bukan bentuk baku."
+   },
+   {
+    "q": "In 'We travelled to Bandung by train', what does 'by train' show?",
+    "options": [
+     "means of transport",
+     "time",
+     "reason",
+     "place"
+    ],
+    "answer": 0,
+    "explain": "'By train' menerangkan alat atau cara bepergian. Frasa itu tidak menunjukkan waktu, alasan, atau tempat tujuan."
+   },
+   {
+    "q": "In 'Because of her illness, she stayed at home', the opening phrase shows ___.",
+    "options": [
+     "purpose",
+     "reason",
+     "concession",
+     "manner"
+    ],
+    "answer": 1,
+    "explain": "'Because of her illness' menjawab mengapa ia tinggal di rumah, jadi keterangan alasan. Tujuan biasanya memakai 'to' atau 'in order to'."
+   },
+   {
+    "q": "He will call you ___ he arrives.",
+    "options": [
+     "until of",
+     "during",
+     "by of",
+     "as soon as"
+    ],
+    "answer": 3,
+    "explain": "'As soon as he arrives' berarti segera sesudah ia tiba. 'During' diikuti kata benda, bukan klausa seperti 'he arrives'."
+   },
+   {
+    "q": "Wait here ___ I return.",
+    "options": [
+     "by",
+     "until",
+     "since",
+     "during"
+    ],
+    "answer": 1,
+    "explain": "'Until I return' menandai batas waktu menunggu. 'By' berarti paling lambat pada waktu tertentu dan tidak cocok dengan klausa ini."
+   },
+   {
+    "q": "She visits her grandmother ___.",
+    "options": [
+     "every Sundays",
+     "in every Sunday",
+     "every Sunday",
+     "each Sundays"
+    ],
+    "answer": 2,
+    "explain": "Keterangan waktu berulang memakai 'every' diikuti kata benda tunggal 'Sunday'. Bentuk jamak 'Sundays' tidak mengikuti 'every'."
+   },
+   {
+    "q": "The children played ___ in the garden.",
+    "options": [
+     "with great joy",
+     "great joy of",
+     "joyful of",
+     "in great joyful"
+    ],
+    "answer": 0,
+    "explain": "'With great joy' adalah frasa keterangan cara yang menerangkan bagaimana anak-anak bermain. 'Joyful' adalah kata sifat dan butuh kata benda yang diterangkan."
+   },
+   {
+    "q": "He answered the interviewer ___.",
+    "options": [
+     "in a polite manner",
+     "polite mannerly",
+     "in polite manner of",
+     "with polite"
+    ],
+    "answer": 0,
+    "explain": "'In a polite manner' adalah frasa adverbial cara yang lengkap. 'With polite' tidak lengkap karena 'polite' kata sifat tanpa kata benda."
+   },
+   {
+    "q": "The meeting will start ___ 9 a.m.",
+    "options": [
+     "on",
+     "in",
+     "by of",
+     "at"
+    ],
+    "answer": 3,
+    "explain": "Jam tertentu memakai preposisi 'at', misalnya 'at 9 a.m.'. 'On' untuk hari dan tanggal, sedangkan 'in' untuk bulan atau tahun."
+   },
+   {
+    "q": "She has lived here ___ 2019.",
+    "options": [
+     "for",
+     "from of",
+     "since",
+     "until of"
+    ],
+    "answer": 2,
+    "explain": "'Since' diikuti titik awal waktu seperti tahun 2019. 'For' diikuti lama waktu, misalnya 'for five years'."
+   },
+   {
+    "q": "They stayed there ___ two weeks.",
+    "options": [
+     "since",
+     "for",
+     "at",
+     "on"
+    ],
+    "answer": 1,
+    "explain": "Lama waktu 'two weeks' memakai 'for'. 'Since' butuh titik awal, bukan durasi."
+   },
+   {
+    "q": "Please finish the report ___ Friday.",
+    "options": [
+     "until of",
+     "by",
+     "since",
+     "during"
+    ],
+    "answer": 1,
+    "explain": "'By Friday' berarti paling lambat hari Jumat, yaitu tenggat. 'Until Friday' menekankan kegiatan berlangsung terus sampai Jumat."
+   },
+   {
+    "q": "She worked ___ midnight before going home.",
+    "options": [
+     "by of",
+     "since of",
+     "until",
+     "at of"
+    ],
+    "answer": 2,
+    "explain": "'Until midnight' menunjukkan pekerjaan berlanjut sampai tengah malam. Ini beda dari 'by midnight' yang menekankan batas selesai."
+   },
+   {
+    "q": "Please put the bag ___ the chair.",
+    "options": [
+     "besides of",
+     "between of",
+     "among of",
+     "beside"
+    ],
+    "answer": 3,
+    "explain": "'Beside' berarti di samping kursi, menunjukkan tempat. 'Besides' berarti selain itu dan tidak menunjukkan posisi."
+   },
+   {
+    "q": "The cat hid ___ the bed.",
+    "options": [
+     "under",
+     "below of",
+     "underneath of",
+     "down of"
+    ],
+    "answer": 0,
+    "explain": "'Under the bed' menunjukkan posisi di bawah tempat tidur. Pilihan lain tidak membentuk frasa tempat yang baku di kalimat ini."
+   },
+   {
+    "q": "He drove ___ the city centre.",
+    "options": [
+     "toward of",
+     "to of",
+     "for of",
+     "towards"
+    ],
+    "answer": 3,
+    "explain": "'Towards' menunjukkan arah menuju pusat kota. Bentuk dengan tambahan 'of' tidak baku."
+   },
+   {
+    "q": "She succeeded ___ hard work.",
+    "options": [
+     "because of",
+     "because",
+     "despite",
+     "although"
+    ],
+    "answer": 0,
+    "explain": "'Because of' diikuti frasa benda 'hard work' dan menyatakan sebab keberhasilan. 'Despite' dan 'although' menunjukkan pertentangan, bukan sebab."
+   },
+   {
+    "q": "___ his young age, he leads the team well.",
+    "options": [
+     "Although",
+     "In spite of",
+     "Because of",
+     "Despite of"
+    ],
+    "answer": 1,
+    "explain": "'In spite of' diikuti frasa benda dan menunjukkan pertentangan dengan kemampuan memimpin. 'Although' butuh klausa, dan 'despite of' tidak baku."
+   },
+   {
+    "q": "He whispered ___ wake the baby.",
+    "options": [
+     "to not waking",
+     "for not",
+     "so as not to",
+     "in order not"
+    ],
+    "answer": 2,
+    "explain": "Tujuan negatif memakai 'so as not to' diikuti kata kerja dasar 'wake'. 'In order not' masih kurang 'to' sebelum kata kerja."
+   },
+   {
+    "q": "She took notes ___ forget the details.",
+    "options": [
+     "in order not to",
+     "so not to of",
+     "for not to",
+     "because not to"
+    ],
+    "answer": 0,
+    "explain": "'In order not to forget' menyatakan tujuan menghindari lupa. Susunan negatifnya 'not to' sesudah 'in order', bukan 'for not to'."
+   },
+   {
+    "q": "The box is ___ heavy for one person to lift.",
+    "options": [
+     "enough",
+     "very much",
+     "too",
+     "so"
+    ],
+    "answer": 2,
+    "explain": "'Too heavy for one person to lift' berarti terlalu berat sehingga tidak terangkat satu orang. 'Enough' akan berarti cukup berat, bukan penghalang."
+   },
+   {
+    "q": "He speaks ___ enough for everyone to hear.",
+    "options": [
+     "loud",
+     "loudness",
+     "aloud of",
+     "loudly"
+    ],
+    "answer": 3,
+    "explain": "Kata keterangan 'loudly' menerangkan cara berbicara dan diikuti 'enough'. 'Loud' di sini kata sifat, sedangkan 'loudness' kata benda."
+   },
+   {
+    "q": "She arrived ___ time for the interview, ten minutes early.",
+    "options": [
+     "on",
+     "in",
+     "at",
+     "by of"
+    ],
+    "answer": 1,
+    "explain": "'In time' berarti cukup awal sebelum batasnya, cocok dengan keterangan sepuluh menit lebih awal. 'On time' berarti tepat sesuai jadwal."
+   },
+   {
+    "q": "The class starts exactly ___ time every day.",
+    "options": [
+     "in",
+     "at",
+     "on",
+     "for"
+    ],
+    "answer": 2,
+    "explain": "'On time' berarti tepat waktu sesuai jadwal, diperkuat kata 'exactly'. 'In time' berarti tidak terlambat untuk suatu keperluan."
+   },
+   {
+    "q": "In 'At last, the bus arrived', 'at last' means ___.",
+    "options": [
+     "finally",
+     "at least",
+     "lastly of",
+     "in the last of"
+    ],
+    "answer": 0,
+    "explain": "'At last' berarti akhirnya setelah menunggu. 'At least' berarti paling sedikit, maknanya berbeda."
+   },
+   {
+    "q": "He needs ___ fifty dollars to buy the ticket.",
+    "options": [
+     "at last",
+     "at least",
+     "at latest of",
+     "least of"
+    ],
+    "answer": 1,
+    "explain": "'At least fifty dollars' berarti minimal lima puluh dolar. 'At last' berarti akhirnya dan tidak menerangkan jumlah."
+   },
+   {
+    "q": "She ___ ever eats meat.",
+    "options": [
+     "hard",
+     "hardly of",
+     "hard of",
+     "hardly"
+    ],
+    "answer": 3,
+    "explain": "'Hardly ever' berarti hampir tidak pernah, frasa frekuensi yang baku. 'Hard ever' tidak mempunyai makna itu."
+   },
+   {
+    "q": "He was ___ asleep when the phone rang.",
+    "options": [
+     "nearly",
+     "near",
+     "near of",
+     "nearly of"
+    ],
+    "answer": 0,
+    "explain": "'Nearly asleep' berarti hampir tertidur, menerangkan tingkat keadaan. 'Near' menunjukkan kedekatan tempat atau waktu, bukan 'hampir' di sini."
+   },
+   {
+    "q": "The road is ___ closed for repairs.",
+    "options": [
+     "temporary",
+     "temporariness",
+     "temporarily",
+     "in temporary of"
+    ],
+    "answer": 2,
+    "explain": "Kata keterangan 'temporarily' menerangkan keadaan penutupan yang sementara. 'Temporary' kata sifat dan tidak menerangkan 'closed' di posisi ini."
+   },
+   {
+    "q": "In 'She is very proud of her son', 'very' shows ___.",
+    "options": [
+     "place",
+     "degree",
+     "time",
+     "reason"
+    ],
+    "answer": 1,
+    "explain": "'Very' memperkuat kata sifat 'proud', jadi menunjukkan tingkat. Ia tidak menjawab di mana, kapan, atau mengapa."
+   },
+   {
+    "q": "Which sentence has the correct adverb order?",
+    "options": [
+     "She goes usually to school by bus.",
+     "Usually she goes to school bus by.",
+     "She goes to school usually bus by.",
+     "She usually goes to school by bus."
+    ],
+    "answer": 3,
+    "explain": "Kata keterangan frekuensi 'usually' lazimnya sebelum kata kerja utama 'goes'. Pilihan lain memecah frasa 'by bus' atau menaruh 'usually' di posisi janggal."
+   },
+   {
+    "q": "He read the letter ___ before replying.",
+    "options": [
+     "twice carefully of",
+     "careful twice",
+     "twice careful",
+     "carefully twice"
+    ],
+    "answer": 3,
+    "explain": "Cara 'carefully' mendahului frekuensi 'twice' dalam susunan yang natural. 'Careful' kata sifat, bukan kata keterangan cara."
+   },
+   {
+    "q": "They met ___ .",
+    "options": [
+     "yesterday at the station of",
+     "at the station yesterday",
+     "at yesterday the station",
+     "the station yesterday at"
+    ],
+    "answer": 1,
+    "explain": "Keterangan tempat 'at the station' lazimnya mendahului keterangan waktu 'yesterday'. Pilihan lain merusak urutan frasa."
+   },
+   {
+    "q": "___ , the results were surprising.",
+    "options": [
+     "Surprisingly",
+     "Surprising of",
+     "In surprising",
+     "Surprise of"
+    ],
+    "answer": 0,
+    "explain": "'Surprisingly' adalah kata keterangan kalimat yang memberi komentar atas seluruh isi kalimat. Bentuk lain tidak dapat membuka kalimat seperti itu."
+   },
+   {
+    "q": "In 'Frankly, I do not agree', 'frankly' shows ___.",
+    "options": [
+     "place",
+     "frequency",
+     "the speaker's attitude",
+     "means"
+    ],
+    "answer": 2,
+    "explain": "'Frankly' menunjukkan sikap pembicara yang berbicara terus terang. Ia bukan keterangan tempat, frekuensi, atau alat."
+   },
+   {
+    "q": "He solved the problem ___ using a calculator.",
+    "options": [
+     "with of",
+     "without",
+     "by of",
+     "for of"
+    ],
+    "answer": 1,
+    "explain": "'Without using' berarti tanpa menggunakan kalkulator. Preposisi 'without' diikuti bentuk -ing untuk menyatakan ketiadaan cara atau alat."
+   },
+   {
+    "q": "She opened the door ___ turning the key slowly.",
+    "options": [
+     "with of",
+     "for of",
+     "in of",
+     "by"
+    ],
+    "answer": 3,
+    "explain": "'By turning the key' menunjukkan cara membuka pintu. Pola 'by + -ing' adalah keterangan cara atau sarana."
+   },
+   {
+    "q": "Which sentence is correct?",
+    "options": [
+     "On arrive home, she called her mother.",
+     "On arrived home, she called her mother.",
+     "On arriving home, she called her mother.",
+     "On arrival home she, called her mother."
+    ],
+    "answer": 2,
+    "explain": "'On arriving home' berarti sesudah tiba di rumah, memakai 'on' diikuti bentuk -ing. 'On arrive' dan 'on arrived' salah bentuk."
+   },
+   {
+    "q": "In 'After lunch, we continued the discussion', 'after lunch' shows ___.",
+    "options": [
+     "time",
+     "manner",
+     "purpose",
+     "degree"
+    ],
+    "answer": 0,
+    "explain": "'After lunch' menjawab kapan diskusi dilanjutkan. Frasa itu bukan cara, tujuan, atau tingkat."
+   },
+   {
+    "q": "He studied medicine ___ a doctor.",
+    "options": [
+     "for become",
+     "in order that become",
+     "so become",
+     "with the aim of becoming"
+    ],
+    "answer": 3,
+    "explain": "'With the aim of becoming' adalah frasa tujuan yang baku diikuti bentuk -ing. 'For become' salah karena 'for' tidak diikuti kata kerja dasar seperti itu."
+   },
+   {
+    "q": "She wore a jacket ___ the cold wind.",
+    "options": [
+     "despite",
+     "because of",
+     "although",
+     "in spite"
+    ],
+    "answer": 1,
+    "explain": "'Because of the cold wind' memberi alasan memakai jaket. 'Despite' dan 'in spite of' akan berarti jaket dipakai melawan angin sebagai pertentangan, dan 'although' butuh klausa."
+   },
+   {
+    "q": "She ___ drinks coffee in the morning.",
+    "options": [
+     "is always drink",
+     "always is drink",
+     "always",
+     "drinks always of"
+    ],
+    "answer": 2,
+    "explain": "Kata keterangan frekuensi 'always' diletakkan sebelum kata kerja utama 'drinks'. Posisi sesudah 'drinks' tanpa objek juga tidak natural dalam kalimat ini."
+   },
+   {
+    "q": "He ___ goes out at night; he prefers staying home.",
+    "options": [
+     "rare",
+     "rareness",
+     "rarely",
+     "rarely of"
+    ],
+    "answer": 2,
+    "explain": "Rarely berarti jarang dan menerangkan frekuensi kegiatan. Rare adalah kata sifat, sedangkan rareness adalah kata benda."
+   },
+   {
+    "q": "They have ___ finished their homework, so they can play now.",
+    "options": [
+     "still of",
+     "yet",
+     "already",
+     "ago"
+    ],
+    "answer": 2,
+    "explain": "Already dipakai dalam kalimat positif present perfect untuk sesuatu yang sudah selesai. Yet lazimnya dipakai dalam kalimat negatif atau pertanyaan."
+   },
+   {
+    "q": "Have you called your mother ___?",
+    "options": [
+     "already of",
+     "still of",
+     "yet",
+     "ago"
+    ],
+    "answer": 2,
+    "explain": "Yet di akhir pertanyaan menanyakan apakah sesuatu sudah terjadi sampai sekarang. Ago dipakai sesudah jangka waktu lampau, misalnya two days ago."
+   },
+   {
+    "q": "I have not received the package ___.",
+    "options": [
+     "already",
+     "yet",
+     "still",
+     "since"
+    ],
+    "answer": 1,
+    "explain": "Yet dipakai dalam kalimat negatif present perfect untuk hal yang belum terjadi. Already justru menandai hal yang sudah terjadi."
+   },
+   {
+    "q": "It is ___ raining, so take an umbrella.",
+    "options": [
+     "already of",
+     "yet of",
+     "ago",
+     "still"
+    ],
+    "answer": 3,
+    "explain": "Still menunjukkan hujan masih berlangsung sampai sekarang. Yet tidak dipakai seperti itu dalam kalimat positif ini."
+   },
+   {
+    "q": "She moved to Surabaya three years ___.",
+    "options": [
+     "ago",
+     "since",
+     "for",
+     "yet"
+    ],
+    "answer": 0,
+    "explain": "Ago diletakkan sesudah jangka waktu lampau seperti three years. Since harus diikuti titik awal waktu, bukan lama waktu."
+   },
+   {
+    "q": "We have known each other ___ elementary school.",
+    "options": [
+     "for",
+     "ago",
+     "since",
+     "until of"
+    ],
+    "answer": 2,
+    "explain": "Since diikuti titik awal, yaitu masa sekolah dasar. For diikuti durasi seperti ten years."
+   },
+   {
+    "q": "He has worked at this hospital ___ ten years.",
+    "options": [
+     "since",
+     "for",
+     "ago",
+     "at"
+    ],
+    "answer": 1,
+    "explain": "For diikuti lama waktu ten years. Since membutuhkan titik mulai seperti 2015."
+   },
+   {
+    "q": "The shop is ___ open; it closes at nine.",
+    "options": [
+     "yet",
+     "already of",
+     "lately of",
+     "still"
+    ],
+    "answer": 3,
+    "explain": "Still berarti masih dan menunjukkan keadaan yang berlanjut. Yet dalam kalimat positif seperti ini tidak tepat."
+   },
+   {
+    "q": "The coffee is ___ sweet for me to drink.",
+    "options": [
+     "too",
+     "enough",
+     "so as",
+     "very much"
+    ],
+    "answer": 0,
+    "explain": "Pola too + kata sifat + to menunjukkan tingkat berlebihan yang menghalangi tindakan. Enough diletakkan sesudah kata sifat dan berarti cukup."
+   },
+   {
+    "q": "We have ___ money to buy the tickets.",
+    "options": [
+     "too",
+     "so",
+     "enough",
+     "very"
+    ],
+    "answer": 2,
+    "explain": "Enough sebelum kata benda money berarti jumlahnya cukup untuk tujuan itu. Too sebelum kata benda tidak membentuk pola tujuan ini."
+   },
+   {
+    "q": "The film was ___ boring that several people left early.",
+    "options": [
+     "too",
+     "so",
+     "enough",
+     "such"
+    ],
+    "answer": 1,
+    "explain": "So + kata sifat + that menyatakan akibat dari tingkat sifat tersebut. Such dipakai sebelum frasa benda, misalnya such a boring film."
+   },
+   {
+    "q": "It was ___ a difficult exam that nobody finished on time.",
+    "options": [
+     "so",
+     "too",
+     "enough",
+     "such"
+    ],
+    "answer": 3,
+    "explain": "Such a + kata sifat + kata benda + that menyatakan akibat. So langsung diikuti kata sifat tanpa a dan kata benda."
+   },
+   {
+    "q": "He spoke ___ that everyone in the hall could hear him.",
+    "options": [
+     "so clearly",
+     "too clearly of",
+     "clear enough of",
+     "such clearly"
+    ],
+    "answer": 0,
+    "explain": "So clearly that menunjukkan cara berbicara beserta akibatnya. Such tidak dipakai sebelum kata keterangan seperti clearly."
+   },
+   {
+    "q": "She left home early ___ she would not miss the train.",
+    "options": [
+     "in order to",
+     "so as to",
+     "so that",
+     "for"
+    ],
+    "answer": 2,
+    "explain": "So that diikuti klausa lengkap she would not miss untuk tujuan. In order to dan so as to hanya diikuti kata kerja dasar."
+   },
+   {
+    "q": "He whispered ___ disturb the sleeping child.",
+    "options": [
+     "so that not",
+     "so as not to",
+     "in order that not",
+     "for not"
+    ],
+    "answer": 1,
+    "explain": "So as not to + kata kerja dasar menyatakan tujuan negatif. Bentuk dengan that membutuhkan subjek dan kata kerja lengkap."
+   },
+   {
+    "q": "The flight was delayed ___ the thick fog.",
+    "options": [
+     "because",
+     "although",
+     "so that",
+     "due to"
+    ],
+    "answer": 3,
+    "explain": "Due to diikuti frasa benda the thick fog dan menyatakan sebab. Because harus diikuti klausa, bukan frasa benda saja."
+   },
+   {
+    "q": "___ the traffic jam, we arrived at the office late.",
+    "options": [
+     "Owing to",
+     "Because",
+     "Although",
+     "So that"
+    ],
+    "answer": 0,
+    "explain": "Owing to + frasa benda menunjukkan penyebab keterlambatan. Although menunjukkan pertentangan dan membutuhkan klausa."
+   },
+   {
+    "q": "He forgot his umbrella. ___, he got wet in the rain.",
+    "options": [
+     "In spite of that",
+     "On purpose",
+     "As a result",
+     "In advance"
+    ],
+    "answer": 2,
+    "explain": "As a result menandai akibat dari lupa membawa payung. On purpose berarti sengaja, berlawanan dengan konteks kecelakaan kecil ini."
+   },
+   {
+    "q": "She answered all the questions ___ great detail.",
+    "options": [
+     "with of",
+     "in",
+     "by of",
+     "at of"
+    ],
+    "answer": 1,
+    "explain": "In great detail adalah frasa cara yang baku, artinya secara sangat rinci. Pilihan lain tidak membentuk ungkapan yang benar."
+   },
+   {
+    "q": "We met ___ at the bookstore; neither of us planned it.",
+    "options": [
+     "on purpose",
+     "in advance",
+     "at last of",
+     "by chance"
+    ],
+    "answer": 3,
+    "explain": "By chance berarti secara kebetulan, sesuai keterangan tidak direncanakan. On purpose justru berarti dengan sengaja."
+   },
+   {
+    "q": "He knocked the glass over ___ to make everyone laugh.",
+    "options": [
+     "on purpose",
+     "by chance",
+     "by accident of",
+     "in detail"
+    ],
+    "answer": 0,
+    "explain": "On purpose berarti sengaja, sesuai tujuan membuat orang tertawa. By chance berarti kebetulan dan bertentangan dengan tujuan itu."
+   },
+   {
+    "q": "Please book the tickets ___ because seats sell out quickly.",
+    "options": [
+     "at once of",
+     "by chance",
+     "in advance",
+     "on purpose"
+    ],
+    "answer": 2,
+    "explain": "In advance berarti sebelumnya atau jauh-jauh hari. Frasa itu cocok untuk pemesanan sebelum tiket habis."
+   },
+   {
+    "q": "When the alarm rang, everyone left the building ___.",
+    "options": [
+     "in advance",
+     "at once",
+     "by chance of",
+     "on purpose of"
+    ],
+    "answer": 1,
+    "explain": "At once berarti segera, sesuai reaksi terhadap alarm. In advance berarti sebelum waktu yang ditentukan."
+   },
+   {
+    "q": "She sings very ___.",
+    "options": [
+     "good",
+     "goodly",
+     "well of",
+     "well"
+    ],
+    "answer": 3,
+    "explain": "Well adalah kata keterangan yang menerangkan sings. Good adalah kata sifat untuk kata benda, misalnya a good singer."
+   },
+   {
+    "q": "The team played ___ and lost the match.",
+    "options": [
+     "badness",
+     "bad",
+     "badly",
+     "bad of"
+    ],
+    "answer": 2,
+    "explain": "Badly menerangkan cara bermain sebagai kata keterangan. Bad adalah kata sifat, misalnya a bad performance."
+   },
+   {
+    "q": "This train is very ___; it reaches the city in an hour.",
+    "options": [
+     "fastly",
+     "fastness",
+     "fast",
+     "fast of"
+    ],
+    "answer": 2,
+    "explain": "Fast dapat berfungsi sebagai kata sifat sesudah is dan juga kata keterangan. Fastly bukan bentuk baku."
+   },
+   {
+    "q": "He arrived ___ and waited outside the classroom.",
+    "options": [
+     "earlily",
+     "early",
+     "early of",
+     "earliness"
+    ],
+    "answer": 1,
+    "explain": "Early adalah kata keterangan waktu yang berarti lebih awal. Bentuk earlily tidak baku."
+   },
+   {
+    "q": "The newspaper is published ___.",
+    "options": [
+     "dayly",
+     "daily of",
+     "day",
+     "daily"
+    ],
+    "answer": 3,
+    "explain": "Daily dapat berfungsi sebagai kata keterangan yang berarti setiap hari. Day adalah kata benda dan tidak menerangkan published di sini."
+   },
+   {
+    "q": "Our new neighbour is very ___.",
+    "options": [
+     "friendly",
+     "friendlily",
+     "friendly of",
+     "friend"
+    ],
+    "answer": 0,
+    "explain": "Friendly berakhiran -ly tetapi berfungsi sebagai kata sifat sesudah is. Friend adalah kata benda, bukan sifat."
+   },
+   {
+    "q": "What a ___ dress she is wearing!",
+    "options": [
+     "lovelily",
+     "love of",
+     "lovely",
+     "lovely of"
+    ],
+    "answer": 2,
+    "explain": "Lovely adalah kata sifat berakhiran -ly yang menerangkan dress. Ia tidak berubah menjadi kata keterangan dengan tambahan -ly lagi."
+   },
+   {
+    "q": "He could ___ hear the speaker from the back row.",
+    "options": [
+     "hard",
+     "hardly",
+     "hardness",
+     "hard of"
+    ],
+    "answer": 1,
+    "explain": "Hardly berarti hampir tidak, sesuai kesulitan mendengar dari baris belakang. Hard berarti dengan keras atau giat dan tidak cocok di posisi ini."
+   },
+   {
+    "q": "Have you seen any good films ___?",
+    "options": [
+     "late",
+     "latest of",
+     "later of",
+     "lately"
+    ],
+    "answer": 3,
+    "explain": "Lately berarti akhir-akhir ini dan cocok dengan pertanyaan present perfect. Late berarti terlambat."
+   },
+   {
+    "q": "The work is ___ finished; only one page remains.",
+    "options": [
+     "nearly",
+     "near",
+     "near of",
+     "nearly of"
+    ],
+    "answer": 0,
+    "explain": "Nearly berarti hampir, menerangkan tingkat penyelesaian pekerjaan. Near menunjukkan kedekatan tempat atau waktu."
+   },
+   {
+    "q": "The professor is ___ respected by her students.",
+    "options": [
+     "high",
+     "height",
+     "highly",
+     "high of"
+    ],
+    "answer": 2,
+    "explain": "Highly respected berarti sangat dihormati dan menerangkan tingkat. High menunjukkan ketinggian fisik atau posisi."
+   },
+   {
+    "q": "She was ___ moved by the story.",
+    "options": [
+     "deep",
+     "deeply",
+     "depth",
+     "deep of"
+    ],
+    "answer": 1,
+    "explain": "Deeply moved berarti sangat tersentuh secara perasaan. Deep lebih lazim untuk kedalaman fisik."
+   },
+   {
+    "q": "You may speak ___ during the discussion.",
+    "options": [
+     "free of",
+     "freedom",
+     "freely",
+     "free of charge of"
+    ],
+    "answer": 2,
+    "explain": "Freely menerangkan cara berbicara, yaitu dengan bebas. Freedom adalah kata benda dan tidak menerangkan speak."
+   },
+   {
+    "q": "The manager will arrive ___; please wait a moment.",
+    "options": [
+     "shortly",
+     "short",
+     "shortness",
+     "short of"
+    ],
+    "answer": 0,
+    "explain": "Shortly berarti sebentar lagi. Short berarti pendek dan tidak menunjukkan waktu kedatangan."
+   },
+   {
+    "q": "Go ___ home after school; do not stop anywhere.",
+    "options": [
+     "direct of",
+     "direction",
+     "directly",
+     "directly of"
+    ],
+    "answer": 2,
+    "explain": "Directly di sini berarti langsung tanpa berhenti. Direction adalah kata benda yang berarti arah."
+   },
+   {
+    "q": "The students were ___ girls from the same village.",
+    "options": [
+     "most of",
+     "mostly",
+     "most",
+     "mostly of"
+    ],
+    "answer": 1,
+    "explain": "Mostly berarti sebagian besar dan menerangkan komposisi kelompok. Most sebelum kata benda membutuhkan struktur seperti most of the students."
+   },
+   {
+    "q": "He has ___ understood the lesson.",
+    "options": [
+     "yet of",
+     "ago",
+     "still of",
+     "already"
+    ],
+    "answer": 3,
+    "explain": "Already diletakkan di antara kata kerja bantu has dan kata kerja utama understood. Ago hanya untuk waktu lampau yang dihitung mundur."
+   },
+   {
+    "q": "The soup tastes ___ salty.",
+    "options": [
+     "rather",
+     "rather of",
+     "enough of",
+     "too of"
+    ],
+    "answer": 0,
+    "explain": "Rather memperkuat kata sifat salty dengan arti agak atau cukup terasa. Pilihan lain tidak membentuk frasa tingkat yang baku."
+   },
+   {
+    "q": "She is ___ ready to leave.",
+    "options": [
+     "almost of",
+     "near of",
+     "almost",
+     "hardly of"
+    ],
+    "answer": 2,
+    "explain": "Almost berarti hampir dan diletakkan sebelum kata sifat ready. Hardly berarti hampir tidak, maknanya berbeda."
+   },
+   {
+    "q": "He ___ passed the exam; his score was just above the minimum.",
+    "options": [
+     "bare",
+     "barely",
+     "bareness",
+     "bare of"
+    ],
+    "answer": 1,
+    "explain": "Barely berarti nyaris tidak lulus, sesuai skor yang hanya sedikit di atas batas. Bare adalah kata sifat yang berarti telanjang atau kosong."
+   },
+   {
+    "q": "___ , I think the plan is too risky.",
+    "options": [
+     "Frank speaking of",
+     "In frank of",
+     "Frankly of",
+     "Frankly speaking"
+    ],
+    "answer": 3,
+    "explain": "Frankly speaking adalah frasa keterangan kalimat yang menunjukkan sikap pembicara. Bentuk lain tidak baku sebagai pembuka kalimat."
+   },
+   {
+    "q": "He will ___ come to the party tonight.",
+    "options": [
+     "probably",
+     "probable",
+     "probability",
+     "probably of"
+    ],
+    "answer": 0,
+    "explain": "Probably adalah kata keterangan yang menunjukkan kemungkinan dan diletakkan sebelum kata kerja utama. Probable adalah kata sifat."
+   },
+   {
+    "q": "The cat jumped ___ the fence into the garden.",
+    "options": [
+     "over of",
+     "above of",
+     "over",
+     "across of"
+    ],
+    "answer": 2,
+    "explain": "Over the fence menunjukkan gerakan melewati pagar ke sisi lain. Above menunjukkan posisi lebih tinggi tanpa gerakan melewati."
+   },
+   {
+    "q": "She walked ___ the river and reached the other side.",
+    "options": [
+     "through of",
+     "across",
+     "along of",
+     "past of"
+    ],
+    "answer": 1,
+    "explain": "Across the river berarti menyeberang dari satu sisi ke sisi lain. Along berarti menyusuri tepian, bukan menyeberang."
+   },
+   {
+    "q": "We drove ___ a long tunnel.",
+    "options": [
+     "across of",
+     "over of",
+     "along of",
+     "through"
+    ],
+    "answer": 3,
+    "explain": "Through dipakai untuk melewati ruang tertutup seperti terowongan. Across dipakai untuk permukaan atau area terbuka."
+   },
+   {
+    "q": "They walked ___ the beach at sunset.",
+    "options": [
+     "across of",
+     "through of",
+     "along",
+     "into of"
+    ],
+    "answer": 2,
+    "explain": "Along the beach berarti menyusuri sepanjang pantai. Across the beach berarti menyeberangi pantai ke sisi lain."
+   },
+   {
+    "q": "He walked ___ me without saying hello.",
+    "options": [
+     "passed of",
+     "past of",
+     "past",
+     "by of"
+    ],
+    "answer": 2,
+    "explain": "Past sebagai preposisi berarti melewati seseorang. Passed adalah bentuk lampau kata kerja pass dan tidak cocok sesudah walked."
+   },
+   {
+    "q": "The children ran ___ the house when it started to rain.",
+    "options": [
+     "in to of",
+     "into",
+     "inside of",
+     "within of"
+    ],
+    "answer": 1,
+    "explain": "Into menunjukkan gerakan masuk ke dalam rumah. Inside menunjukkan posisi di dalam, bukan arah gerakan."
+   },
+   {
+    "q": "She took the keys ___ her bag.",
+    "options": [
+     "out from of",
+     "outside of",
+     "off of",
+     "out of"
+    ],
+    "answer": 3,
+    "explain": "Out of her bag menunjukkan gerakan mengeluarkan dari dalam tas. Outside berarti di luar dan tidak menunjukkan asal gerakan ini."
+   },
+   {
+    "q": "We usually have dinner ___ the evening.",
+    "options": [
+     "in",
+     "at",
+     "on",
+     "by"
+    ],
+    "answer": 0,
+    "explain": "Bagian hari seperti the evening memakai in. At dipakai untuk jam tertentu atau ungkapan tetap at night."
+   },
+   {
+    "q": "The course begins ___ Monday morning.",
+    "options": [
+     "in",
+     "at",
+     "on",
+     "by of"
+    ],
+    "answer": 2,
+    "explain": "Hari tertentu beserta pagi memakai on, misalnya on Monday morning. In dipakai untuk bulan, tahun, atau bagian hari tanpa nama hari."
+   },
+   {
+    "q": "She was born ___ June.",
+    "options": [
+     "on",
+     "in",
+     "at",
+     "by"
+    ],
+    "answer": 1,
+    "explain": "Bulan memakai preposisi in. On dipakai untuk tanggal atau hari tertentu."
+   },
+   {
+    "q": "___ finishing his homework, he watched television.",
+    "options": [
+     "After of",
+     "Before of",
+     "During of",
+     "After"
+    ],
+    "answer": 3,
+    "explain": "After + bentuk -ing menunjukkan urutan waktu sesudah pekerjaan selesai. During tidak diikuti finishing dalam pola ini."
+   },
+   {
+    "q": "While ___ to school, she listened to music.",
+    "options": [
+     "walking",
+     "walk",
+     "walked of",
+     "walks"
+    ],
+    "answer": 0,
+    "explain": "While dapat diikuti bentuk -ing bila subjeknya sama dengan subjek kalimat utama. Walk dan walks tidak cocok sesudah while dalam struktur ringkas ini."
+   },
+   {
+    "q": "___ hearing the news, he smiled with relief.",
+    "options": [
+     "In of",
+     "At of",
+     "On",
+     "By of"
+    ],
+    "answer": 2,
+    "explain": "On hearing berarti segera sesudah mendengar. Pola on + bentuk -ing menandai waktu yang langsung mengikuti peristiwa."
+   },
+   {
+    "q": "He wore gloves ___ protection against the cold.",
+    "options": [
+     "to protection of",
+     "for",
+     "so protection",
+     "because protection"
+    ],
+    "answer": 1,
+    "explain": "For + kata benda protection menunjukkan tujuan atau kegunaan. To harus diikuti kata kerja dasar bila menyatakan tujuan."
+   },
+   {
+    "q": "She studies every night ___ passing the entrance exam.",
+    "options": [
+     "with a view of pass",
+     "for pass",
+     "so pass",
+     "with a view to"
+    ],
+    "answer": 3,
+    "explain": "With a view to diikuti bentuk -ing passing dan menyatakan tujuan. For tidak diikuti kata kerja dasar pass dalam pola ini."
+   },
+   {
+    "q": "The room was ___ crowded that we could hardly move.",
+    "options": [
+     "so",
+     "such",
+     "too",
+     "enough"
+    ],
+    "answer": 0,
+    "explain": "So crowded that menyatakan tingkat kepadatan beserta akibatnya. Such membutuhkan frasa benda sesudahnya."
+   },
+   {
+    "q": "The ladder is not long ___ to reach the roof.",
+    "options": [
+     "too",
+     "so",
+     "enough",
+     "very"
+    ],
+    "answer": 2,
+    "explain": "Enough diletakkan sesudah kata sifat long dalam pola cukup untuk melakukan sesuatu. Too long to reach justru berarti terlalu panjang sehingga tidak bisa."
+   },
+   {
+    "q": "He is strong ___ to lift the box alone.",
+    "options": [
+     "too",
+     "enough",
+     "so as",
+     "such"
+    ],
+    "answer": 1,
+    "explain": "Strong enough to berarti cukup kuat untuk mengangkat. Too strong to lift akan berarti kekuatan berlebih yang menghalangi, tidak masuk akal di konteks ini."
+   },
+   {
+    "q": "The instructions were ___ clear that everyone understood them.",
+    "options": [
+     "such",
+     "too",
+     "enough of",
+     "so"
+    ],
+    "answer": 3,
+    "explain": "So clear that menghubungkan tingkat kejelasan dengan akibatnya. Such dipakai sebelum frasa benda, bukan langsung sebelum kata sifat saja."
+   },
+   {
+    "q": "She turned off her phone ___ be disturbed during the exam.",
+    "options": [
+     "so as not to",
+     "so that not",
+     "in order that not",
+     "for not"
+    ],
+    "answer": 0,
+    "explain": "So as not to + kata kerja dasar menyatakan tujuan menghindari gangguan. Pilihan dengan that membutuhkan klausa lengkap."
+   },
+   {
+    "q": "He apologised ___ hurting her feelings.",
+    "options": [
+     "to hurt of",
+     "because hurt of",
+     "for",
+     "so hurt"
+    ],
+    "answer": 2,
+    "explain": "For + bentuk -ing hurting menyatakan alasan permintaan maaf. Because harus diikuti klausa lengkap."
+   },
+   {
+    "q": "The match was cancelled ___ the heavy snow.",
+    "options": [
+     "because",
+     "because of",
+     "although",
+     "despite of"
+    ],
+    "answer": 1,
+    "explain": "Because of diikuti frasa benda the heavy snow sebagai sebab pembatalan. Despite menunjukkan pertentangan, bukan sebab."
+   },
+   {
+    "q": "He succeeded ___ his lack of experience.",
+    "options": [
+     "because of",
+     "due to",
+     "owing to",
+     "despite"
+    ],
+    "answer": 3,
+    "explain": "Despite menunjukkan pertentangan antara kurang pengalaman dan keberhasilan. Because of dan due to akan menjadikan kurang pengalaman sebagai penyebab keberhasilan."
+   },
+   {
+    "q": "She read the contract ___ before signing it.",
+    "options": [
+     "carefully",
+     "careful",
+     "carefulness",
+     "careful of"
+    ],
+    "answer": 0,
+    "explain": "Carefully adalah kata keterangan cara yang menerangkan read. Careful adalah kata sifat untuk kata benda."
+   },
+   {
+    "q": "Please write your name ___ the top of the page.",
+    "options": [
+     "in of",
+     "on of",
+     "at",
+     "to of"
+    ],
+    "answer": 2,
+    "explain": "At the top of the page adalah frasa tempat yang baku. Pilihan lain tidak membentuk ungkapan posisi tersebut."
+   },
+   {
+    "q": "He waited ___ the bus stop for twenty minutes.",
+    "options": [
+     "in of",
+     "at",
+     "on of",
+     "to of"
+    ],
+    "answer": 1,
+    "explain": "At the bus stop menunjukkan titik tempat menunggu. Frasa itu berfungsi sebagai keterangan tempat."
+   },
+   {
+    "q": "She will meet us ___ the library after class.",
+    "options": [
+     "outside of of",
+     "out of side",
+     "besides of",
+     "outside"
+    ],
+    "answer": 3,
+    "explain": "Outside the library menunjukkan tempat pertemuan di luar perpustakaan. Besides berarti selain itu, bukan posisi."
+   },
+   {
+    "q": "He finished the race ___ second place.",
+    "options": [
+     "in",
+     "at of",
+     "on of",
+     "by of"
+    ],
+    "answer": 0,
+    "explain": "In second place adalah frasa hasil atau posisi yang baku. At dan on tidak dipakai dalam ungkapan peringkat ini."
+   }
+  ]
+ }
+}

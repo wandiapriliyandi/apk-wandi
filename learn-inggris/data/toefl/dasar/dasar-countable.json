@@ -1,0 +1,1724 @@
+{
+ "id": "dasar-countable",
+ "section": "Grammar Dasar",
+ "title": "Countable & Uncountable Nouns",
+ "subtitle": "Benda yang bisa dihitung dan yang tidak",
+ "minutes": 20,
+ "lesson": {
+  "intro": "Countable bisa dihitung satu-satu, uncountable tidak. Ini menentukan many/much, few/little, dan kata kerja.",
+  "points": [
+   {
+    "h": "Countable bisa jamak",
+    "body": "Punya bentuk jamak, bisa memakai a/an dan angka.",
+    "example": "three books, a student"
+   },
+   {
+    "h": "Uncountable tanpa jamak",
+    "body": "Tidak dijamakkan dan tidak memakai a/an langsung.",
+    "example": "information, advice, furniture"
+   },
+   {
+    "h": "Many/much dan few/little",
+    "body": "Many/few untuk countable jamak; much/little untuk uncountable.",
+    "example": "many questions, much time, few students, little water"
+   },
+   {
+    "h": "Satuan penghitung",
+    "body": "Hitung uncountable dengan piece, cup, bottle, sheet.",
+    "example": "a piece of advice, two cups of tea"
+   },
+   {
+    "h": "Kata kerja",
+    "body": "Uncountable dianggap tunggal.",
+    "example": "The information is clear. = Informasinya jelas."
+   }
+  ],
+  "tips": [
+   "Uji dengan angka three.",
+   "Hafalkan information, evidence, research, advice, furniture.",
+   "Pakai satuan untuk menghitung uncountable."
+  ],
+  "comparisons": [
+   {
+    "title": "Countable vs uncountable",
+    "left": "three books, a student = bisa dihitung",
+    "right": "information, advice = tidak dihitung langsung",
+    "note": "Countable bisa jamak dan memakai a/an; uncountable tidak. An advice dan informations selalu salah."
+   },
+   {
+    "title": "many vs much",
+    "left": "many students = banyak siswa",
+    "right": "much time = banyak waktu",
+    "note": "Many untuk countable jamak, much untuk uncountable. Tertukar adalah kesalahan penanda jenis kata benda."
+   },
+   {
+    "title": "few vs a few",
+    "left": "few students came = hanya sedikit, terkesan kurang",
+    "right": "a few students came = beberapa siswa datang, netral",
+    "note": "Few bernada negatif atau kurang; a few berarti ada beberapa. Maknanya berlawanan rasa meski sama-sama sedikit."
+   },
+   {
+    "title": "little vs a little",
+    "left": "little water left = air hampir habis",
+    "right": "a little water left = masih ada sedikit air",
+    "note": "Little menekankan kekurangan; a little menekankan masih ada. Tertukar membalik kabar baik dan buruk."
+   }
+  ]
+ },
+ "test": {
+  "kind": "mcq",
+  "instructions": "Pilih jawaban yang paling tepat. Soal tersusun dalam paket 10 soal bertingkat dari mudah ke sulit; kunci dan penjelasan tampil sesudah menjawab.",
+  "questions": [
+   {
+    "q": "How ___ students are there in total?",
+    "options": [
+     "much",
+     "many",
+     "little",
+     "a"
+    ],
+    "answer": 1,
+    "explain": "Students countable jamak, jadi many. Bedanya, countable bisa dijamakkan dan memakai many/few, sedangkan uncountable tidak bisa dijamakkan dan memakai much/little; pengecoh terdekat salah karena memperlakukan kata ini sebagai jenis yang berlawanan."
+   },
+   {
+    "q": "How ___ books are there in total?",
+    "options": [
+     "much",
+     "little",
+     "many",
+     "a"
+    ],
+    "answer": 2,
+    "explain": "Books countable jamak, jadi many. Bedanya, countable bisa dijamakkan dan memakai many/few, sedangkan uncountable tidak bisa dijamakkan dan memakai much/little; pengecoh terdekat salah karena memperlakukan kata ini sebagai jenis yang berlawanan."
+   },
+   {
+    "q": "How ___ chairs are there in total?",
+    "options": [
+     "many",
+     "much",
+     "little",
+     "a"
+    ],
+    "answer": 0,
+    "explain": "Chairs countable jamak, jadi many. Bedanya, countable bisa dijamakkan dan memakai many/few, sedangkan uncountable tidak bisa dijamakkan dan memakai much/little; pengecoh terdekat salah karena memperlakukan kata ini sebagai jenis yang berlawanan."
+   },
+   {
+    "q": "How ___ applicants are there in total?",
+    "options": [
+     "much",
+     "little",
+     "a",
+     "many"
+    ],
+    "answer": 3,
+    "explain": "Applicants countable jamak, jadi many. Bedanya, countable bisa dijamakkan dan memakai many/few, sedangkan uncountable tidak bisa dijamakkan dan memakai much/little; pengecoh terdekat salah karena memperlakukan kata ini sebagai jenis yang berlawanan."
+   },
+   {
+    "q": "How ___ questions are there in total?",
+    "options": [
+     "much",
+     "little",
+     "many",
+     "a"
+    ],
+    "answer": 2,
+    "explain": "Questions countable jamak, jadi many. Bedanya, countable bisa dijamakkan dan memakai many/few, sedangkan uncountable tidak bisa dijamakkan dan memakai much/little; pengecoh terdekat salah karena memperlakukan kata ini sebagai jenis yang berlawanan."
+   },
+   {
+    "q": "How ___ cars are there in total?",
+    "options": [
+     "much",
+     "many",
+     "little",
+     "a"
+    ],
+    "answer": 1,
+    "explain": "Cars countable jamak, jadi many. Bedanya, countable bisa dijamakkan dan memakai many/few, sedangkan uncountable tidak bisa dijamakkan dan memakai much/little; pengecoh terdekat salah karena memperlakukan kata ini sebagai jenis yang berlawanan."
+   },
+   {
+    "q": "How ___ teachers are there in total?",
+    "options": [
+     "much",
+     "little",
+     "a",
+     "many"
+    ],
+    "answer": 3,
+    "explain": "Teachers countable jamak, jadi many. Bedanya, countable bisa dijamakkan dan memakai many/few, sedangkan uncountable tidak bisa dijamakkan dan memakai much/little; pengecoh terdekat salah karena memperlakukan kata ini sebagai jenis yang berlawanan."
+   },
+   {
+    "q": "How ___ ideas are there in total?",
+    "options": [
+     "many",
+     "much",
+     "little",
+     "a"
+    ],
+    "answer": 0,
+    "explain": "Ideas countable jamak, jadi many. Bedanya, countable bisa dijamakkan dan memakai many/few, sedangkan uncountable tidak bisa dijamakkan dan memakai much/little; pengecoh terdekat salah karena memperlakukan kata ini sebagai jenis yang berlawanan."
+   },
+   {
+    "q": "How ___ eggs are there in total?",
+    "options": [
+     "much",
+     "little",
+     "a",
+     "many"
+    ],
+    "answer": 3,
+    "explain": "Eggs countable jamak, jadi many. Bedanya, countable bisa dijamakkan dan memakai many/few, sedangkan uncountable tidak bisa dijamakkan dan memakai much/little; pengecoh terdekat salah karena memperlakukan kata ini sebagai jenis yang berlawanan."
+   },
+   {
+    "q": "How ___ apples are there in total?",
+    "options": [
+     "much",
+     "many",
+     "little",
+     "a"
+    ],
+    "answer": 1,
+    "explain": "Apples countable jamak, jadi many. Bedanya, countable bisa dijamakkan dan memakai many/few, sedangkan uncountable tidak bisa dijamakkan dan memakai much/little; pengecoh terdekat salah karena memperlakukan kata ini sebagai jenis yang berlawanan."
+   },
+   {
+    "q": "How ___ time do we need?",
+    "options": [
+     "many",
+     "much",
+     "few",
+     "an"
+    ],
+    "answer": 1,
+    "explain": "Time uncountable, jadi much. Bedanya, countable bisa dijamakkan dan memakai many/few, sedangkan uncountable tidak bisa dijamakkan dan memakai much/little; pengecoh terdekat salah karena memperlakukan kata ini sebagai jenis yang berlawanan."
+   },
+   {
+    "q": "How ___ water do we need?",
+    "options": [
+     "many",
+     "few",
+     "much",
+     "an"
+    ],
+    "answer": 2,
+    "explain": "Water uncountable, jadi much. Bedanya, countable bisa dijamakkan dan memakai many/few, sedangkan uncountable tidak bisa dijamakkan dan memakai much/little; pengecoh terdekat salah karena memperlakukan kata ini sebagai jenis yang berlawanan."
+   },
+   {
+    "q": "How ___ information do we need?",
+    "options": [
+     "much",
+     "many",
+     "few",
+     "an"
+    ],
+    "answer": 0,
+    "explain": "Information uncountable, jadi much. Bedanya, countable bisa dijamakkan dan memakai many/few, sedangkan uncountable tidak bisa dijamakkan dan memakai much/little; pengecoh terdekat salah karena memperlakukan kata ini sebagai jenis yang berlawanan."
+   },
+   {
+    "q": "How ___ advice do we need?",
+    "options": [
+     "many",
+     "few",
+     "an",
+     "much"
+    ],
+    "answer": 3,
+    "explain": "Advice uncountable, jadi much. Bedanya, countable bisa dijamakkan dan memakai many/few, sedangkan uncountable tidak bisa dijamakkan dan memakai much/little; pengecoh terdekat salah karena memperlakukan kata ini sebagai jenis yang berlawanan."
+   },
+   {
+    "q": "How ___ furniture do we need?",
+    "options": [
+     "many",
+     "few",
+     "much",
+     "an"
+    ],
+    "answer": 2,
+    "explain": "Furniture uncountable, jadi much. Bedanya, countable bisa dijamakkan dan memakai many/few, sedangkan uncountable tidak bisa dijamakkan dan memakai much/little; pengecoh terdekat salah karena memperlakukan kata ini sebagai jenis yang berlawanan."
+   },
+   {
+    "q": "How ___ rice do we need?",
+    "options": [
+     "many",
+     "much",
+     "few",
+     "an"
+    ],
+    "answer": 1,
+    "explain": "Rice uncountable, jadi much. Bedanya, countable bisa dijamakkan dan memakai many/few, sedangkan uncountable tidak bisa dijamakkan dan memakai much/little; pengecoh terdekat salah karena memperlakukan kata ini sebagai jenis yang berlawanan."
+   },
+   {
+    "q": "How ___ sugar do we need?",
+    "options": [
+     "many",
+     "few",
+     "an",
+     "much"
+    ],
+    "answer": 3,
+    "explain": "Sugar uncountable, jadi much. Bedanya, countable bisa dijamakkan dan memakai many/few, sedangkan uncountable tidak bisa dijamakkan dan memakai much/little; pengecoh terdekat salah karena memperlakukan kata ini sebagai jenis yang berlawanan."
+   },
+   {
+    "q": "How ___ energy do we need?",
+    "options": [
+     "much",
+     "many",
+     "few",
+     "an"
+    ],
+    "answer": 0,
+    "explain": "Energy uncountable, jadi much. Bedanya, countable bisa dijamakkan dan memakai many/few, sedangkan uncountable tidak bisa dijamakkan dan memakai much/little; pengecoh terdekat salah karena memperlakukan kata ini sebagai jenis yang berlawanan."
+   },
+   {
+    "q": "How ___ knowledge do we need?",
+    "options": [
+     "many",
+     "few",
+     "an",
+     "much"
+    ],
+    "answer": 3,
+    "explain": "Knowledge uncountable, jadi much. Bedanya, countable bisa dijamakkan dan memakai many/few, sedangkan uncountable tidak bisa dijamakkan dan memakai much/little; pengecoh terdekat salah karena memperlakukan kata ini sebagai jenis yang berlawanan."
+   },
+   {
+    "q": "How ___ traffic do we need?",
+    "options": [
+     "many",
+     "much",
+     "few",
+     "an"
+    ],
+    "answer": 1,
+    "explain": "Traffic uncountable, jadi much. Bedanya, countable bisa dijamakkan dan memakai many/few, sedangkan uncountable tidak bisa dijamakkan dan memakai much/little; pengecoh terdekat salah karena memperlakukan kata ini sebagai jenis yang berlawanan."
+   },
+   {
+    "q": "Only a few ___ were mentioned at the seminar.",
+    "options": [
+     "time",
+     "students",
+     "much",
+     "little"
+    ],
+    "answer": 1,
+    "explain": "Few dipakai dengan countable jamak students. Bedanya, countable bisa dijamakkan dan memakai many/few, sedangkan uncountable tidak bisa dijamakkan dan memakai much/little; pengecoh terdekat salah karena memperlakukan kata ini sebagai jenis yang berlawanan."
+   },
+   {
+    "q": "Only a few ___ were mentioned in the library.",
+    "options": [
+     "water",
+     "much",
+     "books",
+     "little"
+    ],
+    "answer": 2,
+    "explain": "Few dipakai dengan countable jamak books. Bedanya, countable bisa dijamakkan dan memakai many/few, sedangkan uncountable tidak bisa dijamakkan dan memakai much/little; pengecoh terdekat salah karena memperlakukan kata ini sebagai jenis yang berlawanan."
+   },
+   {
+    "q": "Only a few ___ were mentioned for the trip.",
+    "options": [
+     "chairs",
+     "information",
+     "much",
+     "little"
+    ],
+    "answer": 0,
+    "explain": "Few dipakai dengan countable jamak chairs. Bedanya, countable bisa dijamakkan dan memakai many/few, sedangkan uncountable tidak bisa dijamakkan dan memakai much/little; pengecoh terdekat salah karena memperlakukan kata ini sebagai jenis yang berlawanan."
+   },
+   {
+    "q": "Only a few ___ were mentioned in the basket.",
+    "options": [
+     "advice",
+     "much",
+     "little",
+     "applicants"
+    ],
+    "answer": 3,
+    "explain": "Few dipakai dengan countable jamak applicants. Bedanya, countable bisa dijamakkan dan memakai many/few, sedangkan uncountable tidak bisa dijamakkan dan memakai much/little; pengecoh terdekat salah karena memperlakukan kata ini sebagai jenis yang berlawanan."
+   },
+   {
+    "q": "Only a few ___ were mentioned at the market.",
+    "options": [
+     "furniture",
+     "much",
+     "questions",
+     "little"
+    ],
+    "answer": 2,
+    "explain": "Few dipakai dengan countable jamak questions. Bedanya, countable bisa dijamakkan dan memakai many/few, sedangkan uncountable tidak bisa dijamakkan dan memakai much/little; pengecoh terdekat salah karena memperlakukan kata ini sebagai jenis yang berlawanan."
+   },
+   {
+    "q": "Only a few ___ were mentioned in the classroom.",
+    "options": [
+     "rice",
+     "cars",
+     "much",
+     "little"
+    ],
+    "answer": 1,
+    "explain": "Few dipakai dengan countable jamak cars. Bedanya, countable bisa dijamakkan dan memakai many/few, sedangkan uncountable tidak bisa dijamakkan dan memakai much/little; pengecoh terdekat salah karena memperlakukan kata ini sebagai jenis yang berlawanan."
+   },
+   {
+    "q": "Only a few ___ were mentioned for breakfast.",
+    "options": [
+     "sugar",
+     "much",
+     "little",
+     "teachers"
+    ],
+    "answer": 3,
+    "explain": "Few dipakai dengan countable jamak teachers. Bedanya, countable bisa dijamakkan dan memakai many/few, sedangkan uncountable tidak bisa dijamakkan dan memakai much/little; pengecoh terdekat salah karena memperlakukan kata ini sebagai jenis yang berlawanan."
+   },
+   {
+    "q": "Only a few ___ were mentioned on the list.",
+    "options": [
+     "ideas",
+     "energy",
+     "much",
+     "little"
+    ],
+    "answer": 0,
+    "explain": "Few dipakai dengan countable jamak ideas. Bedanya, countable bisa dijamakkan dan memakai many/few, sedangkan uncountable tidak bisa dijamakkan dan memakai much/little; pengecoh terdekat salah karena memperlakukan kata ini sebagai jenis yang berlawanan."
+   },
+   {
+    "q": "Only a few ___ were mentioned in the garden.",
+    "options": [
+     "knowledge",
+     "much",
+     "little",
+     "eggs"
+    ],
+    "answer": 3,
+    "explain": "Few dipakai dengan countable jamak eggs. Bedanya, countable bisa dijamakkan dan memakai many/few, sedangkan uncountable tidak bisa dijamakkan dan memakai much/little; pengecoh terdekat salah karena memperlakukan kata ini sebagai jenis yang berlawanan."
+   },
+   {
+    "q": "Only a few ___ were mentioned at the office.",
+    "options": [
+     "traffic",
+     "apples",
+     "much",
+     "little"
+    ],
+    "answer": 1,
+    "explain": "Few dipakai dengan countable jamak apples. Bedanya, countable bisa dijamakkan dan memakai many/few, sedangkan uncountable tidak bisa dijamakkan dan memakai much/little; pengecoh terdekat salah karena memperlakukan kata ini sebagai jenis yang berlawanan."
+   },
+   {
+    "q": "There is little ___ for the journey.",
+    "options": [
+     "students",
+     "time",
+     "many",
+     "few"
+    ],
+    "answer": 1,
+    "explain": "Little dipakai dengan uncountable time. Bedanya, countable bisa dijamakkan dan memakai many/few, sedangkan uncountable tidak bisa dijamakkan dan memakai much/little; pengecoh terdekat salah karena memperlakukan kata ini sebagai jenis yang berlawanan."
+   },
+   {
+    "q": "There is little ___ in the bottle.",
+    "options": [
+     "books",
+     "many",
+     "water",
+     "few"
+    ],
+    "answer": 2,
+    "explain": "Little dipakai dengan uncountable water. Bedanya, countable bisa dijamakkan dan memakai many/few, sedangkan uncountable tidak bisa dijamakkan dan memakai much/little; pengecoh terdekat salah karena memperlakukan kata ini sebagai jenis yang berlawanan."
+   },
+   {
+    "q": "There is little ___ in the report.",
+    "options": [
+     "information",
+     "chairs",
+     "many",
+     "few"
+    ],
+    "answer": 0,
+    "explain": "Little dipakai dengan uncountable information. Bedanya, countable bisa dijamakkan dan memakai many/few, sedangkan uncountable tidak bisa dijamakkan dan memakai much/little; pengecoh terdekat salah karena memperlakukan kata ini sebagai jenis yang berlawanan."
+   },
+   {
+    "q": "There is little ___ from the teacher.",
+    "options": [
+     "applicants",
+     "many",
+     "few",
+     "advice"
+    ],
+    "answer": 3,
+    "explain": "Little dipakai dengan uncountable advice. Bedanya, countable bisa dijamakkan dan memakai many/few, sedangkan uncountable tidak bisa dijamakkan dan memakai much/little; pengecoh terdekat salah karena memperlakukan kata ini sebagai jenis yang berlawanan."
+   },
+   {
+    "q": "There is little ___ in the room.",
+    "options": [
+     "questions",
+     "many",
+     "furniture",
+     "few"
+    ],
+    "answer": 2,
+    "explain": "Little dipakai dengan uncountable furniture. Bedanya, countable bisa dijamakkan dan memakai many/few, sedangkan uncountable tidak bisa dijamakkan dan memakai much/little; pengecoh terdekat salah karena memperlakukan kata ini sebagai jenis yang berlawanan."
+   },
+   {
+    "q": "There is little ___ in the kitchen.",
+    "options": [
+     "cars",
+     "rice",
+     "many",
+     "few"
+    ],
+    "answer": 1,
+    "explain": "Little dipakai dengan uncountable rice. Bedanya, countable bisa dijamakkan dan memakai many/few, sedangkan uncountable tidak bisa dijamakkan dan memakai much/little; pengecoh terdekat salah karena memperlakukan kata ini sebagai jenis yang berlawanan."
+   },
+   {
+    "q": "There is little ___ for cooking.",
+    "options": [
+     "teachers",
+     "many",
+     "few",
+     "sugar"
+    ],
+    "answer": 3,
+    "explain": "Little dipakai dengan uncountable sugar. Bedanya, countable bisa dijamakkan dan memakai many/few, sedangkan uncountable tidak bisa dijamakkan dan memakai much/little; pengecoh terdekat salah karena memperlakukan kata ini sebagai jenis yang berlawanan."
+   },
+   {
+    "q": "There is little ___ in the battery.",
+    "options": [
+     "energy",
+     "ideas",
+     "many",
+     "few"
+    ],
+    "answer": 0,
+    "explain": "Little dipakai dengan uncountable energy. Bedanya, countable bisa dijamakkan dan memakai many/few, sedangkan uncountable tidak bisa dijamakkan dan memakai much/little; pengecoh terdekat salah karena memperlakukan kata ini sebagai jenis yang berlawanan."
+   },
+   {
+    "q": "There is little ___ about the topic.",
+    "options": [
+     "eggs",
+     "many",
+     "few",
+     "knowledge"
+    ],
+    "answer": 3,
+    "explain": "Little dipakai dengan uncountable knowledge. Bedanya, countable bisa dijamakkan dan memakai many/few, sedangkan uncountable tidak bisa dijamakkan dan memakai much/little; pengecoh terdekat salah karena memperlakukan kata ini sebagai jenis yang berlawanan."
+   },
+   {
+    "q": "There is little ___ on the road.",
+    "options": [
+     "apples",
+     "traffic",
+     "many",
+     "few"
+    ],
+    "answer": 1,
+    "explain": "Little dipakai dengan uncountable traffic. Bedanya, countable bisa dijamakkan dan memakai many/few, sedangkan uncountable tidak bisa dijamakkan dan memakai much/little; pengecoh terdekat salah karena memperlakukan kata ini sebagai jenis yang berlawanan."
+   },
+   {
+    "q": "The information ___ correct.",
+    "options": [
+     "are",
+     "is",
+     "were",
+     "have"
+    ],
+    "answer": 1,
+    "explain": "Information tunggal. Bedanya, countable bisa dijamakkan dan memakai many/few, sedangkan uncountable tidak bisa dijamakkan dan memakai much/little; pengecoh terdekat salah karena memperlakukan kata ini sebagai jenis yang berlawanan."
+   },
+   {
+    "q": "The evidence ___ strong.",
+    "options": [
+     "are",
+     "were",
+     "is",
+     "have"
+    ],
+    "answer": 2,
+    "explain": "Evidence uncountable tunggal. Bedanya, countable bisa dijamakkan dan memakai many/few, sedangkan uncountable tidak bisa dijamakkan dan memakai much/little; pengecoh terdekat salah karena memperlakukan kata ini sebagai jenis yang berlawanan."
+   },
+   {
+    "q": "The furniture ___ old.",
+    "options": [
+     "is",
+     "are",
+     "were",
+     "have"
+    ],
+    "answer": 0,
+    "explain": "Furniture uncountable tunggal. Bedanya, countable bisa dijamakkan dan memakai many/few, sedangkan uncountable tidak bisa dijamakkan dan memakai much/little; pengecoh terdekat salah karena memperlakukan kata ini sebagai jenis yang berlawanan."
+   },
+   {
+    "q": "The news ___ surprising.",
+    "options": [
+     "were",
+     "are",
+     "have",
+     "was"
+    ],
+    "answer": 3,
+    "explain": "News tunggal meski berakhiran s. Bedanya, countable bisa dijamakkan dan memakai many/few, sedangkan uncountable tidak bisa dijamakkan dan memakai much/little; pengecoh terdekat salah karena memperlakukan kata ini sebagai jenis yang berlawanan."
+   },
+   {
+    "q": "She gave me a piece of ___.",
+    "options": [
+     "advices",
+     "many",
+     "advice",
+     "few"
+    ],
+    "answer": 2,
+    "explain": "Advice dihitung dengan piece. Bedanya, countable bisa dijamakkan dan memakai many/few, sedangkan uncountable tidak bisa dijamakkan dan memakai much/little; pengecoh terdekat salah karena memperlakukan kata ini sebagai jenis yang berlawanan."
+   },
+   {
+    "q": "He drank two cups of ___.",
+    "options": [
+     "teas",
+     "tea",
+     "many",
+     "few"
+    ],
+    "answer": 1,
+    "explain": "Tea uncountable, dihitung dengan cups. Bedanya, countable bisa dijamakkan dan memakai many/few, sedangkan uncountable tidak bisa dijamakkan dan memakai much/little; pengecoh terdekat salah karena memperlakukan kata ini sebagai jenis yang berlawanan."
+   },
+   {
+    "q": "Each ___ has a number.",
+    "options": [
+     "students",
+     "information",
+     "advice",
+     "student"
+    ],
+    "answer": 3,
+    "explain": "Each diikuti countable tunggal. Bedanya, countable bisa dijamakkan dan memakai many/few, sedangkan uncountable tidak bisa dijamakkan dan memakai much/little; pengecoh terdekat salah karena memperlakukan kata ini sebagai jenis yang berlawanan."
+   },
+   {
+    "q": "There are fewer ___ this year.",
+    "options": [
+     "applicants",
+     "traffic",
+     "rain",
+     "work"
+    ],
+    "answer": 0,
+    "explain": "Fewer untuk countable jamak. Bedanya, countable bisa dijamakkan dan memakai many/few, sedangkan uncountable tidak bisa dijamakkan dan memakai much/little; pengecoh terdekat salah karena memperlakukan kata ini sebagai jenis yang berlawanan."
+   },
+   {
+    "q": "Less ___ is wasted now.",
+    "options": [
+     "students",
+     "books",
+     "cars",
+     "energy"
+    ],
+    "answer": 3,
+    "explain": "Less untuk uncountable. Bedanya, countable bisa dijamakkan dan memakai many/few, sedangkan uncountable tidak bisa dijamakkan dan memakai much/little; pengecoh terdekat salah karena memperlakukan kata ini sebagai jenis yang berlawanan."
+   },
+   {
+    "q": "We need new ___ for the lab.",
+    "options": [
+     "equipments",
+     "equipment",
+     "many",
+     "an"
+    ],
+    "answer": 1,
+    "explain": "Equipment uncountable, tanpa a/many. Bedanya, countable bisa dijamakkan dan memakai many/few, sedangkan uncountable tidak bisa dijamakkan dan memakai much/little; pengecoh terdekat salah karena memperlakukan kata ini sebagai jenis yang berlawanan."
+   },
+   {
+    "q": "We do not have ___ chairs for everyone in the hall.",
+    "options": [
+     "a few of",
+     "much",
+     "enough",
+     "many enough"
+    ],
+    "answer": 2,
+    "explain": "Enough diletakkan sebelum kata benda dan berarti cukup, jadi enough chairs benar. Much hanya untuk uncountable, sedangkan many enough salah urutan karena enough mengikuti adjective, bukan mendahului many."
+   },
+   {
+    "q": "There is not ___ milk left in the fridge.",
+    "options": [
+     "several",
+     "a few",
+     "many",
+     "much"
+    ],
+    "answer": 3,
+    "explain": "Milk adalah uncountable sehingga memakai much dalam kalimat negatif. Many, a few, dan several hanya untuk countable jamak seperti bottles of milk."
+   },
+   {
+    "q": "Are there ___ questions about the new schedule?",
+    "options": [
+     "any",
+     "little",
+     "a little",
+     "much"
+    ],
+    "answer": 0,
+    "explain": "Questions countable jamak dan kalimat tanya netral memakai any. Much dan a little untuk uncountable, sedangkan little berarti sedikit dan hampir tidak ada."
+   },
+   {
+    "q": "She bought ___ bread at the bakery this morning.",
+    "options": [
+     "few",
+     "some",
+     "many",
+     "a"
+    ],
+    "answer": 1,
+    "explain": "Bread uncountable, jadi some bread benar untuk jumlah yang tidak disebut. A hanya untuk countable tunggal, many dan few untuk countable jamak."
+   },
+   {
+    "q": "He gave me ___ useful advice before the interview.",
+    "options": [
+     "many",
+     "few",
+     "some",
+     "an"
+    ],
+    "answer": 2,
+    "explain": "Advice uncountable dan tidak memakai an walaupun bunyi awalnya vokal. Some advice benar; many dan few menuntut kata benda jamak yang bisa dihitung."
+   },
+   {
+    "q": "The report contains a large ___ of data about rainfall.",
+    "options": [
+     "number",
+     "many",
+     "few",
+     "amount"
+    ],
+    "answer": 3,
+    "explain": "Data dalam konteks jumlah keseluruhan diperlakukan sebagai uncountable, jadi amount of data. Number of dipakai untuk benda countable seperti number of students."
+   },
+   {
+    "q": "A large ___ of students joined the workshop.",
+    "options": [
+     "number",
+     "little",
+     "much",
+     "amount"
+    ],
+    "answer": 0,
+    "explain": "Students bisa dihitung satu per satu, jadi a large number of students. Amount of untuk uncountable seperti amount of time."
+   },
+   {
+    "q": "Each of the ___ was given a name tag.",
+    "options": [
+     "advice",
+     "students",
+     "student",
+     "information"
+    ],
+    "answer": 1,
+    "explain": "Sesudah each of the harus kata benda jamak karena memilih satu dari kelompok, jadi students. Student tunggal salah, information dan advice uncountable."
+   },
+   {
+    "q": "Every ___ in the class must submit the form.",
+    "options": [
+     "students",
+     "furniture",
+     "student",
+     "information"
+    ],
+    "answer": 2,
+    "explain": "Every diikuti kata benda countable tunggal, jadi every student. Students jamak salah sesudah every, sedangkan information dan furniture uncountable."
+   },
+   {
+    "q": "Neither of the two ___ is correct.",
+    "options": [
+     "answer",
+     "advice",
+     "information",
+     "answers"
+    ],
+    "answer": 3,
+    "explain": "Neither of the two diikuti kata benda jamak answers, walau kata kerjanya tunggal is. Answer tunggal salah karena ada dua pilihan yang dimaksud."
+   },
+   {
+    "q": "She has ___ money to buy the ticket, so she is happy.",
+    "options": [
+     "a little",
+     "a few",
+     "few",
+     "little"
+    ],
+    "answer": 0,
+    "explain": "Money uncountable; a little berarti sedikit tetapi cukup, cocok dengan nada positif. Little berarti hampir tidak ada, sedangkan a few dan few untuk countable."
+   },
+   {
+    "q": "He has ___ friends in the new city, so he often feels lonely.",
+    "options": [
+     "a few",
+     "few",
+     "a little",
+     "much"
+    ],
+    "answer": 1,
+    "explain": "Friends countable; few berarti sangat sedikit dan bernada negatif, cocok dengan kesepian. A few berarti beberapa dan cukup, a little dan much untuk uncountable."
+   },
+   {
+    "q": "There were ___ people at the concert that we could not move.",
+    "options": [
+     "such many",
+     "so much",
+     "so many",
+     "very much"
+    ],
+    "answer": 2,
+    "explain": "People countable jamak memakai so many dalam pola so many ... that. So much untuk uncountable, such many tidak baku."
+   },
+   {
+    "q": "She spent so ___ time on the project that she missed lunch.",
+    "options": [
+     "several",
+     "many",
+     "few",
+     "much"
+    ],
+    "answer": 3,
+    "explain": "Time dalam arti waktu adalah uncountable, jadi so much time. Many, few, dan several hanya untuk countable seperti hours."
+   },
+   {
+    "q": "We need two ___ of paper for the printer.",
+    "options": [
+     "sheets",
+     "pieces",
+     "sheet",
+     "piece"
+    ],
+    "answer": 0,
+    "explain": "Paper uncountable dihitung dengan satuan sheets of paper, dan two menuntut jamak sheets. Piece tunggal salah jumlah, pieces of paper juga bisa tetapi pilihan sheets paling tepat untuk kertas printer."
+   },
+   {
+    "q": "He drank a ___ of water after running.",
+    "options": [
+     "many",
+     "glass",
+     "few",
+     "glasses"
+    ],
+    "answer": 1,
+    "explain": "A glass of water adalah satuan untuk water yang uncountable. Glasses jamak tidak cocok sesudah a, many dan few tidak menjadi satuan."
+   },
+   {
+    "q": "The news ___ not as bad as we expected.",
+    "options": [
+     "are",
+     "were",
+     "was",
+     "have"
+    ],
+    "answer": 2,
+    "explain": "News berakhiran s tetapi uncountable dan kata kerjanya tunggal was. Were dan are jamak salah, have tidak cocok dengan subjek tunggal di sini."
+   },
+   {
+    "q": "Mathematics ___ my favorite subject at school.",
+    "options": [
+     "have",
+     "were",
+     "are",
+     "is"
+    ],
+    "answer": 3,
+    "explain": "Mathematics nama mata pelajaran uncountable dengan kata kerja tunggal is. Bentuk are dan were menipu karena akhiran s, padahal subjeknya satu bidang."
+   },
+   {
+    "q": "His luggage ___ already at the hotel.",
+    "options": [
+     "is",
+     "were",
+     "have",
+     "are"
+    ],
+    "answer": 0,
+    "explain": "Luggage uncountable sehingga kata kerjanya is. Are dan were untuk jamak, sedangkan have tidak sesuai pola kalimat ini."
+   },
+   {
+    "q": "The homework ___ too difficult for beginners.",
+    "options": [
+     "are",
+     "is",
+     "have",
+     "were"
+    ],
+    "answer": 1,
+    "explain": "Homework uncountable dan memakai is. Are dan were jamak salah, have memerlukan subjek jamak atau I/you."
+   },
+   {
+    "q": "She has long ___ that reaches her shoulders.",
+    "options": [
+     "a hair",
+     "many hair",
+     "hair",
+     "hairs"
+    ],
+    "answer": 2,
+    "explain": "Hair sebagai keseluruhan rambut uncountable, jadi long hair tanpa s. Hairs berarti helai-helai terpisah, a hair berarti sehelai."
+   },
+   {
+    "q": "We ate ___ for dinner last night.",
+    "options": [
+     "a chicken",
+     "many chicken",
+     "chickens",
+     "chicken"
+    ],
+    "answer": 3,
+    "explain": "Chicken sebagai daging uncountable, jadi ate chicken. A chicken berarti seekor ayam utuh hidup atau utuh, chickens jamak hewan."
+   },
+   {
+    "q": "He wrote the essay on a sheet of ___.",
+    "options": [
+     "paper",
+     "papers",
+     "many paper",
+     "a paper"
+    ],
+    "answer": 0,
+    "explain": "Paper sebagai bahan uncountable sesudah sheet of. A paper berarti surat kabar atau makalah, papers berarti dokumen-dokumen."
+   },
+   {
+    "q": "She looked through the ___ window at the garden.",
+    "options": [
+     "glasses",
+     "glass",
+     "many glass",
+     "a glass"
+    ],
+    "answer": 1,
+    "explain": "Glass sebagai bahan berarti kaca dan uncountable dalam glass window. A glass berarti segelas atau gelas, glasses berarti kacamata."
+   },
+   {
+    "q": "I have visited Bali three ___.",
+    "options": [
+     "much time",
+     "time",
+     "times",
+     "many time"
+    ],
+    "answer": 2,
+    "explain": "Times berarti kali dan countable untuk frekuensi, jadi three times. Time tanpa s berarti waktu sebagai uncountable."
+   },
+   {
+    "q": "She does not have ___ work to do today.",
+    "options": [
+     "few",
+     "many",
+     "several",
+     "much"
+    ],
+    "answer": 3,
+    "explain": "Work sebagai pekerjaan secara umum uncountable, jadi much work dalam kalimat negatif. Many, few, several untuk countable seperti tasks."
+   },
+   {
+    "q": "He found a new ___ at a bank last month.",
+    "options": [
+     "job",
+     "jobs",
+     "works",
+     "work"
+    ],
+    "answer": 0,
+    "explain": "Job countable untuk satu pekerjaan tertentu, jadi a new job. Work uncountable tidak memakai a, jobs jamak tidak cocok sesudah a."
+   },
+   {
+    "q": "The room needs more ___.",
+    "options": [
+     "a furniture",
+     "furniture",
+     "furnitures",
+     "many furniture"
+    ],
+    "answer": 1,
+    "explain": "Furniture uncountable dan tidak pernah ditambah s. A furniture dan many furniture salah karena furniture tidak dihitung langsung."
+   },
+   {
+    "q": "Please buy a loaf of ___ on your way home.",
+    "options": [
+     "a bread",
+     "breads",
+     "bread",
+     "many bread"
+    ],
+    "answer": 2,
+    "explain": "Bread uncountable dihitung dengan satuan a loaf of bread. Breads dan a bread salah dalam bahasa baku untuk roti sebagai bahan makanan."
+   },
+   {
+    "q": "There is ___ traffic on the road this morning.",
+    "options": [
+     "few",
+     "many",
+     "several",
+     "a lot of"
+    ],
+    "answer": 3,
+    "explain": "Traffic uncountable, jadi a lot of traffic benar dalam kalimat positif. Many, few, several hanya untuk countable seperti cars."
+   },
+   {
+    "q": "She has a lot of ___ about history.",
+    "options": [
+     "knowledge",
+     "many knowledge",
+     "a knowledge",
+     "knowledges"
+    ],
+    "answer": 0,
+    "explain": "Knowledge uncountable dan tidak memakai s atau a. A lot of knowledge adalah bentuk yang benar."
+   },
+   {
+    "q": "The police ___ investigating the case now.",
+    "options": [
+     "has",
+     "are",
+     "is",
+     "was"
+    ],
+    "answer": 1,
+    "explain": "Police selalu jamak dalam bahasa Inggris, jadi are investigating. Is, was, has tunggal salah untuk police."
+   },
+   {
+    "q": "The scissors ___ in the top drawer.",
+    "options": [
+     "has",
+     "is",
+     "are",
+     "was"
+    ],
+    "answer": 2,
+    "explain": "Scissors berpasangan dan diperlakukan jamak, jadi are. Is dan was tunggal salah walaupun bendanya satu alat."
+   },
+   {
+    "q": "A pair of shoes ___ under the chair.",
+    "options": [
+     "are",
+     "were",
+     "have",
+     "is"
+    ],
+    "answer": 3,
+    "explain": "Subjeknya a pair yang tunggal, jadi is, bukan shoes. Are dan were tertipu kata shoes yang jamak."
+   },
+   {
+    "q": "Two pairs of shoes ___ under the chair.",
+    "options": [
+     "are",
+     "is",
+     "was",
+     "has"
+    ],
+    "answer": 0,
+    "explain": "Subjeknya two pairs yang jamak, jadi are. Is dan was tunggal salah karena pairs lebih dari satu."
+   },
+   {
+    "q": "How ___ sugar do you put in your tea?",
+    "options": [
+     "few",
+     "much",
+     "many",
+     "several"
+    ],
+    "answer": 1,
+    "explain": "Sugar uncountable sehingga pertanyaannya how much. How many untuk countable seperti spoons of sugar."
+   },
+   {
+    "q": "How ___ spoons of sugar do you want?",
+    "options": [
+     "a little",
+     "little",
+     "many",
+     "much"
+    ],
+    "answer": 2,
+    "explain": "Spoons countable jamak, jadi how many spoons. Much dan a little untuk sugar-nya sendiri, bukan satuannya."
+   },
+   {
+    "q": "She made ___ progress in English this semester.",
+    "options": [
+     "many",
+     "few",
+     "several",
+     "a great deal of"
+    ],
+    "answer": 3,
+    "explain": "Progress uncountable, jadi a great deal of progress. Many, few, several menuntut kata benda countable."
+   },
+   {
+    "q": "We received ___ complaints about the noise.",
+    "options": [
+     "a number of",
+     "a little",
+     "little",
+     "much"
+    ],
+    "answer": 0,
+    "explain": "Complaints countable jamak, jadi a number of complaints. Much, little, a little untuk uncountable."
+   },
+   {
+    "q": "There is ___ hope that he will recover soon.",
+    "options": [
+     "few",
+     "some",
+     "several",
+     "many"
+    ],
+    "answer": 1,
+    "explain": "Hope uncountable, jadi some hope benar. Many, few, several hanya untuk countable."
+   },
+   {
+    "q": "He has ___ experience in teaching children.",
+    "options": [
+     "several",
+     "few",
+     "a lot of",
+     "many"
+    ],
+    "answer": 2,
+    "explain": "Experience sebagai pengalaman umum uncountable, jadi a lot of experience. An experience berarti satu peristiwa tertentu, berbeda makna."
+   },
+   {
+    "q": "She told us an interesting ___ about her trip.",
+    "options": [
+     "few experience",
+     "much experience",
+     "experiences",
+     "experience"
+    ],
+    "answer": 3,
+    "explain": "An experience berarti satu peristiwa yang dialami dan countable tunggal. Experiences jamak tidak cocok sesudah an."
+   },
+   {
+    "q": "The equipment in the lab ___ very modern.",
+    "options": [
+     "is",
+     "have",
+     "are",
+     "were"
+    ],
+    "answer": 0,
+    "explain": "Equipment uncountable dengan kata kerja tunggal is. Are dan were jamak salah, equipments juga tidak baku."
+   },
+   {
+    "q": "We need ___ information about the course fees.",
+    "options": [
+     "an",
+     "more",
+     "many",
+     "few"
+    ],
+    "answer": 1,
+    "explain": "Information uncountable; more information benar untuk tambahan. An, many, few tidak bisa mendahului information."
+   },
+   {
+    "q": "She gave me two pieces of ___.",
+    "options": [
+     "advices",
+     "many advice",
+     "advice",
+     "an advice"
+    ],
+    "answer": 2,
+    "explain": "Advice uncountable dihitung dengan pieces of advice. Advices dan an advice tidak baku."
+   },
+   {
+    "q": "There are ___ reasons to learn English.",
+    "options": [
+     "a little",
+     "much",
+     "little",
+     "many"
+    ],
+    "answer": 3,
+    "explain": "Reasons countable jamak, jadi many reasons. Much, little, a little untuk uncountable."
+   },
+   {
+    "q": "He does not earn ___ money from his part-time job.",
+    "options": [
+     "much",
+     "many",
+     "few",
+     "a few"
+    ],
+    "answer": 0,
+    "explain": "Money uncountable dalam kalimat negatif memakai much. Many, few, a few untuk countable seperti dollars."
+   },
+   {
+    "q": "She has ___ dollars in her wallet.",
+    "options": [
+     "much",
+     "a few",
+     "a little",
+     "little"
+    ],
+    "answer": 1,
+    "explain": "Dollars countable jamak, jadi a few dollars berarti beberapa dolar. Much dan a little untuk money, bukan dollars."
+   },
+   {
+    "q": "Almost ___ student passed the exam.",
+    "options": [
+     "most",
+     "all",
+     "every",
+     "many"
+    ],
+    "answer": 2,
+    "explain": "Almost every student adalah pola dengan kata benda tunggal. All dan most menuntut jamak students, many juga jamak."
+   },
+   {
+    "q": "___ of the water in the tank is clean.",
+    "options": [
+     "Few",
+     "Several",
+     "Many",
+     "Most"
+    ],
+    "answer": 3,
+    "explain": "Most of the water benar karena water uncountable dan most bisa untuk keduanya. Many, few, several hanya countable."
+   },
+   {
+    "q": "Neither of the two reports ___ ready yet.",
+    "options": [
+     "is",
+     "are",
+     "were",
+     "have"
+    ],
+    "answer": 0,
+    "explain": "Neither menunjuk satu dari dua secara tunggal dalam ragam formal, jadi kata kerjanya is. Bedanya, both memakai kata kerja jamak, sedangkan neither of the two reports diperlakukan tunggal."
+   },
+   {
+    "q": "Both of the twins ___ taller than their father.",
+    "options": [
+     "has",
+     "are",
+     "is",
+     "was"
+    ],
+    "answer": 1,
+    "explain": "Both selalu jamak karena menunjuk dua orang sekaligus, jadi are. Bedanya, either dan neither menunjuk satu pilihan sehingga tunggal, sedangkan both menggabungkan keduanya."
+   },
+   {
+    "q": "All of the milk ___ gone.",
+    "options": [
+     "were",
+     "have",
+     "is",
+     "are"
+    ],
+    "answer": 2,
+    "explain": "Milk uncountable, jadi all of the milk memakai is. Bedanya, all diikuti benda jamak memakai are, tetapi all diikuti benda tak terhitung tetap tunggal."
+   },
+   {
+    "q": "All of the bottles ___ empty.",
+    "options": [
+     "is",
+     "was",
+     "has",
+     "are"
+    ],
+    "answer": 3,
+    "explain": "Bottles countable jamak, jadi all of the bottles memakai are. Bedanya dengan all of the milk, di sini bendanya bisa dihitung satu per satu."
+   },
+   {
+    "q": "Each of the children ___ a ticket.",
+    "options": [
+     "were",
+     "has",
+     "have",
+     "are"
+    ],
+    "answer": 1,
+    "explain": "Each menunjuk anak satu per satu secara tunggal, jadi has. Bedanya, children memang jamak, tetapi kata penentu each yang mengendalikan kata kerja."
+   },
+   {
+    "q": "Every seat in the hall ___ taken.",
+    "options": [
+     "are",
+     "were",
+     "have",
+     "is"
+    ],
+    "answer": 3,
+    "explain": "Every diikuti kata benda tunggal seat dan kata kerja tunggal is. Bedanya, every menekankan tiap anggota kelompok, sedangkan all diikuti benda jamak."
+   },
+   {
+    "q": "No information ___ available at the moment.",
+    "options": [
+     "is",
+     "are",
+     "were",
+     "have"
+    ],
+    "answer": 0,
+    "explain": "Information uncountable dan tidak punya bentuk jamak, jadi is. Bedanya, no di depan benda jamak memakai are, tetapi information tetap diperlakukan tunggal."
+   },
+   {
+    "q": "None of the money ___ mine.",
+    "options": [
+     "were",
+     "have",
+     "is",
+     "are"
+    ],
+    "answer": 2,
+    "explain": "Money uncountable, jadi none of the money memakai is. Bedanya, none of diikuti benda jamak dapat memakai are, tetapi money adalah massa tak terhitung."
+   },
+   {
+    "q": "Several ___ attended the morning workshop.",
+    "options": [
+     "visitor",
+     "information",
+     "advice",
+     "visitors"
+    ],
+    "answer": 3,
+    "explain": "Several hanya untuk countable jamak, jadi visitors. Bedanya, several tidak bisa mendampingi uncountable seperti information atau advice."
+   },
+   {
+    "q": "A couple of ___ are waiting outside.",
+    "options": [
+     "guests",
+     "guest",
+     "furniture",
+     "luggage"
+    ],
+    "answer": 0,
+    "explain": "A couple of berarti dua atau beberapa dan diikuti countable jamak guests. Bedanya, furniture dan luggage uncountable sehingga tidak bisa dihitung dengan couple of."
+   },
+   {
+    "q": "We bought two dozen ___ at the market.",
+    "options": [
+     "dozens of egg",
+     "many egg",
+     "eggs",
+     "egg"
+    ],
+    "answer": 2,
+    "explain": "Sesudah angka, dozen tidak ditambah s dan bendanya jamak: two dozen eggs. Bedanya, dozens of eggs dipakai tanpa angka pasti di depan dozen."
+   },
+   {
+    "q": "She needs a pair of ___ for the cold weather.",
+    "options": [
+     "advice",
+     "gloves",
+     "glove",
+     "furniture"
+    ],
+    "answer": 1,
+    "explain": "Gloves adalah benda berpasangan yang jamak sesudah a pair of. Bedanya, pair-nya tunggal untuk kata kerja, tetapi bendanya tetap berbentuk jamak."
+   },
+   {
+    "q": "Three pairs of ___ were sold yesterday.",
+    "options": [
+     "socks",
+     "sock",
+     "luggage",
+     "equipment"
+    ],
+    "answer": 0,
+    "explain": "Three pairs menunjukkan lebih dari satu pasang, jadi pairs dan socks sama-sama jamak. Bedanya, a pair of socks memakai kata kerja tunggal, sedangkan three pairs memakai were."
+   },
+   {
+    "q": "Half of the cake ___ left.",
+    "options": [
+     "have",
+     "is",
+     "are",
+     "were"
+    ],
+    "answer": 1,
+    "explain": "Cake di sini satu kue utuh yang tersisa sebagian, jadi is. Bedanya, half of diikuti benda jamak memakai are, tetapi half of the cake menunjuk satu massa."
+   },
+   {
+    "q": "Half of the students ___ present today.",
+    "options": [
+     "was",
+     "has",
+     "are",
+     "is"
+    ],
+    "answer": 2,
+    "explain": "Students jamak, jadi half of the students memakai are. Bedanya dengan half of the cake, kata benda sesudah of menentukan tunggal atau jamaknya."
+   },
+   {
+    "q": "Most of the work ___ already done.",
+    "options": [
+     "are",
+     "were",
+     "have",
+     "is"
+    ],
+    "answer": 3,
+    "explain": "Work sebagai pekerjaan bersifat uncountable, jadi is. Bedanya, workers adalah orang yang countable jamak dan memakai are."
+   },
+   {
+    "q": "Most of the workers ___ ready to start.",
+    "options": [
+     "has",
+     "are",
+     "is",
+     "was"
+    ],
+    "answer": 1,
+    "explain": "Workers countable jamak, jadi are. Bedanya, work tanpa s adalah pekerjaan tak terhitung, sedangkan workers adalah orang-orangnya."
+   },
+   {
+    "q": "Plenty of food ___ available for everyone.",
+    "options": [
+     "are",
+     "were",
+     "have",
+     "is"
+    ],
+    "answer": 3,
+    "explain": "Food uncountable, jadi plenty of food memakai is. Bedanya, plenty of sendiri netral; benda sesudahnyalah yang menentukan kata kerja."
+   },
+   {
+    "q": "Plenty of chairs ___ available in the hall.",
+    "options": [
+     "are",
+     "is",
+     "was",
+     "has"
+    ],
+    "answer": 0,
+    "explain": "Chairs countable jamak, jadi are. Bedanya dengan plenty of food, chairs bisa dihitung sehingga kata kerjanya jamak."
+   },
+   {
+    "q": "A great deal of effort ___ required for this project.",
+    "options": [
+     "are",
+     "have",
+     "was",
+     "were"
+    ],
+    "answer": 2,
+    "explain": "Effort uncountable dan a great deal of dipakai untuk jumlah besar tak terhitung, jadi was. Bedanya, a great number of dipakai untuk countable jamak."
+   },
+   {
+    "q": "A number of errors ___ found in the report.",
+    "options": [
+     "was",
+     "is",
+     "has",
+     "were"
+    ],
+    "answer": 3,
+    "explain": "A number of berarti sejumlah dan diikuti benda jamak errors, jadi were. Bedanya, the number of menunjuk angka itu sendiri dan memakai kata kerja tunggal."
+   },
+   {
+    "q": "The number of errors ___ increasing every week.",
+    "options": [
+     "is",
+     "are",
+     "were",
+     "have"
+    ],
+    "answer": 0,
+    "explain": "Subjeknya the number, yaitu angka, bukan errors, jadi is. Bedanya, a number of errors berarti banyak kesalahan dan memakai were."
+   },
+   {
+    "q": "A large percentage of students ___ the exam.",
+    "options": [
+     "pass to",
+     "passing",
+     "passed",
+     "passes"
+    ],
+    "answer": 2,
+    "explain": "Students jamak, jadi kata kerja lampau passed untuk mereka. Bedanya, percentage of diikuti uncountable memakai kata kerja tunggal."
+   },
+   {
+    "q": "Ten percent of the budget ___ spent on books.",
+    "options": [
+     "have",
+     "was",
+     "were",
+     "are"
+    ],
+    "answer": 1,
+    "explain": "Budget di sini satu jumlah uang, jadi was spent. Bedanya, ten percent of the students akan memakai were karena students jamak."
+   },
+   {
+    "q": "Recent research ___ that sleep improves memory.",
+    "options": [
+     "shows",
+     "show",
+     "are showing",
+     "have shown"
+    ],
+    "answer": 0,
+    "explain": "Research uncountable dan diperlakukan tunggal, jadi shows. Bedanya, studies adalah countable jamak dan bisa memakai show."
+   },
+   {
+    "q": "The weather ___ warmer today than yesterday.",
+    "options": [
+     "have",
+     "is",
+     "are",
+     "were"
+    ],
+    "answer": 1,
+    "explain": "Weather uncountable dan tunggal, jadi is. Bedanya, kita tidak mengatakan weathers untuk cuaca sehari-hari."
+   },
+   {
+    "q": "Music ___ me relax after work.",
+    "options": [
+     "are helping",
+     "have help",
+     "helps",
+     "help"
+    ],
+    "answer": 2,
+    "explain": "Music uncountable tunggal, jadi helps. Bedanya, songs adalah countable jamak dan memakai help tanpa s."
+   },
+   {
+    "q": "Money ___ not everything in life.",
+    "options": [
+     "are",
+     "were",
+     "have",
+     "is"
+    ],
+    "answer": 3,
+    "explain": "Money uncountable, jadi is, walaupun uang bisa terdiri dari banyak lembar. Bedanya, coins dan bills adalah countable dan bisa jamak."
+   },
+   {
+    "q": "Permission ___ required before entering the lab.",
+    "options": [
+     "have",
+     "is",
+     "are",
+     "were"
+    ],
+    "answer": 1,
+    "explain": "Permission uncountable, jadi is required. Bedanya, kita menghitung izin lewat a permit yang countable, bukan permissions dalam konteks ini."
+   },
+   {
+    "q": "Progress ___ slow but steady last month.",
+    "options": [
+     "were",
+     "are",
+     "have",
+     "was"
+    ],
+    "answer": 3,
+    "explain": "Progress uncountable, jadi was. Bedanya, steps atau improvements countable jamak dan memakai were."
+   },
+   {
+    "q": "New evidence ___ collected by the police.",
+    "options": [
+     "was",
+     "were",
+     "are",
+     "have"
+    ],
+    "answer": 0,
+    "explain": "Evidence uncountable, jadi was collected. Bedanya, facts atau clues countable jamak dan memakai were."
+   },
+   {
+    "q": "Her advice ___ very useful for me.",
+    "options": [
+     "are",
+     "have",
+     "was",
+     "were"
+    ],
+    "answer": 2,
+    "explain": "Advice uncountable dan tunggal, jadi was. Bedanya, suggestions countable jamak, sedangkan advice tidak ditambah s."
+   },
+   {
+    "q": "There is no ___ for another desk in this office.",
+    "options": [
+     "rooms",
+     "a room",
+     "many room",
+     "room"
+    ],
+    "answer": 3,
+    "explain": "Room di sini berarti ruang atau tempat kosong dan bersifat uncountable. Bedanya, a room berarti satu kamar yang countable."
+   },
+   {
+    "q": "We stayed in a small ___ near the station.",
+    "options": [
+     "room",
+     "rooms",
+     "rooming",
+     "many room"
+    ],
+    "answer": 0,
+    "explain": "A small room adalah satu kamar countable, jadi room tunggal sesudah a. Bedanya, room tanpa a bisa berarti ruang kosong tak terhitung."
+   },
+   {
+    "q": "Light ___ faster than sound.",
+    "options": [
+     "are traveling",
+     "have travel",
+     "travels",
+     "travel"
+    ],
+    "answer": 2,
+    "explain": "Light sebagai cahaya bersifat uncountable tunggal, jadi travels. Bedanya, lights berarti lampu-lampu yang countable jamak."
+   },
+   {
+    "q": "This shirt is made of ___.",
+    "options": [
+     "many cotton",
+     "cotton",
+     "cottons",
+     "a cotton"
+    ],
+    "answer": 1,
+    "explain": "Cotton sebagai bahan bersifat uncountable, jadi tanpa a dan tanpa s. Bedanya, cotton shirts memakai cotton sebagai penjelas di depan benda jamak."
+   },
+   {
+    "q": "She bought three ___ shirts yesterday.",
+    "options": [
+     "cotton",
+     "cottons",
+     "a cotton",
+     "many cotton"
+    ],
+    "answer": 0,
+    "explain": "Cotton di depan shirts berfungsi sebagai penjelas bahan dan tidak dijamakkan. Bedanya, shirts yang countable jamak, bukan cotton-nya."
+   },
+   {
+    "q": "The bridge is made of ___.",
+    "options": [
+     "many steel",
+     "steel",
+     "steels",
+     "a steel"
+    ],
+    "answer": 1,
+    "explain": "Steel sebagai bahan uncountable, jadi tanpa artikel dan tanpa s. Bedanya, a steel bridge memakai steel sebagai penjelas untuk bridge yang countable."
+   },
+   {
+    "q": "Please bring a bottle of ___ for the salad.",
+    "options": [
+     "an olive oil",
+     "many olive oil",
+     "olive oil",
+     "olive oils"
+    ],
+    "answer": 2,
+    "explain": "Olive oil uncountable, dihitung lewat wadahnya a bottle of. Bedanya, bottles yang bisa jamak, bukan oil-nya."
+   },
+   {
+    "q": "He drank two glasses of ___ after the game.",
+    "options": [
+     "waters",
+     "a water",
+     "many water",
+     "water"
+    ],
+    "answer": 3,
+    "explain": "Water uncountable, jadi sesudah two glasses of tetap water. Bedanya, glasses menunjukkan jumlah wadah yang countable."
+   },
+   {
+    "q": "Would you like ___ tea?",
+    "options": [
+     "few",
+     "some",
+     "any",
+     "many"
+    ],
+    "answer": 1,
+    "explain": "Some dipakai dalam tawaran yang mengharapkan jawaban ya, seperti Would you like some tea. Bedanya, any lebih umum dalam pertanyaan netral atau kalimat negatif."
+   },
+   {
+    "q": "Did you buy ___ milk at the store?",
+    "options": [
+     "some",
+     "many",
+     "few",
+     "any"
+    ],
+    "answer": 3,
+    "explain": "Any dipakai dalam pertanyaan netral tentang ada atau tidaknya milk. Bedanya, some dalam pertanyaan biasanya untuk tawaran atau permintaan sopan."
+   },
+   {
+    "q": "There is not ___ sugar in the jar.",
+    "options": [
+     "any",
+     "some",
+     "many",
+     "few"
+    ],
+    "answer": 0,
+    "explain": "Any dipakai sesudah not untuk uncountable sugar. Bedanya, some umumnya untuk kalimat positif atau tawaran."
+   },
+   {
+    "q": "___ people know the secret, so it is still safe.",
+    "options": [
+     "Little",
+     "A little",
+     "Few",
+     "A few"
+    ],
+    "answer": 2,
+    "explain": "Few tanpa a berarti sangat sedikit dan bernada negatif, cocok dengan rahasia yang aman. Bedanya, a few berarti beberapa dan bernada lebih positif."
+   },
+   {
+    "q": "___ people came to the festival, so it felt lively.",
+    "options": [
+     "Few",
+     "Little",
+     "A little",
+     "A few"
+    ],
+    "answer": 3,
+    "explain": "A few berarti beberapa orang dan cukup membuat festival ramai. Bedanya, few tanpa a menekankan hampir tidak ada, sedangkan little untuk uncountable."
+   },
+   {
+    "q": "He has ___ patience, so he gave up quickly.",
+    "options": [
+     "little",
+     "a little",
+     "few",
+     "a few"
+    ],
+    "answer": 0,
+    "explain": "Little tanpa a berarti hampir tidak ada kesabaran, cocok dengan cepat menyerah. Bedanya, a little berarti ada sedikit dan bernada positif."
+   },
+   {
+    "q": "He has ___ patience, so he can wait calmly.",
+    "options": [
+     "few",
+     "a few",
+     "a little",
+     "little"
+    ],
+    "answer": 2,
+    "explain": "A little patience berarti ada sedikit kesabaran yang cukup untuk menunggu. Bedanya, little tanpa a berarti hampir tidak ada sehingga tidak cocok dengan konteks tenang."
+   },
+   {
+    "q": "___ of the furniture in the office is new.",
+    "options": [
+     "Several",
+     "Most",
+     "Many",
+     "Few"
+    ],
+    "answer": 1,
+    "explain": "Most of the furniture benar karena furniture uncountable. Bedanya, many, few, dan several hanya untuk countable jamak."
+   },
+   {
+    "q": "___ students passed the final exam.",
+    "options": [
+     "Most",
+     "Most of",
+     "Much",
+     "Little"
+    ],
+    "answer": 0,
+    "explain": "Most students tanpa of dipakai bila tidak menunjuk kelompok tertentu dengan the. Bedanya, most of harus diikuti the atau kata ganti, seperti most of the students."
+   },
+   {
+    "q": "I have ___ idea where he lives.",
+    "options": [
+     "any",
+     "no",
+     "none",
+     "not"
+    ],
+    "answer": 1,
+    "explain": "No langsung mendampingi kata benda idea dalam kalimat positif berbentuk negatif makna. Bedanya, none berdiri sendiri atau diikuti of, bukan langsung sebelum idea."
+   }
+  ]
+ }
+}

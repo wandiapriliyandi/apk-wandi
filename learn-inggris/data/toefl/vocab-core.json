@@ -1,0 +1,163 @@
+{
+  "id": "vocab-core",
+  "section": "Kosakata Akademik",
+  "title": "Kata Akademik Inti",
+  "subtitle": "Kata kerja dan kata sifat akademik yang paling sering muncul di TOEFL",
+  "minutes": 18,
+  "lesson": {
+    "intro": "Teks TOEFL memakai kosakata akademik yang sama berulang kali: analyze, significant, concept, establish, indicate, dan kawan-kawannya. Menguasai kata inti ini membuat Reading lebih cepat dan Writing terdengar lebih formal.",
+    "points": [
+      {
+        "h": "Kata kerja akademik inti",
+        "body": "Analyze berarti menganalisis, establish berarti mendirikan atau menetapkan, indicate berarti menunjukkan, dan require berarti membutuhkan. Kata kerja ini muncul di hampir semua bacaan akademik.",
+        "example": "The data indicate a clear trend. The university established a new program."
+      },
+      {
+        "h": "Kata sifat penilai",
+        "body": "Significant berarti penting atau berarti, major berarti utama, specific berarti tertentu, dan available berarti tersedia. Kata sifat ini membantu penulis menilai seberapa penting suatu hal.",
+        "example": "a significant increase, a major factor, specific examples."
+      },
+      {
+        "h": "Kata benda konsep",
+        "body": "Concept berarti gagasan, factor berarti unsur penyebab, process berarti rangkaian langkah, dan evidence berarti bukti. Kata benda konsep ini menjadi tulang punggung argumen akademik.",
+        "example": "Several factors influence the process. The evidence supports the concept."
+      },
+      {
+        "h": "Kata penghubung akademik",
+        "body": "However menunjukkan kontras, therefore menunjukkan akibat, in addition menambah poin, dan for instance memberi contoh. Mengenali kata ini membantumu mengikuti arah argumen penulis.",
+        "example": "The method is cheap. However, it is slow. Therefore, we need an alternative."
+      },
+      {
+        "h": "Belajar kata dalam kalimat",
+        "body": "Menghafal arti saja tidak cukup; perhatikan kata yang biasa menyertainya. Significant berpasangan dengan increase dan difference, sedangkan conduct berpasangan dengan research dan experiment.",
+        "example": "a significant difference, conduct research, draw a conclusion."
+      },
+      {
+        "h": "Tebak arti dari konteks",
+        "body": "Bila menemukan kata asing, baca kalimat sebelum dan sesudahnya. Contoh, lawan kata, dan penjelasan ulang sering menyembunyikan arti kata itu di dekatnya.",
+        "example": "The herb is scarce, so few stores sell it. Scarce berarti langka."
+      }
+    ],
+    "tips": [
+      "Pelajari 10 kata akademik per hari lengkap dengan satu kalimat contoh.",
+      "Tulis kata beserta pasangan tetapnya, misalnya significant increase.",
+      "Saat membaca, tandai kata penghubung untuk mengikuti arah argumen."
+    ]
+  },
+  "test": {
+    "kind": "mcq",
+    "instructions": "Pilih arti atau pemakaian kata yang paling tepat.",
+    "questions": [
+      {
+        "q": "The results indicate that regular exercise improves memory. Indicate berarti...",
+        "options": [
+          "mengabaikan",
+          "menyembunyikan",
+          "menunjukkan",
+          "mengulang"
+        ],
+        "answer": 2,
+        "explain": "Indicate berarti menunjukkan atau menjadi tanda."
+      },
+      {
+        "q": "There was a significant increase in enrollment this year. Significant berarti...",
+        "options": [
+          "berarti atau penting",
+          "aneh",
+          "sementara",
+          "kecil"
+        ],
+        "answer": 0,
+        "explain": "Significant increase adalah kenaikan yang berarti atau penting."
+      },
+      {
+        "q": "The concept of gravity is central to physics. Concept berarti...",
+        "options": [
+          "alat",
+          "aturan",
+          "tempat",
+          "gagasan"
+        ],
+        "answer": 3,
+        "explain": "Concept adalah gagasan atau ide dasar."
+      },
+      {
+        "q": "The school established a scholarship program in 2010. Established berarti...",
+        "options": [
+          "meminjam",
+          "mendirikan",
+          "menutup",
+          "menunda"
+        ],
+        "answer": 1,
+        "explain": "Establish berarti mendirikan atau menetapkan sesuatu."
+      },
+      {
+        "q": "Several factors affect the price of rice. Factors berarti...",
+        "options": [
+          "musim",
+          "toko",
+          "pembeli",
+          "unsur penyebab"
+        ],
+        "answer": 3,
+        "explain": "Factor adalah unsur yang ikut menyebabkan atau memengaruhi hasil."
+      },
+      {
+        "q": "The evidence strongly supports the theory. Evidence berarti...",
+        "options": [
+          "rencana",
+          "bukti",
+          "pertanyaan",
+          "pendapat"
+        ],
+        "answer": 1,
+        "explain": "Evidence adalah bukti yang mendukung suatu klaim."
+      },
+      {
+        "q": "Tickets are available at the front desk. Available berarti...",
+        "options": [
+          "tersedia",
+          "mahal",
+          "gratis",
+          "habis"
+        ],
+        "answer": 0,
+        "explain": "Available berarti tersedia dan bisa didapat."
+      },
+      {
+        "q": "The process of making tofu involves several steps. Process berarti...",
+        "options": [
+          "hasil akhir",
+          "bahan baku",
+          "rangkaian langkah",
+          "tempat"
+        ],
+        "answer": 2,
+        "explain": "Process adalah rangkaian langkah untuk mencapai hasil."
+      },
+      {
+        "q": "However, the second method is more expensive. However menunjukkan...",
+        "options": [
+          "contoh",
+          "kontras",
+          "akibat",
+          "tambahan"
+        ],
+        "answer": 1,
+        "explain": "However menandai pertentangan dengan pernyataan sebelumnya."
+      },
+      {
+        "q": "Students are required to wear uniforms. Required berarti...",
+        "options": [
+          "diizinkan",
+          "dianjurkan saja",
+          "diwajibkan",
+          "dilarang"
+        ],
+        "answer": 2,
+        "explain": "Required berarti diwajibkan atau harus dilakukan."
+      }
+    ]
+  }
+}

@@ -1,0 +1,123 @@
+{
+ "id": "writing-integrated",
+ "lesson": {
+  "intro": "Pada Integrated Writing kamu membaca teks akademik, mendengar kuliah yang menanggapi teks itu, lalu menulis rangkuman hubungan keduanya dalam 20 menit. Targetnya sekitar 150 sampai 225 kata. Yang dinilai adalah ketepatan merangkum, bukan pendapat pribadimu.",
+  "points": [
+   {
+    "body": "Bacaan hampir selalu memuat tiga poin utama, dan kuliah menanggapi ketiganya satu per satu. Buat tabel dua kolom saat membaca dan mendengar. Tabel ini langsung menjadi kerangka tiga paragraf isi tulisanmu.",
+    "example": "Reading: zoos protect animals. Lecture: zoo animals often cannot return to the wild.",
+    "h": "Petakan tiga poin bacaan dan tiga bantahan kuliah"
+   },
+   {
+    "body": "Tulisan ini murni rangkuman dua sumber. Kalimat seperti I agree with the lecture akan menurunkan nilai. Gunakan selalu kata pelaporan seperti the author argues dan the professor points out.",
+    "example": "The professor argues that this claim ignores the cost of the program.",
+    "h": "Jangan masukkan pendapat pribadi"
+   },
+   {
+    "body": "Menyalin kalimat bacaan kata demi kata dianggap tidak menunjukkan pemahaman dan bisa dinilai sangat rendah. Ubah struktur kalimat dan pilihan kata, sambil menjaga makna dan istilah teknis penting.",
+    "example": "Reading: The policy reduced traffic significantly. Your words: Traffic fell sharply after the policy began.",
+    "h": "Parafrase, jangan menyalin"
+   },
+   {
+    "body": "Paragraf isi yang paling jelas membahas satu poin bacaan beserta tanggapannya dari kuliah. Awali tiap paragraf dengan penanda urutan. Pembuka cukup dua kalimat yang memperkenalkan topik dan hubungan kedua sumber.",
+    "example": "First, the reading claims that ... However, the professor responds that ...",
+    "h": "Susun per pasangan poin"
+   },
+   {
+    "body": "Dari 20 menit, pakai sekitar 3 menit merencanakan, 14 menit menulis, dan 3 menit memeriksa. Periksa kesesuaian subjek kata kerja, bentuk lampau, dan ejaan kata kunci. Tulisan yang selesai dan rapi mengalahkan tulisan panjang yang berantakan.",
+    "example": "Plan 3 minutes, write 14 minutes, check 3 minutes.",
+    "h": "Sisakan waktu untuk memeriksa"
+   }
+  ],
+  "tips": [
+   "Latih membuat tabel bacaan versus kuliah untuk artikel apa pun yang kamu baca.",
+   "Hafalkan frasa pelaporan baku: the author states, the lecturer casts doubt on, in contrast.",
+   "Targetkan 180 kata; lebih panjang tidak otomatis lebih baik."
+  ]
+ },
+ "minutes": 30,
+ "section": "Writing",
+ "subtitle": "Merangkum hubungan bacaan dan kuliah dalam 20 menit",
+ "test": {
+  "instructions": "Baca ringkasan bacaan dan kuliah pada prompt, buat tabel tiga poin, lalu tulis rangkuman 150 sampai 225 kata dalam 20 menit. Jangan tambahkan pendapat pribadi. Setelah itu jawab kuis 5 soal.",
+  "kind": "writing",
+  "questions": [
+   {
+    "answer": 2,
+    "explain": "Tujuannya merangkum hubungan kuliah terhadap bacaan, biasanya bagaimana kuliah membantah bacaan.",
+    "options": [
+     "To give your opinion about the reading",
+     "To copy the most important sentences",
+     "To summarize how the lecture relates to the reading",
+     "To write a story about the topic"
+    ],
+    "q": "What is the main purpose of Integrated Writing?"
+   },
+   {
+    "answer": 3,
+    "explain": "Bacaan umumnya memuat tiga poin utama yang ditanggapi kuliah satu per satu.",
+    "options": [
+     "One",
+     "Two",
+     "Six",
+     "Three"
+    ],
+    "q": "How many main points does the reading usually contain?"
+   },
+   {
+    "answer": 0,
+    "explain": "Kalimat pelaporan seperti the professor argues tepat; pendapat pribadi tidak boleh masuk.",
+    "options": [
+     "The professor argues that the claim is incomplete.",
+     "I strongly agree with the professor.",
+     "In my experience, this policy never works.",
+     "Personally, I would choose the other option."
+    ],
+    "q": "Which sentence belongs in this kind of essay?"
+   },
+   {
+    "answer": 1,
+    "explain": "Target resmi sekitar 150 sampai 225 kata dalam 20 menit.",
+    "options": [
+     "About 50 words",
+     "About 150 to 225 words",
+     "At least 400 words",
+     "Exactly 100 words"
+    ],
+    "q": "What is the recommended length of the summary?"
+   },
+   {
+    "answer": 2,
+    "explain": "Menyalin kata demi kata dianggap tidak menunjukkan pemahaman dan dinilai sangat rendah.",
+    "options": [
+     "It uses too many words.",
+     "It makes the essay too formal.",
+     "It shows no understanding and can receive a very low score.",
+     "It is only a problem in the introduction."
+    ],
+    "q": "Why is copying sentences from the reading dangerous?"
+   }
+  ],
+  "task": {
+   "checklist": [
+    "Tulisanku 150 sampai 225 kata.",
+    "Ketiga poin bacaan dan ketiga tanggapan kuliah tercantum.",
+    "Setiap paragraf isi memasangkan satu poin bacaan dengan tanggapannya.",
+    "Aku memparafrase, tidak menyalin kalimat prompt.",
+    "Tidak ada pendapat pribadiku di dalam tulisan.",
+    "Aku menyisakan waktu memeriksa tata bahasa dan ejaan."
+   ],
+   "example": "The reading proposes replacing grass lawns in public parks with native wildflower gardens, while the professor casts doubt on each of the reading's three arguments. First, the reading claims that wildflowers need far less water than grass. However, the professor explains that new wildflower gardens must be watered regularly during their first two years, so the water savings at the beginning are actually quite small. Second, the reading states that wildflowers attract bees and butterflies, which help nearby plants. In contrast, the professor argues that bees in public parks may sting children who play nearby, turning an environmental benefit into a safety problem. Finally, the reading suggests that wildflower gardens cost less to maintain because they do not require weekly mowing. The professor responds that wildflower beds need skilled workers to remove weeds by hand, so maintenance may become more expensive, not cheaper. In short, the lecture challenges the reading's claims about water, wildlife, and cost.",
+   "framework": [
+    "Pembuka: topik usulan taman bunga liar dan posisi dosen yang meragukannya.",
+    "Paragraf 1: klaim hemat air versus kebutuhan menyiram dua tahun pertama.",
+    "Paragraf 2: klaim menarik lebah dan kupu-kupu versus risiko sengatan pada anak.",
+    "Paragraf 3: klaim biaya perawatan rendah versus kebutuhan pekerja terampil menyiangi gulma.",
+    "Tutup singkat tanpa pendapat pribadi, lalu periksa tulisan."
+   ],
+   "prompt": "Reading summary: A city park department proposes replacing grass lawns in public parks with native wildflower gardens. The reading gives three reasons: wildflowers need far less water than grass, they attract bees and butterflies that help nearby plants, and they cost less to maintain because they do not need weekly mowing. Lecture summary: The professor is skeptical. First, she says wildflower gardens still need regular watering during their first two years, so water savings are small at the beginning. Second, she argues that bees attracted to the parks may sting children playing nearby, creating a safety problem. Third, she points out that wildflower beds need skilled workers to remove weeds, so maintenance may actually become more expensive. Summarize the points made in the lecture, explaining how they cast doubt on the points made in the reading.",
+   "writeSec": 1200
+  }
+ },
+ "title": "Integrated Writing"
+}

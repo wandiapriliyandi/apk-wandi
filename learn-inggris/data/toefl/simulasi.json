@@ -1,0 +1,501 @@
+{
+  "id": "simulasi",
+  "title": "Tes Simulasi Gabungan TOEFL (ITP + iBT)",
+  "version": "1.8.12",
+  "instructions": "Satu tes, dua skor estimasi: ITP 310-677 dan iBT 1-6. Estimasi latihan, bukan skor resmi.",
+  "listening": {
+    "audios": [
+      {
+        "title": "A Problem with a Group Project",
+        "transcript": "Woman: Hi, Professor Lane. I am in your environmental science class, and my group is having trouble with our project on campus recycling. We collected survey data from two hundred students, but the results are confusing. Most students say they recycle, yet the bins near the cafeteria are always full of food waste. Man: That gap between what people say and what they do is actually a classic finding. Instead of treating it as a problem, you could make it the center of your project. Woman: So we should compare the survey answers with what we observe at the bins? Man: Exactly. Observe three locations for a week, record what is thrown away, and then discuss why behavior differs from intentions. Woman: That sounds much more interesting. Should we also interview a few students? Man: Yes, but keep it short. Five brief interviews will help explain the numbers. Bring me your observation plan on Thursday, and we will check it together before you start."
+      },
+      {
+        "title": "Why Sleep Helps Memory",
+        "transcript": "Today we will look at why sleep matters for learning. When you study new material, your brain first stores it in a fragile form. During deep sleep, the brain replays patterns of activity from the day, and this replay helps move memories into long-term storage. In one experiment, students learned pairs of words in the evening. Half of them slept normally, while the other half stayed awake all night. The next morning, the students who had slept remembered far more word pairs. Interestingly, a short nap after studying can also help, although it does not fully replace a full night of sleep. So if you have an exam tomorrow, reviewing your notes and then sleeping is usually a better strategy than studying until dawn. Sleep is not time lost from learning. It is part of the learning process itself."
+      }
+    ],
+    "questions": [
+      {
+        "answer": 1,
+        "audio": 0,
+        "explain": "Percakapan berpusat pada saran profesor untuk memperbaiki proyek kelompok tentang daur ulang di kampus.",
+        "options": [
+          "How to choose an environmental science class",
+          "A way to improve a group project on recycling",
+          "Why the cafeteria sells too much food",
+          "How to write a survey for two hundred students"
+        ],
+        "q": "What is the conversation mainly about?"
+      },
+      {
+        "answer": 0,
+        "audio": 0,
+        "explain": "Hasil survei menunjukkan kebanyakan mahasiswa mengaku mendaur ulang.",
+        "options": [
+          "Most students said they recycle.",
+          "Most students refused to answer the survey.",
+          "Students wanted more cafeterias on campus.",
+          "Students did not know where the bins were."
+        ],
+        "q": "What did the woman's group find in its survey?"
+      },
+      {
+        "answer": 2,
+        "audio": 0,
+        "explain": "Profesor menyarankan membandingkan jawaban survei dengan perilaku nyata yang diamati di tempat sampah.",
+        "options": [
+          "Throw away the survey data and start again",
+          "Ask the cafeteria to remove the recycling bins",
+          "Compare survey answers with observed behavior",
+          "Survey another two hundred students"
+        ],
+        "q": "What does the professor suggest the group do?"
+      },
+      {
+        "answer": 3,
+        "audio": 0,
+        "explain": "Profesor menyebut kesenjangan itu temuan klasik dan menyarankan menjadikannya pusat proyek, jadi ia melihatnya bernilai.",
+        "options": [
+          "He thinks the results are useless.",
+          "He is annoyed that the group collected data.",
+          "He believes the project should be cancelled.",
+          "He sees the confusing results as a valuable finding."
+        ],
+        "q": "What can be inferred about the professor's attitude toward the group's results?"
+      },
+      {
+        "answer": 0,
+        "audio": 0,
+        "explain": "Profesor meminta rencana observasi dibawa pada hari Kamis untuk diperiksa bersama.",
+        "options": [
+          "Prepare an observation plan to show the professor",
+          "Interview two hundred students",
+          "Move the bins near the cafeteria",
+          "Change to a different class"
+        ],
+        "q": "What will the woman probably do next?"
+      },
+      {
+        "answer": 1,
+        "audio": 1,
+        "explain": "Kuliah menjelaskan bagaimana tidur membantu memindahkan ingatan ke penyimpanan jangka panjang.",
+        "options": [
+          "How to stay awake during an exam",
+          "The role of sleep in forming long-term memories",
+          "Why students forget word pairs",
+          "The history of sleep research"
+        ],
+        "q": "What is the lecture mainly about?"
+      },
+      {
+        "answer": 2,
+        "audio": 1,
+        "explain": "Selama tidur nyenyak, otak memutar ulang pola aktivitas hari itu untuk memperkuat ingatan.",
+        "options": [
+          "The brain stops all activity.",
+          "New material is erased from memory.",
+          "The brain replays patterns of activity from the day.",
+          "Students dream about their exams."
+        ],
+        "q": "According to the professor, what happens during deep sleep?"
+      },
+      {
+        "answer": 0,
+        "audio": 1,
+        "explain": "Mahasiswa yang tidur normal mengingat jauh lebih banyak pasangan kata.",
+        "options": [
+          "Those who slept normally",
+          "Those who stayed awake all night",
+          "Those who studied in the morning",
+          "Those who took no test"
+        ],
+        "q": "In the experiment, which students remembered more word pairs?"
+      },
+      {
+        "answer": 1,
+        "audio": 1,
+        "explain": "Profesor menyarankan mengulang catatan lalu tidur, bukan belajar sampai subuh.",
+        "options": [
+          "It is the best way to remember material.",
+          "It is usually less effective than reviewing and sleeping.",
+          "It works only for word pairs.",
+          "It should be done after a short nap."
+        ],
+        "q": "What does the professor imply about studying all night before an exam?"
+      },
+      {
+        "answer": 2,
+        "audio": 1,
+        "explain": "Tidur siang singkat bisa membantu, tetapi tidak sepenuhnya menggantikan tidur semalaman.",
+        "options": [
+          "They are harmful for memory.",
+          "They fully replace a night of sleep.",
+          "They can help, but they are not a complete substitute for sleep.",
+          "They should be avoided after studying."
+        ],
+        "q": "How does the professor feel about naps?"
+      }
+    ]
+  },
+  "reading": {
+    "passages": [
+      {
+        "text": "Many cities were built by draining wetlands, the shallow marshes and ponds that once covered low ground near rivers. For decades, these areas were seen as wasted space, useful only after they were filled and covered with buildings or roads. In recent years, however, city planners have begun to restore wetlands inside urban areas. The reason is practical rather than sentimental. Wetlands act like giant sponges: they absorb heavy rain, slow down floodwater, and release it gradually, which protects nearby neighborhoods during storms.\n\nRestored wetlands also clean the water that passes through them. Plant roots and soil microbes trap sediment and break down some pollutants before the water reaches rivers. At the same time, the marshes provide homes for frogs, birds, and insects that cannot survive in concrete channels. A single urban wetland can therefore reduce flood damage, improve water quality, and support wildlife at once.\n\nRestoration is not always simple. Land in cities is expensive, and a wetland needs space to spread during heavy rain. Engineers must also make sure that standing water does not create problems for nearby residents. Even so, several cities now treat wetlands as part of their basic infrastructure, as essential as drains and bridges. What was once dismissed as swamp is increasingly valued as a working part of the city.",
+        "title": "The Return of Urban Wetlands"
+      },
+      {
+        "text": "Before accurate maps existed, sailors navigated by the stars, by landmarks, and by memory. A captain might know a coastline well but have only a vague idea of what lay beyond the next headland. This uncertainty made long voyages risky and trade expensive, because a ship that missed its destination could run out of food or water. Early mapmakers collected reports from travelers and combined them into charts, but these charts often copied earlier errors. A mistaken island could appear on maps for a century simply because no one had checked.\n\nThe situation changed when navigators learned to measure longitude, their position east or west, with reliable clocks and astronomical tables. For the first time, a ship's position could be recorded precisely and shared with others. Surveyors then produced coastal charts based on careful measurement rather than guesswork. As maps became more accurate, insurance for ships grew cheaper, trade routes became regular, and exploration shifted from desperate searching to planned investigation.\n\nAccurate maps did not remove danger from the sea, but they changed its nature. Storms and reefs remained, yet sailors could now avoid known hazards and return to places they had visited before. In this sense, the map became a tool of memory for all sailors, not just for those who had made the journey themselves.",
+        "title": "How Maps Changed Exploration"
+      }
+    ],
+    "questions": [
+      {
+        "answer": 1,
+        "explain": "Bacaan berpusat pada manfaat memulihkan lahan basah di kota: menahan banjir, membersihkan air, dan mendukung satwa.",
+        "options": [
+          "Why wetlands were drained to build roads",
+          "The benefits of restoring wetlands in cities",
+          "How frogs and birds survive in marshes",
+          "The cost of land in large cities"
+        ],
+        "passage": 0,
+        "q": "What is the passage mainly about?"
+      },
+      {
+        "answer": 3,
+        "explain": "Lahan basah bekerja seperti spons raksasa yang menyerap hujan dan melepaskan air banjir perlahan.",
+        "options": [
+          "They block rain from falling on houses.",
+          "They move rivers away from the city.",
+          "They turn floodwater into drinking water.",
+          "They absorb rain and release floodwater slowly."
+        ],
+        "passage": 0,
+        "q": "According to the passage, how do wetlands protect neighborhoods during storms?"
+      },
+      {
+        "answer": 0,
+        "explain": "Akar tanaman dan mikroba tanah menangkap dan menahan sedimen, jadi trap berarti catch and hold.",
+        "options": [
+          "catch and hold",
+          "wash away",
+          "measure",
+          "produce"
+        ],
+        "passage": 0,
+        "q": "The word \"trap\" in paragraph 2 is closest in meaning to"
+      },
+      {
+        "answer": 1,
+        "explain": "Dulu lahan basah dianggap ruang terbuang yang baru berguna setelah ditimbun dan dibangun.",
+        "options": [
+          "They protected wetlands as infrastructure.",
+          "They considered wetlands useless until they were filled.",
+          "They used wetlands to clean drinking water.",
+          "They built neighborhoods inside marshes."
+        ],
+        "passage": 0,
+        "q": "What can be inferred about city planners' past attitude toward wetlands?"
+      },
+      {
+        "answer": 2,
+        "explain": "Kata they merujuk pada wetlands yang dibahas sebagai spons raksasa.",
+        "options": [
+          "city planners",
+          "storms",
+          "wetlands",
+          "neighborhoods"
+        ],
+        "passage": 0,
+        "q": "The word \"they\" in the sentence \"they absorb heavy rain\" refers to"
+      },
+      {
+        "answer": 3,
+        "explain": "Gagasan utama: peta yang akurat membuat pelayaran lebih aman dan perdagangan lebih teratur.",
+        "options": [
+          "Sailors once navigated only by memory.",
+          "Insurance companies created the first maps.",
+          "Storms are the greatest danger at sea.",
+          "Accurate maps made sea travel safer and trade more regular."
+        ],
+        "passage": 1,
+        "q": "What is the main idea of the passage?"
+      },
+      {
+        "answer": 1,
+        "explain": "Pembuat peta awal menyalin kesalahan dari bagan sebelumnya tanpa memeriksa kebenarannya.",
+        "options": [
+          "Sailors were forbidden to correct maps.",
+          "Mapmakers copied earlier charts without checking.",
+          "Islands moved from place to place.",
+          "Clocks were too expensive for captains."
+        ],
+        "passage": 1,
+        "q": "Why did mistaken islands sometimes stay on maps for a long time?"
+      },
+      {
+        "answer": 2,
+        "explain": "Dengan bujur yang terukur, posisi kapal bisa dicatat dengan tepat dan dibagikan ke pelaut lain.",
+        "options": [
+          "predict storms accurately",
+          "sail without food or water",
+          "record a ship's position precisely",
+          "avoid using astronomical tables"
+        ],
+        "passage": 1,
+        "q": "According to the passage, measuring longitude allowed sailors to"
+      },
+      {
+        "answer": 0,
+        "explain": "Kapten hanya punya gambaran yang tidak jelas tentang wilayah di balik tanjung berikutnya.",
+        "options": [
+          "unclear",
+          "clear",
+          "dangerous",
+          "detailed"
+        ],
+        "passage": 1,
+        "q": "The word \"vague\" in paragraph 1 is closest in meaning to"
+      },
+      {
+        "answer": 2,
+        "explain": "Peta menjadi alat ingatan bersama: pelaut bisa menghindari bahaya yang sudah diketahui dari perjalanan sebelumnya.",
+        "options": [
+          "Maps removed all danger from the sea.",
+          "Reefs disappeared after maps improved.",
+          "Maps allowed sailors to share knowledge from earlier voyages.",
+          "Only experienced captains could use maps."
+        ],
+        "passage": 1,
+        "q": "What does the author imply in the final paragraph?"
+      }
+    ]
+  },
+  "speaking": {
+    "checklist": [
+      "Saya menjawab langsung pertanyaan tanpa berputar-putar terlalu lama",
+      "Saya memberi alasan dan contoh yang jelas untuk jawaban saya",
+      "Saya bicara terus sampai waktu habis tanpa jeda panjang",
+      "Pengucapan saya cukup jelas dan mudah dipahami",
+      "Saya memakai kalimat lengkap, bukan hanya potongan kata",
+      "Saya menutup jawaban dengan kesimpulan singkat"
+    ],
+    "interview": [
+      {
+        "prepSec": 15,
+        "prompt": "Tell me about a skill you would like to learn in the future. Why do you want to learn it, and how would you practice it?",
+        "speakSec": 45
+      },
+      {
+        "prepSec": 15,
+        "prompt": "Some people prefer studying alone, while others prefer studying in a group. Which do you prefer, and why? Give examples from your own experience.",
+        "speakSec": 45
+      }
+    ],
+    "repeat": [
+      {
+        "sentence": "The library opens at eight in the morning every weekday."
+      },
+      {
+        "sentence": "Students must return borrowed books before the end of this month."
+      },
+      {
+        "sentence": "The new laboratory will allow researchers to study ocean plants more carefully."
+      },
+      {
+        "sentence": "Although the weather was uncertain, the farmers decided to harvest the rice earlier than planned."
+      }
+    ]
+  },
+  "structure": {
+    "questions": [
+      {
+        "answer": 1,
+        "explain": "Subjeknya 'the collection' (tunggal), bukan 'maps', jadi kata kerjanya 'was'. Frasa 'of old maps' hanya keterangan.",
+        "options": [
+          "were",
+          "was",
+          "are being",
+          "have"
+        ],
+        "q": "The collection of old maps in the library ______ carefully restored last year."
+      },
+      {
+        "answer": 2,
+        "explain": "Pada pola neither...nor, kata kerja mengikuti subjek terdekat, yaitu 'the students' (jamak), jadi 'were'.",
+        "options": [
+          "was",
+          "is",
+          "were",
+          "has been"
+        ],
+        "q": "Neither the teacher nor the students ______ in the classroom when the bell rang."
+      },
+      {
+        "answer": 3,
+        "explain": "Kejadian menunggu berlangsung sebelum kejadian lampau lain (train arrived), jadi past perfect continuous 'had been waiting'.",
+        "options": [
+          "wait",
+          "have waited",
+          "will wait",
+          "had been waiting"
+        ],
+        "q": "By the time the train arrived, we ______ on the platform for almost an hour."
+      },
+      {
+        "answer": 0,
+        "explain": "Klausa benda di sini menjelaskan cara, jadi kata tanya yang tepat adalah 'how'.",
+        "options": [
+          "how",
+          "what",
+          "which",
+          "whose"
+        ],
+        "q": "The scientist explained ______ the new material could store heat for several days."
+      },
+      {
+        "answer": 1,
+        "explain": "Klausa sifat non-restrictive untuk benda memakai 'which'. 'Where' tidak bisa menjadi subjek klausa.",
+        "options": [
+          "where",
+          "which",
+          "what",
+          "whose"
+        ],
+        "q": "The village, ______ lies between two hills, is famous for its clean spring water."
+      },
+      {
+        "answer": 2,
+        "explain": "Struktur paralel: listen, speak, dan keep semuanya kata kerja dasar bentuk present.",
+        "options": [
+          "keeping",
+          "to keep",
+          "keep",
+          "kept"
+        ],
+        "q": "Good leaders listen carefully, speak clearly, and ______ their promises."
+      },
+      {
+        "answer": 3,
+        "explain": "Paralel dengan 'improve' dan 'reduce' sesudah 'to', jadi bentuk dasar 'limit'.",
+        "options": [
+          "limiting",
+          "limitation",
+          "limited",
+          "limit"
+        ],
+        "q": "The new policy was designed to improve safety, reduce costs, and ______ traffic in the city center."
+      },
+      {
+        "answer": 0,
+        "explain": "Sesudah 'was so' dibutuhkan kata sifat, yaitu 'clear'. 'Clearly' adalah kata keterangan.",
+        "options": [
+          "clear",
+          "clearly",
+          "clarity",
+          "clearness"
+        ],
+        "q": "Her explanation was so ______ that even beginners could follow every step."
+      },
+      {
+        "answer": 1,
+        "explain": "Sebelum kata benda 'decision' dibutuhkan kata sifat 'final'.",
+        "options": [
+          "finalize",
+          "final",
+          "finally",
+          "finality"
+        ],
+        "q": "The committee made a ______ decision after discussing the proposal for two weeks."
+      },
+      {
+        "answer": 2,
+        "explain": "Pengandaian masa lampau (would have planted) memakai past perfect pada klausa if: 'had stopped'.",
+        "options": [
+          "stops",
+          "has stopped",
+          "had stopped",
+          "will stop"
+        ],
+        "q": "If the rain ______ earlier, the farmers would have planted the seeds yesterday."
+      }
+    ]
+  },
+  "writing": {
+    "buildSentence": [
+      {
+        "answer": 1,
+        "explain": "Subjek jamak 'the students' memakai 'are preparing'. Pilihan lain salah kesesuaian subjek dan kata kerja atau kehilangan kata kerja bantu.",
+        "options": [
+          "The students in my class is preparing for the final examination.",
+          "The students in my class are preparing for the final examination.",
+          "The students in my class preparing for the final examination.",
+          "The students in my class prepares for the final examination."
+        ],
+        "q": "Choose the correct sentence."
+      },
+      {
+        "answer": 0,
+        "explain": "Klausa 'because' tidak boleh digabung dengan 'so' dalam satu kalimat, dan kalimat utama harus punya kata kerja lengkap 'arrived'.",
+        "options": [
+          "Because the road was flooded, the bus arrived two hours late.",
+          "Because the road was flooded, so the bus arrived two hours late.",
+          "The road was flooded, because the bus arrived two hours late.",
+          "Because the road was flooded the bus arriving two hours late."
+        ],
+        "q": "Choose the correct sentence."
+      },
+      {
+        "answer": 2,
+        "explain": "Sesudah kata depan 'to' dipakai kata ganti objek 'him', bukan 'he'.",
+        "options": [
+          "She gave the book to he yesterday afternoon.",
+          "She gave he the book yesterday afternoon.",
+          "She gave the book to him yesterday afternoon.",
+          "She gave to him the book yesterday afternoon."
+        ],
+        "q": "Choose the correct sentence."
+      },
+      {
+        "answer": 0,
+        "explain": "Kalimat pasif dengan modal: must + be + kata kerja bentuk ketiga, yaitu 'must be submitted'.",
+        "options": [
+          "The report must be submitted before Friday afternoon.",
+          "The report must submitted before Friday afternoon.",
+          "The report must be submit before Friday afternoon.",
+          "The report must submitting before Friday afternoon."
+        ],
+        "q": "Choose the correct sentence."
+      },
+      {
+        "answer": 3,
+        "explain": "Subjek 'my brother' tunggal memakai 'works', dan klausa sifat non-restrictive diapit koma dengan kata kerja 'lives'.",
+        "options": [
+          "My brother, who lives in Surabaya, work as a teacher.",
+          "My brother who lives in Surabaya works as a teacher.",
+          "My brother, who live in Surabaya, works as a teacher.",
+          "My brother, who lives in Surabaya, works as a teacher."
+        ],
+        "q": "Choose the correct sentence."
+      }
+    ],
+    "checklist": [
+      "Tulisan saya menjawab semua hal yang diminta tugas",
+      "Saya membuka dengan kalimat utama yang jelas",
+      "Saya memberi alasan dan contoh pendukung",
+      "Paragraf saya runtut dan memakai kata penghubung yang tepat",
+      "Tata bahasa dan pilihan kata saya cukup akurat",
+      "Saya menutup tulisan dengan kesimpulan atau permintaan yang sopan"
+    ],
+    "discussion": {
+      "prompt": "Professor: Some universities now record every lecture and post the videos online for students. Do you think this is a good idea? Why or why not? Lena: I think it is helpful because students can review difficult parts before exams. Marco: I worry that many students will stop coming to class and lose the chance to ask questions directly. Write a response expressing your opinion and supporting it with reasons and examples.",
+      "targetWords": 120,
+      "writeSec": 600
+    },
+    "email": {
+      "prompt": "You recently borrowed a laptop from your campus library, but it stopped working while you were writing an assignment. Write an email to the library staff. In your email, explain what happened, describe how the problem affects your assignment, and ask what you should do next.",
+      "targetWords": 100,
+      "writeSec": 420
+    }
+  }
+}

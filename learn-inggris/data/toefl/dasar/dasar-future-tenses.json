@@ -1,0 +1,899 @@
+{
+  "id": "dasar-future-tenses",
+  "section": "Tenses",
+  "title": "Future Tenses",
+  "subtitle": "Will, going to, dan bentuk future lainnya",
+  "minutes": 15,
+  "lesson": {
+    "intro": "Future tenses membicarakan rencana, janji, prediksi, dan kejadian yang akan berlangsung atau selesai pada waktu mendatang.",
+    "points": [
+      {
+        "h": "Will",
+        "body": "Untuk keputusan spontan, janji, tawaran, dan prediksi umum. Polanya will + kata kerja dasar.",
+        "example": "I will help you carry those books. (Saya akan membantumu membawa buku-buku itu.)"
+      },
+      {
+        "h": "Be going to",
+        "body": "Untuk rencana yang sudah diputuskan dan prediksi berdasarkan bukti yang terlihat sekarang.",
+        "example": "Look at the clouds. It is going to rain. (Lihat awannya. Hujan akan turun.)"
+      },
+      {
+        "h": "Future continuous",
+        "body": "Untuk kejadian yang sedang berlangsung pada waktu mendatang tertentu. Polanya will be + kata kerja -ing.",
+        "example": "At this time tomorrow, I will be flying to Medan. (Jam segini besok, saya sedang terbang ke Medan.)"
+      },
+      {
+        "h": "Future perfect",
+        "body": "Untuk kejadian yang sudah selesai sebelum batas waktu mendatang. Polanya will have + bentuk ketiga.",
+        "example": "By Friday, we will have finished the project. (Pada hari Jumat, proyek sudah selesai.)"
+      },
+      {
+        "h": "Present untuk jadwal",
+        "body": "Jadwal tetap memakai simple present, sedangkan rencana dekat yang sudah diatur dapat memakai present continuous.",
+        "example": "The train leaves at seven tomorrow. (Kereta berangkat pukul tujuh besok.)"
+      }
+    ],
+    "tips": [
+      "Keputusan spontan biasanya will; rencana matang biasanya going to.",
+      "By + waktu mendatang sering memicu future perfect.",
+      "Sesudah will selalu kata kerja dasar tanpa to."
+    ],
+    "comparisons": [
+      {
+        "title": "Will vs going to",
+        "left": "Will: I will help you. (keputusan spontan/janji)",
+        "right": "Going to: I am going to study medicine. (rencana sudah diputuskan)",
+        "note": "Will lahir saat bicara; going to menunjukkan niat/rencana yang sudah ada sebelumnya."
+      },
+      {
+        "title": "Going to vs present continuous",
+        "left": "Going to: We are going to travel in June. (niat)",
+        "right": "Present continuous: We are meeting Ana at five. (sudah diatur dengan orang/waktu)",
+        "note": "Keduanya rencana, tetapi present continuous menekankan pengaturan yang sudah pasti."
+      },
+      {
+        "title": "Future continuous vs future perfect",
+        "left": "Will be studying at ten. (sedang berlangsung)",
+        "right": "Will have finished by ten. (sudah selesai sebelum sepuluh)",
+        "note": "At menandai momen berlangsung; by menandai batas selesai."
+      },
+      {
+        "title": "Will vs simple present jadwal",
+        "left": "Will: The shop will open soon. (prediksi/janji)",
+        "right": "Simple present: The shop opens at eight. (jadwal tetap)",
+        "note": "Jadwal resmi memakai simple present walaupun waktunya mendatang."
+      }
+    ]
+  },
+  "test": {
+    "kind": "mcq",
+    "instructions": "Pilih jawaban yang paling tepat. Soal bertingkat dari dasar ke lebih sulit.",
+    "questions": [
+      {
+        "q": "I am thirsty. I ___ a glass of water.",
+        "options": [
+          "got",
+          "getting",
+          "will get",
+          "gets"
+        ],
+        "answer": 2,
+        "explain": "Keputusan spontan memakai will get. Bedakan dengan pengecoh terdekatnya: pilihan lain mengubah makna antara keputusan spontan, rencana matang, jadwal, sedang berlangsung, atau sudah selesai sebelum batas waktu."
+      },
+      {
+        "q": "She has bought the tickets. She ___ to Bali next week.",
+        "options": [
+          "travel",
+          "travels yesterday",
+          "is going to travel",
+          "travelled"
+        ],
+        "answer": 2,
+        "explain": "Rencana sudah diputuskan: is going to travel. Bedakan dengan pengecoh terdekatnya: pilihan lain mengubah makna antara keputusan spontan, rencana matang, jadwal, sedang berlangsung, atau sudah selesai sebelum batas waktu."
+      },
+      {
+        "q": "Watch out! You ___ that glass.",
+        "options": [
+          "are going to drop",
+          "drop yesterday",
+          "dropped",
+          "drops"
+        ],
+        "answer": 0,
+        "explain": "Prediksi dari bukti sekarang: are going to drop. Bedakan dengan pengecoh terdekatnya: pilihan lain mengubah makna antara keputusan spontan, rencana matang, jadwal, sedang berlangsung, atau sudah selesai sebelum batas waktu."
+      },
+      {
+        "q": "We ___ you tomorrow, I promise.",
+        "options": [
+          "calls",
+          "called",
+          "will call",
+          "calling"
+        ],
+        "answer": 2,
+        "explain": "Janji memakai will call. Bedakan dengan pengecoh terdekatnya: pilihan lain mengubah makna antara keputusan spontan, rencana matang, jadwal, sedang berlangsung, atau sudah selesai sebelum batas waktu."
+      },
+      {
+        "q": "The bus ___ at 6 a.m. tomorrow according to the schedule.",
+        "options": [
+          "leaving",
+          "leave yesterday",
+          "leaves",
+          "left"
+        ],
+        "answer": 2,
+        "explain": "Jadwal tetap memakai simple present: leaves. Bedakan dengan pengecoh terdekatnya: pilihan lain mengubah makna antara keputusan spontan, rencana matang, jadwal, sedang berlangsung, atau sudah selesai sebelum batas waktu."
+      },
+      {
+        "q": "At 10 tonight, I ___ for the exam.",
+        "options": [
+          "study yesterday",
+          "studies",
+          "studied",
+          "will be studying"
+        ],
+        "answer": 3,
+        "explain": "Sedang berlangsung pada waktu mendatang: will be studying. Bedakan dengan pengecoh terdekatnya: pilihan lain mengubah makna antara keputusan spontan, rencana matang, jadwal, sedang berlangsung, atau sudah selesai sebelum batas waktu."
+      },
+      {
+        "q": "By next month, she ___ her thesis.",
+        "options": [
+          "finished",
+          "finishes yesterday",
+          "finish",
+          "will have finished"
+        ],
+        "answer": 3,
+        "explain": "Selesai sebelum batas mendatang: will have finished. Bedakan dengan pengecoh terdekatnya: pilihan lain mengubah makna antara keputusan spontan, rencana matang, jadwal, sedang berlangsung, atau sudah selesai sebelum batas waktu."
+      },
+      {
+        "q": "They ___ married in June; the hall is already booked.",
+        "options": [
+          "are going to get",
+          "gets",
+          "got yesterday",
+          "get last year"
+        ],
+        "answer": 0,
+        "explain": "Rencana matang: are going to get. Bedakan dengan pengecoh terdekatnya: pilihan lain mengubah makna antara keputusan spontan, rencana matang, jadwal, sedang berlangsung, atau sudah selesai sebelum batas waktu."
+      },
+      {
+        "q": "Do not worry. Everything ___ fine.",
+        "options": [
+          "be last night",
+          "will be",
+          "is yesterday",
+          "was"
+        ],
+        "answer": 1,
+        "explain": "Prediksi dan menenangkan memakai will be. Bedakan dengan pengecoh terdekatnya: pilihan lain mengubah makna antara keputusan spontan, rencana matang, jadwal, sedang berlangsung, atau sudah selesai sebelum batas waktu."
+      },
+      {
+        "q": "This time next week, we ___ on the beach.",
+        "options": [
+          "relaxes",
+          "will be relaxing",
+          "relax yesterday",
+          "relaxed"
+        ],
+        "answer": 1,
+        "explain": "Future continuous: will be relaxing. Bedakan dengan pengecoh terdekatnya: pilihan lain mengubah makna antara keputusan spontan, rencana matang, jadwal, sedang berlangsung, atau sudah selesai sebelum batas waktu."
+      },
+      {
+        "q": "By 2030, the city ___ a new hospital.",
+        "options": [
+          "built",
+          "builds yesterday",
+          "build",
+          "will have built"
+        ],
+        "answer": 3,
+        "explain": "Selesai sebelum 2030: will have built. Bedakan dengan pengecoh terdekatnya: pilihan lain mengubah makna antara keputusan spontan, rencana matang, jadwal, sedang berlangsung, atau sudah selesai sebelum batas waktu."
+      },
+      {
+        "q": "He ___ help you if you ask him politely.",
+        "options": [
+          "will",
+          "is will",
+          "will to",
+          "wills"
+        ],
+        "answer": 0,
+        "explain": "Will diikuti kata kerja dasar pada soal berikutnya; di sini will saja yang benar. Bedakan dengan pengecoh terdekatnya: pilihan lain mengubah makna antara keputusan spontan, rencana matang, jadwal, sedang berlangsung, atau sudah selesai sebelum batas waktu."
+      },
+      {
+        "q": "Look at that car! It ___ into the wall.",
+        "options": [
+          "crash last night",
+          "is going to crash",
+          "crashes yesterday",
+          "crashed"
+        ],
+        "answer": 1,
+        "explain": "Bukti terlihat sekarang: is going to crash. Bedakan dengan pengecoh terdekatnya: pilihan lain mengubah makna antara keputusan spontan, rencana matang, jadwal, sedang berlangsung, atau sudah selesai sebelum batas waktu."
+      },
+      {
+        "q": "I ___ my grandmother this weekend; we arranged it yesterday.",
+        "options": [
+          "visit yesterday",
+          "visited",
+          "am visiting",
+          "visits last week"
+        ],
+        "answer": 2,
+        "explain": "Rencana dekat yang sudah diatur: am visiting. Bedakan dengan pengecoh terdekatnya: pilihan lain mengubah makna antara keputusan spontan, rencana matang, jadwal, sedang berlangsung, atau sudah selesai sebelum batas waktu."
+      },
+      {
+        "q": "She will have ___ the course by December.",
+        "options": [
+          "completed",
+          "completes",
+          "completing",
+          "complete"
+        ],
+        "answer": 0,
+        "explain": "Will have + bentuk ketiga: completed. Bedakan dengan pengecoh terdekatnya: pilihan lain mengubah makna antara keputusan spontan, rencana matang, jadwal, sedang berlangsung, atau sudah selesai sebelum batas waktu."
+      },
+      {
+        "q": "Tomorrow at noon, the workers ___ the roof.",
+        "options": [
+          "repaired",
+          "will be repairing",
+          "repairs",
+          "repair yesterday"
+        ],
+        "answer": 1,
+        "explain": "Future continuous: will be repairing. Bedakan dengan pengecoh terdekatnya: pilihan lain mengubah makna antara keputusan spontan, rencana matang, jadwal, sedang berlangsung, atau sudah selesai sebelum batas waktu."
+      },
+      {
+        "q": "I think our team ___ the match.",
+        "options": [
+          "win ago",
+          "wins yesterday",
+          "won last week",
+          "will win"
+        ],
+        "answer": 3,
+        "explain": "Prediksi umum memakai will win. Bedakan dengan pengecoh terdekatnya: pilihan lain mengubah makna antara keputusan spontan, rencana matang, jadwal, sedang berlangsung, atau sudah selesai sebelum batas waktu."
+      },
+      {
+        "q": "They are going to ___ a new library next year.",
+        "options": [
+          "built",
+          "builds",
+          "build",
+          "building yesterday"
+        ],
+        "answer": 2,
+        "explain": "Going to + kata kerja dasar: build. Bedakan dengan pengecoh terdekatnya: pilihan lain mengubah makna antara keputusan spontan, rencana matang, jadwal, sedang berlangsung, atau sudah selesai sebelum batas waktu."
+      },
+      {
+        "q": "By the time you arrive, dinner ___ ready.",
+        "options": [
+          "is yesterday",
+          "will be",
+          "be last night",
+          "was"
+        ],
+        "answer": 1,
+        "explain": "Keadaan pada waktu mendatang: will be. Bedakan dengan pengecoh terdekatnya: pilihan lain mengubah makna antara keputusan spontan, rencana matang, jadwal, sedang berlangsung, atau sudah selesai sebelum batas waktu."
+      },
+      {
+        "q": "She ___ sixteen next month.",
+        "options": [
+          "was",
+          "be ago",
+          "will be",
+          "is yesterday"
+        ],
+        "answer": 2,
+        "explain": "Usia mendatang memakai will be. Bedakan dengan pengecoh terdekatnya: pilihan lain mengubah makna antara keputusan spontan, rencana matang, jadwal, sedang berlangsung, atau sudah selesai sebelum batas waktu."
+      },
+      {
+        "q": "We will be ___ for you at the station at five.",
+        "options": [
+          "waiting",
+          "waits",
+          "wait",
+          "waited"
+        ],
+        "answer": 0,
+        "explain": "Will be + kata kerja -ing: waiting. Bedakan dengan pengecoh terdekatnya: pilihan lain mengubah makna antara keputusan spontan, rencana matang, jadwal, sedang berlangsung, atau sudah selesai sebelum batas waktu."
+      },
+      {
+        "q": "He has decided: he ___ medicine at university.",
+        "options": [
+          "study last year",
+          "is going to study",
+          "studied",
+          "studies yesterday"
+        ],
+        "answer": 1,
+        "explain": "Keputusan sudah dibuat: is going to study. Bedakan dengan pengecoh terdekatnya: pilihan lain mengubah makna antara keputusan spontan, rencana matang, jadwal, sedang berlangsung, atau sudah selesai sebelum batas waktu."
+      },
+      {
+        "q": "The meeting ___ at nine tomorrow; please be punctual.",
+        "options": [
+          "started",
+          "starting last night",
+          "start yesterday",
+          "starts"
+        ],
+        "answer": 3,
+        "explain": "Jadwal memakai simple present: starts. Bedakan dengan pengecoh terdekatnya: pilihan lain mengubah makna antara keputusan spontan, rencana matang, jadwal, sedang berlangsung, atau sudah selesai sebelum batas waktu."
+      },
+      {
+        "q": "By next year, I ___ here for five years.",
+        "options": [
+          "worked ago",
+          "works",
+          "will have worked",
+          "work yesterday"
+        ],
+        "answer": 2,
+        "explain": "Durasi sampai batas mendatang: will have worked. Bedakan dengan pengecoh terdekatnya: pilihan lain mengubah makna antara keputusan spontan, rencana matang, jadwal, sedang berlangsung, atau sudah selesai sebelum batas waktu."
+      },
+      {
+        "q": "If it rains tomorrow, we ___ at home.",
+        "options": [
+          "stays last night",
+          "stayed",
+          "will stay",
+          "stay yesterday"
+        ],
+        "answer": 2,
+        "explain": "Kondisional tipe 1 memakai will stay. Bedakan dengan pengecoh terdekatnya: pilihan lain mengubah makna antara keputusan spontan, rencana matang, jadwal, sedang berlangsung, atau sudah selesai sebelum batas waktu."
+      },
+      {
+        "q": "The phone is ringing. I ___ it, so you can keep cooking.",
+        "options": [
+          "will answer",
+          "am answering yesterday",
+          "answered",
+          "answers"
+        ],
+        "answer": 0,
+        "explain": "Keputusan dibuat tepat saat berbicara, jadi will answer adalah bentuk yang tepat. Pengecoh terdekat answered menempatkan kejadian di masa lampau, padahal telepon sedang berdering sekarang."
+      },
+      {
+        "q": "We have saved enough money and chosen the date. We ___ a small house next year.",
+        "options": [
+          "buy yesterday",
+          "are going to buy",
+          "bought",
+          "buys"
+        ],
+        "answer": 1,
+        "explain": "Rencana sudah diputuskan dan persiapannya sudah ada, sehingga are going to buy paling tepat. Bought berarti pembelian sudah terjadi, bukan rencana tahun depan."
+      },
+      {
+        "q": "Look at those black clouds and the strong wind. It ___ soon.",
+        "options": [
+          "rains yesterday",
+          "rained",
+          "is going to rain",
+          "rain last night"
+        ],
+        "answer": 2,
+        "explain": "Prediksi ini didasarkan pada bukti yang terlihat sekarang, yaitu awan hitam dan angin kuat, jadi is going to rain tepat. Rained hanya melaporkan hujan yang sudah lewat."
+      },
+      {
+        "q": "Do not lift that heavy box alone. I ___ you.",
+        "options": [
+          "helped yesterday",
+          "helps",
+          "helping last night",
+          "will help"
+        ],
+        "answer": 3,
+        "explain": "Ucapan ini adalah tawaran bantuan yang muncul saat itu juga, sehingga will help digunakan. Helped yesterday salah karena bantuan belum diberikan dan konteksnya sekarang."
+      },
+      {
+        "q": "The library ___ at eight tomorrow morning, according to the posted timetable.",
+        "options": [
+          "opens",
+          "open yesterday",
+          "opened",
+          "opening"
+        ],
+        "answer": 0,
+        "explain": "Jadwal resmi memakai simple present untuk kejadian mendatang, jadi opens tepat. Opened menunjukkan kejadian lampau dan bertentangan dengan tomorrow morning."
+      },
+      {
+        "q": "At nine tomorrow morning, the students ___ their final presentation.",
+        "options": [
+          "give yesterday",
+          "will be giving",
+          "gave",
+          "gives last week"
+        ],
+        "answer": 1,
+        "explain": "Pada titik waktu tertentu besok presentasi sedang berlangsung, sehingga will be giving tepat. Gave berarti presentasi sudah selesai di masa lampau."
+      },
+      {
+        "q": "By the end of this semester, Nadia ___ all her required courses.",
+        "options": [
+          "completes yesterday",
+          "completed last year",
+          "will have completed",
+          "complete"
+        ],
+        "answer": 2,
+        "explain": "By the end of this semester adalah batas mendatang dan kursus harus sudah selesai sebelum batas itu, jadi will have completed tepat. Completed last year memindahkan penyelesaian ke masa lampau yang tidak sesuai konteks."
+      },
+      {
+        "q": "I have an appointment card for Friday. I ___ the dentist at three.",
+        "options": [
+          "see yesterday",
+          "saw",
+          "sees last week",
+          "am seeing"
+        ],
+        "answer": 3,
+        "explain": "Rencana dekat yang sudah diatur memakai present continuous, jadi am seeing tepat. Saw berarti kunjungan sudah terjadi, padahal janji temu adalah hari Jumat mendatang."
+      },
+      {
+        "q": "I promise I ___ your secret to anyone.",
+        "options": [
+          "will not tell",
+          "do not told",
+          "not will tell",
+          "will not tells"
+        ],
+        "answer": 0,
+        "explain": "Janji negatif memakai will not diikuti kata kerja dasar, sehingga will not tell benar. Will not tells salah karena sesudah will kata kerja tidak boleh diberi akhiran -s."
+      },
+      {
+        "q": "By this time next year, they ___ in their new office for six months.",
+        "options": [
+          "work yesterday",
+          "will have been working",
+          "worked last year",
+          "works"
+        ],
+        "answer": 1,
+        "explain": "Durasi enam bulan dihitung sampai titik mendatang, jadi future perfect continuous will have been working tepat. Worked last year hanya menempatkan pekerjaan di masa lampau tanpa hubungan ke batas mendatang."
+      },
+      {
+        "q": "As soon as the meeting ends, we ___ the report to the director.",
+        "options": [
+          "send yesterday",
+          "sent",
+          "will send",
+          "sends last night"
+        ],
+        "answer": 2,
+        "explain": "Klausa utama sesudah as soon as memakai will untuk hasil mendatang, jadi will send tepat. Sent salah karena pengiriman belum terjadi sebelum rapat berakhir."
+      },
+      {
+        "q": "When you arrive tomorrow, please call me and I ___ you at the gate.",
+        "options": [
+          "meet yesterday",
+          "met",
+          "meets last week",
+          "will meet"
+        ],
+        "answer": 3,
+        "explain": "Pertemuan terjadi sesudah kedatangan besok, sehingga will meet tepat. Met berarti pertemuan sudah berlangsung di masa lampau."
+      },
+      {
+        "q": "The plane ___ at 6.40 tomorrow evening; that is the official schedule.",
+        "options": [
+          "departs",
+          "depart yesterday",
+          "departed",
+          "departing last night"
+        ],
+        "answer": 0,
+        "explain": "Jadwal penerbangan resmi memakai simple present departs walaupun waktunya besok. Departed berarti pesawat sudah berangkat, bertentangan dengan jadwal mendatang."
+      },
+      {
+        "q": "This time next month, Raka ___ across the ocean on a research ship.",
+        "options": [
+          "sails yesterday",
+          "will be sailing",
+          "sailed",
+          "sail last year"
+        ],
+        "answer": 1,
+        "explain": "Frasa this time next month menandai kegiatan yang sedang berlangsung pada momen mendatang, jadi will be sailing tepat. Sailed menutup kejadian sebagai masa lampau."
+      },
+      {
+        "q": "By midnight, the technicians ___ the server repair.",
+        "options": [
+          "finish yesterday",
+          "finished last night",
+          "will have finished",
+          "finishes"
+        ],
+        "answer": 2,
+        "explain": "By midnight menunjukkan batas penyelesaian di masa mendatang, sehingga will have finished tepat. Finished last night tidak cocok karena batasnya adalah tengah malam yang akan datang."
+      },
+      {
+        "q": "She has enrolled in the course and paid the fee. She ___ Japanese next term.",
+        "options": [
+          "learn yesterday",
+          "learned",
+          "learns last year",
+          "is going to learn"
+        ],
+        "answer": 3,
+        "explain": "Keputusan dan persiapan sudah ada sebelum berbicara, jadi is going to learn tepat. Learned berarti proses belajar sudah terjadi di masa lampau."
+      },
+      {
+        "q": "Careful! That vase ___ off the edge of the table.",
+        "options": [
+          "is going to fall",
+          "falls yesterday",
+          "fell",
+          "fall last night"
+        ],
+        "answer": 0,
+        "explain": "Posisi vas memberi bukti langsung bahwa kejadian hampir terjadi, sehingga is going to fall tepat. Fell berarti vas sudah jatuh, padahal peringatan diberikan sebelum kejadian."
+      },
+      {
+        "q": "I think technology ___ our classrooms in the next decade.",
+        "options": [
+          "changed yesterday",
+          "will change",
+          "changes last year",
+          "change ago"
+        ],
+        "answer": 1,
+        "explain": "Ini prediksi umum tentang masa depan, jadi will change tepat. Changed yesterday membatasi perubahan pada masa lampau dan bertentangan dengan the next decade."
+      },
+      {
+        "q": "Will you ___ me the salt, please?",
+        "options": [
+          "passes",
+          "passed",
+          "pass",
+          "passing yesterday"
+        ],
+        "answer": 2,
+        "explain": "Sesudah will you, kata kerja harus bentuk dasar pass. Passes adalah pengecoh terdekat tetapi bentuk -s tidak dipakai sesudah modal will."
+      },
+      {
+        "q": "They ___ at the airport at noon tomorrow, so we should leave early.",
+        "options": [
+          "arrive yesterday",
+          "arrived",
+          "arrives last night",
+          "will be arriving"
+        ],
+        "answer": 3,
+        "explain": "Kedatangan dipandang sedang berlangsung sekitar titik waktu besok siang, jadi will be arriving tepat. Arrived berarti mereka sudah tiba, padahal persiapan berangkat masih dibicarakan."
+      },
+      {
+        "q": "By the time the guests arrive, Mother ___ dinner.",
+        "options": [
+          "will have prepared",
+          "prepares yesterday",
+          "prepared last week",
+          "prepare"
+        ],
+        "answer": 0,
+        "explain": "Makan malam selesai sebelum tamu tiba, sehingga future perfect will have prepared tepat. Prepared last week salah karena urutan waktunya adalah sebelum kedatangan mendatang, bukan minggu lalu."
+      },
+      {
+        "q": "If the weather is clear tomorrow, we ___ the mountain.",
+        "options": [
+          "climb yesterday",
+          "will climb",
+          "climbed",
+          "climbs last week"
+        ],
+        "answer": 1,
+        "explain": "Kondisional tipe pertama memakai will climb pada klausa hasil. Climbed berarti pendakian sudah terjadi dan tidak bergantung pada cuaca besok."
+      },
+      {
+        "q": "Before you leave tomorrow, I ___ you the documents.",
+        "options": [
+          "give yesterday",
+          "gave",
+          "will give",
+          "gives last night"
+        ],
+        "answer": 2,
+        "explain": "Penyerahan dokumen direncanakan terjadi sebelum keberangkatan besok, jadi will give tepat. Gave menunjukkan dokumen sudah diberikan di masa lampau."
+      },
+      {
+        "q": "The new semester ___ on Monday, according to the academic calendar.",
+        "options": [
+          "begin yesterday",
+          "began",
+          "beginning last week",
+          "begins"
+        ],
+        "answer": 3,
+        "explain": "Kalender akademik adalah jadwal tetap, sehingga simple present begins digunakan untuk masa mendatang. Began berarti semester sudah mulai di masa lampau."
+      },
+      {
+        "q": "At this moment tomorrow, I ___ in an interview room.",
+        "options": [
+          "will be sitting",
+          "sit yesterday",
+          "sat",
+          "sits last week"
+        ],
+        "answer": 0,
+        "explain": "Kegiatan duduk di ruang wawancara sedang berlangsung pada momen besok yang sama, jadi will be sitting tepat. Sat menempatkan kegiatan itu selesai di masa lampau."
+      },
+      {
+        "q": "By 2035, the company ___ ten new branches.",
+        "options": [
+          "opens yesterday",
+          "will have opened",
+          "opened last year",
+          "open"
+        ],
+        "answer": 1,
+        "explain": "Jumlah cabang dicapai sebelum batas tahun 2035, sehingga will have opened tepat. Opened last year tidak dapat menggambarkan hasil yang ditargetkan sampai batas mendatang."
+      },
+      {
+        "q": "We have already booked the hall and sent invitations. We ___ a charity concert in May.",
+        "options": [
+          "hold yesterday",
+          "held",
+          "are going to hold",
+          "holds last year"
+        ],
+        "answer": 2,
+        "explain": "Persiapan menunjukkan rencana matang, jadi are going to hold tepat. Held berarti konser sudah diselenggarakan, padahal undangannya baru dikirim."
+      },
+      {
+        "q": "Watch your step! You ___ on the wet floor.",
+        "options": [
+          "slip yesterday",
+          "slipped",
+          "slips last night",
+          "are going to slip"
+        ],
+        "answer": 3,
+        "explain": "Bahaya terlihat langsung sekarang, sehingga prediksi are going to slip tepat. Slipped berarti orang itu sudah terpeleset sebelum peringatan diberikan."
+      },
+      {
+        "q": "I am sure the children ___ the surprise party.",
+        "options": [
+          "will love",
+          "loved yesterday",
+          "love last night",
+          "loves ago"
+        ],
+        "answer": 0,
+        "explain": "I am sure memperkenalkan prediksi atau keyakinan tentang reaksi mendatang, jadi will love tepat. Loved yesterday salah karena pesta kejutan belum terjadi."
+      },
+      {
+        "q": "Shall we ___ the discussion after lunch?",
+        "options": [
+          "continues",
+          "continue",
+          "continued",
+          "continuing yesterday"
+        ],
+        "answer": 1,
+        "explain": "Shall we diikuti kata kerja dasar continue untuk membuat usul. Continues adalah pengecoh terdekat, tetapi akhiran -s tidak dipakai sesudah shall."
+      },
+      {
+        "q": "Tomorrow at dawn, the farmers ___ in the fields.",
+        "options": [
+          "work yesterday",
+          "worked",
+          "will be working",
+          "works last night"
+        ],
+        "answer": 2,
+        "explain": "Pada waktu tertentu besok pagi kegiatan sedang berlangsung, jadi will be working tepat. Worked menutup kegiatan sebagai kejadian lampau."
+      },
+      {
+        "q": "By next Friday, the editor ___ the whole manuscript.",
+        "options": [
+          "reads yesterday",
+          "read last month",
+          "read ago",
+          "will have read"
+        ],
+        "answer": 3,
+        "explain": "Seluruh naskah selesai dibaca sebelum batas Jumat depan, sehingga will have read tepat. Read last month salah karena penyelesaian ditargetkan pada batas mendatang."
+      },
+      {
+        "q": "He has decided to resign and has written the letter. He ___ his job next month.",
+        "options": [
+          "is going to leave",
+          "leave yesterday",
+          "left",
+          "leaves last year"
+        ],
+        "answer": 0,
+        "explain": "Keputusan sudah dibuat dan surat sudah ditulis, jadi is going to leave tepat. Left berarti ia sudah berhenti, bertentangan dengan next month."
+      },
+      {
+        "q": "The soup is boiling over. It ___ onto the stove.",
+        "options": [
+          "spills yesterday",
+          "is going to spill",
+          "spilled",
+          "spill last night"
+        ],
+        "answer": 1,
+        "explain": "Bukti yang terlihat sekarang menunjukkan tumpahan hampir terjadi, sehingga is going to spill tepat. Spilled berarti tumpahan sudah selesai terjadi sebelum peringatan."
+      },
+      {
+        "q": "I forgot my wallet. I ___ back home to get it.",
+        "options": [
+          "go yesterday",
+          "went",
+          "will go",
+          "goes last night"
+        ],
+        "answer": 2,
+        "explain": "Keputusan muncul setelah menyadari dompet tertinggal, jadi will go tepat. Went berarti perjalanan pulang sudah terjadi, padahal keputusan baru dibuat."
+      },
+      {
+        "q": "The train to Surabaya ___ from platform two tomorrow.",
+        "options": [
+          "leave yesterday",
+          "left",
+          "leaving last week",
+          "leaves"
+        ],
+        "answer": 3,
+        "explain": "Jadwal kereta memakai simple present leaves untuk keberangkatan besok. Left berarti kereta sudah berangkat dan tidak sesuai jadwal mendatang."
+      },
+      {
+        "q": "While you are cooking tomorrow evening, I ___ the table.",
+        "options": [
+          "will be setting",
+          "set yesterday",
+          "sets last night",
+          "setting ago"
+        ],
+        "answer": 0,
+        "explain": "Dua kegiatan mendatang berlangsung bersamaan, sehingga will be setting tepat. Set yesterday memindahkan kegiatan menata meja ke masa lampau."
+      },
+      {
+        "q": "By the end of the year, she ___ English for three years.",
+        "options": [
+          "studies yesterday",
+          "will have been studying",
+          "studied last year",
+          "study ago"
+        ],
+        "answer": 1,
+        "explain": "Durasi tiga tahun dihitung sampai akhir tahun mendatang, jadi will have been studying tepat. Studied last year tidak menunjukkan durasi yang berlanjut sampai batas itu."
+      },
+      {
+        "q": "We have bought paint and brushes. We ___ the classroom this weekend.",
+        "options": [
+          "paint yesterday",
+          "painted",
+          "are going to paint",
+          "paints last week"
+        ],
+        "answer": 2,
+        "explain": "Pembelian alat menunjukkan rencana sudah diputuskan, sehingga are going to paint tepat. Painted berarti pengecatan sudah selesai sebelum akhir pekan."
+      },
+      {
+        "q": "Do not worry about the bags. I ___ them to your room.",
+        "options": [
+          "carry yesterday",
+          "carried",
+          "carries last night",
+          "will carry"
+        ],
+        "answer": 3,
+        "explain": "Ini tawaran spontan untuk membantu, jadi will carry tepat. Carried berarti tas sudah dibawa, padahal pembicara sedang menawarkan bantuan."
+      },
+      {
+        "q": "If you study regularly, you ___ the exam.",
+        "options": [
+          "will pass",
+          "pass yesterday",
+          "passed",
+          "passes last week"
+        ],
+        "answer": 0,
+        "explain": "Kondisional tipe pertama memakai will pass untuk hasil yang mungkin di masa mendatang. Passed berarti ujian sudah dilalui, bukan hasil dari syarat yang sedang dibicarakan."
+      },
+      {
+        "q": "The museum ___ free admission next Sunday, according to its announcement.",
+        "options": [
+          "offer yesterday",
+          "offers",
+          "offered",
+          "offering last week"
+        ],
+        "answer": 1,
+        "explain": "Pengumuman jadwal atau program mendatang dapat memakai simple present offers. Offered berarti program sudah berlangsung di masa lampau."
+      },
+      {
+        "q": "At midnight tomorrow, most passengers ___ on the night train.",
+        "options": [
+          "sleep yesterday",
+          "slept",
+          "will be sleeping",
+          "sleeps last night"
+        ],
+        "answer": 2,
+        "explain": "Pada titik tengah malam besok para penumpang sedang tidur, jadi will be sleeping tepat. Slept menempatkan tidur itu sebagai kejadian lampau."
+      },
+      {
+        "q": "By the time we reach the summit, the sun ___ .",
+        "options": [
+          "rises yesterday",
+          "rose last week",
+          "rise ago",
+          "will have risen"
+        ],
+        "answer": 3,
+        "explain": "Matahari terbit selesai sebelum pendaki mencapai puncak, sehingga will have risen tepat. Rose last week salah karena urutan kejadiannya terikat pada pencapaian mendatang."
+      },
+      {
+        "q": "She has made a detailed itinerary. She ___ three cities during her trip.",
+        "options": [
+          "is going to visit",
+          "visit yesterday",
+          "visited",
+          "visits last year"
+        ],
+        "answer": 0,
+        "explain": "Rencana perjalanan sudah disusun terperinci, jadi is going to visit tepat. Visited berarti kunjungan sudah terjadi, padahal perjalanan masih direncanakan."
+      },
+      {
+        "q": "Hold the ladder steady, or he ___ .",
+        "options": [
+          "fall yesterday",
+          "will fall",
+          "fell",
+          "falls last night"
+        ],
+        "answer": 1,
+        "explain": "Peringatan tentang akibat mendatang memakai will fall. Fell berarti ia sudah jatuh, sedangkan kalimat ini bertujuan mencegah kejadian itu."
+      },
+      {
+        "q": "I expect the price of rice ___ next month.",
+        "options": [
+          "rose yesterday",
+          "rises last year",
+          "will rise",
+          "rise ago"
+        ],
+        "answer": 2,
+        "explain": "I expect memperkenalkan prediksi, jadi will rise tepat untuk bulan depan. Rose yesterday hanya melaporkan kenaikan lampau."
+      },
+      {
+        "q": "We ___ dinner with our cousins tomorrow; the reservation is confirmed.",
+        "options": [
+          "have yesterday",
+          "had",
+          "has last week",
+          "are having"
+        ],
+        "answer": 3,
+        "explain": "Rencana dekat yang sudah dipesan memakai present continuous are having. Had berarti makan malam bersama sudah terjadi, bertentangan dengan tomorrow."
+      },
+      {
+        "q": "By June, the baby ___ six months old.",
+        "options": [
+          "will be",
+          "is yesterday",
+          "was",
+          "be last night"
+        ],
+        "answer": 0,
+        "explain": "Usia pada waktu mendatang memakai will be. Was menunjukkan usia di masa lampau dan bertentangan dengan batas bulan Juni mendatang."
+      },
+      {
+        "q": "Next week at this time, the team ___ for the championship.",
+        "options": [
+          "train yesterday",
+          "will be training",
+          "trained",
+          "trains last night"
+        ],
+        "answer": 1,
+        "explain": "Latihan sedang berlangsung pada momen yang sama minggu depan, sehingga will be training tepat. Trained berarti latihan sudah selesai di masa lampau."
+      }
+    ]
+  }
+}

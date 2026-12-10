@@ -1,0 +1,178 @@
+{
+  "id": "listening-connecting",
+  "lesson": {
+    "intro": "Soal connecting content meminta Anda menggabungkan beberapa bagian audio, misalnya mengelompokkan contoh atau memprediksi hasil berdasarkan prinsip yang dijelaskan.",
+    "points": [
+      {
+        "body": "Jika audio membandingkan dua kelompok, buat dua kolom catatan. Masukkan contoh ke kolom yang tepat.",
+        "example": "Group A needs sunlight; Group B tolerates shade. Artinya: Kelompok A butuh matahari; kelompok B tahan naungan.",
+        "h": "Buat kategori sederhana"
+      },
+      {
+        "body": "Contoh dipilih untuk membuktikan prinsip. Tanyakan ciri apa yang membuat contoh itu cocok.",
+        "example": "A thick coat is an example of insulation. Artinya: Mantel tebal adalah contoh isolasi.",
+        "h": "Hubungkan contoh dengan prinsip"
+      },
+      {
+        "body": "Satu perubahan dapat menimbulkan perubahan berikutnya. Catat rantainya dengan panah.",
+        "example": "Less rain, drier soil, fewer seedlings. Artinya: Hujan berkurang, tanah kering, bibit lebih sedikit.",
+        "h": "Ikuti rantai sebab akibat"
+      },
+      {
+        "body": "Kata if, unless, dan only when menentukan apakah suatu hasil akan terjadi.",
+        "example": "The gate opens only when the water is low. Artinya: Gerbang membuka hanya saat air rendah.",
+        "h": "Gunakan syarat yang disebutkan"
+      },
+      {
+        "body": "Soal penerapan memberi situasi baru, tetapi jawabannya memakai prinsip dari kuliah, bukan pengetahuan luar.",
+        "example": "Based on the lecture, which case fits? Artinya: Berdasarkan kuliah, kasus mana yang cocok?",
+        "h": "Prediksi harus mengikuti aturan audio"
+      }
+    ],
+    "tips": [
+      "Buat tabel dua kolom bila ada perbandingan.",
+      "Tulis prinsip utama dalam kalimat pendek.",
+      "Periksa syarat sebelum memilih akibat."
+    ]
+  },
+  "minutes": 15,
+  "section": "Listening",
+  "subtitle": "Menghubungkan isi ke kategori, tabel, dan akibat",
+  "test": {
+    "audios": [
+      {
+        "title": "Choosing Volunteer Shifts",
+        "transcript": "Woman: The food bank needs volunteers in three areas. Morning volunteers sort vegetables and check dates on cans. Afternoon volunteers pack boxes for families. Evening volunteers deliver boxes, so they need a driving license. Man: I cannot drive, but I am free after my classes at two. Woman: Then packing boxes fits your schedule. Your friend Ana said she likes meeting people and has a car. Man: She could deliver in the evening. What about Ben? He wakes early and knows a lot about fresh produce. Woman: Morning sorting sounds right for Ben. One more thing: everyone must attend a thirty-minute safety session before the first shift, even drivers. Man: I will tell Ana and Ben tonight. Woman: Perfect. Please ask them to arrive ten minutes early on their first day so the coordinator can show them where supplies are kept."
+      },
+      {
+        "title": "Two Ways Plants Spread Seeds",
+        "transcript": "Professor: Plants cannot walk to new places, so their seeds must travel in other ways. Some seeds are carried by wind. They are often light and may have wings or fine hairs that slow their fall. Maple seeds spin as they drop, and dandelion seeds float on a small umbrella of hairs. Other seeds depend on animals. Burrs have hooks that catch on fur. Some fruits are eaten by birds, and the seeds pass through the bird and land elsewhere with fertilizer. These two methods have different strengths. Wind can move many seeds, but the landing place is uncertain. Animals may carry fewer seeds, yet they often drop them in places where food and shelter already exist. When you see a seed, its shape often gives a clue about its journey."
+      }
+    ],
+    "instructions": "Dengarkan audio, hubungkan contoh dan prinsipnya, lalu jawab soal kategori dan penerapan.",
+    "kind": "listening",
+    "questions": [
+      {
+        "answer": 1,
+        "audio": 0,
+        "explain": "Ia tidak bisa mengemudi dan bebas setelah pukul dua, jadi mengemas kotak sore hari cocok.",
+        "options": [
+          "Delivering boxes",
+          "Packing boxes in the afternoon",
+          "Sorting vegetables in the morning",
+          "Training new drivers"
+        ],
+        "q": "Which task fits the man best?"
+      },
+      {
+        "answer": 2,
+        "audio": 0,
+        "explain": "Pengantar malam membutuhkan SIM dan Ana punya mobil serta suka bertemu orang.",
+        "options": [
+          "She knows fresh produce",
+          "She wakes early",
+          "She has a car and likes meeting people",
+          "She is free at two"
+        ],
+        "q": "Why is Ana suited to evening work?"
+      },
+      {
+        "answer": 0,
+        "audio": 0,
+        "explain": "Ben bangun pagi dan paham hasil segar, cocok untuk memilah sayuran pagi hari.",
+        "options": [
+          "Morning sorting",
+          "Afternoon packing",
+          "Evening delivery",
+          "Safety training only"
+        ],
+        "q": "Which shift is suggested for Ben?"
+      },
+      {
+        "answer": 3,
+        "audio": 0,
+        "explain": "Semua relawan wajib mengikuti sesi keselamatan tiga puluh menit sebelum shift pertama.",
+        "options": [
+          "Buy a car",
+          "Pack ten boxes",
+          "Check can dates",
+          "Attend a safety session"
+        ],
+        "q": "What must every volunteer do first?"
+      },
+      {
+        "answer": 1,
+        "audio": 0,
+        "explain": "Memilah sayuran pagi tidak membutuhkan kemampuan mengemudi.",
+        "options": [
+          "Deliver boxes",
+          "Sort vegetables",
+          "Drive Ana home",
+          "Lead the safety session"
+        ],
+        "q": "If a volunteer has no license but is free in the morning, which job could that person do?"
+      },
+      {
+        "answer": 2,
+        "audio": 1,
+        "explain": "Biji dandelion melayang dengan rambut halus dan dibawa angin.",
+        "options": [
+          "A burr with hooks",
+          "A seed inside eaten fruit",
+          "A dandelion seed with fine hairs",
+          "A seed stuck to fur"
+        ],
+        "q": "Which seed is carried by wind?"
+      },
+      {
+        "answer": 0,
+        "audio": 1,
+        "explain": "Duri burr mempunyai kait yang menempel pada bulu hewan.",
+        "options": [
+          "Hooks catch on animal fur",
+          "They spin like maple seeds",
+          "Birds eat them for fertilizer",
+          "They float on water"
+        ],
+        "q": "How do burrs travel?"
+      },
+      {
+        "answer": 1,
+        "audio": 1,
+        "explain": "Hewan sering menjatuhkan biji di tempat yang sudah menyediakan makanan dan perlindungan.",
+        "options": [
+          "It moves the most seeds",
+          "Seeds may land where food and shelter exist",
+          "It works without fruit",
+          "Seeds fall more slowly"
+        ],
+        "q": "What advantage of animal transport does the professor mention?"
+      },
+      {
+        "answer": 2,
+        "audio": 1,
+        "explain": "Angin membawa banyak biji, tetapi tempat jatuhnya tidak pasti.",
+        "options": [
+          "Seeds are too heavy",
+          "Animals eat all the seeds",
+          "The landing place is uncertain",
+          "Wings prevent falling"
+        ],
+        "q": "What disadvantage of wind transport is mentioned?"
+      },
+      {
+        "answer": 3,
+        "audio": 1,
+        "explain": "Biji ringan bersayap adalah ciri penyebaran oleh angin menurut kuliah.",
+        "options": [
+          "Animal fur",
+          "Bird digestion",
+          "Human planting only",
+          "Wind"
+        ],
+        "q": "A light seed with a wing most likely spreads by which method?"
+      }
+    ]
+  },
+  "title": "Connecting Content"
+}

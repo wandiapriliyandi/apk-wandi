@@ -1,0 +1,1724 @@
+{
+  "id": "dasar-pronoun",
+  "section": "Parts of Speech",
+  "title": "Pronoun (Kata Ganti)",
+  "subtitle": "Kata ganti subjek, objek, kepemilikan, dan refleksif",
+  "minutes": 15,
+  "lesson": {
+    "intro": "Pronoun menggantikan noun agar kalimat tidak mengulang kata yang sama. Ketepatan rujukan pronoun sangat penting dalam Reading TOEFL.",
+    "points": [
+      {
+        "h": "Subject dan object pronoun",
+        "body": "Subject pronoun (I, you, he, she, it, we, they) menjadi subjek. Object pronoun (me, you, him, her, it, us, them) menjadi objek kata kerja atau preposisi.",
+        "example": "She invited him. (Dia mengundang laki-laki itu.)"
+      },
+      {
+        "h": "Possessive adjective dan pronoun",
+        "body": "Possessive adjective (my, your, his, her, its, our, their) selalu diikuti noun. Possessive pronoun (mine, yours, his, hers, ours, theirs) berdiri sendiri.",
+        "example": "This book is mine. (Buku ini milikku.)"
+      },
+      {
+        "h": "Reflexive pronoun",
+        "body": "Reflexive pronoun seperti myself dan themselves dipakai bila subjek dan objek adalah orang yang sama, atau untuk penekanan.",
+        "example": "The students prepared themselves. (Para siswa menyiapkan diri mereka.)"
+      },
+      {
+        "h": "Demonstrative dan indefinite pronoun",
+        "body": "This, that, these, those menunjuk benda dekat atau jauh. Someone, everyone, each, dan nobody adalah indefinite pronoun yang umumnya tunggal.",
+        "example": "Everyone has a ticket. (Setiap orang punya tiket.)"
+      },
+      {
+        "h": "Kesesuaian rujukan",
+        "body": "Pronoun harus cocok jumlah dan jenisnya dengan noun yang digantikan. Dalam teks akademik, it sering merujuk gagasan atau benda tunggal, they merujuk jamak.",
+        "example": "The results were clear; they supported the theory. (Hasilnya jelas; hasil itu mendukung teori.)"
+      }
+    ],
+    "tips": [
+      "Cari noun yang digantikan pronoun sebelum memilih bentuknya.",
+      "Its berarti miliknya; it's berarti it is. Jangan tertukar.",
+      "Everyone, each, dan someone memakai kata kerja tunggal."
+    ],
+    "comparisons": [
+      {
+        "title": "Subject vs Object Pronoun",
+        "left": "Subject: She invited him. (she subjek)",
+        "right": "Object: She invited him. (him objek)",
+        "note": "Subject pronoun melakukan aksi dan berdiri sebelum verb. Object pronoun menerima aksi atau mengikuti preposisi; Her invited he salah di kedua posisi."
+      },
+      {
+        "title": "Possessive Adjective vs Possessive Pronoun",
+        "left": "Adjective: my book, their assignments (diikuti noun)",
+        "right": "Pronoun: The book is mine. (berdiri sendiri)",
+        "note": "Possessive adjective wajib diikuti noun. Possessive pronoun menggantikan frasa kepemilikan utuh sehingga tidak diikuti noun lagi."
+      },
+      {
+        "title": "Its vs It's",
+        "left": "Its: The dog wagged its tail. (miliknya)",
+        "right": "It's: It's raining. (it is)",
+        "note": "Its tanpa apostrof adalah kepemilikan. It's dengan apostrof selalu singkatan it is atau it has."
+      },
+      {
+        "title": "Reflexive vs Object Pronoun",
+        "left": "Reflexive: He blamed himself. (subjek = objek)",
+        "right": "Object: He blamed him. (orang lain)",
+        "note": "Reflexive dipakai bila pelaku dan penerima sama. Memakai him mengubah makna menjadi menyalahkan orang lain."
+      }
+    ]
+  },
+  "test": {
+    "kind": "mcq",
+    "instructions": "Pilih jawaban yang paling tepat. Soal bertingkat dari dasar ke lebih sulit; kunci dan penjelasan tampil sesudah menjawab.",
+    "questions": [
+      {
+        "q": "___ is my best friend. (Maria)",
+        "options": [
+          "Hers",
+          "Him",
+          "Her",
+          "She"
+        ],
+        "answer": 3,
+        "explain": "Subjek kalimat membutuhkan subject pronoun she. Bandingkan posisinya: sebelum verb sebagai pelaku memakai subject pronoun, sesudah verb atau preposisi memakai object pronoun."
+      },
+      {
+        "q": "I saw ___ at the library yesterday. (Andi)",
+        "options": [
+          "him",
+          "himself",
+          "he",
+          "his"
+        ],
+        "answer": 0,
+        "explain": "Objek kata kerja saw memakai object pronoun him. Possessive adjective selalu diikuti noun, sedangkan possessive pronoun berdiri sendiri menggantikan frasa kepemilikan."
+      },
+      {
+        "q": "This pen is ___. I bought it last week.",
+        "options": [
+          "me",
+          "I",
+          "my",
+          "mine"
+        ],
+        "answer": 3,
+        "explain": "Possessive pronoun mine berdiri sendiri tanpa noun sesudahnya. Rujukan pronoun harus cocok jumlahnya dengan noun asal; it untuk tunggal, they untuk jamak."
+      },
+      {
+        "q": "The cat cleaned ___ after eating.",
+        "options": [
+          "them",
+          "itself",
+          "its",
+          "it"
+        ],
+        "answer": 1,
+        "explain": "Subjek dan objek sama, jadi reflexive pronoun itself. Indefinite pronoun seperti everyone dan each diperlakukan tunggal meskipun maknanya banyak orang."
+      },
+      {
+        "q": "___ books on that shelf are expensive.",
+        "options": [
+          "This",
+          "That",
+          "These",
+          "It"
+        ],
+        "answer": 2,
+        "explain": "Books jamak dan dekat memakai these. Its tanpa apostrof adalah kepemilikan, sedangkan it's adalah singkatan it is; keduanya tidak dapat dipertukarkan."
+      },
+      {
+        "q": "Everyone ___ ready for the exam.",
+        "options": [
+          "are",
+          "is",
+          "were",
+          "have"
+        ],
+        "answer": 1,
+        "explain": "Everyone adalah indefinite pronoun tunggal sehingga is. Bandingkan posisinya: sebelum verb sebagai pelaku memakai subject pronoun, sesudah verb atau preposisi memakai object pronoun."
+      },
+      {
+        "q": "Between you and ___, this plan is risky.",
+        "options": [
+          "my",
+          "mine",
+          "I",
+          "me"
+        ],
+        "answer": 3,
+        "explain": "Sesudah preposisi between dipakai object pronoun me. Possessive adjective selalu diikuti noun, sedangkan possessive pronoun berdiri sendiri menggantikan frasa kepemilikan."
+      },
+      {
+        "q": "The company changed ___ policy last year.",
+        "options": [
+          "it's",
+          "its",
+          "it",
+          "itself"
+        ],
+        "answer": 1,
+        "explain": "Its adalah kepemilikan; it's berarti it is. Rujukan pronoun harus cocok jumlahnya dengan noun asal; it untuk tunggal, they untuk jamak."
+      },
+      {
+        "q": "Neither of the answers ___ correct.",
+        "options": [
+          "are",
+          "is",
+          "were",
+          "be"
+        ],
+        "answer": 1,
+        "explain": "Neither tunggal sehingga kata kerja is. Indefinite pronoun seperti everyone dan each diperlakukan tunggal meskipun maknanya banyak orang."
+      },
+      {
+        "q": "The students submitted ___ assignments on time.",
+        "options": [
+          "them",
+          "they",
+          "their",
+          "theirs"
+        ],
+        "answer": 2,
+        "explain": "Sebelum noun assignments dipakai possessive adjective their. Its tanpa apostrof adalah kepemilikan, sedangkan it's adalah singkatan it is; keduanya tidak dapat dipertukarkan."
+      },
+      {
+        "q": "Someone left ___ umbrella in the classroom.",
+        "options": [
+          "theirs",
+          "them",
+          "they",
+          "their"
+        ],
+        "answer": 3,
+        "explain": "Their dapat merujuk seseorang yang tidak diketahui jenis kelaminnya dan diikuti noun umbrella. Bandingkan posisinya: sebelum verb sebagai pelaku memakai subject pronoun, sesudah verb atau preposisi memakai object pronoun."
+      },
+      {
+        "q": "The report itself ___ very detailed.",
+        "options": [
+          "be",
+          "are",
+          "is",
+          "were"
+        ],
+        "answer": 2,
+        "explain": "Subjek report tunggal; itself hanya penekanan. Possessive adjective selalu diikuti noun, sedangkan possessive pronoun berdiri sendiri menggantikan frasa kepemilikan."
+      },
+      {
+        "q": "Which sentence is correct?",
+        "options": [
+          "He and I went home.",
+          "He and me went home.",
+          "Me and him went home.",
+          "Him and me went home."
+        ],
+        "answer": 0,
+        "explain": "Subjek gabungan memakai subject pronoun he and I. Rujukan pronoun harus cocok jumlahnya dengan noun asal; it untuk tunggal, they untuk jamak."
+      },
+      {
+        "q": "The two researchers disagreed with each ___.",
+        "options": [
+          "other",
+          "others",
+          "another",
+          "the other"
+        ],
+        "answer": 0,
+        "explain": "Each other adalah pasangan tetap untuk hubungan timbal balik. Indefinite pronoun seperti everyone dan each diperlakukan tunggal meskipun maknanya banyak orang."
+      },
+      {
+        "q": "___ of the students passed the test; all of them failed.",
+        "options": [
+          "Many",
+          "Each",
+          "None",
+          "Some"
+        ],
+        "answer": 2,
+        "explain": "None berarti tidak seorang pun, sesuai all of them failed. Its tanpa apostrof adalah kepemilikan, sedangkan it's adalah singkatan it is; keduanya tidak dapat dipertukarkan."
+      },
+      {
+        "q": "I need a pen. Do you have ___?",
+        "options": [
+          "ones",
+          "it",
+          "them",
+          "one"
+        ],
+        "answer": 3,
+        "explain": "One menggantikan countable noun tunggal a pen. Bandingkan posisinya: sebelum verb sebagai pelaku memakai subject pronoun, sesudah verb atau preposisi memakai object pronoun."
+      },
+      {
+        "q": "The new phones are faster than the old ___.",
+        "options": [
+          "ones",
+          "it",
+          "that",
+          "one"
+        ],
+        "answer": 0,
+        "explain": "Ones menggantikan noun jamak phones. Possessive adjective selalu diikuti noun, sedangkan possessive pronoun berdiri sendiri menggantikan frasa kepemilikan."
+      },
+      {
+        "q": "___ is important to review the material daily.",
+        "options": [
+          "This is",
+          "It",
+          "Its",
+          "Itself"
+        ],
+        "answer": 1,
+        "explain": "It dummy dipakai untuk membuka kalimat dengan to review. Rujukan pronoun harus cocok jumlahnya dengan noun asal; it untuk tunggal, they untuk jamak."
+      },
+      {
+        "q": "The professor gave the award to Sinta and ___.",
+        "options": [
+          "my",
+          "mine",
+          "I",
+          "me"
+        ],
+        "answer": 3,
+        "explain": "Objek preposisi to memakai me. Indefinite pronoun seperti everyone dan each diperlakukan tunggal meskipun maknanya banyak orang."
+      },
+      {
+        "q": "Each of the participants received ___ certificate.",
+        "options": [
+          "them",
+          "they",
+          "their",
+          "theirs"
+        ],
+        "answer": 2,
+        "explain": "Their diikuti noun certificate; dalam pemakaian modern dapat merujuk each. Its tanpa apostrof adalah kepemilikan, sedangkan it's adalah singkatan it is; keduanya tidak dapat dipertukarkan."
+      },
+      {
+        "q": "The dog wagged ___ tail happily.",
+        "options": [
+          "its",
+          "itself",
+          "it",
+          "it's"
+        ],
+        "answer": 0,
+        "explain": "Kepemilikan sebelum noun tail adalah its. Bandingkan posisinya: sebelum verb sebagai pelaku memakai subject pronoun, sesudah verb atau preposisi memakai object pronoun."
+      },
+      {
+        "q": "Whose bag is this? It is ___.",
+        "options": [
+          "hers",
+          "she",
+          "herself",
+          "her"
+        ],
+        "answer": 0,
+        "explain": "Jawaban kepemilikan berdiri sendiri memakai hers. Possessive adjective selalu diikuti noun, sedangkan possessive pronoun berdiri sendiri menggantikan frasa kepemilikan."
+      },
+      {
+        "q": "The manager blamed ___ for the mistake, not the team.",
+        "options": [
+          "he",
+          "him",
+          "himself",
+          "his"
+        ],
+        "answer": 2,
+        "explain": "Subjek dan objek sama sehingga himself. Rujukan pronoun harus cocok jumlahnya dengan noun asal; it untuk tunggal, they untuk jamak."
+      },
+      {
+        "q": "Few of the students brought ___ laptops.",
+        "options": [
+          "they",
+          "their",
+          "theirs",
+          "them"
+        ],
+        "answer": 1,
+        "explain": "Possessive adjective their sebelum noun laptops. Indefinite pronoun seperti everyone dan each diperlakukan tunggal meskipun maknanya banyak orang."
+      },
+      {
+        "q": "In 'The theory was rejected because it lacked evidence', 'it' refers to ___.",
+        "options": [
+          "the reader",
+          "evidence",
+          "the theory",
+          "rejection"
+        ],
+        "answer": 2,
+        "explain": "It merujuk noun tunggal the theory. Its tanpa apostrof adalah kepemilikan, sedangkan it's adalah singkatan it is; keduanya tidak dapat dipertukarkan."
+      },
+      {
+        "q": "We invited Dina to join the discussion, but ___ could not come.",
+        "options": [
+          "she",
+          "her",
+          "hers",
+          "herself"
+        ],
+        "answer": 0,
+        "explain": "She adalah kata ganti subjek karena menjadi pelaku could not come. Her adalah bentuk objek, sedangkan hers dan herself tidak dapat menjadi subjek kalimat ini."
+      },
+      {
+        "q": "My brother and ___ are preparing the presentation together.",
+        "options": [
+          "me",
+          "I",
+          "mine",
+          "myself"
+        ],
+        "answer": 1,
+        "explain": "I dipakai karena frasa my brother and I berfungsi sebagai subjek are preparing. Me adalah bentuk objek, jadi tidak tepat sebelum kata kerja utama."
+      },
+      {
+        "q": "That house at the corner is not theirs; it is ___.",
+        "options": [
+          "our",
+          "we",
+          "ours",
+          "us"
+        ],
+        "answer": 2,
+        "explain": "Ours adalah possessive pronoun yang dapat berdiri sendiri sesudah is. Our harus diikuti kata benda, misalnya our house."
+      },
+      {
+        "q": "The students put ___ bags under the chairs before the test.",
+        "options": [
+          "they",
+          "them",
+          "theirs",
+          "their"
+        ],
+        "answer": 3,
+        "explain": "Their adalah possessive adjective yang menerangkan bags. Theirs berdiri sendiri dan tidak diletakkan langsung sebelum kata benda."
+      },
+      {
+        "q": "You should check the answer by ___ before asking the teacher.",
+        "options": [
+          "yourself",
+          "you",
+          "your",
+          "yours"
+        ],
+        "answer": 0,
+        "explain": "Yourself adalah reflexive pronoun untuk subjek you dan menunjukkan tindakan dilakukan sendiri. Your memerlukan kata benda sesudahnya, sedangkan yours berdiri sebagai kepemilikan."
+      },
+      {
+        "q": "I ___ checked every number in the report, so I trust the result.",
+        "options": [
+          "me",
+          "myself",
+          "my",
+          "mine"
+        ],
+        "answer": 1,
+        "explain": "Myself di sini bersifat intensive, yaitu menekankan bahwa saya sendiri yang memeriksa. Bentuk me adalah objek dan tidak dapat menekankan subjek seperti ini."
+      },
+      {
+        "q": "___ notebook in my hand contains all of my grammar notes.",
+        "options": [
+          "These",
+          "Those",
+          "This",
+          "Them"
+        ],
+        "answer": 2,
+        "explain": "This menunjuk satu benda yang dekat dengan pembicara, sesuai notebook in my hand. These dan those untuk benda jamak."
+      },
+      {
+        "q": "Look at the mountains over there. ___ peaks are covered with snow.",
+        "options": [
+          "This",
+          "That",
+          "Theirs",
+          "Their"
+        ],
+        "answer": 3,
+        "explain": "Their menerangkan peaks dan merujuk pada mountains yang jamak. Theirs tidak dapat langsung mendahului kata benda peaks."
+      },
+      {
+        "q": "___ wrote the novel that we discussed yesterday?",
+        "options": [
+          "Who",
+          "Whom",
+          "Whose",
+          "Which"
+        ],
+        "answer": 0,
+        "explain": "Who dipakai untuk menanyakan orang yang menjadi subjek wrote. Whom digunakan untuk objek, sedangkan whose menanyakan kepemilikan."
+      },
+      {
+        "q": "To ___ did you send the application letter?",
+        "options": [
+          "who",
+          "whom",
+          "whose",
+          "which"
+        ],
+        "answer": 1,
+        "explain": "Whom tepat karena menjadi objek preposisi to dalam susunan formal. Whose berarti milik siapa, bukan penerima surat."
+      },
+      {
+        "q": "___ jacket is hanging behind the door?",
+        "options": [
+          "Who",
+          "Whom",
+          "Whose",
+          "Which"
+        ],
+        "answer": 2,
+        "explain": "Whose menanyakan pemilik jacket. Who dan whom menanyakan orang sebagai subjek atau objek, bukan kepemilikan."
+      },
+      {
+        "q": "There are two routes to campus. ___ one is faster in the morning?",
+        "options": [
+          "What",
+          "Who",
+          "Whose",
+          "Which"
+        ],
+        "answer": 3,
+        "explain": "Which digunakan ketika pilihan terbatas, yaitu dua rute yang sudah disebutkan. What lebih umum dan kurang tepat untuk memilih dari pilihan tertentu."
+      },
+      {
+        "q": "___ caused the delay in the experiment?",
+        "options": [
+          "What",
+          "Whom",
+          "Whose",
+          "Which of"
+        ],
+        "answer": 0,
+        "explain": "What menanyakan hal atau sebab yang menjadi subjek caused. Whom hanya untuk orang sebagai objek."
+      },
+      {
+        "q": "The woman ___ teaches chemistry won an award last month.",
+        "options": [
+          "which",
+          "who",
+          "whom",
+          "whose"
+        ],
+        "answer": 1,
+        "explain": "Who adalah relative pronoun untuk orang dan menjadi subjek teaches. Whom menjadi objek, sedangkan whose menunjukkan kepemilikan."
+      },
+      {
+        "q": "The machine ___ prints the labels stopped working this morning.",
+        "options": [
+          "who",
+          "whom",
+          "which",
+          "whose"
+        ],
+        "answer": 2,
+        "explain": "Which merujuk pada benda, yaitu machine, dan menjadi subjek prints. Who dan whom umumnya merujuk pada orang."
+      },
+      {
+        "q": "The student ___ essay won the prize will read it in class.",
+        "options": [
+          "who",
+          "whom",
+          "which",
+          "whose"
+        ],
+        "answer": 3,
+        "explain": "Whose menunjukkan kepemilikan essay oleh student. Who tidak dapat langsung menerangkan kata benda essay sebagai milik."
+      },
+      {
+        "q": "This is the laboratory ___ the researchers conduct their tests.",
+        "options": [
+          "where",
+          "which",
+          "whom",
+          "whose"
+        ],
+        "answer": 0,
+        "explain": "Where merujuk pada tempat dan diikuti klausa lengkap the researchers conduct their tests. Which memerlukan peran subjek atau objek dalam klausa relatif."
+      },
+      {
+        "q": "I remember the day ___ we first met at the library.",
+        "options": [
+          "where",
+          "when",
+          "which",
+          "whom"
+        ],
+        "answer": 1,
+        "explain": "When merujuk pada waktu, yaitu the day. Where merujuk pada tempat, bukan hari."
+      },
+      {
+        "q": "Somebody ___ left a blue folder on the desk.",
+        "options": [
+          "have",
+          "are",
+          "has",
+          "were"
+        ],
+        "answer": 2,
+        "explain": "Somebody dianggap tunggal, sehingga kata kerjanya has. Bentuk have dan are dipakai untuk subjek jamak."
+      },
+      {
+        "q": "Did ___ call while I was in the meeting?",
+        "options": [
+          "somebody",
+          "nobody",
+          "everybody",
+          "anybody"
+        ],
+        "answer": 3,
+        "explain": "Anybody lazim dipakai dalam pertanyaan untuk menanyakan apakah ada orang yang menelepon. Nobody bermakna tidak ada orang dan membuat pertanyaan ini tidak sesuai konteks."
+      },
+      {
+        "q": "___ understood the instructions, so the teacher explained them again.",
+        "options": [
+          "Nobody",
+          "Anybody",
+          "Somebody",
+          "Everybody"
+        ],
+        "answer": 0,
+        "explain": "Nobody berarti tidak seorang pun, sesuai alasan guru menjelaskan lagi. Everybody justru berarti semua orang memahami instruksi."
+      },
+      {
+        "q": "There is ___ in the box; it is completely empty.",
+        "options": [
+          "something",
+          "nothing",
+          "anything",
+          "everything"
+        ],
+        "answer": 1,
+        "explain": "Nothing berarti tidak ada apa pun dan cocok dengan completely empty. Something dan everything menyatakan ada isi."
+      },
+      {
+        "q": "Everything in the room ___ ready for the guests.",
+        "options": [
+          "are",
+          "were",
+          "is",
+          "have"
+        ],
+        "answer": 2,
+        "explain": "Everything diperlakukan sebagai subjek tunggal, sehingga memakai is. Are dan were untuk subjek jamak."
+      },
+      {
+        "q": "Each of the runners ___ a number on the shirt.",
+        "options": [
+          "have",
+          "are",
+          "were",
+          "has"
+        ],
+        "answer": 3,
+        "explain": "Each menekankan satu per satu dan dianggap tunggal, jadi has yang tepat. Frasa of the runners tidak mengubah subjek inti each."
+      },
+      {
+        "q": "Either of the two answers ___ acceptable in this exercise.",
+        "options": [
+          "is",
+          "are",
+          "were",
+          "have"
+        ],
+        "answer": 0,
+        "explain": "Either merujuk pada salah satu dari dua pilihan dan dalam pemakaian formal dianggap tunggal. Karena itu kata kerjanya is."
+      },
+      {
+        "q": "Neither of the plans ___ practical for our small team.",
+        "options": [
+          "are",
+          "is",
+          "were",
+          "have"
+        ],
+        "answer": 1,
+        "explain": "Neither berarti tidak satu pun dari dua dan dianggap tunggal dalam kalimat formal ini. Is sesuai dengan subjek tunggal tersebut."
+      },
+      {
+        "q": "Both of the witnesses ___ present at the hearing.",
+        "options": [
+          "was",
+          "is",
+          "were",
+          "has"
+        ],
+        "answer": 2,
+        "explain": "Both merujuk pada dua orang sehingga kata kerjanya jamak, yaitu were. Was dan is hanya untuk subjek tunggal."
+      },
+      {
+        "q": "All of the water in the tank ___ used during the experiment.",
+        "options": [
+          "were",
+          "are",
+          "have",
+          "was"
+        ],
+        "answer": 3,
+        "explain": "Water adalah kata benda tidak dapat dihitung dan dianggap tunggal. Karena itu all of the water memakai was."
+      },
+      {
+        "q": "We still have ___ time before the train leaves.",
+        "options": [
+          "some",
+          "any",
+          "no",
+          "none"
+        ],
+        "answer": 0,
+        "explain": "Some dipakai dalam kalimat positif untuk jumlah yang tidak ditentukan. Any lebih lazim dalam pertanyaan dan kalimat negatif."
+      },
+      {
+        "q": "I do not have ___ questions about the assignment.",
+        "options": [
+          "some",
+          "any",
+          "no",
+          "every"
+        ],
+        "answer": 1,
+        "explain": "Any dipakai sesudah bentuk negatif do not have. Some umumnya dipakai dalam pernyataan positif atau tawaran."
+      },
+      {
+        "q": "There are ___ seats left, so we must stand.",
+        "options": [
+          "some",
+          "any",
+          "no",
+          "many"
+        ],
+        "answer": 2,
+        "explain": "No sebelum kata benda seats memberi makna negatif tidak ada kursi tersisa. Some dan many justru menyatakan masih ada kursi."
+      },
+      {
+        "q": "___ of the applicants met the minimum requirement.",
+        "options": [
+          "Some",
+          "Many",
+          "Each",
+          "None"
+        ],
+        "answer": 3,
+        "explain": "None berarti tidak seorang pun dari para pelamar dan sesuai konteks syarat minimum. Some dan many menyatakan sebagian atau banyak yang memenuhi syarat."
+      },
+      {
+        "q": "This explanation is clear, but I need ___ example to understand it fully.",
+        "options": [
+          "another",
+          "other",
+          "others",
+          "the others"
+        ],
+        "answer": 0,
+        "explain": "Another diikuti kata benda tunggal example dan berarti satu contoh tambahan. Other memerlukan kata benda jamak atau penentu lain."
+      },
+      {
+        "q": "Some students prefer morning classes; ___ students prefer evening classes.",
+        "options": [
+          "another",
+          "other",
+          "others",
+          "the other"
+        ],
+        "answer": 1,
+        "explain": "Other menerangkan students yang jamak dan berarti siswa lain secara umum. Another hanya untuk satu benda atau orang tambahan."
+      },
+      {
+        "q": "I finished my part early and helped ___ with theirs.",
+        "options": [
+          "other",
+          "another",
+          "others",
+          "the other"
+        ],
+        "answer": 2,
+        "explain": "Others berfungsi sebagai kata ganti jamak untuk orang lain dan tidak diikuti kata benda. Other dalam posisi ini memerlukan kata benda sesudahnya."
+      },
+      {
+        "q": "We have two keys. One opens the front door, and ___ opens the storage room.",
+        "options": [
+          "another",
+          "others",
+          "other",
+          "the other"
+        ],
+        "answer": 3,
+        "explain": "The other menunjuk sisa satu dari tepat dua benda. Another berarti satu lagi tanpa batas jumlah yang pasti."
+      },
+      {
+        "q": "The two partners trust each ___ completely.",
+        "options": [
+          "other",
+          "another",
+          "others",
+          "the other"
+        ],
+        "answer": 0,
+        "explain": "Each other adalah reciprocal pronoun untuk dua pihak yang saling percaya. Bentuk lengkapnya selalu each other, bukan each another."
+      },
+      {
+        "q": "After the workshop, the participants introduced ___ to one another.",
+        "options": [
+          "them",
+          "themselves",
+          "their",
+          "theirs"
+        ],
+        "answer": 1,
+        "explain": "Themselves adalah reflexive pronoun untuk participants yang memperkenalkan diri mereka sendiri. Them akan berarti memperkenalkan orang lain."
+      },
+      {
+        "q": "I do not want the black umbrella. Please give me the red ___.",
+        "options": [
+          "ones",
+          "it",
+          "one",
+          "them"
+        ],
+        "answer": 2,
+        "explain": "One menggantikan kata benda tunggal yang dapat dihitung, yaitu umbrella. Ones untuk kata benda jamak."
+      },
+      {
+        "q": "These shoes are too small. Do you have larger ___?",
+        "options": [
+          "one",
+          "it",
+          "that",
+          "ones"
+        ],
+        "answer": 3,
+        "explain": "Ones menggantikan shoes yang jamak. One hanya menggantikan satu benda tunggal."
+      },
+      {
+        "q": "The climate of the coast is milder than ___ of the mountains.",
+        "options": [
+          "that",
+          "those",
+          "ones",
+          "them"
+        ],
+        "answer": 0,
+        "explain": "That menggantikan kata benda tunggal climate dalam perbandingan. Those dipakai untuk kata benda jamak."
+      },
+      {
+        "q": "The rules of this school are stricter than ___ of the neighboring school.",
+        "options": [
+          "that",
+          "those",
+          "one",
+          "it"
+        ],
+        "answer": 1,
+        "explain": "Those menggantikan rules yang jamak. That hanya untuk kata benda tunggal."
+      },
+      {
+        "q": "___ is raining heavily, so the match may be postponed.",
+        "options": [
+          "This",
+          "That",
+          "It",
+          "Its"
+        ],
+        "answer": 2,
+        "explain": "It adalah dummy subject untuk cuaca dalam ungkapan it is raining. This dan that memerlukan rujukan benda yang jelas."
+      },
+      {
+        "q": "___ is clear that regular practice improves listening skills.",
+        "options": [
+          "Its",
+          "This is",
+          "Itself",
+          "It"
+        ],
+        "answer": 3,
+        "explain": "It dipakai sebagai subjek semu sebelum klausa that regular practice improves listening skills. Its menunjukkan kepemilikan dan tidak dapat menjadi subjek di sini."
+      },
+      {
+        "q": "___ are several reasons for the change in schedule.",
+        "options": [
+          "There",
+          "It",
+          "This",
+          "They"
+        ],
+        "answer": 0,
+        "explain": "There digunakan dalam konstruksi eksistensial untuk memperkenalkan several reasons. Kata kerja are menunjukkan alasan yang jamak."
+      },
+      {
+        "q": "The committee released its report because ___ wanted the public to see the findings.",
+        "options": [
+          "they",
+          "it",
+          "them",
+          "itself"
+        ],
+        "answer": 1,
+        "explain": "It merujuk pada committee sebagai satu kesatuan dan menjadi subjek wanted. Itself bersifat refleksif dan tidak tepat sebagai subjek biasa."
+      },
+      {
+        "q": "Which sentence has a clear pronoun reference?",
+        "options": [
+          "When Sinta met Dewi, she smiled.",
+          "She met Dewi when Sinta smiled.",
+          "Sinta smiled when she met Dewi.",
+          "Dewi met her when she smiled."
+        ],
+        "answer": 2,
+        "explain": "Pada pilihan kedua, she jelas merujuk pada Sinta sebagai subjek klausa utama. Pilihan lain membuat rujukan she atau her dapat ditafsirkan ke dua orang."
+      },
+      {
+        "q": "Rina taught ___ to play the piano by watching online lessons.",
+        "options": [
+          "her",
+          "hers",
+          "she",
+          "herself"
+        ],
+        "answer": 3,
+        "explain": "Herself menunjukkan Rina mengajar dirinya sendiri. Her sebagai objek akan berarti Rina mengajar perempuan lain."
+      },
+      {
+        "q": "I really appreciate ___ helping us move the equipment.",
+        "options": [
+          "your",
+          "you",
+          "yours",
+          "yourself"
+        ],
+        "answer": 0,
+        "explain": "Your adalah possessive adjective sebelum gerund helping dan menunjukkan siapa yang melakukan tindakan itu. Yourself tidak dapat menerangkan helping."
+      },
+      {
+        "q": "The children made the birthday cake by ___.",
+        "options": [
+          "them",
+          "themselves",
+          "their",
+          "theirs"
+        ],
+        "answer": 1,
+        "explain": "By themselves berarti anak-anak membuat kue itu sendiri tanpa bantuan. Them hanya objek biasa dan tidak memberi makna sendiri."
+      },
+      {
+        "q": "Rani and Budi said that ___ would bring the projector.",
+        "options": [
+          "them",
+          "their",
+          "theirs",
+          "they"
+        ],
+        "answer": 3,
+        "explain": "They adalah subject pronoun untuk Rani dan Budi sebagai pelaku would bring. Them adalah bentuk objek, sedangkan their dan theirs menunjukkan kepemilikan."
+      },
+      {
+        "q": "The librarian gave ___ a map of the building. (we)",
+        "options": [
+          "we",
+          "our",
+          "ours",
+          "us"
+        ],
+        "answer": 3,
+        "explain": "Us adalah object pronoun penerima kata kerja gave. We dipakai sebagai subjek, sedangkan our harus diikuti kata benda."
+      },
+      {
+        "q": "Bima forgot ___ password and could not log in.",
+        "options": [
+          "him",
+          "he",
+          "his",
+          "himself"
+        ],
+        "answer": 2,
+        "explain": "His di sini adalah possessive adjective yang menerangkan password. Him adalah objek dan himself adalah bentuk refleksif, sehingga keduanya tidak dapat menerangkan kata benda itu."
+      },
+      {
+        "q": "Is this notebook ___ or Dina's?",
+        "options": [
+          "yours",
+          "your",
+          "you",
+          "yourself"
+        ],
+        "answer": 0,
+        "explain": "Yours adalah possessive pronoun yang berdiri sendiri tanpa kata benda sesudahnya. Your harus diikuti kata benda, misalnya your notebook."
+      },
+      {
+        "q": "We reminded ___ to save the file before leaving.",
+        "options": [
+          "us",
+          "ourselves",
+          "our",
+          "ours"
+        ],
+        "answer": 1,
+        "explain": "Ourselves adalah reflexive pronoun karena subjek we dan pihak yang diingatkan adalah orang yang sama. Us akan menunjukkan pihak lain sebagai penerima pengingat."
+      },
+      {
+        "q": "Mrs. Laras, the director, ___ announced the winner on stage.",
+        "options": [
+          "herself",
+          "her",
+          "hers",
+          "she"
+        ],
+        "answer": 0,
+        "explain": "Herself bersifat intensive karena menekankan bahwa direktur itu sendiri yang mengumumkan pemenang. She tidak dapat ditambahkan sesudah subjek tersebut dalam susunan ini."
+      },
+      {
+        "q": "___ buildings across the river look very old.",
+        "options": [
+          "Those",
+          "This",
+          "That",
+          "It"
+        ],
+        "answer": 0,
+        "explain": "Those menunjuk benda jamak yang jauh, yaitu buildings across the river. That hanya untuk satu benda, sedangkan this untuk satu benda dekat."
+      },
+      {
+        "q": "___ bridge in the distance was built a century ago.",
+        "options": [
+          "These",
+          "That",
+          "Those",
+          "They"
+        ],
+        "answer": 1,
+        "explain": "That menunjuk satu benda yang jauh, sesuai frasa in the distance. These dan those dipakai untuk benda jamak."
+      },
+      {
+        "q": "The editor to ___ the manuscript was sent replied quickly.",
+        "options": [
+          "who",
+          "whose",
+          "which",
+          "whom"
+        ],
+        "answer": 3,
+        "explain": "Whom menjadi objek preposisi to dalam susunan formal ini. Whose menunjukkan kepemilikan, bukan penerima naskah."
+      },
+      {
+        "q": "The museum, ___ opened in 1990, attracts many visitors.",
+        "options": [
+          "who",
+          "whom",
+          "whose",
+          "which"
+        ],
+        "answer": 3,
+        "explain": "Which merujuk pada benda museum dan menjadi subjek opened. Who dan whom umumnya merujuk pada orang."
+      },
+      {
+        "q": "We visited a company ___ products are sold abroad.",
+        "options": [
+          "who",
+          "whom",
+          "which",
+          "whose"
+        ],
+        "answer": 3,
+        "explain": "Whose menunjukkan kepemilikan products oleh company. Which tidak dapat langsung menerangkan products sebagai milik perusahaan."
+      },
+      {
+        "q": "Choose the method ___ works best for beginners.",
+        "options": [
+          "who",
+          "whom",
+          "that",
+          "whose"
+        ],
+        "answer": 2,
+        "explain": "That adalah relative pronoun untuk benda method dan menjadi subjek works. Who dan whom merujuk pada orang, bukan metode."
+      },
+      {
+        "q": "Someone among the volunteers ___ responsible for registration.",
+        "options": [
+          "are",
+          "were",
+          "have",
+          "is"
+        ],
+        "answer": 3,
+        "explain": "Someone diperlakukan sebagai subjek tunggal sehingga memakai is. Frasa among the volunteers tidak mengubah subjek inti someone."
+      },
+      {
+        "q": "The hall was empty; there was not ___ inside.",
+        "options": [
+          "somebody",
+          "nobody",
+          "anybody",
+          "everybody"
+        ],
+        "answer": 2,
+        "explain": "Anybody dipakai dalam kalimat negatif not untuk menyatakan tidak ada orang di dalam. Nobody juga bermakna negatif sehingga tidak digabung dengan not dalam kalimat ini."
+      },
+      {
+        "q": "Everyone brought ___ own lunch to the picnic.",
+        "options": [
+          "theirs",
+          "them",
+          "they",
+          "their"
+        ],
+        "answer": 3,
+        "explain": "Their menerangkan own lunch dan dapat merujuk pada everyone tanpa menyebut jenis kelamin. Theirs berdiri sendiri dan tidak diletakkan sebelum frasa kata benda."
+      },
+      {
+        "q": "The club members supported one ___ during the competition.",
+        "options": [
+          "other",
+          "others",
+          "another",
+          "the other"
+        ],
+        "answer": 2,
+        "explain": "One another adalah reciprocal pronoun untuk anggota kelompok yang saling mendukung. Bentuk tetapnya one another, bukan one other."
+      },
+      {
+        "q": "Either the teacher or the students ___ responsible for cleaning the board.",
+        "options": [
+          "are",
+          "is",
+          "was",
+          "has"
+        ],
+        "answer": 0,
+        "explain": "Pada either...or, kata kerja mengikuti subjek terdekat, yaitu the students yang jamak. Karena itu are yang tepat, bukan is yang mengikuti teacher."
+      },
+      {
+        "q": "Neither the students nor the teacher ___ in the room at noon.",
+        "options": [
+          "were",
+          "are",
+          "was",
+          "have"
+        ],
+        "answer": 2,
+        "explain": "Pada neither...nor, kata kerja mengikuti subjek terdekat, yaitu the teacher yang tunggal. Karena itu was dipakai meskipun students disebut lebih dulu."
+      },
+      {
+        "q": "Both the library and the laboratory ___ open on Saturday.",
+        "options": [
+          "is",
+          "was",
+          "has",
+          "are"
+        ],
+        "answer": 3,
+        "explain": "Both...and menggabungkan dua subjek sehingga kata kerjanya jamak, yaitu are. Is dan was hanya untuk subjek tunggal."
+      },
+      {
+        "q": "Each of the chapters ___ a short summary at the end.",
+        "options": [
+          "contain",
+          "contains",
+          "are",
+          "have"
+        ],
+        "answer": 1,
+        "explain": "Each dianggap tunggal sehingga kata kerjanya contains. Kata chapters yang jamak bukan subjek inti kalimat ini."
+      },
+      {
+        "q": "Either of these roads ___ to the station.",
+        "options": [
+          "lead",
+          "are",
+          "were",
+          "leads"
+        ],
+        "answer": 3,
+        "explain": "Either berarti salah satu dari dua jalan dan dianggap tunggal dalam kalimat formal ini. Karena itu kata kerjanya leads, bukan lead."
+      },
+      {
+        "q": "I tried both keys, and ___ opened the lock, so I called a locksmith.",
+        "options": [
+          "neither",
+          "either",
+          "both",
+          "another"
+        ],
+        "answer": 0,
+        "explain": "Neither berarti tidak satu pun dari dua kunci berhasil membuka gembok. Both justru berarti kedua kunci berhasil, bertentangan dengan alasan memanggil tukang kunci."
+      },
+      {
+        "q": "Both of the reports ___ recent data.",
+        "options": [
+          "contains",
+          "is containing",
+          "contain",
+          "has"
+        ],
+        "answer": 2,
+        "explain": "Both merujuk pada dua laporan sehingga kata kerja jamak contain yang tepat. Contains dan has dipakai untuk subjek tunggal."
+      },
+      {
+        "q": "Would you like ___ tea before we start?",
+        "options": [
+          "any",
+          "no",
+          "some",
+          "none"
+        ],
+        "answer": 2,
+        "explain": "Some dipakai dalam tawaran sopan Would you like untuk jumlah yang tidak ditentukan. Any lebih lazim dalam pertanyaan netral tentang keberadaan sesuatu."
+      },
+      {
+        "q": "If you have ___ questions, please raise your hand.",
+        "options": [
+          "no",
+          "none",
+          "every",
+          "any"
+        ],
+        "answer": 3,
+        "explain": "Any lazim dipakai dalam klausa syarat if untuk pertanyaan apa pun yang mungkin ada. No dan none memberi makna negatif yang bertentangan dengan ajakan bertanya."
+      },
+      {
+        "q": "There is ___ milk left; the bottle is empty.",
+        "options": [
+          "some",
+          "any",
+          "many",
+          "no"
+        ],
+        "answer": 3,
+        "explain": "No sebelum milk memberi makna tidak ada susu tersisa. Some dan many justru menyatakan masih ada susu."
+      },
+      {
+        "q": "None of the money ___ spent on decorations.",
+        "options": [
+          "was",
+          "were",
+          "are",
+          "have"
+        ],
+        "answer": 0,
+        "explain": "Money adalah kata benda tidak dapat dihitung sehingga none of the money dianggap tunggal. Karena itu kata kerjanya was."
+      },
+      {
+        "q": "We need ___ chair for the guest who just arrived.",
+        "options": [
+          "other",
+          "another",
+          "others",
+          "the others"
+        ],
+        "answer": 1,
+        "explain": "Another diikuti kata benda tunggal chair dan berarti satu kursi tambahan. Other memerlukan kata benda jamak atau penentu lain dalam konteks ini."
+      },
+      {
+        "q": "The teacher spoke to ___ participants after class.",
+        "options": [
+          "other",
+          "another",
+          "others",
+          "the others"
+        ],
+        "answer": 0,
+        "explain": "Other menerangkan participants yang jamak dan berarti peserta lain secara umum. Another hanya untuk satu orang atau benda tambahan."
+      },
+      {
+        "q": "Some visitors stayed for lunch, while ___ were returning home.",
+        "options": [
+          "other",
+          "another",
+          "others",
+          "the other"
+        ],
+        "answer": 2,
+        "explain": "Others berfungsi sebagai kata ganti jamak dan sesuai dengan kata kerja were. Another dan the other merujuk pada satu pihak sehingga tidak cocok dengan were."
+      },
+      {
+        "q": "He held a book in one hand and a phone in ___.",
+        "options": [
+          "the other",
+          "another",
+          "others",
+          "other"
+        ],
+        "answer": 0,
+        "explain": "The other menunjuk tangan satunya dari tepat dua tangan. Another akan menyiratkan tangan tambahan di luar dua tangan itu."
+      },
+      {
+        "q": "Five students joined the trip; two left early, and ___ stayed until the end.",
+        "options": [
+          "the others",
+          "another",
+          "other",
+          "the other"
+        ],
+        "answer": 0,
+        "explain": "The others menunjuk sisa kelompok yang sudah diketahui, yaitu tiga siswa yang tinggal. The other hanya menunjuk satu sisa dari dua pihak."
+      },
+      {
+        "q": "I prefer the small bag to the large ___.",
+        "options": [
+          "ones",
+          "one",
+          "it",
+          "them"
+        ],
+        "answer": 1,
+        "explain": "One menggantikan kata benda tunggal yang dapat dihitung, yaitu bag. Ones dipakai untuk menggantikan kata benda jamak."
+      },
+      {
+        "q": "These mangoes are ripe, but the green ___ are sour.",
+        "options": [
+          "one",
+          "ones",
+          "it",
+          "that"
+        ],
+        "answer": 1,
+        "explain": "Ones menggantikan mangoes yang jamak dan sesuai dengan kata kerja are. One hanya menggantikan satu benda tunggal."
+      },
+      {
+        "q": "The price of gold is higher than ___ of silver.",
+        "options": [
+          "those",
+          "that",
+          "ones",
+          "them"
+        ],
+        "answer": 1,
+        "explain": "That menggantikan kata benda tunggal price dalam perbandingan harga emas dan perak. Those dipakai untuk kata benda jamak."
+      },
+      {
+        "q": "The prices in this shop are lower than ___ in the mall.",
+        "options": [
+          "those",
+          "that",
+          "one",
+          "it"
+        ],
+        "answer": 0,
+        "explain": "Those menggantikan prices yang jamak dalam perbandingan dua tempat. That hanya menggantikan kata benda tunggal."
+      },
+      {
+        "q": "___ is already midnight, so we should sleep.",
+        "options": [
+          "Its",
+          "It",
+          "Itself",
+          "There"
+        ],
+        "answer": 1,
+        "explain": "It adalah subjek semu untuk menyatakan waktu dalam ungkapan it is midnight. Its menunjukkan kepemilikan dan tidak dapat menjadi subjek di sini."
+      },
+      {
+        "q": "___ is two kilometers from my house to the station.",
+        "options": [
+          "Its",
+          "It",
+          "Itself",
+          "There"
+        ],
+        "answer": 1,
+        "explain": "It dipakai sebagai subjek semu untuk menyatakan jarak. There dipakai untuk memperkenalkan keberadaan sesuatu, bukan jarak seperti ini."
+      },
+      {
+        "q": "There ___ a problem with the printer this morning.",
+        "options": [
+          "are",
+          "were",
+          "have",
+          "is"
+        ],
+        "answer": 3,
+        "explain": "Konstruksi there is memperkenalkan satu problem yang tunggal. Are dan were dipakai bila kata benda sesudahnya jamak."
+      },
+      {
+        "q": "There ___ many people at the seminar yesterday.",
+        "options": [
+          "is",
+          "was",
+          "has",
+          "were"
+        ],
+        "answer": 3,
+        "explain": "There were dipakai karena many people jamak dan yesterday menunjukkan waktu lampau. Was hanya untuk subjek tunggal pada waktu lampau."
+      },
+      {
+        "q": "___ been raining since early morning.",
+        "options": [
+          "Its",
+          "It",
+          "It's",
+          "Itself"
+        ],
+        "answer": 2,
+        "explain": "It's di sini adalah singkatan it has, sehingga kalimatnya berarti hujan sudah turun sejak pagi. Its tanpa apostrof menunjukkan kepemilikan."
+      },
+      {
+        "q": "The university expanded ___ library last year.",
+        "options": [
+          "its",
+          "it's",
+          "it",
+          "itself"
+        ],
+        "answer": 0,
+        "explain": "Its adalah possessive adjective yang menerangkan library milik universitas. It's berarti it is atau it has, bukan kepemilikan."
+      },
+      {
+        "q": "He cut ___ while preparing dinner.",
+        "options": [
+          "him",
+          "himself",
+          "his",
+          "he"
+        ],
+        "answer": 1,
+        "explain": "Himself menunjukkan subjek he dan pihak yang terluka adalah orang yang sama. Him akan berarti ia melukai laki-laki lain."
+      },
+      {
+        "q": "The athletes stretched ___ before the race began.",
+        "options": [
+          "them",
+          "themselves",
+          "their",
+          "theirs"
+        ],
+        "answer": 1,
+        "explain": "Themselves menunjukkan para atlet meregangkan badan mereka sendiri. Them akan berarti mereka meregangkan orang lain."
+      },
+      {
+        "q": "We ___ built the bookshelf without any help.",
+        "options": [
+          "us",
+          "ourselves",
+          "our",
+          "ours"
+        ],
+        "answer": 1,
+        "explain": "Ourselves bersifat intensive karena menekankan bahwa kami sendiri yang membuat rak buku. Us adalah bentuk objek dan tidak dapat menekankan subjek we."
+      },
+      {
+        "q": "Please give this message to ___ when she arrives. (Maya)",
+        "options": [
+          "her",
+          "she",
+          "hers",
+          "herself"
+        ],
+        "answer": 0,
+        "explain": "Her adalah object pronoun sesudah preposisi to. She adalah bentuk subjek, sedangkan hers menunjukkan kepemilikan."
+      },
+      {
+        "q": "You and ___ should check the schedule together.",
+        "options": [
+          "me",
+          "I",
+          "my",
+          "mine"
+        ],
+        "answer": 1,
+        "explain": "I dipakai karena you and I berfungsi sebagai subjek should check. Me adalah bentuk objek sehingga tidak tepat sebelum kata kerja utama."
+      },
+      {
+        "q": "The host invited you and ___ to speak first.",
+        "options": [
+          "me",
+          "I",
+          "my",
+          "mine"
+        ],
+        "answer": 0,
+        "explain": "Me adalah objek kata kerja invited bersama you. I adalah bentuk subjek dan tidak tepat sebagai penerima undangan."
+      },
+      {
+        "q": "Your seat is near the door; ___ is near the window.",
+        "options": [
+          "mine",
+          "my",
+          "me",
+          "I"
+        ],
+        "answer": 0,
+        "explain": "Mine adalah possessive pronoun yang berdiri sendiri dan berarti kursi saya. My harus diikuti kata benda, misalnya my seat."
+      },
+      {
+        "q": "His score was higher than ___. (Sari)",
+        "options": [
+          "her",
+          "she",
+          "hers",
+          "herself"
+        ],
+        "answer": 2,
+        "explain": "Hers berarti nilai milik Sari dan berdiri sendiri sesudah than. Her memerlukan kata benda sesudahnya bila menunjukkan kepemilikan."
+      },
+      {
+        "q": "___ team celebrated after winning the final match. (we)",
+        "options": [
+          "Ours",
+          "Our",
+          "Us",
+          "We"
+        ],
+        "answer": 1,
+        "explain": "Our adalah possessive adjective yang menerangkan team. Ours berdiri sendiri dan tidak diletakkan langsung sebelum kata benda."
+      },
+      {
+        "q": "Our house is smaller than ___. (they)",
+        "options": [
+          "their",
+          "theirs",
+          "them",
+          "they"
+        ],
+        "answer": 1,
+        "explain": "Theirs berarti rumah mereka dan dapat berdiri sendiri dalam perbandingan. Their harus diikuti kata benda, misalnya their house."
+      },
+      {
+        "q": "The scientist ___ discovered the new species received an award.",
+        "options": [
+          "who",
+          "whom",
+          "whose",
+          "which"
+        ],
+        "answer": 0,
+        "explain": "Who merujuk pada orang scientist dan menjadi subjek discovered. Whom menjadi objek, sedangkan whose menunjukkan kepemilikan."
+      },
+      {
+        "q": "The book ___ I borrowed from you is very useful.",
+        "options": [
+          "who",
+          "whom",
+          "whose",
+          "which"
+        ],
+        "answer": 3,
+        "explain": "Which merujuk pada benda book dan menjadi objek borrowed. Who dan whom merujuk pada orang."
+      },
+      {
+        "q": "___ idea was selected for the school project?",
+        "options": [
+          "Who",
+          "Whom",
+          "Whose",
+          "Where"
+        ],
+        "answer": 2,
+        "explain": "Whose menanyakan pemilik atau pencetus idea. Who menanyakan orang sebagai subjek, bukan kepemilikan gagasan."
+      },
+      {
+        "q": "___ of these two methods is easier to use?",
+        "options": [
+          "Who",
+          "Which",
+          "Whom",
+          "Whose"
+        ],
+        "answer": 1,
+        "explain": "Which dipakai untuk memilih dari dua metode yang sudah disebutkan. Whose menanyakan kepemilikan, bukan pilihan metode."
+      },
+      {
+        "q": "___ do you need for the science experiment?",
+        "options": [
+          "Whom",
+          "What",
+          "Whose",
+          "Which of"
+        ],
+        "answer": 1,
+        "explain": "What menanyakan hal yang dibutuhkan secara umum tanpa pilihan yang disebutkan. Whom hanya menanyakan orang sebagai objek."
+      },
+      {
+        "q": "He said ___ about the delay, so we knew no details.",
+        "options": [
+          "nothing",
+          "something",
+          "anything",
+          "everything"
+        ],
+        "answer": 0,
+        "explain": "Nothing berarti ia tidak mengatakan apa pun tentang keterlambatan. Something dan everything bertentangan dengan akibat bahwa kami tidak tahu rinciannya."
+      },
+      {
+        "q": "I heard ___ fall to the floor, and then I saw a broken glass.",
+        "options": [
+          "anything",
+          "nothing",
+          "something",
+          "everything"
+        ],
+        "answer": 2,
+        "explain": "Something menyatakan ada benda yang terdengar jatuh, sesuai gelas pecah yang kemudian terlihat. Anything tidak lazim dalam pernyataan positif seperti ini."
+      },
+      {
+        "q": "He did not say ___ during the whole meeting.",
+        "options": [
+          "something",
+          "nothing",
+          "anything",
+          "everything"
+        ],
+        "answer": 2,
+        "explain": "Anything dipakai sesudah bentuk negatif did not say. Nothing juga bermakna negatif sehingga tidak digabung dengan did not dalam kalimat ini."
+      },
+      {
+        "q": "Everything on the list ___ already been checked.",
+        "options": [
+          "have",
+          "are",
+          "has",
+          "were"
+        ],
+        "answer": 2,
+        "explain": "Everything diperlakukan sebagai subjek tunggal sehingga memakai has. Have dan are dipakai untuk subjek jamak."
+      },
+      {
+        "q": "Nobody in the class ___ the answer to the last question.",
+        "options": [
+          "know",
+          "are knowing",
+          "have known",
+          "knows"
+        ],
+        "answer": 3,
+        "explain": "Nobody dianggap tunggal sehingga kata kerjanya knows. Know tanpa s dipakai untuk subjek jamak atau I dan you."
+      },
+      {
+        "q": "Each child carried ___ own bag to school.",
+        "options": [
+          "theirs",
+          "them",
+          "their",
+          "they"
+        ],
+        "answer": 2,
+        "explain": "Their menerangkan own bag dan dapat merujuk pada each child tanpa menyebut jenis kelamin. Theirs berdiri sendiri sebagai kepemilikan."
+      },
+      {
+        "q": "The committee members disagreed among ___ about the budget.",
+        "options": [
+          "themselves",
+          "them",
+          "their",
+          "theirs"
+        ],
+        "answer": 0,
+        "explain": "Themselves menunjukkan perbedaan pendapat terjadi di antara anggota komite itu sendiri. Their dan theirs menunjukkan kepemilikan, bukan pihak yang terlibat."
+      },
+      {
+        "q": "In 'The reports were revised because they contained errors', 'they' refers to ___.",
+        "options": [
+          "the errors",
+          "the readers",
+          "the reports",
+          "the revision"
+        ],
+        "answer": 2,
+        "explain": "They merujuk pada the reports karena laporan itulah yang mengandung kesalahan. The errors tidak dapat mengandung dirinya sendiri dalam makna kalimat ini."
+      },
+      {
+        "q": "In 'The method succeeded because it saved time', 'it' refers to ___.",
+        "options": [
+          "the method",
+          "time",
+          "the result",
+          "the team"
+        ],
+        "answer": 0,
+        "explain": "It merujuk pada the method sebagai hal yang menghemat waktu. Time adalah hal yang dihemat, bukan pelaku saved."
+      },
+      {
+        "q": "Which sentence has a clear pronoun reference?",
+        "options": [
+          "When the teacher met the principal, she smiled.",
+          "The teacher smiled when she met the principal.",
+          "She met the principal when the teacher smiled.",
+          "The principal met her when she smiled."
+        ],
+        "answer": 1,
+        "explain": "Pada kalimat yang benar, she jelas merujuk pada the teacher sebagai subjek klausa utama. Pilihan lain membuat she atau her dapat merujuk pada dua orang."
+      },
+      {
+        "q": "Which sentence avoids an ambiguous pronoun?",
+        "options": [
+          "Budi told Andi that he had won.",
+          "He told Andi that Budi had won.",
+          "Budi told Andi, 'You have won.'",
+          "Andi was told by him that he had won."
+        ],
+        "answer": 2,
+        "explain": "You dalam kutipan langsung jelas merujuk pada Andi sebagai lawan bicara Budi. He dan him pada pilihan lain tidak jelas merujuk pada Budi atau Andi."
+      },
+      {
+        "q": "___ is necessary for students to submit the form on time.",
+        "options": [
+          "Its",
+          "Itself",
+          "It",
+          "There"
+        ],
+        "answer": 2,
+        "explain": "It adalah subjek semu sebelum frasa for students to submit the form. There dipakai untuk keberadaan, bukan untuk pola it is necessary."
+      },
+      {
+        "q": "___ there any seats available for tonight?",
+        "options": [
+          "Are",
+          "Is",
+          "Has",
+          "Does"
+        ],
+        "answer": 0,
+        "explain": "Are there dipakai karena seats jamak dalam konstruksi keberadaan. Is there hanya untuk satu benda atau kata benda tidak dapat dihitung."
+      },
+      {
+        "q": "One ___ responsible for one's own actions.",
+        "options": [
+          "are",
+          "is",
+          "were",
+          "have"
+        ],
+        "answer": 1,
+        "explain": "One sebagai kata ganti umum dianggap tunggal sehingga memakai is. Bentuk one's pada kalimat yang sama menegaskan rujukan tunggal itu."
+      },
+      {
+        "q": "I like these flowers, especially the pink ___.",
+        "options": [
+          "one",
+          "it",
+          "that",
+          "ones"
+        ],
+        "answer": 3,
+        "explain": "Ones menggantikan flowers yang jamak sesudah kata sifat pink. One hanya menggantikan satu bunga."
+      },
+      {
+        "q": "One student answered the question, and ___ was waiting to add an idea.",
+        "options": [
+          "others",
+          "the others",
+          "other",
+          "another"
+        ],
+        "answer": 3,
+        "explain": "Another menunjuk satu siswa lain dan sesuai dengan kata kerja tunggal was. Others dan the others jamak sehingga memerlukan were."
+      },
+      {
+        "q": "Each of us ___ a different opinion about the plan.",
+        "options": [
+          "have",
+          "are",
+          "has",
+          "were"
+        ],
+        "answer": 2,
+        "explain": "Each dianggap tunggal meskipun diikuti of us, sehingga kata kerjanya has. Have dipakai untuk subjek jamak."
+      },
+      {
+        "q": "The two writers read each ___ drafts before publishing.",
+        "options": [
+          "other",
+          "others",
+          "another",
+          "other's"
+        ],
+        "answer": 3,
+        "explain": "Each other's adalah bentuk kepemilikan dari reciprocal pronoun each other dan menerangkan drafts. Each other tanpa apostrof s tidak menunjukkan kepemilikan."
+      }
+    ]
+  }
+}

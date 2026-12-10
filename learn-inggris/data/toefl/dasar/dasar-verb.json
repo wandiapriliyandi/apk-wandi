@@ -1,0 +1,1724 @@
+{
+ "id": "dasar-verb",
+ "section": "Parts of Speech",
+ "title": "Verb (Kata Kerja)",
+ "subtitle": "Kata kerja aksi, penghubung, bantu, dan bentuk dasar",
+ "minutes": 15,
+ "lesson": {
+  "intro": "Verb menyatakan aksi atau keadaan dan menjadi inti predikat kalimat. Tanpa verb yang tepat, kalimat akademik runtuh.",
+  "points": [
+   {
+    "h": "Action dan linking verb",
+    "body": "Action verb menunjukkan perbuatan seperti analyze dan build. Linking verb seperti be, seem, become menghubungkan subjek dengan penjelasan.",
+    "example": "The results seem clear. (Hasilnya tampak jelas.)"
+   },
+   {
+    "h": "Transitive dan intransitive",
+    "body": "Transitive verb membutuhkan objek, misalnya read a book. Intransitive verb tidak membutuhkan objek, misalnya arrive dan sleep.",
+    "example": "The train arrived late. (Kereta tiba terlambat.)"
+   },
+   {
+    "h": "Auxiliary verb",
+    "body": "Kata kerja bantu be, have, dan do membantu membentuk tense, pertanyaan, dan kalimat negatif. Modal seperti can dan must juga berfungsi sebagai auxiliary.",
+    "example": "She has finished the report. (Dia telah menyelesaikan laporan.)"
+   },
+   {
+    "h": "Bentuk dasar, -s, -ing, dan past participle",
+    "body": "Verb berubah menurut subjek dan waktu: write, writes, writing, wrote, written. Past participle dipakai sesudah have dan dalam kalimat pasif.",
+    "example": "The report was written yesterday. (Laporan ditulis kemarin.)"
+   },
+   {
+    "h": "Verb beraturan dan tidak beraturan",
+    "body": "Verb beraturan menambah -ed seperti developed. Verb tidak beraturan berubah bentuk seperti take-took-taken dan teach-taught-taught.",
+    "example": "They taught us grammar. (Mereka mengajar kami tata bahasa.)"
+   }
+  ],
+  "tips": [
+   "Temukan verb utama dulu sebelum membaca seluruh kalimat panjang.",
+   "Sesudah modal selalu bentuk dasar: can go, bukan can goes.",
+   "Sesudah have/has/had pakai past participle: has written."
+  ],
+  "comparisons": [
+   {
+    "title": "Transitive vs Intransitive Verb",
+    "left": "Transitive: She read the book. (butuh objek)",
+    "right": "Intransitive: The train arrived. (tanpa objek)",
+    "note": "Transitive tidak lengkap tanpa objek. Intransitive sudah lengkap sendiri; menambahkan objek langsung sesudah arrived salah struktur."
+   },
+   {
+    "title": "Action vs Linking Verb",
+    "left": "Action: She runs quickly. (aksi + adverb)",
+    "right": "Linking: She seems tired. (keadaan + adjective)",
+    "note": "Action verb diterangkan adverb. Linking verb menghubungkan subjek dengan adjective; She seems tiredly salah karena tiredly menerangkan aksi yang tidak ada."
+   },
+   {
+    "title": "Past Tense vs Past Participle",
+    "left": "Past: She wrote the report yesterday.",
+    "right": "Participle: She has written it. / It was written.",
+    "note": "Past tense berdiri sendiri untuk kejadian lampau. Past participle butuh have atau be di depannya; has wrote salah bentuk."
+   },
+   {
+    "title": "Modal + Base Form",
+    "left": "Benar: She can sing. He must go.",
+    "right": "Salah: She can sings. He must to go.",
+    "note": "Sesudah modal selalu bentuk dasar tanpa -s dan tanpa to. Modal sudah menandai subjek dan waktu sehingga verb utama tidak berubah."
+   }
+  ]
+ },
+ "test": {
+  "kind": "mcq",
+  "instructions": "Pilih jawaban yang paling tepat. Soal bertingkat dari dasar ke lebih sulit; kunci dan penjelasan tampil sesudah menjawab.",
+  "questions": [
+   {
+    "q": "Which word is the main verb in 'The students study English every day'?",
+    "options": [
+     "students",
+     "study",
+     "English",
+     "every"
+    ],
+    "answer": 1,
+    "explain": "Study adalah kata kerja utama yang menyatakan aksi subjek. Bandingkan bentuk verb dengan penanda waktunya; yesterday, every day, dan since menuntut bentuk yang berbeda."
+   },
+   {
+    "q": "She ___ to school by bus every morning.",
+    "options": [
+     "goes",
+     "going",
+     "gone",
+     "go"
+    ],
+    "answer": 0,
+    "explain": "Subjek tunggal she dalam present simple memakai goes. Sesudah modal dan sesudah do/did selalu bentuk dasar, tanpa -s dan tanpa -ed."
+   },
+   {
+    "q": "They ___ football yesterday afternoon.",
+    "options": [
+     "played",
+     "playing",
+     "play",
+     "plays"
+    ],
+    "answer": 0,
+    "explain": "Yesterday menuntut past tense played. Past participle hanya muncul bersama have/has/had atau be dalam pasif; past tense berdiri sendiri."
+   },
+   {
+    "q": "Which verb is a linking verb?",
+    "options": [
+     "seem",
+     "eat",
+     "write",
+     "run"
+    ],
+    "answer": 0,
+    "explain": "Seem menghubungkan subjek dengan kata sifat penjelas. Linking verb diikuti adjective yang menjelaskan subjek, sedangkan action verb diterangkan adverb."
+   },
+   {
+    "q": "He has ___ his homework already.",
+    "options": [
+     "finishing",
+     "finish",
+     "finishes",
+     "finished"
+    ],
+    "answer": 3,
+    "explain": "Sesudah has dipakai past participle finished. Subjek tunggal orang ketiga dalam present simple menambah -s, tetapi subjek jamak tidak."
+   },
+   {
+    "q": "The baby is ___ now.",
+    "options": [
+     "sleep",
+     "sleeps",
+     "sleeping",
+     "slept"
+    ],
+    "answer": 2,
+    "explain": "Is + verb-ing membentuk present continuous sleeping. Bandingkan bentuk verb dengan penanda waktunya; yesterday, every day, dan since menuntut bentuk yang berbeda."
+   },
+   {
+    "q": "Choose the correct sentence with a modal verb.",
+    "options": [
+     "She cans sing well.",
+     "She can singing well.",
+     "She can sings well.",
+     "She can sing well."
+    ],
+    "answer": 3,
+    "explain": "Sesudah modal can dipakai bentuk dasar sing. Sesudah modal dan sesudah do/did selalu bentuk dasar, tanpa -s dan tanpa -ed."
+   },
+   {
+    "q": "The letter was ___ by the secretary.",
+    "options": [
+     "written",
+     "writing",
+     "write",
+     "wrote"
+    ],
+    "answer": 0,
+    "explain": "Kalimat pasif was + past participle written. Past participle hanya muncul bersama have/has/had atau be dalam pasif; past tense berdiri sendiri."
+   },
+   {
+    "q": "Which verb is intransitive in this sentence: 'The plane landed safely'?",
+    "options": [
+     "the",
+     "plane",
+     "landed",
+     "safely"
+    ],
+    "answer": 2,
+    "explain": "Landed tidak membutuhkan objek dalam kalimat ini. Linking verb diikuti adjective yang menjelaskan subjek, sedangkan action verb diterangkan adverb."
+   },
+   {
+    "q": "Do you ___ the answer?",
+    "options": [
+     "knowing",
+     "known",
+     "knows",
+     "know"
+    ],
+    "answer": 3,
+    "explain": "Sesudah do dipakai bentuk dasar know. Subjek tunggal orang ketiga dalam present simple menambah -s, tetapi subjek jamak tidak."
+   },
+   {
+    "q": "The teacher ___ us a difficult question yesterday.",
+    "options": [
+     "asks",
+     "asking",
+     "ask",
+     "asked"
+    ],
+    "answer": 3,
+    "explain": "Yesterday menuntut past tense asked. Bandingkan bentuk verb dengan penanda waktunya; yesterday, every day, dan since menuntut bentuk yang berbeda."
+   },
+   {
+    "q": "Water ___ at 100 degrees Celsius.",
+    "options": [
+     "boiling",
+     "boiled",
+     "boil",
+     "boils"
+    ],
+    "answer": 3,
+    "explain": "Fakta umum present simple; water tunggal sehingga boils. Sesudah modal dan sesudah do/did selalu bentuk dasar, tanpa -s dan tanpa -ed."
+   },
+   {
+    "q": "They have ___ in Jakarta since 2020.",
+    "options": [
+     "living",
+     "live",
+     "lived",
+     "lives"
+    ],
+    "answer": 2,
+    "explain": "Have + past participle lived untuk present perfect. Past participle hanya muncul bersama have/has/had atau be dalam pasif; past tense berdiri sendiri."
+   },
+   {
+    "q": "Which form is the past participle of 'take'?",
+    "options": [
+     "took",
+     "taken",
+     "takes",
+     "taking"
+    ],
+    "answer": 1,
+    "explain": "Take-took-taken; past participle adalah taken. Linking verb diikuti adjective yang menjelaskan subjek, sedangkan action verb diterangkan adverb."
+   },
+   {
+    "q": "The soup tastes ___.",
+    "options": [
+     "delight",
+     "delicious",
+     "deliciously",
+     "deliciousness"
+    ],
+    "answer": 1,
+    "explain": "Linking verb tastes diikuti adjective delicious. Subjek tunggal orang ketiga dalam present simple menambah -s, tetapi subjek jamak tidak."
+   },
+   {
+    "q": "She did not ___ to the meeting.",
+    "options": [
+     "came",
+     "come",
+     "comes",
+     "coming"
+    ],
+    "answer": 1,
+    "explain": "Sesudah did not dipakai bentuk dasar come. Bandingkan bentuk verb dengan penanda waktunya; yesterday, every day, dan since menuntut bentuk yang berbeda."
+   },
+   {
+    "q": "The researchers ___ the data carefully before publishing.",
+    "options": [
+     "analysis",
+     "analytical",
+     "analyzes",
+     "analyzed"
+    ],
+    "answer": 3,
+    "explain": "Subjek jamak dan konteks lampau memakai analyzed. Sesudah modal dan sesudah do/did selalu bentuk dasar, tanpa -s dan tanpa -ed."
+   },
+   {
+    "q": "Which sentence is correct?",
+    "options": [
+     "He don't like coffee.",
+     "He doesn't likes coffee.",
+     "He doesn't like coffee.",
+     "He not like coffee."
+    ],
+    "answer": 2,
+    "explain": "Doesn't + bentuk dasar like. Past participle hanya muncul bersama have/has/had atau be dalam pasif; past tense berdiri sendiri."
+   },
+   {
+    "q": "The window ___ by the wind last night.",
+    "options": [
+     "broke",
+     "was broken",
+     "breaks",
+     "breaking"
+    ],
+    "answer": 1,
+    "explain": "Subjek menerima aksi sehingga pasif was broken. Linking verb diikuti adjective yang menjelaskan subjek, sedangkan action verb diterangkan adverb."
+   },
+   {
+    "q": "I am looking forward to ___ you soon.",
+    "options": [
+     "seeing",
+     "saw",
+     "seen",
+     "see"
+    ],
+    "answer": 0,
+    "explain": "Look forward to diikuti gerund seeing. Subjek tunggal orang ketiga dalam present simple menambah -s, tetapi subjek jamak tidak."
+   },
+   {
+    "q": "The committee ___ a decision tomorrow.",
+    "options": [
+     "will make",
+     "makes yesterday",
+     "making",
+     "make"
+    ],
+    "answer": 0,
+    "explain": "Tomorrow menuntut future will make. Bandingkan bentuk verb dengan penanda waktunya; yesterday, every day, dan since menuntut bentuk yang berbeda."
+   },
+   {
+    "q": "Which verb form completes 'She suggested ___ earlier'?",
+    "options": [
+     "to leaving",
+     "leave",
+     "leaving",
+     "left"
+    ],
+    "answer": 2,
+    "explain": "Suggest diikuti gerund leaving. Sesudah modal dan sesudah do/did selalu bentuk dasar, tanpa -s dan tanpa -ed."
+   },
+   {
+    "q": "The students were ___ to submit the form.",
+    "options": [
+     "asking",
+     "asks",
+     "ask",
+     "asked"
+    ],
+    "answer": 3,
+    "explain": "Pasif were + past participle asked. Past participle hanya muncul bersama have/has/had atau be dalam pasif; past tense berdiri sendiri."
+   },
+   {
+    "q": "He speaks English and ___ French as well.",
+    "options": [
+     "understand",
+     "understands",
+     "understanding",
+     "understood"
+    ],
+    "answer": 1,
+    "explain": "Paralel dengan speaks dan subjek he sehingga understands. Linking verb diikuti adjective yang menjelaskan subjek, sedangkan action verb diterangkan adverb."
+   },
+   {
+    "q": "Choose the correct passive sentence.",
+    "options": [
+     "The data analyzing by experts.",
+     "The data has analyze by experts.",
+     "The data was analyzed by experts.",
+     "The data were analyze by experts."
+    ],
+    "answer": 2,
+    "explain": "Pasif lampau was + past participle analyzed. Subjek tunggal orang ketiga dalam present simple menambah -s, tetapi subjek jamak tidak."
+   },
+   {
+    "q": "You must ___ your identification card at the entrance.",
+    "options": [
+     "show",
+     "shows",
+     "showing",
+     "showed"
+    ],
+    "answer": 0,
+    "explain": "Sesudah modal must digunakan bentuk dasar show tanpa akhiran. Shows untuk subjek tunggal tanpa modal, sedangkan showing dan showed tidak mengikuti pola modal."
+   },
+   {
+    "q": "My sister ___ the news every evening before dinner.",
+    "options": [
+     "watch",
+     "watches",
+     "watching",
+     "watched"
+    ],
+    "answer": 1,
+    "explain": "Subjek my sister adalah orang ketiga tunggal dan kebiasaan every evening memakai present simple watches. Watch digunakan untuk subjek I, you, we, atau they."
+   },
+   {
+    "q": "We ___ our tickets online last night.",
+    "options": [
+     "buy",
+     "buys",
+     "bought",
+     "buying"
+    ],
+    "answer": 2,
+    "explain": "Keterangan last night menunjukkan past simple, dan bentuk lampau buy adalah bought. Buy dan buys adalah bentuk present."
+   },
+   {
+    "q": "The best design has been ___ by the judges.",
+    "options": [
+     "choose",
+     "chose",
+     "choosing",
+     "chosen"
+    ],
+    "answer": 3,
+    "explain": "Sesudah has been dalam kalimat pasif diperlukan past participle chosen. Chose adalah past simple aktif, bukan bentuk sesudah been."
+   },
+   {
+    "q": "The students are ___ for the final examination now.",
+    "options": [
+     "studying",
+     "study",
+     "studies",
+     "studied"
+    ],
+    "answer": 0,
+    "explain": "Are diikuti present participle studying untuk tindakan yang sedang berlangsung. Study adalah bentuk dasar dan tidak dapat langsung mengikuti are."
+   },
+   {
+    "q": "I was ___ a novel when the electricity went out.",
+    "options": [
+     "read",
+     "reading",
+     "reads",
+     "to read"
+    ],
+    "answer": 1,
+    "explain": "Was reading menunjukkan tindakan yang sedang berlangsung ketika peristiwa lain terjadi. Read sesudah was tidak membentuk past continuous."
+   },
+   {
+    "q": "They have ___ this museum three times.",
+    "options": [
+     "visit",
+     "visits",
+     "visited",
+     "visiting"
+    ],
+    "answer": 2,
+    "explain": "Have diikuti past participle visited dalam present perfect. Visit adalah bentuk dasar dan visiting memerlukan have been untuk continuous."
+   },
+   {
+    "q": "The train had ___ before we reached the station.",
+    "options": [
+     "leave",
+     "leaves",
+     "leaving",
+     "left"
+    ],
+    "answer": 3,
+    "explain": "Had left adalah past perfect untuk peristiwa yang selesai lebih dulu. Left adalah past participle dari leave dalam konstruksi ini."
+   },
+   {
+    "q": "Do not worry; I ___ help you carry these boxes.",
+    "options": [
+     "will",
+     "am",
+     "did",
+     "have yesterday"
+    ],
+    "answer": 0,
+    "explain": "Will help menyatakan kesediaan atau keputusan untuk membantu. Am dan did tidak dapat langsung diikuti bentuk dasar help dalam makna ini."
+   },
+   {
+    "q": "We are going to ___ a new library next year.",
+    "options": [
+     "builds",
+     "build",
+     "built",
+     "building"
+    ],
+    "answer": 1,
+    "explain": "Are going to diikuti bentuk dasar build untuk rencana masa depan. Built adalah bentuk lampau dan tidak mengikuti going to."
+   },
+   {
+    "q": "___ you understand the instructions?",
+    "options": [
+     "Does",
+     "Is",
+     "Do",
+     "Has"
+    ],
+    "answer": 2,
+    "explain": "Do dipakai sebagai auxiliary untuk subjek you dalam pertanyaan present simple. Does untuk subjek tunggal orang ketiga."
+   },
+   {
+    "q": "___ your father work on Saturdays?",
+    "options": [
+     "Do",
+     "Are",
+     "Have",
+     "Does"
+    ],
+    "answer": 3,
+    "explain": "Does dipakai karena your father adalah subjek tunggal orang ketiga. Kata kerja utama tetap work tanpa akhiran s."
+   },
+   {
+    "q": "Did she ___ the report yesterday?",
+    "options": [
+     "submit",
+     "submitted",
+     "submits",
+     "submitting"
+    ],
+    "answer": 0,
+    "explain": "Sesudah did, kata kerja utama kembali ke bentuk dasar submit. Submitted akan mengulang penanda lampau yang sudah dibawa did."
+   },
+   {
+    "q": "He does not ___ spicy food.",
+    "options": [
+     "likes",
+     "like",
+     "liked",
+     "liking"
+    ],
+    "answer": 1,
+    "explain": "Does not diikuti bentuk dasar like. Likes tidak dipakai karena does sudah menunjukkan orang ketiga tunggal."
+   },
+   {
+    "q": "You look tired. You ___ take a short rest.",
+    "options": [
+     "must not",
+     "cannot",
+     "should",
+     "would yesterday"
+    ],
+    "answer": 2,
+    "explain": "Should memberi saran yang tepat untuk orang yang terlihat lelah. Must not berarti larangan, bukan saran beristirahat."
+   },
+   {
+    "q": "Visitors ___ register at the front desk before entering.",
+    "options": [
+     "may not",
+     "cannot",
+     "need not",
+     "must"
+    ],
+    "answer": 3,
+    "explain": "Must menunjukkan kewajiban mendaftar sebelum masuk. Need not justru berarti tidak wajib."
+   },
+   {
+    "q": "Students ___ use phones during the examination.",
+    "options": [
+     "must not",
+     "do not have to",
+     "need not",
+     "may"
+    ],
+    "answer": 0,
+    "explain": "Must not menyatakan larangan menggunakan telepon saat ujian. Do not have to dan need not berarti tidak wajib, bukan dilarang."
+   },
+   {
+    "q": "You ___ bring an umbrella because the hall is indoors.",
+    "options": [
+     "must not",
+     "do not have to",
+     "cannot",
+     "should not"
+    ],
+    "answer": 1,
+    "explain": "Do not have to berarti tidak perlu membawa payung, bukan dilarang membawanya. Must not akan berarti ada larangan."
+   },
+   {
+    "q": "When she was five, Nadia ___ read simple stories.",
+    "options": [
+     "can",
+     "must",
+     "could",
+     "will"
+    ],
+    "answer": 2,
+    "explain": "Could menyatakan kemampuan pada masa lampau. Can untuk kemampuan masa kini atau umum."
+   },
+   {
+    "q": "The classroom ___ every afternoon by the cleaning staff.",
+    "options": [
+     "cleans",
+     "cleaned yesterday",
+     "is cleaning",
+     "is cleaned"
+    ],
+    "answer": 3,
+    "explain": "Is cleaned adalah passive present simple karena classroom menerima tindakan. Is cleaning berarti kelas sedang membersihkan sesuatu."
+   },
+   {
+    "q": "These houses ___ in 1998.",
+    "options": [
+     "were built",
+     "built",
+     "build",
+     "are building"
+    ],
+    "answer": 0,
+    "explain": "Were built adalah passive past simple untuk rumah yang dibangun pada 1998. Built saja memerlukan subjek pelaku."
+   },
+   {
+    "q": "The broken window has ___ repaired by a technician.",
+    "options": [
+     "be",
+     "been",
+     "being",
+     "was"
+    ],
+    "answer": 1,
+    "explain": "Has been repaired adalah present perfect passive. Been adalah past participle dari be yang diperlukan sesudah has."
+   },
+   {
+    "q": "After the long journey, the travelers became ___.",
+    "options": [
+     "tiredly",
+     "tire",
+     "tired",
+     "tiringly"
+    ],
+    "answer": 2,
+    "explain": "Become adalah linking verb sehingga diikuti adjective tired. Tiredly adalah adverb dan tidak menerangkan keadaan travelers."
+   },
+   {
+    "q": "This soup smells ___.",
+    "options": [
+     "sweetly",
+     "sweetness",
+     "sweeten",
+     "sweet"
+    ],
+    "answer": 3,
+    "explain": "Smell berfungsi sebagai linking verb dalam kalimat ini dan diikuti adjective sweet. Sweetly menerangkan cara melakukan tindakan."
+   },
+   {
+    "q": "Please ___ your hand if you have a question.",
+    "options": [
+     "raise",
+     "rise",
+     "arise",
+     "rose"
+    ],
+    "answer": 0,
+    "explain": "Raise adalah kata kerja transitif yang memerlukan objek your hand. Rise tidak memerlukan objek dan berarti naik dengan sendirinya."
+   },
+   {
+    "q": "The sun ___ in the east every morning.",
+    "options": [
+     "raises",
+     "rises",
+     "raise",
+     "rising"
+    ],
+    "answer": 1,
+    "explain": "Rises adalah intransitive verb untuk matahari yang terbit. Raise memerlukan objek yang diangkat."
+   },
+   {
+    "q": "The nurse laid the patient on the bed and ___ beside him.",
+    "options": [
+     "laid",
+     "lain",
+     "lay",
+     "lays"
+    ],
+    "answer": 2,
+    "explain": "Lay adalah bentuk lampau dari lie yang berarti berbaring tanpa objek. Laid adalah bentuk lampau lay yang memerlukan objek, seperti laid the patient."
+   },
+   {
+    "q": "Do not ___ the files on the wet table.",
+    "options": [
+     "lie",
+     "lying",
+     "lies",
+     "lay"
+    ],
+    "answer": 3,
+    "explain": "Lay berarti meletakkan dan memerlukan objek the files. Lie berarti berbaring dan tidak diikuti objek langsung."
+   },
+   {
+    "q": "Please turn ___ off before leaving the room. (the light)",
+    "options": [
+     "it",
+     "them",
+     "its",
+     "itself"
+    ],
+    "answer": 0,
+    "explain": "Dalam phrasal verb yang dapat dipisah, kata ganti objek it diletakkan di antara turn dan off. Turn off it tidak tepat."
+   },
+   {
+    "q": "My younger brother enjoys ___ chess with his friends.",
+    "options": [
+     "play",
+     "playing",
+     "to play",
+     "played"
+    ],
+    "answer": 1,
+    "explain": "Enjoy diikuti gerund playing, bukan to infinitive. Pola enjoy to play tidak baku dalam bahasa Inggris standar."
+   },
+   {
+    "q": "We decided ___ the meeting until Friday.",
+    "options": [
+     "postpone",
+     "postponing",
+     "to postpone",
+     "postponed"
+    ],
+    "answer": 2,
+    "explain": "Decide diikuti to infinitive untuk keputusan tindakan berikutnya. Decide postponing tidak mengikuti pola kata kerja ini."
+   },
+   {
+    "q": "The teacher asked me ___ after class.",
+    "options": [
+     "wait",
+     "waiting",
+     "waited",
+     "to wait"
+    ],
+    "answer": 3,
+    "explain": "Ask diikuti objek me dan to infinitive to wait. Pola ask me wait tanpa to tidak tepat."
+   },
+   {
+    "q": "The joke made everyone ___.",
+    "options": [
+     "laugh",
+     "to laugh",
+     "laughing yesterday",
+     "laughed"
+    ],
+    "answer": 0,
+    "explain": "Make dalam makna menyebabkan diikuti objek dan bentuk dasar laugh tanpa to. Made everyone to laugh tidak baku."
+   },
+   {
+    "q": "Her parents let her ___ with her cousins.",
+    "options": [
+     "stays",
+     "stay",
+     "stayed",
+     "to stay"
+    ],
+    "answer": 1,
+    "explain": "Let diikuti objek dan bentuk dasar stay tanpa to. Let her to stay adalah pola yang salah."
+   },
+   {
+    "q": "I had my bicycle ___ at the repair shop.",
+    "options": [
+     "repair",
+     "repairing yesterday",
+     "repaired",
+     "to repair"
+    ],
+    "answer": 2,
+    "explain": "Have something done memakai past participle repaired karena sepeda menerima tindakan. Have my bicycle repair akan berarti menyuruh sepeda memperbaiki sesuatu."
+   },
+   {
+    "q": "She got the documents ___ before the deadline.",
+    "options": [
+     "print",
+     "to printing",
+     "prints",
+     "printed"
+    ],
+    "answer": 3,
+    "explain": "Get something done memakai past participle printed untuk dokumen yang dicetak oleh orang lain. Print adalah bentuk dasar dan tidak sesuai pola ini."
+   },
+   {
+    "q": "I ___ the answer, but I cannot explain it yet.",
+    "options": [
+     "know",
+     "am knowing",
+     "knows",
+     "known"
+    ],
+    "answer": 0,
+    "explain": "Know adalah stative verb yang umumnya tidak memakai continuous untuk pengetahuan. Bentuk present simple know yang tepat."
+   },
+   {
+    "q": "Please avoid ___ the same mistake again.",
+    "options": [
+     "make",
+     "making",
+     "to make",
+     "made"
+    ],
+    "answer": 1,
+    "explain": "Avoid diikuti gerund making. Avoid to make tidak mengikuti pola kata kerja avoid."
+   },
+   {
+    "q": "He promised ___ me with the project.",
+    "options": [
+     "help",
+     "helping",
+     "to help",
+     "helped"
+    ],
+    "answer": 2,
+    "explain": "Promise diikuti to infinitive untuk tindakan yang dijanjikan. Promise helping tidak tepat dalam pola ini."
+   },
+   {
+    "q": "The doctor advised him to stop ___ because it harmed his lungs.",
+    "options": [
+     "smoke",
+     "to smoking",
+     "smoked",
+     "smoking"
+    ],
+    "answer": 3,
+    "explain": "Stop smoking berarti berhenti merokok. Stop to smoke berarti berhenti melakukan hal lain untuk merokok, berlawanan dengan nasihat dokter."
+   },
+   {
+    "q": "Please remember ___ the door when you leave.",
+    "options": [
+     "to lock",
+     "lock",
+     "locking",
+     "locked"
+    ],
+    "answer": 0,
+    "explain": "Remember to lock berarti jangan lupa melakukan tindakan yang akan datang. Remember locking berarti mengingat pengalaman mengunci pada masa lalu."
+   },
+   {
+    "q": "If the computer freezes, try ___ it.",
+    "options": [
+     "restart",
+     "restarting",
+     "to restarting",
+     "restarted"
+    ],
+    "answer": 1,
+    "explain": "Try restarting berarti mencoba cara itu untuk melihat hasilnya. Try to restart menekankan usaha mencapai tindakan dan kurang tepat untuk saran percobaan ini."
+   },
+   {
+    "q": "The committee suggested that the meeting ___ postponed.",
+    "options": [
+     "is",
+     "was yesterday",
+     "be",
+     "being"
+    ],
+    "answer": 2,
+    "explain": "Sesudah suggest that dalam subjunctive formal digunakan bentuk dasar be untuk semua subjek. Is tidak menunjukkan pola subjunctive tersebut."
+   },
+   {
+    "q": "If I had more time, I ___ join the research team.",
+    "options": [
+     "will",
+     "am",
+     "did",
+     "would"
+    ],
+    "answer": 3,
+    "explain": "Would join dipakai dalam conditional type 2 untuk situasi andaian masa kini. Will join untuk kemungkinan nyata di masa depan."
+   },
+   {
+    "q": "She said she ___ call me after the seminar.",
+    "options": [
+     "would",
+     "will",
+     "calls yesterday",
+     "is call"
+    ],
+    "answer": 0,
+    "explain": "Would adalah bentuk lampau will dalam reported speech. She said she would call menunjukkan janji atau rencana dari sudut pandang lampau."
+   },
+   {
+    "q": "He likes reading, writing, and ___ in public.",
+    "options": [
+     "speak",
+     "speaking",
+     "speaks",
+     "spoke"
+    ],
+    "answer": 1,
+    "explain": "Speaking sejajar dengan reading dan writing dalam daftar gerund. Speak dan speaks merusak kesejajaran bentuk."
+   },
+   {
+    "q": "I ___ finish the report yesterday, even though it was difficult.",
+    "options": [
+     "do",
+     "does",
+     "did",
+     "am"
+    ],
+    "answer": 2,
+    "explain": "Did finish memberi penekanan bahwa laporan benar benar selesai kemarin. Do dan does tidak sesuai dengan keterangan yesterday."
+   },
+   {
+    "q": "She has finished the assignment, ___ she?",
+    "options": [
+     "does not",
+     "did not",
+     "is not",
+     "has not"
+    ],
+    "answer": 3,
+    "explain": "Question tag mengikuti auxiliary has dalam kalimat utama, tetapi bentuknya negatif has not. Does not tidak sejajar dengan has finished."
+   },
+   {
+    "q": "Who ___ this beautiful poem?",
+    "options": [
+     "wrote",
+     "did write",
+     "does writes",
+     "written"
+    ],
+    "answer": 0,
+    "explain": "Who menjadi subjek, sehingga kata kerja lampau wrote langsung dipakai tanpa did. Did write hanya untuk penekanan khusus dan tidak lazim di sini."
+   },
+   {
+    "q": "The number of applicants ___ (choose the best form) increased this year.",
+    "options": [
+     "have",
+     "has",
+     "are",
+     "were"
+    ],
+    "answer": 1,
+    "explain": "Subjek inti adalah the number yang tunggal, sehingga has increased yang tepat. Applicants hanya bagian frasa of dan tidak menentukan kata kerja."
+   },
+   {
+    "q": "The laboratory assistant can ___ the samples without supervision.",
+    "options": [
+     "analyzes",
+     "analyzing",
+     "analyzed",
+     "analyze"
+    ],
+    "answer": 3,
+    "explain": "Sesudah modal can selalu dipakai bentuk dasar analyze. Analyzes dipakai tanpa modal untuk subjek tunggal, sedangkan analyzing dan analyzed membutuhkan kata kerja bantu lain."
+   },
+   {
+    "q": "You ought ___ apologize for arriving late.",
+    "options": [
+     "for",
+     "with",
+     "at",
+     "to"
+    ],
+    "answer": 3,
+    "explain": "Ought adalah modal khusus yang diikuti to infinitive, sehingga polanya ought to apologize. For dan with tidak membentuk pola ought yang baku."
+   },
+   {
+    "q": "We had better ___ now or we will miss the ferry.",
+    "options": [
+     "leaves",
+     "to leave",
+     "leave",
+     "leaving"
+    ],
+    "answer": 2,
+    "explain": "Had better diikuti bentuk dasar leave tanpa to. Leaves adalah bentuk present untuk subjek tunggal dan tidak mengikuti had better."
+   },
+   {
+    "q": "She would rather ___ at home than attend the crowded concert.",
+    "options": [
+     "stay",
+     "stays",
+     "staying",
+     "stayed"
+    ],
+    "answer": 0,
+    "explain": "Would rather diikuti bentuk dasar stay untuk menyatakan pilihan. Staying dan stayed tidak mengikuti pola would rather dalam kalimat ini."
+   },
+   {
+    "q": "The parcel may have been ___ to the wrong address.",
+    "options": [
+     "deliver",
+     "delivered",
+     "delivering",
+     "delivers"
+    ],
+    "answer": 1,
+    "explain": "Sesudah may have been dalam pasif diperlukan past participle delivered. Delivering akan membentuk makna aktif sedang mengirim, bukan paket yang dikirim."
+   },
+   {
+    "q": "He must have ___ my message because he replied immediately.",
+    "options": [
+     "seen",
+     "saw",
+     "see",
+     "seeing"
+    ],
+    "answer": 0,
+    "explain": "Must have diikuti past participle seen untuk kesimpulan tentang masa lalu. Saw adalah past tense dan tidak dapat langsung mengikuti have."
+   },
+   {
+    "q": "This week, our class ___ in the library because the classroom is being painted.",
+    "options": [
+     "is meeting",
+     "meets every day",
+     "met yesterday",
+     "meet"
+    ],
+    "answer": 0,
+    "explain": "Is meeting menunjukkan pengaturan sementara pada minggu ini. Meets every day menunjukkan kebiasaan tetap, bukan keadaan sementara."
+   },
+   {
+    "q": "While I ___ dinner, the phone rang twice.",
+    "options": [
+     "cook",
+     "was cooking",
+     "cooks",
+     "am cook"
+    ],
+    "answer": 1,
+    "explain": "Was cooking adalah past continuous untuk tindakan yang sedang berlangsung ketika telepon berbunyi. Cook adalah present dan bertabrakan dengan rang yang lampau."
+   },
+   {
+    "q": "Rina ___ at this school for five years and still works here.",
+    "options": [
+     "works yesterday",
+     "worked tomorrow",
+     "is work",
+     "has worked"
+    ],
+    "answer": 3,
+    "explain": "Has worked menghubungkan masa lalu dengan masa kini selama lima tahun. Worked saja dapat berarti pekerjaannya sudah selesai."
+   },
+   {
+    "q": "By the time we arrived, the guests ___ already left.",
+    "options": [
+     "have yesterday",
+     "are",
+     "did",
+     "had"
+    ],
+    "answer": 3,
+    "explain": "Had left adalah past perfect untuk peristiwa yang selesai sebelum kami tiba. Have left adalah present perfect dan tidak sejajar dengan arrived yang lampau."
+   },
+   {
+    "q": "At eight tomorrow morning, I ___ to Surabaya.",
+    "options": [
+     "travel yesterday",
+     "travels",
+     "am travel",
+     "will be traveling"
+    ],
+    "answer": 3,
+    "explain": "Will be traveling menunjukkan tindakan yang sedang berlangsung pada titik waktu tertentu besok pagi. Travels adalah present simple untuk kebiasaan atau jadwal."
+   },
+   {
+    "q": "The train ___ at six tomorrow morning, so we must wake up early.",
+    "options": [
+     "leave yesterday",
+     "leaving",
+     "leaves",
+     "left tomorrow"
+    ],
+    "answer": 2,
+    "explain": "Jadwal resmi masa depan dapat memakai present simple leaves. Left adalah bentuk lampau sehingga tidak cocok dengan tomorrow."
+   },
+   {
+    "q": "The strong wind ___ several roof tiles off last night.",
+    "options": [
+     "blows",
+     "blown",
+     "blowing",
+     "blew"
+    ],
+    "answer": 3,
+    "explain": "Last night menuntut past tense blew, bentuk lampau tidak beraturan dari blow. Blown adalah past participle yang membutuhkan have atau be."
+   },
+   {
+    "q": "It ___ since noon, and the yard is now flooded.",
+    "options": [
+     "rains yesterday",
+     "rain",
+     "has been raining",
+     "is rain"
+    ],
+    "answer": 2,
+    "explain": "Has been raining menekankan hujan yang mulai sejak siang dan masih berlanjut atau berdampak sekarang. Rains hanya menyatakan kebiasaan umum."
+   },
+   {
+    "q": "By next June, she ___ her degree program.",
+    "options": [
+     "completes yesterday",
+     "complete",
+     "is complete",
+     "will have completed"
+    ],
+    "answer": 3,
+    "explain": "Will have completed adalah future perfect untuk tindakan yang selesai sebelum batas waktu next June. Completes adalah present simple dan tidak menunjukkan penyelesaian sebelum batas itu."
+   },
+   {
+    "q": "Look at those dark clouds! It ___ rain soon.",
+    "options": [
+     "rains yesterday",
+     "did",
+     "is going to",
+     "has yesterday"
+    ],
+    "answer": 2,
+    "explain": "Is going to rain dipakai untuk prediksi berdasarkan bukti yang terlihat sekarang, yaitu awan gelap. Did rain membicarakan masa lalu."
+   },
+   {
+    "q": "___ the museum open on public holidays?",
+    "options": [
+     "Does",
+     "Do",
+     "Is",
+     "Has"
+    ],
+    "answer": 0,
+    "explain": "Does dipakai untuk subjek tunggal the museum dalam pertanyaan present simple. Do dipakai untuk subjek jamak atau I dan you."
+   },
+   {
+    "q": "Did the visitors ___ before the ceremony started?",
+    "options": [
+     "arrived",
+     "arrives",
+     "arrive",
+     "arriving"
+    ],
+    "answer": 2,
+    "explain": "Sesudah did, kata kerja utama kembali ke bentuk dasar arrive. Arrived akan mengulang penanda lampau yang sudah dibawa did."
+   },
+   {
+    "q": "She does not ___ a uniform on Fridays.",
+    "options": [
+     "wears",
+     "wore",
+     "wearing",
+     "wear"
+    ],
+    "answer": 3,
+    "explain": "Does not diikuti bentuk dasar wear. Wears tidak dipakai karena does sudah menandai subjek orang ketiga tunggal."
+   },
+   {
+    "q": "Why did the machine ___ suddenly during the test?",
+    "options": [
+     "stopped",
+     "stop",
+     "stops",
+     "stopping"
+    ],
+    "answer": 1,
+    "explain": "Pertanyaan dengan did memakai bentuk dasar stop sesudah subjek. Stopped adalah past tense dan tidak mengikuti did."
+   },
+   {
+    "q": "___ the twins live near the campus?",
+    "options": [
+     "Does",
+     "Is",
+     "Has",
+     "Do"
+    ],
+    "answer": 3,
+    "explain": "Do dipakai karena the twins adalah subjek jamak. Does hanya untuk subjek tunggal orang ketiga."
+   },
+   {
+    "q": "___ I borrow your dictionary for a moment, please?",
+    "options": [
+     "May",
+     "Must",
+     "Should yesterday",
+     "Will yesterday"
+    ],
+    "answer": 0,
+    "explain": "May I dipakai untuk meminta izin secara sopan. Must I akan menanyakan kewajiban, bukan izin."
+   },
+   {
+    "q": "You ___ park here because the sign clearly forbids parking.",
+    "options": [
+     "need not",
+     "do not have to",
+     "must not",
+     "may"
+    ],
+    "answer": 2,
+    "explain": "Must not menyatakan larangan parkir sesuai rambu. Need not berarti tidak perlu, sehingga parkir tetap boleh menurut makna itu."
+   },
+   {
+    "q": "We have plenty of time, so you ___ hurry.",
+    "options": [
+     "must not",
+     "cannot",
+     "need not",
+     "should not yesterday"
+    ],
+    "answer": 2,
+    "explain": "Need not berarti tidak perlu terburu-buru karena waktu cukup. Must not berarti dilarang terburu-buru, makna yang tidak dimaksud."
+   },
+   {
+    "q": "The lights are on, so someone ___ be at home.",
+    "options": [
+     "cannot",
+     "need not",
+     "must not",
+     "must"
+    ],
+    "answer": 3,
+    "explain": "Must be menyatakan kesimpulan kuat berdasarkan bukti lampu menyala. Cannot be justru menyimpulkan tidak mungkin ada orang di rumah."
+   },
+   {
+    "q": "You should have ___ the instructions before assembling the shelf.",
+    "options": [
+     "reads",
+     "reading",
+     "to read",
+     "read"
+    ],
+    "answer": 3,
+    "explain": "Should have read menyatakan nasihat atau penyesalan tentang tindakan lampau yang tidak dilakukan. Reading tidak mengikuti pola should have."
+   },
+   {
+    "q": "Important emails ___ to all members every Monday.",
+    "options": [
+     "are sent",
+     "send",
+     "is sending",
+     "sends"
+    ],
+    "answer": 0,
+    "explain": "Are sent adalah passive present simple karena emails jamak dan menerima tindakan. Send saja memerlukan subjek pelaku."
+   },
+   {
+    "q": "The new bridge ___ by the governor next month.",
+    "options": [
+     "will open yesterday",
+     "will be opened",
+     "opens yesterday",
+     "opening"
+    ],
+    "answer": 1,
+    "explain": "Will be opened adalah passive future untuk jembatan yang akan dibuka. Will open akan berarti jembatan membuka sesuatu."
+   },
+   {
+    "q": "This form ___ by your guardian before Friday.",
+    "options": [
+     "must be signed",
+     "must sign",
+     "must signing",
+     "must signed"
+    ],
+    "answer": 0,
+    "explain": "Must be signed adalah passive sesudah modal karena formulir menerima tanda tangan. Must sign berarti formulir yang menandatangani."
+   },
+   {
+    "q": "The road ___ when we passed the village yesterday.",
+    "options": [
+     "was repairing",
+     "repairs",
+     "was being repaired",
+     "repair"
+    ],
+    "answer": 2,
+    "explain": "Was being repaired adalah past continuous passive untuk perbaikan yang sedang berlangsung kemarin. Was repairing berarti jalan sedang memperbaiki sesuatu."
+   },
+   {
+    "q": "All the windows ___ cleaned this morning.",
+    "options": [
+     "have been",
+     "has been",
+     "is",
+     "was yesterday"
+    ],
+    "answer": 0,
+    "explain": "Have been cleaned adalah present perfect passive untuk subjek jamak windows. Has been hanya untuk subjek tunggal."
+   },
+   {
+    "q": "This problem needs ___ carefully before we decide.",
+    "options": [
+     "to be examined",
+     "examine",
+     "examining yesterday",
+     "examines"
+    ],
+    "answer": 0,
+    "explain": "Needs to be examined adalah passive infinitive karena masalah yang diperiksa. Needs examine tidak baku dan maknanya aktif."
+   },
+   {
+    "q": "After standing in the sun, I feel ___.",
+    "options": [
+     "dizzily",
+     "dizzy",
+     "dizziness",
+     "dizzying"
+    ],
+    "answer": 1,
+    "explain": "Feel adalah linking verb dalam kalimat ini sehingga diikuti adjective dizzy yang menjelaskan keadaan saya. Dizzily adalah adverb untuk cara melakukan tindakan."
+   },
+   {
+    "q": "The audience grew ___ as the speaker repeated the same point.",
+    "options": [
+     "restlessly",
+     "restless",
+     "restlessness",
+     "rest"
+    ],
+    "answer": 1,
+    "explain": "Grow berfungsi sebagai linking verb yang berarti menjadi, sehingga diikuti adjective restless. Restlessly menerangkan cara, bukan keadaan penonton."
+   },
+   {
+    "q": "Please remain ___ while the doctor checks your pulse.",
+    "options": [
+     "calmly",
+     "calm",
+     "calmness",
+     "calming yesterday"
+    ],
+    "answer": 1,
+    "explain": "Remain adalah linking verb dan diikuti adjective calm yang menjelaskan keadaan subjek. Calmly akan menerangkan tindakan, padahal remain di sini bukan aksi."
+   },
+   {
+    "q": "The milk turned ___ because it was left outside overnight.",
+    "options": [
+     "sour",
+     "sourly",
+     "sourness",
+     "souring yesterday"
+    ],
+    "answer": 0,
+    "explain": "Turned berarti menjadi dan berfungsi sebagai linking verb, sehingga diikuti adjective sour. Sourly adalah adverb dan tidak menjelaskan keadaan susu."
+   },
+   {
+    "q": "We had to ___ the picnic because of heavy rain.",
+    "options": [
+     "put on",
+     "put off",
+     "put up with",
+     "put out"
+    ],
+    "answer": 1,
+    "explain": "Put off berarti menunda acara seperti piknik. Put on berarti memakai atau menyalakan, bukan menunda."
+   },
+   {
+    "q": "Who will ___ the children while their parents travel?",
+    "options": [
+     "look into",
+     "look after",
+     "look up",
+     "look forward"
+    ],
+    "answer": 1,
+    "explain": "Look after berarti menjaga atau merawat anak. Look into berarti menyelidiki, bukan mengasuh."
+   },
+   {
+    "q": "The printer has run ___ paper again.",
+    "options": [
+     "into",
+     "over",
+     "after",
+     "out of"
+    ],
+    "answer": 3,
+    "explain": "Run out of berarti kehabisan persediaan seperti kertas. Run into berarti menabrak atau bertemu tanpa sengaja."
+   },
+   {
+    "q": "Please pick ___ up at the station at seven. (me)",
+    "options": [
+     "I",
+     "my",
+     "mine",
+     "me"
+    ],
+    "answer": 3,
+    "explain": "Dalam phrasal verb pick up, kata ganti objek me diletakkan di antara pick dan up. I adalah kata ganti subjek dan tidak dapat menjadi objek."
+   },
+   {
+    "q": "She came ___ a clever solution during the discussion.",
+    "options": [
+     "up against yesterday",
+     "down with",
+     "up with",
+     "out of"
+    ],
+    "answer": 2,
+    "explain": "Come up with berarti menemukan atau mengusulkan gagasan. Come down with berarti jatuh sakit."
+   },
+   {
+    "q": "Have you finished ___ the application form?",
+    "options": [
+     "filling in",
+     "to fill in yesterday",
+     "fill in",
+     "filled in yesterday"
+    ],
+    "answer": 0,
+    "explain": "Finish diikuti gerund filling in. Finish to fill tidak mengikuti pola kata kerja finish."
+   },
+   {
+    "q": "We hope ___ the scholarship this year.",
+    "options": [
+     "receiving yesterday",
+     "to receive",
+     "receive yesterday",
+     "received"
+    ],
+    "answer": 1,
+    "explain": "Hope diikuti to infinitive untuk harapan masa depan. Hope receiving tidak baku dalam pola ini."
+   },
+   {
+    "q": "Would you mind ___ the window? It is getting hot.",
+    "options": [
+     "to open yesterday",
+     "opening",
+     "open yesterday",
+     "opened"
+    ],
+    "answer": 1,
+    "explain": "Mind dalam permintaan sopan diikuti gerund opening. Mind to open tidak mengikuti pola would you mind."
+   },
+   {
+    "q": "They cannot afford ___ a house in the city center.",
+    "options": [
+     "buying yesterday",
+     "to buy",
+     "buy yesterday",
+     "bought"
+    ],
+    "answer": 1,
+    "explain": "Afford diikuti to infinitive to buy. Afford buying tidak tepat untuk menyatakan kemampuan membayar."
+   },
+   {
+    "q": "Regular practice helps students improve by ___ aloud every day.",
+    "options": [
+     "speaking",
+     "to speaking",
+     "speak yesterday",
+     "spoke"
+    ],
+    "answer": 0,
+    "explain": "Sesudah preposisi by dipakai gerund speaking. Speak adalah bentuk dasar dan tidak mengikuti preposisi by."
+   },
+   {
+    "q": "The witness refused ___ the question.",
+    "options": [
+     "answering yesterday",
+     "to answer",
+     "answer yesterday",
+     "answered"
+    ],
+    "answer": 1,
+    "explain": "Refuse diikuti to infinitive untuk tindakan yang ditolak. Refuse answering tidak mengikuti pola kata kerja ini."
+   },
+   {
+    "q": "My coach wants me ___ harder before the competition.",
+    "options": [
+     "to train",
+     "train yesterday",
+     "training yesterday",
+     "trains"
+    ],
+    "answer": 0,
+    "explain": "Want diikuti objek me dan to infinitive to train. Want me train tanpa to tidak baku."
+   },
+   {
+    "q": "On his way home, he stopped ___ some milk at the shop.",
+    "options": [
+     "to buy",
+     "buying",
+     "buy yesterday",
+     "bought"
+    ],
+    "answer": 0,
+    "explain": "Stopped to buy berarti berhenti dengan tujuan membeli susu. Stopped buying berarti berhenti dari kebiasaan membeli, bukan singgah untuk membeli."
+   },
+   {
+    "q": "I had the mechanic ___ the brakes before our trip.",
+    "options": [
+     "checked yesterday",
+     "to check yesterday",
+     "check",
+     "checks"
+    ],
+    "answer": 2,
+    "explain": "Have someone do memakai objek orang dan bentuk dasar check. Had the mechanic checked akan berarti mekanik yang diperiksa."
+   },
+   {
+    "q": "She got the technician ___ the internet connection.",
+    "options": [
+     "fix yesterday",
+     "to fix",
+     "fixed yesterday",
+     "fixes"
+    ],
+    "answer": 1,
+    "explain": "Get someone to do memakai to infinitive to fix untuk menyuruh teknisi memperbaiki. Fixed akan membentuk pola benda yang diperbaiki, bukan orang yang disuruh."
+   },
+   {
+    "q": "The teacher made the students ___ the essay again.",
+    "options": [
+     "to rewrite",
+     "rewrite",
+     "rewrote",
+     "rewriting yesterday"
+    ],
+    "answer": 1,
+    "explain": "Make dalam makna memaksa diikuti objek dan bentuk dasar rewrite tanpa to. Made them to rewrite tidak baku."
+   },
+   {
+    "q": "We are having our house ___ this month.",
+    "options": [
+     "painted",
+     "paint",
+     "to paint yesterday",
+     "paints"
+    ],
+    "answer": 0,
+    "explain": "Have something done memakai past participle painted karena rumah yang dicat orang lain. Have our house paint akan berarti rumah yang mengecat."
+   },
+   {
+    "q": "I ___ that this method is safer than the old one.",
+    "options": [
+     "am believing",
+     "believes",
+     "believed yesterday",
+     "believe"
+    ],
+    "answer": 3,
+    "explain": "Believe adalah stative verb untuk pendapat sehingga memakai present simple believe. Am believing tidak lazim untuk menyatakan keyakinan."
+   },
+   {
+    "q": "His family ___ a small shop near the market.",
+    "options": [
+     "is owning",
+     "own yesterday",
+     "owns",
+     "owning"
+    ],
+    "answer": 2,
+    "explain": "Own adalah stative verb kepemilikan dan memakai present simple owns untuk subjek tunggal. Is owning tidak baku untuk kepemilikan tetap."
+   },
+   {
+    "q": "The chef is ___ the soup to check its saltiness.",
+    "options": [
+     "taste yesterday",
+     "tasting",
+     "tastes yesterday",
+     "tasted yesterday"
+    ],
+    "answer": 1,
+    "explain": "Is tasting menunjukkan tindakan aktif mencicipi yang sedang dilakukan koki. Tastes akan menyatakan rasa sup, bukan tindakan mencicipi."
+   },
+   {
+    "q": "It is essential that every participant ___ present at the briefing.",
+    "options": [
+     "is",
+     "be",
+     "was yesterday",
+     "being"
+    ],
+    "answer": 1,
+    "explain": "Sesudah it is essential that dipakai subjunctive bentuk dasar be untuk semua subjek. Is adalah indicative biasa dan tidak menunjukkan pola formal ini."
+   },
+   {
+    "q": "If I ___ you, I would accept the offer.",
+    "options": [
+     "were",
+     "was yesterday",
+     "am",
+     "be yesterday"
+    ],
+    "answer": 0,
+    "explain": "Were dipakai dalam andaian tidak nyata if I were you. Am menyatakan keadaan nyata masa kini, bukan andaian."
+   },
+   {
+    "q": "The manager demanded that she ___ the report immediately.",
+    "options": [
+     "submits",
+     "submitted yesterday",
+     "submit",
+     "submitting"
+    ],
+    "answer": 2,
+    "explain": "Sesudah demanded that dipakai subjunctive bentuk dasar submit tanpa s. Submits adalah present indicative biasa."
+   },
+   {
+    "q": "If you heat ice, it ___.",
+    "options": [
+     "would melt yesterday",
+     "melted tomorrow",
+     "melts",
+     "will melts"
+    ],
+    "answer": 2,
+    "explain": "Conditional type 0 memakai present simple pada kedua bagian untuk fakta umum, sehingga melts tepat. Would melt dipakai untuk andaian yang tidak nyata."
+   },
+   {
+    "q": "If it rains tomorrow, we ___ the outdoor ceremony.",
+    "options": [
+     "would postpone yesterday",
+     "postponed tomorrow",
+     "will postpone",
+     "postpone yesterday"
+    ],
+    "answer": 2,
+    "explain": "Conditional type 1 memakai if present simple dan will untuk kemungkinan masa depan. Would postpone dipakai dalam andaian type 2."
+   },
+   {
+    "q": "If she knew the address, she ___ us tonight.",
+    "options": [
+     "will visit yesterday",
+     "visits yesterday",
+     "visited tomorrow",
+     "would visit"
+    ],
+    "answer": 3,
+    "explain": "Knew dalam if clause menunjukkan conditional type 2 sehingga hasilnya would visit. Will visit dipakai untuk kemungkinan nyata type 1."
+   },
+   {
+    "q": "If he had studied harder, he ___ the examination.",
+    "options": [
+     "will pass yesterday",
+     "passes yesterday",
+     "would have passed",
+     "passed tomorrow"
+    ],
+    "answer": 2,
+    "explain": "Had studied menuntut would have passed dalam conditional type 3 untuk penyesalan masa lalu. Will pass membicarakan masa depan."
+   },
+   {
+    "q": "Dimas said that he ___ busy that evening.",
+    "options": [
+     "was",
+     "is yesterday",
+     "am",
+     "be yesterday"
+    ],
+    "answer": 0,
+    "explain": "Dalam reported speech, am atau is bergeser menjadi was sesudah said. Is mempertahankan waktu langsung dan tidak sejajar dengan that evening."
+   },
+   {
+    "q": "She asked me where I ___.",
+    "options": [
+     "live yesterday",
+     "did live yesterday",
+     "lived",
+     "lives yesterday"
+    ],
+    "answer": 2,
+    "explain": "Pertanyaan tidak langsung memakai urutan subjek dan kata kerja lived tanpa did. Did live mempertahankan urutan pertanyaan langsung."
+   },
+   {
+    "q": "The guard told us ___ the wet paint.",
+    "options": [
+     "not to touch",
+     "do not touch yesterday",
+     "not touch yesterday",
+     "to not touching"
+    ],
+    "answer": 0,
+    "explain": "Tell someone not to do adalah pola larangan dalam reported speech. Told us do not touch mempertahankan kalimat perintah langsung."
+   },
+   {
+    "q": "He asked whether I ___ the assignment.",
+    "options": [
+     "have finish yesterday",
+     "had finished",
+     "finish yesterday",
+     "finishing yesterday"
+    ],
+    "answer": 1,
+    "explain": "Had finished adalah past perfect untuk tindakan yang selesai sebelum pertanyaan lampau itu. Have finish salah bentuk dan salah waktu."
+   },
+   {
+    "q": "You are ready for the presentation, ___ you?",
+    "options": [
+     "don't",
+     "isn't",
+     "aren't",
+     "haven't"
+    ],
+    "answer": 2,
+    "explain": "Question tag mengikuti auxiliary are dalam kalimat utama dan menjadi negatif aren't. Don't tidak sejajar dengan are ready."
+   },
+   {
+    "q": "She does not smoke, ___ she?",
+    "options": [
+     "doesn't",
+     "is",
+     "does",
+     "has"
+    ],
+    "answer": 2,
+    "explain": "Kalimat utama negatif dengan does sehingga tag-nya positif does she. Doesn't she akan membuat kedua bagian sama-sama negatif."
+   },
+   {
+    "q": "Let us start the meeting now, ___ we?",
+    "options": [
+     "shall",
+     "will",
+     "do",
+     "are"
+    ],
+    "answer": 0,
+    "explain": "Ajakan dengan let us memakai question tag shall we. Will we dipakai untuk permintaan atau tawaran dengan pola lain."
+   },
+   {
+    "q": "Nobody called during lunch, ___ they?",
+    "options": [
+     "didn't",
+     "did",
+     "does",
+     "was"
+    ],
+    "answer": 1,
+    "explain": "Nobody bermakna negatif sehingga tag-nya positif did they. Didn't they akan mengulang makna negatif."
+   },
+   {
+    "q": "Each of the students ___ a library card.",
+    "options": [
+     "have",
+     "are",
+     "were",
+     "has"
+    ],
+    "answer": 3,
+    "explain": "Subjek inti each adalah tunggal sehingga has yang tepat. Students hanya bagian frasa of dan tidak menentukan kata kerja."
+   },
+   {
+    "q": "A number of visitors ___ waiting outside the hall.",
+    "options": [
+     "was",
+     "is",
+     "has",
+     "were"
+    ],
+    "answer": 3,
+    "explain": "A number of berarti sejumlah dan diikuti kata kerja jamak were. Was dipakai untuk the number of yang subjek intinya tunggal."
+   },
+   {
+    "q": "Neither the teacher nor the students ___ in the classroom now.",
+    "options": [
+     "is",
+     "has",
+     "are",
+     "was yesterday"
+    ],
+    "answer": 2,
+    "explain": "Dalam neither...nor, kata kerja mengikuti subjek terdekat students yang jamak sehingga are tepat. Is akan mengikuti teacher yang lebih jauh."
+   },
+   {
+    "q": "The news about the flood ___ surprising to everyone.",
+    "options": [
+     "were",
+     "are",
+     "have",
+     "was"
+    ],
+    "answer": 3,
+    "explain": "News adalah kata benda tak terhitung yang diperlakukan tunggal sehingga was tepat. Were dipakai untuk subjek jamak."
+   }
+  ]
+ }
+}

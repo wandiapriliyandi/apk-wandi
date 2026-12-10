@@ -1,0 +1,122 @@
+{
+ "id": "writing-grammar",
+ "lesson": {
+  "intro": "Nilai Writing sangat dipengaruhi oleh ketepatan tata bahasa dan pilihan kata. Penilai menghargai variasi kalimat yang terkendali: kalimat sederhana, majemuk, dan kompleks yang semuanya benar. Materi ini melatih pola yang paling sering menentukan nilai.",
+  "points": [
+   {
+    "body": "Campurkan kalimat sederhana dengan kalimat majemuk memakai and, but, dan so, serta kalimat kompleks memakai because, although, dan when. Variasi menunjukkan penguasaan bahasa. Pastikan setiap kalimat tetap punya subjek dan kata kerja yang jelas.",
+    "example": "The program is cheap. It helps many families, and although it is new, it already shows results.",
+    "h": "Variasikan struktur kalimat dengan aman"
+   },
+   {
+    "body": "Kesalahan paling umum adalah subjek jamak dengan kata kerja tunggal atau sebaliknya. Perhatikan terutama subjek yang dipisahkan frasa panjang dari kata kerjanya. Baca kalimat dengan menghilangkan frasa di tengah untuk memeriksa.",
+    "example": "The list of new courses is available online. The courses on the list are popular.",
+    "h": "Jaga kesesuaian subjek dan kata kerja"
+   },
+   {
+    "body": "Kata akademik yang tepat seperti significant, benefit, dan require lebih bernilai daripada kata langka yang salah konteks. Hindari kata santai seperti kids, a lot, dan stuff. Ganti dengan children, many, dan material atau things sesuai konteks.",
+    "example": "Many children benefit from regular reading practice.",
+    "h": "Pilih kata yang tepat, bukan yang paling sulit"
+   },
+   {
+    "body": "Satu akar kata bisa menjadi benda, kerja, sifat, atau keterangan. Kesalahan bentuk kata seperti successfullness sangat mengganggu. Pelajari keluarga kata akademik yang sering kamu pakai.",
+    "example": "success (noun), succeed (verb), successful (adjective), successfully (adverb)",
+    "h": "Gunakan bentuk kata yang benar"
+   },
+   {
+    "body": "Artikel a, an, dan the serta kata depan seperti in, on, dan at adalah sumber kesalahan kecil yang berulang. Benda tunggal yang bisa dihitung hampir selalu butuh artikel. Pelajari pasangan kata kerja dan kata depan sebagai satu paket.",
+    "example": "She is interested in science and depends on her scholarship.",
+    "h": "Periksa artikel dan kata depan"
+   }
+  ],
+  "tips": [
+   "Buat daftar kesalahan pribadimu dan periksa daftar itu sebelum mengumpulkan tulisan.",
+   "Pelajari 50 kata akademik beserta keluarga bentuk katanya.",
+   "Tulis ulang satu paragraf lama dengan struktur kalimat yang lebih bervariasi."
+  ]
+ },
+ "minutes": 20,
+ "section": "Writing",
+ "subtitle": "Kalimat bervariasi, tepat, dan pilihan kata akademik",
+ "test": {
+  "instructions": "Tulis paragraf pendapat sekitar 120 sampai 150 kata dalam 10 menit. Variasikan struktur kalimat, jaga kesesuaian subjek kata kerja, dan pakai pilihan kata akademik. Setelah itu jawab kuis 5 soal.",
+  "kind": "writing",
+  "questions": [
+   {
+    "answer": 1,
+    "explain": "Subjeknya adalah list yang tunggal, jadi kata kerjanya is meskipun diikuti frasa of courses.",
+    "options": [
+     "The list of courses are available online.",
+     "The list of courses is available online.",
+     "The courses on the list is popular.",
+     "The list of course are available online."
+    ],
+    "q": "Which sentence has correct subject-verb agreement?"
+   },
+   {
+    "answer": 0,
+    "explain": "Many children benefit adalah pilihan kata akademik yang tepat dan formal.",
+    "options": [
+     "Many children benefit from regular reading.",
+     "A lot of kids get stuff from reading.",
+     "Tons of youngsters grab things from books.",
+     "Kids get heaps of goodies from stories."
+    ],
+    "q": "Which word choice is most academic?"
+   },
+   {
+    "answer": 2,
+    "explain": "Kata keterangan successfully yang benar untuk menerangkan kata kerja completed.",
+    "options": [
+     "She completed the task successfullness.",
+     "She completed the task successful.",
+     "She completed the task successfully.",
+     "She completed the task success."
+    ],
+    "q": "Which sentence uses a correct word form?"
+   },
+   {
+    "answer": 3,
+    "explain": "Kalimat itu menggabungkan klausa although dan and dengan benar sehingga bervariasi.",
+    "options": [
+     "It is cheap. It is useful. It is popular.",
+     "Cheap useful popular program helps families.",
+     "The program, the program, the program helps.",
+     "Although it is new, the program helps many families, and it costs very little."
+    ],
+    "q": "Which sentence shows good sentence variety?"
+   },
+   {
+    "answer": 1,
+    "explain": "Profesi tunggal teacher membutuhkan artikel a, dan interested berpasangan dengan in.",
+    "options": [
+     "She is interested in science and wants to become teacher.",
+     "She is interested in science and wants to become a teacher.",
+     "She is interested in the science and wants to become teacher.",
+     "She is interested science and wants become a teacher."
+    ],
+    "q": "Which sentence uses articles correctly?"
+   }
+  ],
+  "task": {
+   "checklist": [
+    "Ada kalimat sederhana, majemuk, dan kompleks dalam tulisanku.",
+    "Subjek dan kata kerja setiap kalimat sesuai.",
+    "Pilihan kataku akademik, tanpa kata santai seperti kids atau a lot.",
+    "Bentuk kata yang kupakai benar, misalnya successful bukan successfullness.",
+    "Artikel a, an, dan the kupakai pada tempat yang perlu.",
+    "Aku membaca ulang tulisan untuk menangkap kesalahan kecil."
+   ],
+   "example": "Although some parents worry that young children may become confused, I believe children should start learning a foreign language at an early age. Young learners imitate sounds easily, so their pronunciation often becomes more natural than that of older students. Because language lessons for children usually involve songs and games, learning also feels enjoyable rather than stressful. In addition, early exposure builds confidence, and confident students are more willing to speak when they grow older. For instance, my younger sister began English at age six, and she now reads simple stories without difficulty. Therefore, starting early gives children clear advantages in both skill and attitude.",
+   "framework": [
+    "Kalimat posisi dengan although untuk mengakui sisi lain.",
+    "Alasan utama dengan because dan contoh konkret.",
+    "Kalimat majemuk dengan and atau but untuk menambah gagasan.",
+    "Penutup singkat dengan therefore atau for this reason."
+   ],
+   "prompt": "Some people believe that children should start learning a foreign language at a very young age. Others think it is better to wait until secondary school. Which view do you agree with? Write a paragraph of 120 to 150 words with varied sentence structures and academic word choice.",
+   "writeSec": 600
+  }
+ },
+ "title": "Grammar & Word Choice untuk Writing"
+}

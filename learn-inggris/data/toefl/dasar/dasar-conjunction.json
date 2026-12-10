@@ -1,0 +1,1724 @@
+{
+ "id": "dasar-conjunction",
+ "section": "Parts of Speech",
+ "title": "Conjunction (Kata Penghubung)",
+ "subtitle": "And, but, or, so, because, although, dan pasangan korelatif",
+ "minutes": 15,
+ "lesson": {
+  "intro": "Conjunction menghubungkan kata, frasa, atau klausa dan menunjukkan hubungan logis: tambahan, pertentangan, pilihan, sebab, dan akibat.",
+  "points": [
+   {
+    "h": "Coordinating conjunction",
+    "body": "And menambah, but mempertentangkan, or memberi pilihan, so menunjukkan akibat, for menunjukkan alasan formal, yet pertentangan, nor negatif tambahan.",
+    "example": "She studied hard, so she passed. (Dia belajar giat, jadi dia lulus.)"
+   },
+   {
+    "h": "Subordinating conjunction",
+    "body": "Because, although, when, if, while, since, unless membuka klausa bawahan yang tidak dapat berdiri sendiri.",
+    "example": "Although it rained, we went out. (Meskipun hujan, kami pergi.)"
+   },
+   {
+    "h": "Correlative conjunction",
+    "body": "Pasangan seperti both...and, either...or, neither...nor, not only...but also menghubungkan unsur sejajar.",
+    "example": "Both the teacher and the students agreed. (Baik guru maupun siswa setuju.)"
+   },
+   {
+    "h": "Kesejajaran bentuk",
+    "body": "Unsur yang dihubungkan conjunction harus sejajar bentuknya: noun dengan noun, verb-ing dengan verb-ing.",
+    "example": "She likes reading and writing. (Dia suka membaca dan menulis.)"
+   },
+   {
+    "h": "Conjunction vs preposition",
+    "body": "Because diikuti klausa lengkap, because of diikuti noun atau gerund. Although diikuti klausa, despite diikuti noun atau gerund.",
+    "example": "Because of the rain, we stayed home. (Karena hujan, kami di rumah.)"
+   }
+  ],
+  "tips": [
+   "Tentukan hubungan logis dulu: tambah, lawan, pilihan, sebab, atau akibat.",
+   "Because + klausa; because of + noun.",
+   "Unsur sesudah both/either/neither harus sejajar."
+  ],
+  "comparisons": [
+   {
+    "title": "And vs But vs Or vs So",
+    "left": "And: menambah searah. But: mempertentangkan.",
+    "right": "Or: pilihan. So: akibat dari sebab sebelumnya.",
+    "note": "And dan but sama-sama menghubungkan dua klausa, tetapi and searah sedangkan but berlawanan. So menunjuk akibat, bukan sekadar tambahan."
+   },
+   {
+    "title": "Because vs Because of",
+    "left": "Because it rained, we stayed home. (klausa)",
+    "right": "Because of the rain, we stayed home. (noun)",
+    "note": "Because butuh subjek + verb sesudahnya. Because of butuh noun/gerund; because of it rained salah struktur."
+   },
+   {
+    "title": "Although vs Despite",
+    "left": "Although he was tired, he continued. (klausa)",
+    "right": "Despite his tiredness, he continued. (noun)",
+    "note": "Keduanya berarti meskipun, tetapi although diikuti klausa lengkap dan despite diikuti noun/gerund. Despite he was tired salah."
+   },
+   {
+    "title": "Either...or vs Neither...nor",
+    "left": "Either tea or coffee (salah satu, positif)",
+    "right": "Neither tea nor coffee (tidak keduanya, negatif)",
+    "note": "Either memberi pilihan positif, neither menolak keduanya. Pasangannya tidak boleh tertukar: either...nor salah."
+   }
+  ]
+ },
+ "test": {
+  "kind": "mcq",
+  "instructions": "Pilih jawaban yang paling tepat. Soal bertingkat dari dasar ke lebih sulit; kunci dan penjelasan tampil sesudah menjawab.",
+  "questions": [
+   {
+    "q": "She likes tea ___ coffee.",
+    "options": [
+     "but",
+     "so",
+     "because",
+     "and"
+    ],
+    "answer": 3,
+    "explain": "And menambah dua hal yang sama-sama disukai. But mempertentangkan, so menunjukkan akibat, keduanya tidak cocok di sini."
+   },
+   {
+    "q": "He is rich, ___ he is not happy.",
+    "options": [
+     "but",
+     "or",
+     "so",
+     "and"
+    ],
+    "answer": 0,
+    "explain": "But mempertentangkan kaya dengan tidak bahagia. And akan menyiratkan searah, padahal maknanya berlawanan."
+   },
+   {
+    "q": "Do you want tea ___ coffee?",
+    "options": [
+     "so",
+     "and",
+     "but",
+     "or"
+    ],
+    "answer": 3,
+    "explain": "Or memberi pilihan antara teh dan kopi. And berarti keduanya sekaligus, bukan pilihan."
+   },
+   {
+    "q": "It rained heavily, ___ the match was cancelled.",
+    "options": [
+     "so",
+     "or",
+     "and",
+     "but"
+    ],
+    "answer": 0,
+    "explain": "So menunjukkan akibat: hujan menyebabkan pertandingan batal. But mempertentangkan, padahal hubungan ini sebab-akibat."
+   },
+   {
+    "q": "___ she was tired, she finished her work.",
+    "options": [
+     "And",
+     "Because",
+     "Although",
+     "So"
+    ],
+    "answer": 2,
+    "explain": "Although menunjukkan pertentangan lelah tetapi tetap selesai. Because akan berarti lelah adalah sebab selesai, tidak masuk akal."
+   },
+   {
+    "q": "We stayed home ___ it was raining.",
+    "options": [
+     "because",
+     "because of",
+     "despite",
+     "although"
+    ],
+    "answer": 0,
+    "explain": "Sesudahnya klausa lengkap it was raining sehingga because. Because of butuh noun, misalnya because of the rain."
+   },
+   {
+    "q": "We stayed home ___ the rain.",
+    "options": [
+     "so",
+     "because",
+     "because of",
+     "although"
+    ],
+    "answer": 2,
+    "explain": "Sesudahnya noun the rain sehingga because of. Because butuh klausa lengkap dengan subjek dan verb."
+   },
+   {
+    "q": "___ his illness, he attended the meeting.",
+    "options": [
+     "Although",
+     "Despite",
+     "Because",
+     "So"
+    ],
+    "answer": 1,
+    "explain": "Despite diikuti noun phrase his illness. Although butuh klausa, misalnya Although he was ill."
+   },
+   {
+    "q": "Both the students ___ the teacher were present.",
+    "options": [
+     "and",
+     "nor",
+     "but",
+     "or"
+    ],
+    "answer": 0,
+    "explain": "Pasangan korelatif both selalu dengan and. Both...or adalah pasangan yang tertukar dan salah."
+   },
+   {
+    "q": "Either you apologize ___ you leave the room.",
+    "options": [
+     "nor",
+     "but",
+     "and",
+     "or"
+    ],
+    "answer": 3,
+    "explain": "Either berpasangan dengan or untuk pilihan. Either...nor tidak ada dalam pola baku."
+   },
+   {
+    "q": "Neither the manager ___ the staff knew about the change.",
+    "options": [
+     "and",
+     "nor",
+     "but",
+     "or"
+    ],
+    "answer": 1,
+    "explain": "Neither berpasangan dengan nor dan bermakna tidak keduanya. Neither...or salah pasangan."
+   },
+   {
+    "q": "She is not only smart ___ hardworking.",
+    "options": [
+     "so also",
+     "and also",
+     "but also",
+     "or also"
+    ],
+    "answer": 2,
+    "explain": "Pola tetap not only...but also. And also memecah pasangan korelatifnya."
+   },
+   {
+    "q": "He speaks English ___ French fluently.",
+    "options": [
+     "because",
+     "and",
+     "but",
+     "so"
+    ],
+    "answer": 1,
+    "explain": "And menambah dua bahasa yang dikuasai. But mempertentangkan, padahal keduanya searah positif."
+   },
+   {
+    "q": "You can stay here ___ go home; the choice is yours.",
+    "options": [
+     "or",
+     "but",
+     "so",
+     "and"
+    ],
+    "answer": 0,
+    "explain": "Or menunjukkan pilihan tinggal atau pulang. And berarti melakukan keduanya, bertentangan dengan choice."
+   },
+   {
+    "q": "She studied hard ___ she wanted to pass.",
+    "options": [
+     "so",
+     "but",
+     "or",
+     "because"
+    ],
+    "answer": 3,
+    "explain": "Because memberi alasan belajar giat. So menunjuk akibat dan arah logikanya terbalik di sini."
+   },
+   {
+    "q": "___ you study regularly, you will improve.",
+    "options": [
+     "But",
+     "So",
+     "And",
+     "If"
+    ],
+    "answer": 3,
+    "explain": "If membuka syarat untuk hasil will improve. But dan so tidak membentuk klausa syarat."
+   },
+   {
+    "q": "Call me ___ you arrive at the station.",
+    "options": [
+     "so",
+     "and",
+     "when",
+     "but"
+    ],
+    "answer": 2,
+    "explain": "When menunjukkan waktu tiba sebagai pemicu menelepon. And hanya menambah tanpa hubungan waktu."
+   },
+   {
+    "q": "He was hungry, ___ he ate two plates of rice.",
+    "options": [
+     "although",
+     "but",
+     "so",
+     "or"
+    ],
+    "answer": 2,
+    "explain": "So menunjukkan akibat lapar. Although membuka pertentangan dan tidak dapat menghubungkan akibat seperti ini."
+   },
+   {
+    "q": "The book is interesting ___ difficult for beginners.",
+    "options": [
+     "and",
+     "but",
+     "or",
+     "so"
+    ],
+    "answer": 1,
+    "explain": "But mempertentangkan menarik dengan sulit. And searah, padahal ada ketegangan makna di antara keduanya."
+   },
+   {
+    "q": "She likes swimming, running, ___ cycling.",
+    "options": [
+     "but",
+     "so",
+     "because",
+     "and"
+    ],
+    "answer": 3,
+    "explain": "And menutup daftar tiga kegiatan sejajar. But mempertentangkan item daftar tanpa alasan."
+   },
+   {
+    "q": "___ the weather was bad, the flight was delayed.",
+    "options": [
+     "So",
+     "Because",
+     "Although",
+     "But"
+    ],
+    "answer": 1,
+    "explain": "Because memberi sebab keterlambatan. Although akan mempertentangkan cuaca buruk dengan keterlambatan, padahal hubungannya sebab-akibat."
+   },
+   {
+    "q": "He will succeed ___ he works hard.",
+    "options": [
+     "so",
+     "and",
+     "if",
+     "but"
+    ],
+    "answer": 2,
+    "explain": "If membentuk syarat keberhasilan. So menunjuk akibat dan tidak dapat membuka syarat."
+   },
+   {
+    "q": "Not only the price ___ the quality matters.",
+    "options": [
+     "or",
+     "nor",
+     "and",
+     "but also"
+    ],
+    "answer": 3,
+    "explain": "Not only berpasangan dengan but also. Pasangan ini menekankan dua hal sekaligus."
+   },
+   {
+    "q": "She wanted to go out, ___ it was too late.",
+    "options": [
+     "but",
+     "so",
+     "or",
+     "and"
+    ],
+    "answer": 0,
+    "explain": "But mempertentangkan keinginan pergi dengan sudah terlalu malam. So akan berarti akibat, arahnya salah."
+   },
+   {
+    "q": "___ he apologized, she forgave him.",
+    "options": [
+     "Or",
+     "After",
+     "But",
+     "So"
+    ],
+    "answer": 1,
+    "explain": "After menunjukkan urutan waktu minta maaf lalu dimaafkan. But mempertentangkan, padahal urutan ini searah."
+   },
+   {
+    "q": "She was tired, ___ she kept working.",
+    "options": [
+     "but",
+     "because",
+     "so",
+     "and"
+    ],
+    "answer": 0,
+    "explain": "But menunjukkan pertentangan antara lelah dan tetap bekerja. So menunjukkan akibat, yang maknanya terbalik."
+   },
+   {
+    "q": "___ it was raining, the children played outside.",
+    "options": [
+     "And",
+     "Although",
+     "So",
+     "Because"
+    ],
+    "answer": 1,
+    "explain": "Although menunjukkan pertentangan: hujan tetapi tetap bermain di luar. Because akan berarti hujan adalah sebab mereka bermain, yang tidak masuk akal."
+   },
+   {
+    "q": "We cancelled the picnic ___ the rain.",
+    "options": [
+     "although",
+     "despite",
+     "because of",
+     "because"
+    ],
+    "answer": 2,
+    "explain": "Because of diikuti frasa benda the rain. Because harus diikuti subjek dan kata kerja, misalnya because it rained."
+   },
+   {
+    "q": "___ the rain, we cancelled the picnic.",
+    "options": [
+     "Although",
+     "But",
+     "Despite",
+     "Because of"
+    ],
+    "answer": 3,
+    "explain": "Because of menunjukkan sebab pembatalan. Despite menunjukkan pertentangan, yang akan mengubah makna menjadi tetap piknik."
+   },
+   {
+    "q": "Either we leave now ___ we will miss the train.",
+    "options": [
+     "or",
+     "nor",
+     "and",
+     "but"
+    ],
+    "answer": 0,
+    "explain": "Either berpasangan dengan or untuk dua pilihan. Both berpasangan dengan and untuk menggabungkan keduanya."
+   },
+   {
+    "q": "She is not only a good singer ___ a talented dancer.",
+    "options": [
+     "and also",
+     "but also",
+     "or also",
+     "so also"
+    ],
+    "answer": 1,
+    "explain": "Not only selalu berpasangan dengan but also. And also tidak membentuk pasangan korelatif yang baku di sini."
+   },
+   {
+    "q": "You will fail ___ you study hard.",
+    "options": [
+     "because",
+     "although",
+     "unless",
+     "if"
+    ],
+    "answer": 2,
+    "explain": "Unless berarti if not, jadi kalimatnya berarti gagal jika tidak belajar. If tanpa not akan membalik makna."
+   },
+   {
+    "q": "___ she was cooking, he set the table.",
+    "options": [
+     "Unless",
+     "Because",
+     "Until",
+     "While"
+    ],
+    "answer": 3,
+    "explain": "While menunjukkan dua kegiatan berlangsung bersamaan. Until menunjukkan batas akhir waktu, bukan kebersamaan."
+   },
+   {
+    "q": "___ he finished his homework, he went to bed.",
+    "options": [
+     "After",
+     "Until",
+     "Unless",
+     "Before"
+    ],
+    "answer": 0,
+    "explain": "After menunjukkan urutan sesudah pekerjaan selesai. Before berarti sebelumnya, urutannya terbalik."
+   },
+   {
+    "q": "___ soon as the bell rang, the students left.",
+    "options": [
+     "If",
+     "As",
+     "So",
+     "When"
+    ],
+    "answer": 1,
+    "explain": "As soon as adalah frasa tetap yang berarti segera setelah. So soon as tidak baku dalam pola ini."
+   },
+   {
+    "q": "She studied hard ___ she could pass the exam.",
+    "options": [
+     "because",
+     "although",
+     "so that",
+     "unless"
+    ],
+    "answer": 2,
+    "explain": "So that menunjukkan tujuan dari belajar keras. Because menunjukkan sebab, arah hubungannya terbalik."
+   },
+   {
+    "q": "The bag was so heavy ___ he could not lift it.",
+    "options": [
+     "although",
+     "because",
+     "than",
+     "that"
+    ],
+    "answer": 3,
+    "explain": "Pola so ditambah kata sifat selalu diikuti that untuk menunjukkan akibat. Than dipakai dalam perbandingan."
+   },
+   {
+    "q": "___ he is young, he is very responsible.",
+    "options": [
+     "Although",
+     "Because",
+     "So",
+     "Unless"
+    ],
+    "answer": 0,
+    "explain": "Although menunjukkan pertentangan antara muda dan bertanggung jawab. Because akan menjadikan muda sebagai sebab tanggung jawab."
+   },
+   {
+    "q": "She likes coffee, ___ her brother prefers tea.",
+    "options": [
+     "so",
+     "whereas",
+     "unless",
+     "because"
+    ],
+    "answer": 1,
+    "explain": "Whereas menunjukkan perbandingan yang bertentangan antara dua orang. Because menunjukkan sebab, bukan perbandingan."
+   },
+   {
+    "q": "You may borrow the book ___ you return it tomorrow.",
+    "options": [
+     "unless",
+     "although",
+     "provided that",
+     "because"
+    ],
+    "answer": 2,
+    "explain": "Provided that berarti dengan syarat bahwa. Unless berarti kecuali jika, yang mengubah syarat menjadi pengecualian."
+   },
+   {
+    "q": "Take an umbrella ___ it rains later.",
+    "options": [
+     "unless",
+     "because",
+     "although",
+     "in case"
+    ],
+    "answer": 3,
+    "explain": "In case berarti untuk berjaga-jaga bila hujan turun. Because berarti hujan sudah menjadi sebab yang pasti."
+   },
+   {
+    "q": "She wore a jacket ___ she would not feel cold.",
+    "options": [
+     "so that",
+     "because",
+     "although",
+     "to"
+    ],
+    "answer": 0,
+    "explain": "So that diikuti klausa lengkap she would not feel cold. To saja harus langsung diikuti kata kerja dasar."
+   },
+   {
+    "q": "___ he was ill, he still attended the meeting.",
+    "options": [
+     "Because of",
+     "Although",
+     "Despite",
+     "In spite of"
+    ],
+    "answer": 1,
+    "explain": "Although diikuti klausa lengkap he was ill. Despite dan in spite of hanya diikuti kata benda atau -ing."
+   },
+   {
+    "q": "She succeeded ___ working very hard.",
+    "options": [
+     "so",
+     "although",
+     "by",
+     "because"
+    ],
+    "answer": 2,
+    "explain": "By diikuti -ing menunjukkan cara mencapai sesuatu. Because harus diikuti klausa lengkap yang menunjukkan sebab."
+   },
+   {
+    "q": "He prefers tea ___ coffee.",
+    "options": [
+     "over",
+     "from",
+     "than",
+     "to"
+    ],
+    "answer": 3,
+    "explain": "Prefer selalu berpasangan dengan to, bukan than. Than dipakai sesudah bentuk comparative seperti better than."
+   },
+   {
+    "q": "Both honesty ___ hard work are important.",
+    "options": [
+     "and",
+     "or",
+     "but",
+     "nor"
+    ],
+    "answer": 0,
+    "explain": "Both and menggabungkan dua hal yang sama-sama penting. Neither nor menolak keduanya."
+   },
+   {
+    "q": "He is neither tall ___ short.",
+    "options": [
+     "but",
+     "nor",
+     "and",
+     "or"
+    ],
+    "answer": 1,
+    "explain": "Neither nor menolak kedua sifat tersebut. Either or memilih salah satu, maknanya berbeda."
+   },
+   {
+    "q": "The teacher explained the lesson, ___ the students still did not understand.",
+    "options": [
+     "because",
+     "so",
+     "but",
+     "and"
+    ],
+    "answer": 2,
+    "explain": "But menunjukkan hasil yang bertentangan dengan usaha guru. So akan berarti ketidakpahaman adalah akibat yang diharapkan."
+   },
+   {
+    "q": "Do you want to eat now ___ later?",
+    "options": [
+     "so",
+     "and",
+     "but",
+     "or"
+    ],
+    "answer": 3,
+    "explain": "Or menawarkan pilihan antara sekarang atau nanti. And menggabungkan keduanya, bukan memilih."
+   },
+   {
+    "q": "He studied medicine ___ he wanted to help people.",
+    "options": [
+     "because",
+     "so",
+     "although",
+     "unless"
+    ],
+    "answer": 0,
+    "explain": "Because menunjukkan alasan memilih kedokteran. So menunjukkan akibat, arah hubungannya terbalik."
+   },
+   {
+    "q": "As he was late, he took a taxi. The word As here means ___.",
+    "options": [
+     "while",
+     "because",
+     "although",
+     "unless"
+    ],
+    "answer": 1,
+    "explain": "As di awal kalimat ini berarti karena, menunjukkan sebab naik taksi. While berarti selama, yang menunjukkan waktu bersamaan."
+   },
+   {
+    "q": "He will help you ___ you ask him politely.",
+    "options": [
+     "although",
+     "unless",
+     "if",
+     "because"
+    ],
+    "answer": 2,
+    "explain": "If memperkenalkan syarat meminta dengan sopan. Unless berarti jika tidak, yang membalik syarat bantuan."
+   },
+   {
+    "q": "She kept working ___ she was very tired.",
+    "options": [
+     "so",
+     "because",
+     "unless",
+     "although"
+    ],
+    "answer": 3,
+    "explain": "Although menunjukkan pertentangan antara tetap bekerja dan sangat lelah. Because akan menjadikan lelah sebagai sebab bekerja."
+   },
+   {
+    "q": "He is rich ___ he lives simply.",
+    "options": [
+     "but",
+     "because",
+     "and",
+     "so"
+    ],
+    "answer": 0,
+    "explain": "But menunjukkan pertentangan antara kaya dan hidup sederhana. And hanya menggabungkan tanpa menonjolkan pertentangan itu."
+   },
+   {
+    "q": "You can pay in cash ___ by card.",
+    "options": [
+     "so",
+     "or",
+     "and",
+     "but"
+    ],
+    "answer": 1,
+    "explain": "Or menawarkan dua cara pembayaran sebagai pilihan. And akan berarti kedua cara dipakai sekaligus."
+   },
+   {
+    "q": "Either the manager ___ his assistant will sign the letter.",
+    "options": [
+     "nor",
+     "but",
+     "or",
+     "and"
+    ],
+    "answer": 2,
+    "explain": "Either or berarti salah satu dari dua orang akan menandatangani. Both and berarti keduanya, bukan pilihan."
+   },
+   {
+    "q": "___ the traffic was heavy, we arrived on time.",
+    "options": [
+     "Because",
+     "Unless",
+     "So",
+     "Although"
+    ],
+    "answer": 3,
+    "explain": "Although menunjukkan pertentangan antara lalu lintas padat dan tiba tepat waktu. Because akan menjadikan kemacetan sebab ketepatan waktu."
+   },
+   {
+    "q": "We arrived late ___ the heavy traffic.",
+    "options": [
+     "because of",
+     "because",
+     "despite",
+     "although"
+    ],
+    "answer": 0,
+    "explain": "Because of diikuti frasa benda the heavy traffic. Because harus diikuti klausa lengkap."
+   },
+   {
+    "q": "Please remind me ___ the meeting starts.",
+    "options": [
+     "because",
+     "when",
+     "although",
+     "unless"
+    ],
+    "answer": 1,
+    "explain": "When menanyakan atau menunjukkan waktu rapat dimulai. Unless menunjukkan syarat pengecualian, bukan waktu."
+   },
+   {
+    "q": "She asked ___ I could help her.",
+    "options": [
+     "unless",
+     "although",
+     "if",
+     "because"
+    ],
+    "answer": 2,
+    "explain": "If dalam kalimat tanya tidak langsung berarti apakah. Although dan because menunjukkan hubungan sebab atau pertentangan, bukan pertanyaan."
+   },
+   {
+    "q": "___ you finish early, you may leave.",
+    "options": [
+     "Unless",
+     "Although",
+     "Because",
+     "If"
+    ],
+    "answer": 3,
+    "explain": "If menunjukkan syarat selesai lebih awal untuk boleh pulang. Unless berarti kecuali jika, yang membalik syaratnya."
+   },
+   {
+    "q": "He has been working here ___ 2019.",
+    "options": [
+     "since",
+     "until",
+     "for",
+     "while"
+    ],
+    "answer": 0,
+    "explain": "Since diikuti titik awal waktu 2019. For diikuti durasi, misalnya for five years."
+   },
+   {
+    "q": "___ waiting for the bus, she read a book.",
+    "options": [
+     "Unless",
+     "While",
+     "Until",
+     "Because"
+    ],
+    "answer": 1,
+    "explain": "While dapat diikuti -ing bila subjeknya sama, berarti selama menunggu. Until menunjukkan batas akhir, bukan kegiatan bersamaan."
+   },
+   {
+    "q": "He left early ___ he could catch the train.",
+    "options": [
+     "although",
+     "because",
+     "so that",
+     "unless"
+    ],
+    "answer": 2,
+    "explain": "So that menunjukkan tujuan pergi lebih awal. Because menunjukkan sebab yang sudah terjadi, bukan tujuan."
+   },
+   {
+    "q": "The room was too small ___ everyone to sit down.",
+    "options": [
+     "because",
+     "so that",
+     "to",
+     "for"
+    ],
+    "answer": 3,
+    "explain": "Pola too ditambah kata sifat diikuti for dan objek sebelum to infinitive. So that memerlukan klausa lengkap dengan kata kerja berhingga."
+   },
+   {
+    "q": "___ he studied hard, he failed the exam.",
+    "options": [
+     "Although",
+     "Because",
+     "Unless",
+     "So"
+    ],
+    "answer": 0,
+    "explain": "Although menunjukkan pertentangan antara belajar keras dan gagal. Because akan menjadikan belajar sebab kegagalan."
+   },
+   {
+    "q": "She was sick, ___ she went to work.",
+    "options": [
+     "because",
+     "but",
+     "so",
+     "and"
+    ],
+    "answer": 1,
+    "explain": "But menunjukkan pertentangan antara sakit dan tetap bekerja. So akan berarti sakit menyebabkan bekerja, yang tidak logis."
+   },
+   {
+    "q": "He likes both tea ___ coffee.",
+    "options": [
+     "or",
+     "nor",
+     "and",
+     "but"
+    ],
+    "answer": 2,
+    "explain": "Both and berarti menyukai keduanya. Either or berarti memilih salah satu."
+   },
+   {
+    "q": "She is not only kind ___ generous.",
+    "options": [
+     "or also",
+     "so also",
+     "and also",
+     "but also"
+    ],
+    "answer": 3,
+    "explain": "Not only but also menambahkan sifat kedua dengan penekanan. And also tidak membentuk pasangan korelatif baku."
+   },
+   {
+    "q": "We will go hiking ___ it rains.",
+    "options": [
+     "unless",
+     "although",
+     "because",
+     "if"
+    ],
+    "answer": 0,
+    "explain": "Unless berarti kecuali jika hujan, jadi hujan membatalkan rencana. If it rains akan berarti hujan adalah syarat untuk pergi."
+   },
+   {
+    "q": "He speaks slowly ___ clearly.",
+    "options": [
+     "but",
+     "and",
+     "so",
+     "or"
+    ],
+    "answer": 1,
+    "explain": "And menggabungkan dua cara berbicara yang sama-sama positif. But menonjolkan pertentangan yang tidak ada di sini."
+   },
+   {
+    "q": "___ she practiced every day, her English improved.",
+    "options": [
+     "So",
+     "Unless",
+     "Because",
+     "Although"
+    ],
+    "answer": 2,
+    "explain": "Because menunjukkan sebab perbaikan bahasa Inggrisnya. Although menunjukkan pertentangan, bukan sebab."
+   },
+   {
+    "q": "Her English improved ___ daily practice.",
+    "options": [
+     "because",
+     "although",
+     "despite",
+     "because of"
+    ],
+    "answer": 3,
+    "explain": "Because of diikuti frasa benda daily practice. Because harus diikuti subjek dan kata kerja."
+   },
+   {
+    "q": "He turned off the lights ___ he left the room.",
+    "options": [
+     "before",
+     "since",
+     "until",
+     "after"
+    ],
+    "answer": 0,
+    "explain": "Before menunjukkan mematikan lampu dilakukan sebelum meninggalkan ruangan. After berarti sesudah pergi, urutannya tidak masuk akal."
+   },
+   {
+    "q": "She cried ___ she heard the sad news.",
+    "options": [
+     "unless",
+     "when",
+     "because of",
+     "although"
+    ],
+    "answer": 1,
+    "explain": "When menunjukkan waktu ia menangis, yaitu saat mendengar berita. Because of harus diikuti kata benda, bukan klausa."
+   },
+   {
+    "q": "She decided to rest, ___ she had been working all day.",
+    "options": [
+     "for",
+     "nor",
+     "or",
+     "so"
+    ],
+    "answer": 0,
+    "explain": "For adalah coordinating conjunction formal yang memberi alasan, mirip because. So menunjukkan akibat, sehingga arah sebabnya terbalik di sini."
+   },
+   {
+    "q": "He did not complain, ___ did he ask for help.",
+    "options": [
+     "yet",
+     "nor",
+     "so",
+     "for"
+    ],
+    "answer": 1,
+    "explain": "Nor menambah pernyataan negatif dan memicu inversi did he. Yet menunjukkan pertentangan dan tidak memakai inversi seperti ini."
+   },
+   {
+    "q": "The film was very long, ___ it never felt boring.",
+    "options": [
+     "and",
+     "so",
+     "yet",
+     "for"
+    ],
+    "answer": 2,
+    "explain": "Yet mempertentangkan durasi yang panjang dengan rasa tidak bosan. And hanya menambah tanpa menandai pertentangan itu."
+   },
+   {
+    "q": "The library had already closed, ___ we returned home.",
+    "options": [
+     "but",
+     "or",
+     "for",
+     "so"
+    ],
+    "answer": 3,
+    "explain": "So menunjukkan akibat dari perpustakaan yang sudah tutup. For memberi alasan, jadi arah hubungannya berlawanan."
+   },
+   {
+    "q": "Hurry up, ___ you will miss the bus.",
+    "options": [
+     "or",
+     "and",
+     "nor",
+     "for"
+    ],
+    "answer": 0,
+    "explain": "Or di sini berarti kalau tidak, memberi peringatan akibat bila tidak bergegas. And akan menggabungkan dua hal yang saling bertentangan maknanya."
+   },
+   {
+    "q": "He promised to call me, ___ he never did.",
+    "options": [
+     "so",
+     "but",
+     "and",
+     "for"
+    ],
+    "answer": 1,
+    "explain": "But mempertentangkan janji menelepon dengan kenyataan tidak menelepon. So menunjukkan akibat, padahal tidak menelepon bukan akibat janji itu."
+   },
+   {
+    "q": "She enjoys painting ___ drawing landscapes.",
+    "options": [
+     "but",
+     "so",
+     "and",
+     "or"
+    ],
+    "answer": 2,
+    "explain": "And menggabungkan dua gerund sejajar, painting dan drawing. Or memberi pilihan, padahal keduanya sama-sama dinikmati."
+   },
+   {
+    "q": "You may submit the report online ___ in person.",
+    "options": [
+     "but",
+     "so",
+     "and",
+     "or"
+    ],
+    "answer": 3,
+    "explain": "Or menawarkan dua cara penyerahan sebagai pilihan. And berarti kedua cara dilakukan sekaligus, bukan salah satu."
+   },
+   {
+    "q": "___ the road was flooded, drivers used another route.",
+    "options": [
+     "Since",
+     "Although",
+     "Unless",
+     "Until"
+    ],
+    "answer": 0,
+    "explain": "Since di awal kalimat ini berarti karena, memberi sebab pengalihan rute. Although menunjukkan pertentangan, yang tidak ada dalam hubungan ini."
+   },
+   {
+    "q": "___ it was getting dark, we turned on the lamps.",
+    "options": [
+     "Although",
+     "As",
+     "Unless",
+     "Whereas"
+    ],
+    "answer": 1,
+    "explain": "As di sini berarti karena, menjelaskan sebab lampu dinyalakan. Although akan mempertentangkan gelap dengan menyalakan lampu, padahal itu reaksi yang wajar."
+   },
+   {
+    "q": "The flight was delayed ___ the engine needed a careful inspection.",
+    "options": [
+     "because of",
+     "due to",
+     "because",
+     "despite"
+    ],
+    "answer": 2,
+    "explain": "Sesudahnya klausa lengkap the engine needed sehingga because yang tepat. Because of dan due to harus diikuti noun, bukan klausa."
+   },
+   {
+    "q": "The flight was delayed ___ bad weather at the airport.",
+    "options": [
+     "because",
+     "although",
+     "despite",
+     "due to"
+    ],
+    "answer": 3,
+    "explain": "Due to diikuti noun phrase bad weather dan menunjukkan sebab. Despite menunjukkan pertentangan, sehingga maknanya berlawanan."
+   },
+   {
+    "q": "___ her careful notes, she revised the lesson quickly.",
+    "options": [
+     "Thanks to",
+     "Although",
+     "Unless",
+     "Despite"
+    ],
+    "answer": 0,
+    "explain": "Thanks to diikuti noun phrase dan menunjukkan sebab yang membantu. Despite berarti meskipun, yang akan mempertentangkan catatan rapi dengan revisi cepat."
+   },
+   {
+    "q": "___ the shop was crowded, she still found an empty seat.",
+    "options": [
+     "Because",
+     "Even though",
+     "Unless",
+     "So that"
+    ],
+    "answer": 1,
+    "explain": "Even though menegaskan pertentangan antara toko yang ramai dan tetap mendapat tempat duduk. Because akan menjadikan keramaian sebagai sebab mendapat tempat."
+   },
+   {
+    "q": "He kept smiling; he was nervous, ___.",
+    "options": [
+     "because",
+     "unless",
+     "though",
+     "so that"
+    ],
+    "answer": 2,
+    "explain": "Though dapat diletakkan di akhir klausa untuk menunjukkan pertentangan dengan tetap tersenyum. Because di posisi akhir ini tidak memberi alasan yang masuk akal."
+   },
+   {
+    "q": "___ some students prefer online classes, others learn better in a classroom.",
+    "options": [
+     "Because",
+     "Unless",
+     "So that",
+     "While"
+    ],
+    "answer": 3,
+    "explain": "While di sini menunjukkan perbandingan yang bertentangan antara dua kelompok siswa. Because menunjukkan sebab, bukan perbandingan."
+   },
+   {
+    "q": "The north is rainy this month, ___ the south remains dry.",
+    "options": [
+     "whereas",
+     "because",
+     "unless",
+     "so that"
+    ],
+    "answer": 0,
+    "explain": "Whereas membandingkan dua keadaan yang berlawanan. Because akan menjadikan hujan di utara sebagai sebab keringnya selatan."
+   },
+   {
+    "q": "___ her exhaustion, she finished the report on time.",
+    "options": [
+     "Although",
+     "Despite",
+     "Because of",
+     "Unless"
+    ],
+    "answer": 1,
+    "explain": "Despite diikuti noun her exhaustion dan menunjukkan pertentangan. Although harus diikuti klausa lengkap, misalnya Although she was exhausted."
+   },
+   {
+    "q": "___ the noise outside, the baby slept peacefully.",
+    "options": [
+     "Because of",
+     "Although",
+     "In spite of",
+     "Unless"
+    ],
+    "answer": 2,
+    "explain": "In spite of diikuti noun phrase the noise dan berarti meskipun. Because of akan berarti kebisingan adalah sebab bayi tidur nyenyak."
+   },
+   {
+    "q": "___ he were much taller, he still could not reach the shelf.",
+    "options": [
+     "Because",
+     "Unless",
+     "So that",
+     "Even if"
+    ],
+    "answer": 3,
+    "explain": "Even if membuka syarat hipotetis yang tetap tidak mengubah hasil, ditandai were dan still. Unless berarti kecuali jika, yang bertentangan dengan kata still."
+   },
+   {
+    "q": "We cannot start the meeting ___ everyone has arrived.",
+    "options": [
+     "unless",
+     "although",
+     "because",
+     "so that"
+    ],
+    "answer": 0,
+    "explain": "Unless berarti if not, jadi rapat tidak mulai bila belum semua tiba. Although menunjukkan pertentangan, bukan syarat pengecualian."
+   },
+   {
+    "q": "You may stay here ___ you keep the room tidy.",
+    "options": [
+     "unless",
+     "as long as",
+     "although",
+     "whereas"
+    ],
+    "answer": 1,
+    "explain": "As long as menunjukkan syarat yang harus terus dipenuhi selama tinggal. Unless berarti kecuali jika, yang membalik syarat kerapian itu."
+   },
+   {
+    "q": "The bank will approve the loan ___ all the documents are complete.",
+    "options": [
+     "although",
+     "unless",
+     "provided that",
+     "whereas"
+    ],
+    "answer": 2,
+    "explain": "Provided that berarti dengan syarat bahwa dokumen lengkap. Unless berarti kecuali jika dokumen lengkap, yang membalik keputusan bank."
+   },
+   {
+    "q": "Save a copy of the file ___ the original gets damaged.",
+    "options": [
+     "unless",
+     "although",
+     "because",
+     "in case"
+    ],
+    "answer": 3,
+    "explain": "In case berarti untuk berjaga-jaga terhadap kemungkinan kerusakan. Because menyatakan sebab yang pasti, padahal kerusakan baru kemungkinan."
+   },
+   {
+    "q": "___ you practice every day will you become fluent.",
+    "options": [
+     "Only if",
+     "Unless",
+     "Although",
+     "Because"
+    ],
+    "answer": 0,
+    "explain": "Only if di awal kalimat menekankan syarat satu-satunya dan memicu inversi will you. Unless berarti jika tidak, sehingga maknanya terbalik."
+   },
+   {
+    "q": "I do not know ___ he will accept the offer.",
+    "options": [
+     "unless",
+     "whether",
+     "although",
+     "because"
+    ],
+    "answer": 1,
+    "explain": "Whether memperkenalkan pertanyaan tidak langsung yang berarti apakah. Although dan because menunjukkan hubungan pertentangan atau sebab, bukan pertanyaan."
+   },
+   {
+    "q": "___ you agree or not, the decision will stand.",
+    "options": [
+     "Although",
+     "Unless",
+     "Whether",
+     "Because"
+    ],
+    "answer": 2,
+    "explain": "Whether berpasangan dengan or not untuk dua kemungkinan yang sama-sama tidak mengubah keputusan. Unless berarti kecuali jika, yang tidak cocok dengan or not."
+   },
+   {
+    "q": "She spoke slowly ___ everyone could understand her.",
+    "options": [
+     "because",
+     "although",
+     "unless",
+     "so that"
+    ],
+    "answer": 3,
+    "explain": "So that menunjukkan tujuan berbicara pelan, diikuti could. Because menunjukkan sebab yang sudah ada, bukan tujuan."
+   },
+   {
+    "q": "He saved his money ___ he could buy a bicycle.",
+    "options": [
+     "in order that",
+     "although",
+     "unless",
+     "whereas"
+    ],
+    "answer": 0,
+    "explain": "In order that adalah bentuk formal so that untuk menunjukkan tujuan. Although menunjukkan pertentangan, yang tidak ada di sini."
+   },
+   {
+    "q": "He whispered ___ he should wake the baby.",
+    "options": [
+     "although",
+     "lest",
+     "unless",
+     "whereas"
+    ],
+    "answer": 1,
+    "explain": "Lest berarti agar tidak, dipakai formal dengan should untuk tujuan negatif. Unless berarti kecuali jika, yang mengubah hubungan tujuannya."
+   },
+   {
+    "q": "The coffee was so bitter ___ nobody finished a cup.",
+    "options": [
+     "than",
+     "although",
+     "that",
+     "unless"
+    ],
+    "answer": 2,
+    "explain": "Pola so ditambah adjective diikuti that untuk menunjukkan akibat. Than dipakai sesudah comparative, bukan sesudah so bitter."
+   },
+   {
+    "q": "It was such a difficult test ___ many students ran out of time.",
+    "options": [
+     "than",
+     "although",
+     "unless",
+     "that"
+    ],
+    "answer": 3,
+    "explain": "Pola such ditambah noun phrase diikuti that untuk menunjukkan akibat. Than adalah pasangan comparative, bukan pasangan such."
+   },
+   {
+    "q": "The box is too heavy for her ___ lift alone.",
+    "options": [
+     "to",
+     "that",
+     "than",
+     "although"
+    ],
+    "answer": 0,
+    "explain": "Pola too ditambah adjective diikuti for dan objek lalu to infinitive. That memerlukan pola so atau such sebelumnya."
+   },
+   {
+    "q": "She is old enough ___ drive a car.",
+    "options": [
+     "that",
+     "to",
+     "than",
+     "although"
+    ],
+    "answer": 1,
+    "explain": "Enough sesudah adjective diikuti to infinitive untuk menunjukkan kecukupan. Than dipakai dalam perbandingan, bukan sesudah enough."
+   },
+   {
+    "q": "This bag is as light ___ that one.",
+    "options": [
+     "than",
+     "to",
+     "as",
+     "although"
+    ],
+    "answer": 2,
+    "explain": "Pola perbandingan setara adalah as ditambah adjective ditambah as. Than dipakai untuk comparative seperti lighter than."
+   },
+   {
+    "q": "The train is faster ___ the bus in heavy traffic.",
+    "options": [
+     "as",
+     "to",
+     "although",
+     "than"
+    ],
+    "answer": 3,
+    "explain": "Comparative faster berpasangan dengan than. As berpasangan dengan bentuk dasar dalam pola as fast as."
+   },
+   {
+    "q": "He chose to walk ___ take a taxi.",
+    "options": [
+     "rather than",
+     "instead",
+     "although",
+     "unless"
+    ],
+    "answer": 0,
+    "explain": "Rather than menghubungkan dua verb sejajar, walk dan take, untuk pilihan yang lebih disukai. Instead adalah adverb dan tidak dapat langsung diikuti verb dasar seperti ini."
+   },
+   {
+    "q": "___ taking a taxi, he walked to the office.",
+    "options": [
+     "Although",
+     "Instead of",
+     "Because",
+     "Unless"
+    ],
+    "answer": 1,
+    "explain": "Instead of diikuti gerund taking dan menunjukkan penggantian pilihan. Because harus diikuti klausa lengkap, bukan gerund saja."
+   },
+   {
+    "q": "No sooner had she arrived ___ the rain began.",
+    "options": [
+     "when",
+     "although",
+     "than",
+     "unless"
+    ],
+    "answer": 2,
+    "explain": "No sooner selalu berpasangan dengan than dan memakai inversi had she. When adalah pasangan hardly atau scarcely, bukan no sooner."
+   },
+   {
+    "q": "Hardly had he sat down ___ the phone rang.",
+    "options": [
+     "than",
+     "although",
+     "unless",
+     "when"
+    ],
+    "answer": 3,
+    "explain": "Hardly berpasangan dengan when untuk dua kejadian yang hampir bersamaan. Than adalah pasangan no sooner, jadi tertukar di sini."
+   },
+   {
+    "q": "___ midnight did he finish the report.",
+    "options": [
+     "Not until",
+     "Unless",
+     "Although",
+     "Because"
+    ],
+    "answer": 0,
+    "explain": "Not until di awal kalimat menunjukkan batas waktu dan memicu inversi did he. Unless membuka syarat pengecualian, bukan batas waktu."
+   },
+   {
+    "q": "Wait here ___ I return with the keys.",
+    "options": [
+     "since",
+     "until",
+     "although",
+     "unless"
+    ],
+    "answer": 1,
+    "explain": "Until menunjukkan batas akhir waktu menunggu. Since menunjukkan titik awal, sehingga arah waktunya terbalik."
+   },
+   {
+    "q": "___ we reached the cinema, the film had already started.",
+    "options": [
+     "Unless",
+     "Although",
+     "By the time",
+     "Because"
+    ],
+    "answer": 2,
+    "explain": "By the time menunjukkan pada saat tiba, film sudah mulai lebih dulu. Because akan menjadikan kedatangan sebagai sebab film sudah mulai."
+   },
+   {
+    "q": "___ you understand the rule, the exercises become much easier.",
+    "options": [
+     "Although",
+     "Unless",
+     "Whereas",
+     "Once"
+    ],
+    "answer": 3,
+    "explain": "Once berarti sekali atau begitu syarat terpenuhi, latihan menjadi mudah. Unless berarti jika tidak paham, yang membalik maknanya."
+   },
+   {
+    "q": "___ she visits the village, she brings books for the children.",
+    "options": [
+     "Whenever",
+     "Unless",
+     "Although",
+     "Whereas"
+    ],
+    "answer": 0,
+    "explain": "Whenever berarti setiap kali kunjungan terjadi. Although menunjukkan pertentangan, padahal membawa buku bukan hal yang bertentangan dengan kunjungan."
+   },
+   {
+    "q": "___ her father was repairing the bicycle, her mother was preparing lunch at the same time.",
+    "options": [
+     "Unless",
+     "While",
+     "Until",
+     "Before"
+    ],
+    "answer": 1,
+    "explain": "While menunjukkan dua kegiatan berlangsung bersamaan, ditegaskan at the same time. Before menunjukkan urutan, bukan kebersamaan."
+   },
+   {
+    "q": "___ she was just leaving the house, the phone rang.",
+    "options": [
+     "Unless",
+     "Although",
+     "As",
+     "Whereas"
+    ],
+    "answer": 2,
+    "explain": "As menunjukkan kejadian telepon bertepatan dengan saat ia pergi. Whereas membandingkan dua hal yang bertentangan, bukan menunjukkan waktu."
+   },
+   {
+    "q": "He has lived in this town ___ he was a child.",
+    "options": [
+     "for",
+     "until",
+     "although",
+     "since"
+    ],
+    "answer": 3,
+    "explain": "Since diikuti klausa titik awal he was a child. For diikuti durasi, misalnya for many years, bukan klausa."
+   },
+   {
+    "q": "Wash your hands ___ eating.",
+    "options": [
+     "before",
+     "since",
+     "although",
+     "unless"
+    ],
+    "answer": 0,
+    "explain": "Before dapat diikuti gerund eating untuk urutan sebelum makan. Since menunjukkan titik awal dan tidak cocok dengan urutan ini."
+   },
+   {
+    "q": "___ finishing her homework, she called her friend.",
+    "options": [
+     "Although",
+     "After",
+     "Unless",
+     "Whereas"
+    ],
+    "answer": 1,
+    "explain": "After diikuti gerund finishing dan menunjukkan urutan sesudah selesai. Whereas membandingkan hal yang bertentangan, bukan urutan waktu."
+   },
+   {
+    "q": "Which sentence uses both and and correctly?",
+    "options": [
+     "She both likes tea and also coffee.",
+     "Both she and her sister likes tea.",
+     "She likes both tea and coffee.",
+     "She likes both tea or coffee."
+    ],
+    "answer": 2,
+    "explain": "Both dan and harus mengapit unsur sejajar, tea dan coffee, dengan verb likes yang sesuai subjek she. Pilihan kedua salah karena subjek gabungan both she and her sister menuntut like, bukan likes."
+   },
+   {
+    "q": "Which sentence with either and or is correct?",
+    "options": [
+     "Either the students or the teacher are responsible.",
+     "Either the teacher or the students is responsible.",
+     "Either the teacher nor the students are responsible.",
+     "Either the teacher or the students are responsible."
+    ],
+    "answer": 3,
+    "explain": "Pada either or, verb mengikuti subjek terdekat, yaitu the students yang jamak sehingga are. Pilihan kedua memakai is padahal subjek terdekatnya jamak."
+   },
+   {
+    "q": "Which sentence with neither and nor is correct?",
+    "options": [
+     "Neither the manager nor the employees were informed.",
+     "Neither the employees nor the manager were informed.",
+     "Neither the manager or the employees were informed.",
+     "Neither the manager nor the employees was informed."
+    ],
+    "answer": 0,
+    "explain": "Pada neither nor, verb mengikuti subjek terdekat the employees sehingga were. Pilihan keempat memakai was padahal subjek terdekatnya jamak."
+   },
+   {
+    "q": "Which sentence with not only and but also is correct?",
+    "options": [
+     "She not only writes poems but also painting pictures.",
+     "She not only writes poems but also paints pictures.",
+     "Not only she writes poems but also paints pictures.",
+     "She writes not only poems but also painting pictures."
+    ],
+    "answer": 1,
+    "explain": "Not only dan but also harus mengapit unsur sejajar, writes dan paints yang sama-sama verb. Pilihan pertama mencampur writes dengan painting sehingga tidak sejajar."
+   },
+   {
+    "q": "Which sentence with whether and or is correct?",
+    "options": [
+     "Whether she stays home nor goes to school, she studies daily.",
+     "Whether staying home or to go to school, she studies daily.",
+     "Whether she stays home or goes to school, she studies daily.",
+     "Whether she stays home and goes to school, she studies daily."
+    ],
+    "answer": 2,
+    "explain": "Whether berpasangan dengan or dan kedua klausa sejajar, stays dan goes. Pilihan kedua mencampur staying dengan to go sehingga bentuknya tidak sejajar."
+   },
+   {
+    "q": "The teacher, as well as the students, ___ present in the hall.",
+    "options": [
+     "were",
+     "are",
+     "be",
+     "is"
+    ],
+    "answer": 3,
+    "explain": "As well as tidak membuat subjek menjadi jamak, jadi verb mengikuti the teacher yang tunggal, yaitu is. And akan membuat subjek gabungan jamak dan menuntut are."
+   },
+   {
+    "q": "He is neither interested in music ___ in sports.",
+    "options": [
+     "nor",
+     "or",
+     "and",
+     "but"
+    ],
+    "answer": 0,
+    "explain": "Neither berpasangan dengan nor dan unsur sesudahnya sejajar, in music dan in sports. Or adalah pasangan either, bukan neither."
+   },
+   {
+    "q": "She would rather read a novel ___ watch television.",
+    "options": [
+     "to",
+     "than",
+     "as",
+     "although"
+    ],
+    "answer": 1,
+    "explain": "Would rather berpasangan dengan than untuk pilihan yang lebih disukai. To tidak dipakai sesudah rather dalam pola ini."
+   },
+   {
+    "q": "Scarcely had the train left ___ another one arrived.",
+    "options": [
+     "than",
+     "although",
+     "when",
+     "unless"
+    ],
+    "answer": 2,
+    "explain": "Scarcely berpasangan dengan when, sama seperti hardly. Than adalah pasangan no sooner, sehingga tertukar di sini."
+   },
+   {
+    "q": "The more you practice, ___ you become.",
+    "options": [
+     "more confident",
+     "most confident",
+     "confident more",
+     "the more confident"
+    ],
+    "answer": 3,
+    "explain": "Pola perbandingan berbanding lurus adalah the comparative di kedua klausa. Pilihan pertama kehilangan the sehingga polanya tidak lengkap."
+   },
+   {
+    "q": "___ you try, you will never know your ability.",
+    "options": [
+     "Unless",
+     "Although",
+     "Because",
+     "Whereas"
+    ],
+    "answer": 0,
+    "explain": "Unless berarti jika tidak mencoba, hasilnya tidak akan tahu. Because akan berarti mencoba adalah sebab tidak tahu, yang terbalik."
+   },
+   {
+    "q": "He acted ___ he were the manager of the company.",
+    "options": [
+     "although",
+     "as if",
+     "unless",
+     "whereas"
+    ],
+    "answer": 1,
+    "explain": "As if menunjukkan keadaan tidak nyata, ditandai were untuk subjek he. Although menunjukkan pertentangan nyata dan tidak memakai were seperti ini."
+   },
+   {
+    "q": "She looks ___ she has not slept all night.",
+    "options": [
+     "unless",
+     "although",
+     "as though",
+     "whereas"
+    ],
+    "answer": 2,
+    "explain": "As though berarti seolah-olah, menunjukkan kesan dari penampilannya. Although mempertentangkan dua fakta, bukan menunjukkan kesan."
+   },
+   {
+    "q": "___ far as I know, the meeting has been cancelled.",
+    "options": [
+     "So",
+     "Although",
+     "Unless",
+     "As"
+    ],
+    "answer": 3,
+    "explain": "As far as I know adalah frasa tetap yang berarti sejauh yang saya tahu. So far as tidak baku dalam frasa ini."
+   },
+   {
+    "q": "___ the price, we can discuss it later.",
+    "options": [
+     "As for",
+     "Although",
+     "Unless",
+     "Whereas"
+    ],
+    "answer": 0,
+    "explain": "As for memperkenalkan topik yang akan dibahas, yaitu harga. Although harus membuka klausa lengkap, bukan hanya noun phrase the price."
+   },
+   {
+    "q": "___ English, she also speaks Arabic.",
+    "options": [
+     "Although",
+     "Besides",
+     "Unless",
+     "Whereas"
+    ],
+    "answer": 1,
+    "explain": "Besides diikuti noun English dan berarti selain itu juga. Although harus diikuti klausa lengkap dengan subjek dan verb."
+   },
+   {
+    "q": "___ a few spelling errors, the essay is excellent.",
+    "options": [
+     "Although",
+     "Because of",
+     "Apart from",
+     "Unless"
+    ],
+    "answer": 2,
+    "explain": "Apart from diikuti noun phrase dan berarti kecuali beberapa kesalahan kecil. Because of akan menjadikan kesalahan sebagai sebab esai sangat baik."
+   },
+   {
+    "q": "Which sentence with however is punctuated correctly?",
+    "options": [
+     "She was tired, however she continued working.",
+     "She was tired however, she continued working.",
+     "She was tired however she continued working.",
+     "She was tired; however, she continued working."
+    ],
+    "answer": 3,
+    "explain": "However adalah conjunctive adverb, bukan coordinating conjunction, jadi dua klausa bebas dipisah titik koma dan however diikuti koma. Pilihan pertama hanya memakai koma sehingga menjadi comma splice."
+   },
+   {
+    "q": "Which sentence with therefore is punctuated correctly?",
+    "options": [
+     "It rained heavily; therefore, the match was postponed.",
+     "It rained heavily, therefore the match was postponed.",
+     "It rained heavily therefore, the match was postponed.",
+     "It rained heavily; therefore the match, was postponed."
+    ],
+    "answer": 0,
+    "explain": "Therefore adalah conjunctive adverb yang menghubungkan dua klausa bebas dengan titik koma sebelumnya dan koma sesudahnya. Pilihan kedua hanya memakai koma sehingga menjadi comma splice."
+   },
+   {
+    "q": "He missed the last bus; ___, he walked home.",
+    "options": [
+     "nevertheless",
+     "consequently",
+     "otherwise",
+     "meanwhile"
+    ],
+    "answer": 1,
+    "explain": "Consequently menunjukkan akibat dari ketinggalan bus terakhir. Nevertheless menunjukkan pertentangan, padahal berjalan pulang adalah akibat yang wajar."
+   },
+   {
+    "q": "The road was icy; ___, they still drove to the village.",
+    "options": [
+     "therefore",
+     "otherwise",
+     "nevertheless",
+     "meanwhile"
+    ],
+    "answer": 2,
+    "explain": "Nevertheless menunjukkan pertentangan antara jalan licin dan tetap berangkat, ditegaskan still. Therefore menunjukkan akibat, yang arah logikanya berlawanan."
+   },
+   {
+    "q": "Wear a helmet; ___, you may be fined.",
+    "options": [
+     "therefore",
+     "nevertheless",
+     "meanwhile",
+     "otherwise"
+    ],
+    "answer": 3,
+    "explain": "Otherwise berarti kalau tidak, memperingatkan akibat tidak memakai helm. Therefore menunjukkan akibat dari memakai helm, yang terbalik."
+   },
+   {
+    "q": "She cooked dinner; ___, he washed the dishes.",
+    "options": [
+     "meanwhile",
+     "therefore",
+     "otherwise",
+     "nevertheless"
+    ],
+    "answer": 0,
+    "explain": "Meanwhile menunjukkan dua kegiatan terjadi pada waktu yang bersamaan. Therefore akan berarti mencuci piring adalah akibat memasak, bukan kebersamaan waktu."
+   },
+   {
+    "q": "The first plan was expensive. ___, the second plan saved a lot of money.",
+    "options": [
+     "Therefore",
+     "In contrast",
+     "Otherwise",
+     "Meanwhile"
+    ],
+    "answer": 1,
+    "explain": "In contrast membandingkan rencana pertama yang mahal dengan rencana kedua yang hemat. Therefore menunjukkan akibat, padahal hubungan keduanya pertentangan."
+   },
+   {
+    "q": "Many tropical fruits, ___ mangoes and bananas, grow in this region.",
+    "options": [
+     "therefore",
+     "nevertheless",
+     "for example",
+     "otherwise"
+    ],
+    "answer": 2,
+    "explain": "For example memperkenalkan contoh buah tropis, yaitu mangga dan pisang. Therefore menunjukkan akibat, bukan contoh."
+   }
+  ]
+ }
+}

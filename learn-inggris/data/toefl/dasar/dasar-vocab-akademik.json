@@ -1,0 +1,1724 @@
+{
+ "id": "dasar-vocab-akademik",
+ "section": "Kosakata Akademik Dasar",
+ "title": "Kosakata Akademik Dasar",
+ "subtitle": "Kata akademik inti dalam kalimat",
+ "minutes": 20,
+ "lesson": {
+  "intro": "Kata akademik inti muncul di bacaan, kuliah, dan tulisan ilmiah. Kenali arti dan pasangan katanya dalam kalimat.",
+  "points": [
+   {
+    "h": "Kata riset inti",
+    "body": "Data, evidence, result, method, dan research adalah tulang punggung teks akademik.",
+    "example": "The data show a pattern. = Data menunjukkan pola."
+   },
+   {
+    "h": "Kata proses berpikir",
+    "body": "Analyze, indicate, involve, dan require menunjukkan hubungan logis.",
+    "example": "The results indicate a change. = Hasil menunjukkan perubahan."
+   },
+   {
+    "h": "Significant bukan sekadar penting",
+    "body": "Significant menekankan makna atau besarnya perbedaan, terutama hasil riset.",
+    "example": "a significant difference = perbedaan yang bermakna"
+   },
+   {
+    "h": "Method vs methodology",
+    "body": "Method langkah konkret; methodology kerangka cara meneliti.",
+    "example": "the method used = metode yang dipakai"
+   },
+   {
+    "h": "Pasangan kata tetap",
+    "body": "Play a role, further research, dan previous study adalah pasangan lazim.",
+    "example": "further research = penelitian lanjutan"
+   }
+  ],
+  "tips": [
+   "Baca kalimat utuh, jangan tebak kata lepas.",
+   "Perhatikan pasangan kata sesudahnya.",
+   "Bedakan kata mirip: method, data, evidence, result."
+  ],
+  "comparisons": [
+   {
+    "title": "significant vs important",
+    "left": "a significant difference = perbedaan bermakna atau besar",
+    "right": "an important person = orang penting",
+    "note": "Significant menekankan makna atau besarnya pengaruh, sering dalam hasil riset; important lebih umum."
+   },
+   {
+    "title": "method vs methodology",
+    "left": "the method used = cara yang dipakai",
+    "right": "the methodology of the study = kerangka cara meneliti",
+    "note": "Method adalah langkah konkret; methodology adalah sistem atau kajian metodenya. Tertukar membuat istilah terasa berlebihan."
+   },
+   {
+    "title": "data vs information",
+    "left": "The data show a pattern. = Data menunjukkan pola.",
+    "right": "The information is clear. = Informasinya jelas.",
+    "note": "Data adalah bahan hasil pengamatan; information adalah keterangan yang sudah bermakna."
+   },
+   {
+    "title": "analyze vs describe",
+    "left": "analyze the causes = menganalisis sebab",
+    "right": "describe the process = menggambarkan proses",
+    "note": "Analyze membedah dan mencari hubungan; describe hanya memaparkan seperti apa adanya."
+   }
+  ]
+ },
+ "test": {
+  "kind": "mcq",
+  "instructions": "Pilih jawaban yang paling tepat. Soal tersusun dalam paket 10 soal bertingkat dari mudah ke sulit; kunci dan penjelasan tampil sesudah menjawab.",
+  "questions": [
+   {
+    "q": "Researchers ___ the data to find patterns.",
+    "options": [
+     "describe only",
+     "analyze",
+     "ignore",
+     "collect names"
+    ],
+    "answer": 1,
+    "explain": "Analyze berarti menganalisis dan tepat untuk konteks kalimat ini. Bedanya, kata kunci tepat untuk makna dan pasangan kata dalam kalimat ini, sedangkan pengecoh terdekat hanya mirip arti umum tetapi tidak cocok konteks akademiknya."
+   },
+   {
+    "q": "The study uses a new ___ to teaching reading.",
+    "options": [
+     "result",
+     "theory name",
+     "approach",
+     "data point"
+    ],
+    "answer": 2,
+    "explain": "Approach berarti pendekatan dan tepat untuk konteks kalimat ini. Bedanya, kata kunci tepat untuk makna dan pasangan kata dalam kalimat ini, sedangkan pengecoh terdekat hanya mirip arti umum tetapi tidak cocok konteks akademiknya."
+   },
+   {
+    "q": "The ___ of gravity is basic in physics.",
+    "options": [
+     "concept",
+     "method step",
+     "result",
+     "evidence"
+    ],
+    "answer": 0,
+    "explain": "Concept berarti konsep dan tepat untuk konteks kalimat ini. Bedanya, kata kunci tepat untuk makna dan pasangan kata dalam kalimat ini, sedangkan pengecoh terdekat hanya mirip arti umum tetapi tidak cocok konteks akademiknya."
+   },
+   {
+    "q": "The ___ show a clear increase.",
+    "options": [
+     "opinion",
+     "theory",
+     "conclusion only",
+     "data"
+    ],
+    "answer": 3,
+    "explain": "Data berarti data dan tepat untuk konteks kalimat ini. Bedanya, kata kunci tepat untuk makna dan pasangan kata dalam kalimat ini, sedangkan pengecoh terdekat hanya mirip arti umum tetapi tidak cocok konteks akademiknya."
+   },
+   {
+    "q": "There was a ___ difference between the groups.",
+    "options": [
+     "famous",
+     "important person",
+     "significant",
+     "small name"
+    ],
+    "answer": 2,
+    "explain": "Significant berarti signifikan atau bermakna dan tepat untuk konteks kalimat ini. Bedanya, kata kunci tepat untuk makna dan pasangan kata dalam kalimat ini, sedangkan pengecoh terdekat hanya mirip arti umum tetapi tidak cocok konteks akademiknya."
+   },
+   {
+    "q": "The ___ used was a survey.",
+    "options": [
+     "methodology study",
+     "method",
+     "result",
+     "concept"
+    ],
+    "answer": 1,
+    "explain": "Method berarti metode dan tepat untuk konteks kalimat ini. Bedanya, kata kunci tepat untuk makna dan pasangan kata dalam kalimat ini, sedangkan pengecoh terdekat hanya mirip arti umum tetapi tidak cocok konteks akademiknya."
+   },
+   {
+    "q": "The ___ of the experiment was surprising.",
+    "options": [
+     "method",
+     "approach",
+     "data collection",
+     "result"
+    ],
+    "answer": 3,
+    "explain": "Result berarti hasil dan tepat untuk konteks kalimat ini. Bedanya, kata kunci tepat untuk makna dan pasangan kata dalam kalimat ini, sedangkan pengecoh terdekat hanya mirip arti umum tetapi tidak cocok konteks akademiknya."
+   },
+   {
+    "q": "The ___ explains how learning happens.",
+    "options": [
+     "theory",
+     "result",
+     "evidence piece",
+     "method step"
+    ],
+    "answer": 0,
+    "explain": "Theory berarti teori dan tepat untuk konteks kalimat ini. Bedanya, kata kunci tepat untuk makna dan pasangan kata dalam kalimat ini, sedangkan pengecoh terdekat hanya mirip arti umum tetapi tidak cocok konteks akademiknya."
+   },
+   {
+    "q": "Learning is a long ___.",
+    "options": [
+     "result",
+     "concept name",
+     "data",
+     "process"
+    ],
+    "answer": 3,
+    "explain": "Process berarti proses dan tepat untuk konteks kalimat ini. Bedanya, kata kunci tepat untuk makna dan pasangan kata dalam kalimat ini, sedangkan pengecoh terdekat hanya mirip arti umum tetapi tidak cocok konteks akademiknya."
+   },
+   {
+    "q": "The ___ of the essay is clear.",
+    "options": [
+     "content word",
+     "structure",
+     "result",
+     "method"
+    ],
+    "answer": 1,
+    "explain": "Structure berarti struktur dan tepat untuk konteks kalimat ini. Bedanya, kata kunci tepat untuk makna dan pasangan kata dalam kalimat ini, sedangkan pengecoh terdekat hanya mirip arti umum tetapi tidak cocok konteks akademiknya."
+   },
+   {
+    "q": "The ___ supports the claim.",
+    "options": [
+     "opinion",
+     "evidence",
+     "theory only",
+     "approach"
+    ],
+    "answer": 1,
+    "explain": "Evidence berarti bukti dan tepat untuk konteks kalimat ini. Bedanya, kata kunci tepat untuk makna dan pasangan kata dalam kalimat ini, sedangkan pengecoh terdekat hanya mirip arti umum tetapi tidak cocok konteks akademiknya."
+   },
+   {
+    "q": "Price is an important ___ in the decision.",
+    "options": [
+     "result",
+     "method",
+     "factor",
+     "data"
+    ],
+    "answer": 2,
+    "explain": "Factor berarti faktor dan tepat untuk konteks kalimat ini. Bedanya, kata kunci tepat untuk makna dan pasangan kata dalam kalimat ini, sedangkan pengecoh terdekat hanya mirip arti umum tetapi tidak cocok konteks akademiknya."
+   },
+   {
+    "q": "The results ___ a need for change.",
+    "options": [
+     "indicate",
+     "hide",
+     "describe names",
+     "collect"
+    ],
+    "answer": 0,
+    "explain": "Indicate berarti menunjukkan dan tepat untuk konteks kalimat ini. Bedanya, kata kunci tepat untuk makna dan pasangan kata dalam kalimat ini, sedangkan pengecoh terdekat hanya mirip arti umum tetapi tidak cocok konteks akademiknya."
+   },
+   {
+    "q": "The course ___ regular practice.",
+    "options": [
+     "require yesterday",
+     "requiring",
+     "requirement",
+     "requires"
+    ],
+    "answer": 3,
+    "explain": "Require berarti memerlukan dan tepat untuk konteks kalimat ini. Bedanya, kata kunci tepat untuk makna dan pasangan kata dalam kalimat ini, sedangkan pengecoh terdekat hanya mirip arti umum tetapi tidak cocok konteks akademiknya."
+   },
+   {
+    "q": "The project ___ teamwork.",
+    "options": [
+     "involve yesterday",
+     "involving",
+     "involves",
+     "involvement"
+    ],
+    "answer": 2,
+    "explain": "Involve berarti melibatkan dan tepat untuk konteks kalimat ini. Bedanya, kata kunci tepat untuk makna dan pasangan kata dalam kalimat ini, sedangkan pengecoh terdekat hanya mirip arti umum tetapi tidak cocok konteks akademiknya."
+   },
+   {
+    "q": "The data are ___ online.",
+    "options": [
+     "availability",
+     "available",
+     "availably",
+     "avail"
+    ],
+    "answer": 1,
+    "explain": "Available berarti tersedia dan tepat untuk konteks kalimat ini. Bedanya, kata kunci tepat untuk makna dan pasangan kata dalam kalimat ini, sedangkan pengecoh terdekat hanya mirip arti umum tetapi tidak cocok konteks akademiknya."
+   },
+   {
+    "q": "Plants grow well in this ___.",
+    "options": [
+     "environmental",
+     "environmentally",
+     "environs only",
+     "environment"
+    ],
+    "answer": 3,
+    "explain": "Environment berarti lingkungan dan tepat untuk konteks kalimat ini. Bedanya, kata kunci tepat untuk makna dan pasangan kata dalam kalimat ini, sedangkan pengecoh terdekat hanya mirip arti umum tetapi tidak cocok konteks akademiknya."
+   },
+   {
+    "q": "Each ___ has different needs.",
+    "options": [
+     "individual",
+     "individually",
+     "individuality only",
+     "individuals is"
+    ],
+    "answer": 0,
+    "explain": "Individual berarti individu atau perorangan dan tepat untuk konteks kalimat ini. Bedanya, kata kunci tepat untuk makna dan pasangan kata dalam kalimat ini, sedangkan pengecoh terdekat hanya mirip arti umum tetapi tidak cocok konteks akademiknya."
+   },
+   {
+    "q": "Air pollution is a serious ___.",
+    "options": [
+     "method",
+     "result",
+     "data point",
+     "issue"
+    ],
+    "answer": 3,
+    "explain": "Issue berarti isu atau masalah dan tepat untuk konteks kalimat ini. Bedanya, kata kunci tepat untuk makna dan pasangan kata dalam kalimat ini, sedangkan pengecoh terdekat hanya mirip arti umum tetapi tidak cocok konteks akademiknya."
+   },
+   {
+    "q": "Changes ___ slowly over time.",
+    "options": [
+     "occurs yesterday",
+     "occur",
+     "occurring",
+     "occurrence"
+    ],
+    "answer": 1,
+    "explain": "Occur berarti terjadi dan tepat untuk konteks kalimat ini. Bedanya, kata kunci tepat untuk makna dan pasangan kata dalam kalimat ini, sedangkan pengecoh terdekat hanya mirip arti umum tetapi tidak cocok konteks akademiknya."
+   },
+   {
+    "q": "The ___ study found similar results.",
+    "options": [
+     "previously",
+     "previous",
+     "prevail",
+     "preview"
+    ],
+    "answer": 1,
+    "explain": "Previous berarti sebelumnya dan tepat untuk konteks kalimat ini. Bedanya, kata kunci tepat untuk makna dan pasangan kata dalam kalimat ini, sedangkan pengecoh terdekat hanya mirip arti umum tetapi tidak cocok konteks akademiknya."
+   },
+   {
+    "q": "Further ___ is needed.",
+    "options": [
+     "researches many",
+     "a research",
+     "research",
+     "researching is"
+    ],
+    "answer": 2,
+    "explain": "Research berarti penelitian dan tepat untuk konteks kalimat ini. Bedanya, kata kunci tepat untuk makna dan pasangan kata dalam kalimat ini, sedangkan pengecoh terdekat hanya mirip arti umum tetapi tidak cocok konteks akademiknya."
+   },
+   {
+    "q": "The ___ to the survey was positive.",
+    "options": [
+     "response",
+     "respond",
+     "responsive",
+     "responds"
+    ],
+    "answer": 0,
+    "explain": "Response berarti tanggapan dan tepat untuk konteks kalimat ini. Bedanya, kata kunci tepat untuk makna dan pasangan kata dalam kalimat ini, sedangkan pengecoh terdekat hanya mirip arti umum tetapi tidak cocok konteks akademiknya."
+   },
+   {
+    "q": "Teachers play an important ___ in learning.",
+    "options": [
+     "method",
+     "result",
+     "data",
+     "role"
+    ],
+    "answer": 3,
+    "explain": "Role berarti peran dan tepat untuk konteks kalimat ini. Bedanya, kata kunci tepat untuk makna dan pasangan kata dalam kalimat ini, sedangkan pengecoh terdekat hanya mirip arti umum tetapi tidak cocok konteks akademiknya."
+   },
+   {
+    "q": "The two methods produce ___ results.",
+    "options": [
+     "similarly",
+     "similarity is",
+     "similar",
+     "same as than"
+    ],
+    "answer": 2,
+    "explain": "Similar berarti mirip dan tepat untuk konteks kalimat ini. Bedanya, kata kunci tepat untuk makna dan pasangan kata dalam kalimat ini, sedangkan pengecoh terdekat hanya mirip arti umum tetapi tidak cocok konteks akademiknya."
+   },
+   {
+    "q": "The committee will ___ the proposal before making a decision.",
+    "options": [
+     "evaporate",
+     "evaluate",
+     "eventual",
+     "evidence"
+    ],
+    "answer": 1,
+    "explain": "Evaluate berarti menilai mutu atau nilai sesuatu secara sistematis. Evidence adalah kata benda bukti, bukan kata kerja, dan eventual adalah kata sifat yang berarti akhirnya."
+   },
+   {
+    "q": "We cannot ___ that the results will be the same in every school.",
+    "options": [
+     "assumes yesterday",
+     "assumedly",
+     "assumption",
+     "assume"
+    ],
+    "answer": 3,
+    "explain": "Sesudah cannot dipakai kata kerja dasar assume, yang berarti menganggap sesuatu benar tanpa bukti penuh. Assumption adalah kata bendanya, jadi tidak bisa mengikuti cannot."
+   },
+   {
+    "q": "The new policy may ___ small businesses by reducing their taxes.",
+    "options": [
+     "benefits is",
+     "beneficial",
+     "beneficiary only",
+     "benefit"
+    ],
+    "answer": 3,
+    "explain": "Benefit sebagai kata kerja berarti memberi keuntungan, cocok sesudah may. Beneficial adalah kata sifat, sedangkan beneficiary adalah orang yang menerima manfaat."
+   },
+   {
+    "q": "The course ___ of lectures, discussions, and a final project.",
+    "options": [
+     "consistency",
+     "consisting yesterday",
+     "consistent",
+     "consists"
+    ],
+    "answer": 3,
+    "explain": "Consist of berarti terdiri dari, dan subjek the course tunggal sehingga memakai consists. Consistent berarti konsisten, bukan terdiri dari."
+   },
+   {
+    "q": "In this ___, the word 'bank' means the side of a river.",
+    "options": [
+     "context",
+     "content only",
+     "contract",
+     "contest"
+    ],
+    "answer": 0,
+    "explain": "Context adalah konteks kalimat yang menentukan makna kata. Contract berarti perjanjian dan contest berarti lomba, keduanya tidak menentukan makna kata."
+   },
+   {
+    "q": "Many English words ___ from Latin.",
+    "options": [
+     "derived yesterday only",
+     "derive",
+     "derivation",
+     "derives is"
+    ],
+    "answer": 1,
+    "explain": "Derive from berarti berasal dari, dan subjek jamak words memakai derive tanpa s. Derivation adalah kata benda proses penurunan."
+   },
+   {
+    "q": "The aid was ___ equally among the villages.",
+    "options": [
+     "distribution",
+     "distribute",
+     "distributed",
+     "distributing is"
+    ],
+    "answer": 2,
+    "explain": "Kalimat pasif was distributed berarti dibagikan. Distribution adalah kata benda, jadi tidak bisa menjadi kata kerja pasif sesudah was."
+   },
+   {
+    "q": "Tourism is important for the local ___.",
+    "options": [
+     "economic only",
+     "economy",
+     "economical",
+     "economist"
+    ],
+    "answer": 1,
+    "explain": "Economy adalah kata benda perekonomian suatu daerah. Economic adalah kata sifat, dan economist adalah orang ahli ekonomi."
+   },
+   {
+    "q": "Experts ___ that the population will reach two million by 2030.",
+    "options": [
+     "estimation",
+     "estimate",
+     "estimates is",
+     "estimatedly"
+    ],
+    "answer": 1,
+    "explain": "Estimate sebagai kata kerja berarti memperkirakan berdasarkan data. Estimation adalah kata bendanya dan tidak bisa menjadi predikat sesudah experts."
+   },
+   {
+    "q": "Indonesia ___ coffee to many countries.",
+    "options": [
+     "exports",
+     "exporter",
+     "exported yesterday only",
+     "exportation"
+    ],
+    "answer": 0,
+    "explain": "Exports adalah kata kerja bentuk s untuk subjek tunggal Indonesia. Exporter adalah orang atau perusahaan pengekspor, bukan tindakannya."
+   },
+   {
+    "q": "The school needs more ___ to repair the library.",
+    "options": [
+     "funding is only",
+     "finances are",
+     "finance is",
+     "funds"
+    ],
+    "answer": 3,
+    "explain": "Funds berarti dana yang tersedia, cocok sebagai objek needs. Finance adalah bidang keuangan secara umum, bukan sejumlah dana tertentu."
+   },
+   {
+    "q": "Use this ___ to calculate the area of a circle.",
+    "options": [
+     "formulate",
+     "formula",
+     "formation",
+     "formal"
+    ],
+    "answer": 1,
+    "explain": "Formula adalah rumus untuk menghitung. Formulate adalah kata kerja merumuskan, dan formal berarti resmi."
+   },
+   {
+    "q": "The main ___ of the heart is to pump blood.",
+    "options": [
+     "function",
+     "functioning is",
+     "functionally",
+     "functional"
+    ],
+    "answer": 0,
+    "explain": "Function sebagai kata benda berarti fungsi atau tugas utama. Functional adalah kata sifat yang berarti berfungsi dengan baik."
+   },
+   {
+    "q": "Can you ___ the main idea of the paragraph?",
+    "options": [
+     "identity",
+     "identification",
+     "identical",
+     "identify"
+    ],
+    "answer": 3,
+    "explain": "Identify berarti mengenali atau menentukan sesuatu. Identity adalah identitas dan identical berarti sama persis."
+   },
+   {
+    "q": "His monthly ___ is enough to support his family.",
+    "options": [
+     "incoming",
+     "incomes are",
+     "outcome",
+     "income"
+    ],
+    "answer": 3,
+    "explain": "Income adalah penghasilan yang diterima. Outcome adalah hasil akhir suatu proses, bukan uang yang diterima."
+   },
+   {
+    "q": "How do you ___ these results?",
+    "options": [
+     "interpretation",
+     "interpretive only",
+     "interpret",
+     "interpreter"
+    ],
+    "answer": 2,
+    "explain": "Interpret berarti menafsirkan makna hasil. Interpreter adalah orang penerjemah lisan, dan interpretation adalah kata benda penafsiran."
+   },
+   {
+    "q": "The price of rice has risen by ten ___.",
+    "options": [
+     "percentage is",
+     "percentages",
+     "percent",
+     "percents"
+    ],
+    "answer": 2,
+    "explain": "Sesudah angka ten dipakai percent, bukan percents. Percentage dipakai tanpa angka pasti di depannya, misalnya a high percentage."
+   },
+   {
+    "q": "During this ___, the city grew rapidly.",
+    "options": [
+     "period",
+     "periodically",
+     "periodic",
+     "periods is"
+    ],
+    "answer": 0,
+    "explain": "Period adalah kata benda periode waktu. Periodic adalah kata sifat yang berarti berkala atau periodik."
+   },
+   {
+    "q": "The government changed its ___ on imported food.",
+    "options": [
+     "policeman",
+     "police",
+     "politics is",
+     "policy"
+    ],
+    "answer": 3,
+    "explain": "Policy adalah kebijakan pemerintah. Police adalah kepolisian, mirip bunyinya tetapi maknanya jauh berbeda."
+   },
+   {
+    "q": "Honesty is a basic ___ of good research.",
+    "options": [
+     "principle",
+     "principal",
+     "prince",
+     "principally"
+    ],
+    "answer": 0,
+    "explain": "Principle adalah prinsip atau asas. Principal berarti utama atau kepala sekolah, ejaannya mirip tetapi maknanya berbeda."
+   },
+   {
+    "q": "After the break, we will ___ with the discussion.",
+    "options": [
+     "procedure only",
+     "proceeds is",
+     "procession",
+     "proceed"
+    ],
+    "answer": 3,
+    "explain": "Proceed berarti melanjutkan, cocok sesudah will. Procedure adalah tata cara, bukan tindakan melanjutkan."
+   },
+   {
+    "q": "The temperature ___ from 20 to 30 degrees.",
+    "options": [
+     "ranging is",
+     "ranges yesterday",
+     "ranged",
+     "range"
+    ],
+    "answer": 2,
+    "explain": "Ranged from ... to ... berarti berkisar dari ... sampai ..., bentuk lampau karena konteksnya sudah lewat. Range saja adalah bentuk dasar atau kata benda kisaran."
+   },
+   {
+    "q": "The company must ___ its waste safely.",
+    "options": [
+     "regular",
+     "regulate",
+     "regulation",
+     "regularly"
+    ],
+    "answer": 1,
+    "explain": "Regulate berarti mengatur atau mengendalikan sesuai aturan. Regular berarti biasa atau teratur, bukan mengendalikan."
+   },
+   {
+    "q": "The two studies reached ___ conclusions.",
+    "options": [
+     "similar",
+     "similarly",
+     "similarity is",
+     "same as than"
+    ],
+    "answer": 0,
+    "explain": "Similar adalah kata sifat yang menerangkan conclusions. Similarity adalah kata benda kemiripan, jadi tidak bisa menerangkan kata benda lain di posisi itu."
+   },
+   {
+    "q": "What is the main ___ of energy in this village?",
+    "options": [
+     "sourcing",
+     "source",
+     "sauce",
+     "resource only"
+    ],
+    "answer": 1,
+    "explain": "Source adalah sumber asal sesuatu. Sauce adalah saus makanan, bunyinya mirip tetapi maknanya berbeda, dan resource lebih berarti sumber daya yang dimanfaatkan."
+   },
+   {
+    "q": "Please give a ___ example, not a general statement.",
+    "options": [
+     "specification",
+     "specially",
+     "specific",
+     "specify"
+    ],
+    "answer": 2,
+    "explain": "Specific berarti khusus dan jelas rinciannya, lawan dari general. Specify adalah kata kerja menyebutkan secara rinci."
+   },
+   {
+    "q": "The ___ of the building is made of steel.",
+    "options": [
+     "structure",
+     "structurally",
+     "structured is",
+     "structural"
+    ],
+    "answer": 0,
+    "explain": "Structure adalah kata benda struktur atau rangka bangunan. Structural adalah kata sifat yang berarti berkaitan dengan struktur."
+   },
+   {
+    "q": "Prices ___ depending on the season.",
+    "options": [
+     "vary",
+     "various",
+     "variation is",
+     "variety"
+    ],
+    "answer": 0,
+    "explain": "Vary berarti berubah-ubah atau berbeda-beda, cocok untuk subjek jamak prices. Various adalah kata sifat bermacam-macam."
+   },
+   {
+    "q": "She worked hard to ___ her goal.",
+    "options": [
+     "achiever",
+     "achieved yesterday only",
+     "achieve",
+     "achievement"
+    ],
+    "answer": 2,
+    "explain": "Achieve berarti mencapai tujuan, dipakai sesudah to. Achievement adalah kata benda pencapaian."
+   },
+   {
+    "q": "The library will ___ new computers this year.",
+    "options": [
+     "acquired yesterday only",
+     "acquires is",
+     "acquire",
+     "acquisition"
+    ],
+    "answer": 2,
+    "explain": "Acquire berarti memperoleh atau mendapatkan, sesudah will memakai bentuk dasar. Acquisition adalah kata benda perolehan."
+   },
+   {
+    "q": "Smoking can ___ your health.",
+    "options": [
+     "affectation",
+     "effect",
+     "affect",
+     "effective"
+    ],
+    "answer": 2,
+    "explain": "Affect adalah kata kerja memengaruhi. Effect biasanya kata benda akibat, jadi smoking can effect your health adalah pemakaian yang keliru."
+   },
+   {
+    "q": "Choose the most ___ answer for the situation.",
+    "options": [
+     "appropriate",
+     "appropriate is",
+     "appropriately",
+     "appropriation"
+    ],
+    "answer": 0,
+    "explain": "Appropriate berarti tepat atau sesuai, menerangkan answer. Appropriately adalah kata keterangan, tidak bisa menerangkan kata benda."
+   },
+   {
+    "q": "Cost is only one ___ of the problem.",
+    "options": [
+     "aspect",
+     "aspects are",
+     "aspected",
+     "aspect is"
+    ],
+    "answer": 0,
+    "explain": "Aspect berarti aspek atau sisi suatu masalah. Sesudah one dipakai kata benda tunggal aspect."
+   },
+   {
+    "q": "The data ___ that the method works.",
+    "options": [
+     "suggest",
+     "suggests is",
+     "suggestive",
+     "suggestion"
+    ],
+    "answer": 0,
+    "explain": "Subjek data dalam gaya akademik diperlakukan jamak sehingga memakai suggest. Suggestion adalah kata benda saran."
+   },
+   {
+    "q": "The results were ___ with earlier findings.",
+    "options": [
+     "consist",
+     "consistent",
+     "consistency",
+     "consistently is"
+    ],
+    "answer": 1,
+    "explain": "Consistent with berarti sejalan atau konsisten dengan. Consist adalah kata kerja yang berpasangan dengan of, bukan with."
+   },
+   {
+    "q": "The author ___ evidence from three countries.",
+    "options": [
+     "citation",
+     "cites",
+     "cited yesterday only",
+     "cite"
+    ],
+    "answer": 1,
+    "explain": "Cites berarti mengutip sebagai bukti, bentuk s untuk subjek tunggal the author. Citation adalah kata benda kutipan."
+   },
+   {
+    "q": "The report gives a ___ explanation of the process.",
+    "options": [
+     "clarify",
+     "clearly",
+     "clarity is",
+     "clear"
+    ],
+    "answer": 3,
+    "explain": "Clear adalah kata sifat yang menerangkan explanation. Clarify adalah kata kerja menjelaskan, dan clarity adalah kata benda kejelasan."
+   },
+   {
+    "q": "The two events ___ at the same time.",
+    "options": [
+     "coincidence",
+     "coincides is",
+     "coincide",
+     "coincident only"
+    ],
+    "answer": 2,
+    "explain": "Coincide berarti terjadi bersamaan, subjek jamak events memakai bentuk dasar. Coincidence adalah kata benda kebetulan."
+   },
+   {
+    "q": "The new bridge will ___ the two islands.",
+    "options": [
+     "connects is",
+     "connection",
+     "connected yesterday only",
+     "connect"
+    ],
+    "answer": 3,
+    "explain": "Connect berarti menghubungkan, sesudah will memakai bentuk dasar. Connection adalah kata benda hubungan atau sambungan."
+   },
+   {
+    "q": "The team will ___ a survey next month.",
+    "options": [
+     "conductor",
+     "conduct",
+     "conducts is",
+     "conducted yesterday only"
+    ],
+    "answer": 1,
+    "explain": "Conduct a survey berarti melakukan survei, kolokasi akademik yang baku. Conductor adalah kondektur atau dirigen."
+   },
+   {
+    "q": "The new drug may ___ serious side effects.",
+    "options": [
+     "caused yesterday only",
+     "cause",
+     "causation",
+     "because"
+    ],
+    "answer": 1,
+    "explain": "Cause berarti menyebabkan, sesudah may memakai bentuk dasar. Because adalah kata penghubung karena, bukan kata kerja."
+   },
+   {
+    "q": "Students ___ most of the campus population.",
+    "options": [
+     "constitutional",
+     "constitutes is",
+     "constitute",
+     "constitution"
+    ],
+    "answer": 2,
+    "explain": "Constitute berarti membentuk atau merupakan bagian terbesar, subjek jamak students memakai constitute. Constitution adalah undang-undang dasar."
+   },
+   {
+    "q": "The city wants to ___ air pollution.",
+    "options": [
+     "reduction",
+     "reducer",
+     "reduce",
+     "reduced yesterday only"
+    ],
+    "answer": 2,
+    "explain": "Reduce berarti mengurangi, sesudah to memakai bentuk dasar. Reduction adalah kata benda pengurangan."
+   },
+   {
+    "q": "The findings ___ the earlier theory.",
+    "options": [
+     "support",
+     "supportive",
+     "supporter",
+     "supports is"
+    ],
+    "answer": 0,
+    "explain": "Support berarti mendukung, subjek jamak findings memakai bentuk dasar. Supportive adalah kata sifat yang berarti bersifat mendukung."
+   },
+   {
+    "q": "The temperature dropped ___ during the night.",
+    "options": [
+     "significant",
+     "significance",
+     "significantly",
+     "signify"
+    ],
+    "answer": 2,
+    "explain": "Significantly adalah kata keterangan yang menerangkan dropped. Significant adalah kata sifat, tidak bisa menerangkan kata kerja."
+   },
+   {
+    "q": "The study focuses ___ young children.",
+    "options": [
+     "in",
+     "for",
+     "at",
+     "on"
+    ],
+    "answer": 3,
+    "explain": "Focus on adalah pasangan tetap yang berarti berfokus pada. Focus in atau focus at bukan kolokasi yang baku dalam makna ini."
+   },
+   {
+    "q": "The results are ___ in Table 2.",
+    "options": [
+     "presentation",
+     "presented",
+     "present",
+     "presently"
+    ],
+    "answer": 1,
+    "explain": "Are presented adalah bentuk pasif yang berarti disajikan. Presently berarti sebentar lagi atau saat ini, bukan disajikan."
+   },
+   {
+    "q": "Further discussion is ___ before we decide.",
+    "options": [
+     "requirement",
+     "required",
+     "requiring is",
+     "require"
+    ],
+    "answer": 1,
+    "explain": "Is required berarti diperlukan, bentuk pasif dari require. Requirement adalah kata benda persyaratan."
+   },
+   {
+    "q": "The method is widely ___ in schools.",
+    "options": [
+     "use",
+     "useful",
+     "using is",
+     "used"
+    ],
+    "answer": 3,
+    "explain": "Is used adalah pasif yang berarti digunakan. Useful berarti berguna, maknanya berbeda dari digunakan."
+   },
+   {
+    "q": "The two groups differ ___ age.",
+    "options": [
+     "in",
+     "on",
+     "at",
+     "with"
+    ],
+    "answer": 0,
+    "explain": "Differ in berarti berbeda dalam hal tertentu, misalnya differ in age. Differ with berarti tidak setuju dengan seseorang."
+   },
+   {
+    "q": "The experiment was expensive. ___, the team decided to continue it.",
+    "options": [
+     "Therefore",
+     "For example",
+     "In addition",
+     "Nevertheless"
+    ],
+    "answer": 3,
+    "explain": "Nevertheless berarti meskipun demikian dan menunjukkan pertentangan dengan kalimat sebelumnya. Therefore berbeda karena menunjukkan akibat, bukan pertentangan."
+   },
+   {
+    "q": "The river dried up. ___, farmers could not plant rice.",
+    "options": [
+     "Nevertheless",
+     "Similarly",
+     "In contrast",
+     "Consequently"
+    ],
+    "answer": 3,
+    "explain": "Consequently berarti akibatnya, cocok karena petani tidak bisa menanam adalah akibat sungai kering. Nevertheless justru menandai pertentangan, bukan akibat."
+   },
+   {
+    "q": "The program saves time. ___, it reduces costs.",
+    "options": [
+     "However",
+     "Otherwise",
+     "Furthermore",
+     "Instead"
+    ],
+    "answer": 2,
+    "explain": "Furthermore berarti selain itu dan menambah keunggulan lain yang searah. However berbeda karena membalik arah gagasan menjadi pertentangan."
+   },
+   {
+    "q": "The north is wet. ___, the south is very dry.",
+    "options": [
+     "In contrast",
+     "As a result",
+     "For instance",
+     "Likewise"
+    ],
+    "answer": 0,
+    "explain": "In contrast berarti sebaliknya dan dipakai untuk membandingkan dua keadaan yang berlawanan. Likewise justru berarti sama halnya, jadi arahnya terbalik."
+   },
+   {
+    "q": "___ the rain, the fieldwork continued.",
+    "options": [
+     "Although",
+     "Despite",
+     "Because",
+     "Unless"
+    ],
+    "answer": 1,
+    "explain": "Despite diikuti frasa benda the rain dan berarti meskipun. Although maknanya mirip, tetapi harus diikuti klausa lengkap dengan subjek dan kata kerja."
+   },
+   {
+    "q": "City rents are high, ___ village rents are much lower.",
+    "options": [
+     "whereas",
+     "therefore",
+     "for example",
+     "moreover"
+    ],
+    "answer": 0,
+    "explain": "Whereas berarti sedangkan dan membandingkan dua keadaan yang berlawanan dalam satu kalimat. Moreover hanya menambah informasi searah, bukan membandingkan."
+   },
+   {
+    "q": "In 'The road was closed; thus, buses took another route,' thus is closest in meaning to ___.",
+    "options": [
+     "therefore",
+     "however",
+     "meanwhile",
+     "otherwise"
+    ],
+    "answer": 0,
+    "explain": "Thus berarti jadi atau oleh karena itu, sama dengan therefore. However berbeda karena menandai pertentangan, bukan kesimpulan akibat."
+   },
+   {
+    "q": "Before the experiment, the scientist formed a ___ about why plants grow faster in sunlight.",
+    "options": [
+     "conclusion",
+     "hypothesis",
+     "summary",
+     "bibliography"
+    ],
+    "answer": 1,
+    "explain": "Hypothesis adalah dugaan awal yang akan diuji lewat percobaan. Conclusion berbeda karena merupakan kesimpulan akhir sesudah data terkumpul."
+   },
+   {
+    "q": "In the study, temperature was the only ___ that changed.",
+    "options": [
+     "constant",
+     "sample",
+     "chapter",
+     "variable"
+    ],
+    "answer": 3,
+    "explain": "Variable adalah variabel, yaitu hal yang berubah atau diubah dalam penelitian. Constant adalah kebalikannya, yaitu hal yang dijaga tetap."
+   },
+   {
+    "q": "The researchers interviewed a ___ of 200 students from the whole university.",
+    "options": [
+     "population",
+     "percentage",
+     "variable",
+     "sample"
+    ],
+    "answer": 3,
+    "explain": "Sample adalah sampel, yaitu sebagian kecil yang mewakili keseluruhan. Population berbeda karena berarti seluruh anggota kelompok yang diteliti."
+   },
+   {
+    "q": "All ___ in the survey answered ten questions.",
+    "options": [
+     "observations",
+     "variables",
+     "conclusions",
+     "participants"
+    ],
+    "answer": 3,
+    "explain": "Participants adalah peserta atau orang yang ikut serta dalam survei. Observations adalah hasil pengamatan, bukan orang yang menjawab."
+   },
+   {
+    "q": "Careful ___ of the birds showed that they returned each spring.",
+    "options": [
+     "imagination",
+     "prediction",
+     "observation",
+     "opinion"
+    ],
+    "answer": 2,
+    "explain": "Observation berarti pengamatan langsung yang cermat terhadap sesuatu. Prediction berbeda karena berupa perkiraan tentang masa depan, bukan hasil mengamati."
+   },
+   {
+    "q": "From these results, we can ___ a conclusion.",
+    "options": [
+     "paint",
+     "pull",
+     "carry",
+     "draw"
+    ],
+    "answer": 3,
+    "explain": "Draw a conclusion adalah pasangan kata baku yang berarti menarik kesimpulan. Paint dan pull tidak berpasangan dengan conclusion dalam makna ini."
+   },
+   {
+    "q": "At the end, the writer ___ the main points in one paragraph.",
+    "options": [
+     "copies",
+     "translates",
+     "summarizes",
+     "memorizes"
+    ],
+    "answer": 2,
+    "explain": "Summarize berarti meringkas poin utama menjadi lebih singkat. Copy berbeda karena menyalin persis tanpa memadatkan isi."
+   },
+   {
+    "q": "The essay ___ life in the city with life in the village.",
+    "options": [
+     "confuses",
+     "contains",
+     "completes",
+     "compares"
+    ],
+    "answer": 3,
+    "explain": "Compare something with something berarti membandingkan dua hal. Confuse berarti membingungkan, jadi tidak menunjukkan perbandingan yang disengaja."
+   },
+   {
+    "q": "The first paragraph gives a clear ___ of the term.",
+    "options": [
+     "opinion",
+     "question",
+     "definition",
+     "title"
+    ],
+    "answer": 2,
+    "explain": "Definition adalah pengertian resmi suatu istilah. Opinion berbeda karena berisi pendapat pribadi, bukan batas makna istilah."
+   },
+   {
+    "q": "Scientists ___ animals into groups according to their features.",
+    "options": [
+     "classify",
+     "memorize",
+     "count",
+     "feed"
+    ],
+    "answer": 0,
+    "explain": "Classify into groups berarti mengelompokkan menurut ciri tertentu. Count hanya menghitung jumlah, tanpa membuat kelompok."
+   },
+   {
+    "q": "Fruit is one ___ of food.",
+    "options": [
+     "quantity",
+     "quality",
+     "category",
+     "question"
+    ],
+    "answer": 2,
+    "explain": "Category berarti golongan atau kategori, dan buah adalah salah satu golongan makanan. Quantity berbeda karena berarti jumlah, bukan golongan."
+   },
+   {
+    "q": "A key ___ of mammals is that they feed their young with milk.",
+    "options": [
+     "problem",
+     "example",
+     "purpose",
+     "characteristic"
+    ],
+    "answer": 3,
+    "explain": "Characteristic adalah ciri khas yang membedakan suatu kelompok. Example hanya contoh, bukan ciri yang dimiliki kelompok itu."
+   },
+   {
+    "q": "More than half of the students, in fact a clear ___, use public transport.",
+    "options": [
+     "minority",
+     "majority",
+     "none",
+     "each"
+    ],
+    "answer": 1,
+    "explain": "Majority berarti mayoritas, yaitu lebih dari separuh. Minority adalah kebalikannya, yaitu kelompok yang jumlahnya lebih kecil."
+   },
+   {
+    "q": "A large ___ of the budget is spent on books.",
+    "options": [
+     "distance",
+     "temperature",
+     "opinion",
+     "proportion"
+    ],
+    "answer": 3,
+    "explain": "Proportion berarti bagian atau proporsi dari keseluruhan, dalam hal ini dari anggaran. Distance berarti jarak dan tidak berkaitan dengan pembagian anggaran."
+   },
+   {
+    "q": "The ___ of teachers to students is one to twenty.",
+    "options": [
+     "ratio",
+     "average",
+     "total",
+     "percent"
+    ],
+    "answer": 0,
+    "explain": "Ratio adalah perbandingan dua jumlah, misalnya satu guru berbanding dua puluh siswa. Average berbeda karena berarti nilai rata-rata, bukan perbandingan dua kelompok."
+   },
+   {
+    "q": "___ average, students read for thirty minutes a day.",
+    "options": [
+     "In",
+     "By",
+     "On",
+     "At"
+    ],
+    "answer": 2,
+    "explain": "On average adalah pasangan tetap yang berarti rata-rata. In average dan at average bukan bentuk yang baku dalam bahasa akademik."
+   },
+   {
+    "q": "Sales began to ___ after prices rose sharply.",
+    "options": [
+     "increase",
+     "improve",
+     "decline",
+     "expand"
+    ],
+    "answer": 2,
+    "explain": "Decline berarti menurun, cocok untuk penjualan sesudah harga naik tajam. Increase adalah kebalikannya, yaitu naik atau bertambah."
+   },
+   {
+    "q": "The university plans to ___ its library to hold more books.",
+    "options": [
+     "shrink",
+     "empty",
+     "paint",
+     "expand"
+    ],
+    "answer": 3,
+    "explain": "Expand berarti memperluas, sesuai tujuan menampung lebih banyak buku. Shrink justru berarti menyusut atau mengecil."
+   },
+   {
+    "q": "Regular exercise helps people ___ a healthy weight.",
+    "options": [
+     "lose",
+     "change",
+     "measure",
+     "maintain"
+    ],
+    "answer": 3,
+    "explain": "Maintain berarti menjaga agar tetap, dalam hal ini menjaga berat badan tetap sehat. Measure hanya mengukur, bukan menjaga keadaan."
+   },
+   {
+    "q": "The school was ___ in 1960.",
+    "options": [
+     "established",
+     "visited",
+     "closed",
+     "repaired"
+    ],
+    "answer": 0,
+    "explain": "Established berarti didirikan, cocok dengan keterangan tahun pendirian sekolah. Closed berarti ditutup, maknanya berlawanan dengan awal berdirinya sekolah."
+   },
+   {
+    "q": "The experiment ___ that heat expands metal.",
+    "options": [
+     "doubts",
+     "demonstrates",
+     "forgets",
+     "questions"
+    ],
+    "answer": 1,
+    "explain": "Demonstrate berarti menunjukkan atau membuktikan dengan jelas lewat percobaan. Doubt berarti meragukan, jadi tidak menyatakan bukti yang ditunjukkan."
+   },
+   {
+    "q": "This example ___ the main idea clearly.",
+    "options": [
+     "illustrates",
+     "hides",
+     "replaces",
+     "delays"
+    ],
+    "answer": 0,
+    "explain": "Illustrate berarti menggambarkan atau menjelaskan gagasan lewat contoh. Hide berarti menyembunyikan, berlawanan dengan membuat gagasan menjadi jelas."
+   },
+   {
+    "q": "In her talk, the speaker ___ the importance of clean water.",
+    "options": [
+     "questions",
+     "removes",
+     "emphasizes",
+     "forgets"
+    ],
+    "answer": 2,
+    "explain": "Emphasize berarti menekankan sesuatu agar dianggap penting. Question berarti mempertanyakan, bukan memberi penekanan."
+   },
+   {
+    "q": "The writer presents a strong ___ for protecting forests.",
+    "options": [
+     "argument",
+     "question",
+     "description",
+     "example"
+    ],
+    "answer": 0,
+    "explain": "Argument for something berarti alasan atau argumen yang mendukung sesuatu. Description hanya memaparkan keadaan, tanpa membela suatu sikap."
+   },
+   {
+    "q": "The company ___ that its product saves energy, but offers no proof.",
+    "options": [
+     "claims",
+     "proves",
+     "admits",
+     "denies"
+    ],
+    "answer": 0,
+    "explain": "Claim berarti mengklaim sesuatu yang belum tentu terbukti. Prove berbeda karena berarti membuktikan, padahal kalimat menyebut tidak ada bukti."
+   },
+   {
+    "q": "From a historical ___, the event was a turning point.",
+    "options": [
+     "direction",
+     "perspective",
+     "location",
+     "memory"
+    ],
+    "answer": 1,
+    "explain": "Perspective berarti sudut pandang, dalam hal ini sudut pandang sejarah. Location hanya menunjukkan tempat, bukan cara memandang peristiwa."
+   },
+   {
+    "q": "A good report should be ___ and based only on facts.",
+    "options": [
+     "subjective",
+     "objective",
+     "personal",
+     "emotional"
+    ],
+    "answer": 1,
+    "explain": "Objective berarti objektif atau tidak memihak dan berdasar fakta. Subjective adalah kebalikannya, yaitu dipengaruhi pendapat pribadi."
+   },
+   {
+    "q": "We need ___ data that we can trust.",
+    "options": [
+     "doubtful",
+     "reliable",
+     "temporary",
+     "expensive"
+    ],
+    "answer": 1,
+    "explain": "Reliable berarti dapat dipercaya atau diandalkan. Doubtful justru berarti meragukan, berlawanan dengan data yang bisa dipercaya."
+   },
+   {
+    "q": "The test is ___ because it measures what it is meant to measure.",
+    "options": [
+     "valid",
+     "popular",
+     "difficult",
+     "long"
+    ],
+    "answer": 0,
+    "explain": "Valid berarti sahih, yaitu alat ukur benar-benar mengukur hal yang dimaksud. Popular hanya berarti disukai banyak orang, bukan sahih."
+   },
+   {
+    "q": "The map is ___; every road is in the correct place.",
+    "options": [
+     "approximate",
+     "accurate",
+     "simple",
+     "colorful"
+    ],
+    "answer": 1,
+    "explain": "Accurate berarti tepat dan bebas dari kesalahan. Approximate berbeda karena berarti kira-kira, tidak persis tepat."
+   },
+   {
+    "q": "In 'The journey takes approximately two hours,' approximately is closest in meaning to ___.",
+    "options": [
+     "exactly",
+     "about",
+     "at least",
+     "more than"
+    ],
+    "answer": 1,
+    "explain": "Approximately berarti kira-kira, sama dengan about. Exactly adalah kebalikannya karena berarti tepat persis."
+   },
+   {
+    "q": "Older students ___ to read more independently.",
+    "options": [
+     "tendency",
+     "tends is",
+     "tending",
+     "tend"
+    ],
+    "answer": 3,
+    "explain": "Tend to berarti cenderung, dan subjek jamak students memakai tend tanpa s. Tendency adalah kata benda kecenderungan, jadi tidak bisa menjadi predikat di sini."
+   },
+   {
+    "q": "It is ___ that prices will rise next year.",
+    "options": [
+     "surely",
+     "definitely",
+     "probably",
+     "likely"
+    ],
+    "answer": 3,
+    "explain": "Likely adalah kata sifat yang berarti mungkin terjadi, cocok dalam pola it is likely that. Probably adalah kata keterangan, jadi tidak bisa mengikuti it is dalam pola ini."
+   },
+   {
+    "q": "The young athlete has great ___ to become a champion.",
+    "options": [
+     "permission",
+     "habit",
+     "potential",
+     "memory"
+    ],
+    "answer": 2,
+    "explain": "Potential berarti potensi atau kemampuan yang belum terwujud sepenuhnya. Permission berarti izin, bukan kemampuan yang bisa berkembang."
+   },
+   {
+    "q": "This machine is capable ___ producing 100 bottles an hour.",
+    "options": [
+     "of",
+     "to",
+     "for",
+     "at"
+    ],
+    "answer": 0,
+    "explain": "Capable of adalah pasangan tetap yang diikuti kata kerja bentuk ing. Able to maknanya mirip, tetapi capable tidak berpasangan dengan to."
+   },
+   {
+    "q": "Regular reading can ___ to better writing skills.",
+    "options": [
+     "result",
+     "contribute",
+     "depend",
+     "belong"
+    ],
+    "answer": 1,
+    "explain": "Contribute to berarti ikut menyumbang atau berperan menuju hasil yang lebih baik. Result berpasangan dengan in untuk akibat, bukan dengan to dalam makna ini."
+   },
+   {
+    "q": "Parents have a strong ___ on their children's habits.",
+    "options": [
+     "opinion",
+     "influence",
+     "advice",
+     "knowledge"
+    ],
+    "answer": 1,
+    "explain": "Influence on berarti pengaruh terhadap sesuatu. Opinion adalah pendapat, yang biasanya berpasangan dengan about, bukan on."
+   },
+   {
+    "q": "The drought had a serious ___ on farming.",
+    "options": [
+     "reason",
+     "impact",
+     "example",
+     "question"
+    ],
+    "answer": 1,
+    "explain": "Impact on berarti dampak terhadap sesuatu, dalam hal ini dampak kekeringan pada pertanian. Reason berarti alasan atau sebab, bukan akibat yang dirasakan."
+   },
+   {
+    "q": "One ___ of deforestation is the loss of animal homes.",
+    "options": [
+     "consequence",
+     "cause",
+     "solution",
+     "purpose"
+    ],
+    "answer": 0,
+    "explain": "Consequence berarti akibat yang timbul dari suatu perbuatan atau peristiwa. Cause adalah kebalikannya, yaitu sebab yang menimbulkan akibat."
+   },
+   {
+    "q": "The study has important ___ for how schools teach reading.",
+    "options": [
+     "examples",
+     "implications",
+     "questions",
+     "answers"
+    ],
+    "answer": 1,
+    "explain": "Implications for berarti makna atau tindak lanjut yang tersirat bagi suatu bidang. Examples hanya contoh, bukan petunjuk tindak lanjut dari hasil studi."
+   },
+   {
+    "q": "If the bus is full, an ___ is to take the train.",
+    "options": [
+     "alternative",
+     "example",
+     "problem",
+     "advantage"
+    ],
+    "answer": 0,
+    "explain": "Alternative berarti pilihan lain yang bisa diambil sebagai pengganti. Advantage berarti keuntungan, bukan pilihan pengganti."
+   },
+   {
+    "q": "The team used a new ___ to solve the problem step by step.",
+    "options": [
+     "strategy",
+     "accident",
+     "habit",
+     "opinion"
+    ],
+    "answer": 0,
+    "explain": "Strategy adalah rencana atau cara yang disusun untuk mencapai tujuan. Habit hanya kebiasaan, bukan rencana pemecahan masalah."
+   },
+   {
+    "q": "She learned a ___ for memorizing new words quickly.",
+    "options": [
+     "result",
+     "chapter",
+     "technique",
+     "sample"
+    ],
+    "answer": 2,
+    "explain": "Technique adalah teknik atau cara praktis melakukan sesuatu. Result adalah hasil akhir, bukan cara yang dipelajari."
+   },
+   {
+    "q": "Put the events in the correct ___, from first to last.",
+    "options": [
+     "size",
+     "sequence",
+     "color",
+     "place"
+    ],
+    "answer": 1,
+    "explain": "Sequence berarti urutan, cocok dengan petunjuk dari pertama sampai terakhir. Size berarti ukuran dan tidak menunjukkan urutan waktu."
+   },
+   {
+    "q": "___, the project seemed easy, but later it became difficult.",
+    "options": [
+     "Finally",
+     "Initially",
+     "Recently",
+     "Suddenly"
+    ],
+    "answer": 1,
+    "explain": "Initially berarti pada awalnya dan berlawanan dengan later dalam kalimat ini. Finally berarti akhirnya, jadi tidak cocok untuk keadaan awal."
+   },
+   {
+    "q": "After many attempts, she ___ succeeded.",
+    "options": [
+     "eventually",
+     "at first",
+     "never",
+     "hardly"
+    ],
+    "answer": 0,
+    "explain": "Eventually berarti akhirnya sesudah proses yang panjang. At first berarti pada mulanya, berlawanan dengan keberhasilan sesudah banyak percobaan."
+   },
+   {
+    "q": "The child's vocabulary grew ___ over several years.",
+    "options": [
+     "suddenly",
+     "immediately",
+     "briefly",
+     "gradually"
+    ],
+    "answer": 3,
+    "explain": "Gradually berarti sedikit demi sedikit atau bertahap selama bertahun-tahun. Suddenly justru berarti tiba-tiba dalam waktu singkat."
+   },
+   {
+    "q": "The ___ of population growth has slowed down.",
+    "options": [
+     "size",
+     "age",
+     "rate",
+     "name"
+    ],
+    "answer": 2,
+    "explain": "Rate of growth berarti laju atau kecepatan pertumbuhan. Size berarti ukuran, bukan kecepatan bertambahnya penduduk."
+   },
+   {
+    "q": "In 'He frequently visits the library,' frequently is closest in meaning to ___.",
+    "options": [
+     "rarely",
+     "often",
+     "recently",
+     "carefully"
+    ],
+    "answer": 1,
+    "explain": "Frequently berarti sering, sama dengan often. Rarely adalah kebalikannya, yaitu jarang."
+   },
+   {
+    "q": "Snow ___ falls in this tropical city.",
+    "options": [
+     "always",
+     "rarely",
+     "often",
+     "usually"
+    ],
+    "answer": 1,
+    "explain": "Rarely berarti jarang, cocok untuk salju di kota tropis. Usually berarti biasanya, yang tidak masuk akal untuk salju di daerah tropis."
+   },
+   {
+    "q": "A ___ day at the school begins at seven in the morning.",
+    "options": [
+     "typical",
+     "special",
+     "difficult",
+     "final"
+    ],
+    "answer": 0,
+    "explain": "Typical berarti khas atau seperti biasanya. Special berbeda karena berarti istimewa, bukan hari yang biasa."
+   },
+   {
+    "q": "The problem is ___ because it has many connected parts.",
+    "options": [
+     "simple",
+     "clear",
+     "complex",
+     "small"
+    ],
+    "answer": 2,
+    "explain": "Complex berarti rumit karena terdiri dari banyak bagian yang saling terhubung. Simple adalah kebalikannya, yaitu sederhana."
+   },
+   {
+    "q": "Water is ___ for all living things.",
+    "options": [
+     "optional",
+     "harmful",
+     "essential",
+     "rare"
+    ],
+    "answer": 2,
+    "explain": "Essential berarti sangat diperlukan dan tidak bisa ditinggalkan. Optional adalah kebalikannya, yaitu boleh dipilih atau tidak."
+   },
+   {
+    "q": "In 'Getting enough sleep is crucial for learning,' crucial is closest in meaning to ___.",
+    "options": [
+     "minor",
+     "usual",
+     "very important",
+     "difficult"
+    ],
+    "answer": 2,
+    "explain": "Crucial berarti sangat penting atau menentukan. Minor justru berarti kecil atau tidak penting."
+   },
+   {
+    "q": "Reading is a ___ skill for education.",
+    "options": [
+     "temporary",
+     "optional",
+     "recent",
+     "fundamental"
+    ],
+    "answer": 3,
+    "explain": "Fundamental berarti mendasar dan menjadi fondasi bagi hal lain. Optional berarti tidak wajib, berlawanan dengan keterampilan dasar."
+   },
+   {
+    "q": "The main, or ___, cause of the flood was heavy rain.",
+    "options": [
+     "secondary",
+     "unknown",
+     "primary",
+     "possible"
+    ],
+    "answer": 2,
+    "explain": "Primary berarti utama, sama dengan main dalam kalimat ini. Secondary berarti kedua atau kurang utama, jadi berlawanan makna."
+   },
+   {
+    "q": "___, the program was successful, despite a few problems.",
+    "options": [
+     "Overall",
+     "Firstly",
+     "For example",
+     "Meanwhile"
+    ],
+    "answer": 0,
+    "explain": "Overall berarti secara keseluruhan dan dipakai untuk kesimpulan umum. For example hanya memberi contoh, bukan menilai keseluruhan program."
+   },
+   {
+    "q": "___, older trees grow more slowly than young ones.",
+    "options": [
+     "Exactly",
+     "Rarely",
+     "Generally",
+     "Suddenly"
+    ],
+    "answer": 2,
+    "explain": "Generally berarti pada umumnya dan menandai pernyataan yang berlaku secara umum. Exactly berarti tepat persis, tidak cocok untuk kecenderungan umum."
+   },
+   {
+    "q": "The book is useful, ___ for beginners.",
+    "options": [
+     "particularly",
+     "rarely",
+     "hardly",
+     "never"
+    ],
+    "answer": 0,
+    "explain": "Particularly berarti terutama dan menyoroti kelompok yang paling terbantu. Rarely berarti jarang, jadi akan membalik makna kalimat."
+   },
+   {
+    "q": "This dictionary was made ___ for young learners.",
+    "options": [
+     "especially",
+     "specially",
+     "particularly",
+     "generally"
+    ],
+    "answer": 1,
+    "explain": "Specially berarti khusus dibuat untuk tujuan tertentu, dalam hal ini untuk pelajar muda. Especially berarti terutama dan menyoroti hal yang menonjol, bukan tujuan pembuatan."
+   },
+   {
+    "q": "Animals must ___ to changes in their environment.",
+    "options": [
+     "adopt",
+     "adept",
+     "adapt",
+     "admit"
+    ],
+    "answer": 2,
+    "explain": "Adapt to berarti menyesuaikan diri dengan perubahan lingkungan. Adopt berarti mengadopsi atau mengambil sesuatu, ejaannya mirip tetapi maknanya berbeda."
+   },
+   {
+    "q": "Students have free ___ to the library's online books.",
+    "options": [
+     "advice",
+     "attention",
+     "access",
+     "answer"
+    ],
+    "answer": 2,
+    "explain": "Access to berarti akses atau hak untuk menggunakan sesuatu. Advice berarti nasihat dan tidak berpasangan dengan to dalam makna ini."
+   },
+   {
+    "q": "The head teacher has the ___ to approve the school budget.",
+    "options": [
+     "authority",
+     "habit",
+     "interest",
+     "knowledge"
+    ],
+    "answer": 0,
+    "explain": "Authority berarti wewenang resmi untuk mengambil keputusan. Knowledge hanya pengetahuan, yang tidak memberi hak resmi untuk menyetujui anggaran."
+   },
+   {
+    "q": "The local ___ worked together to clean the river.",
+    "options": [
+     "climate",
+     "community",
+     "tradition",
+     "population"
+    ],
+    "answer": 1,
+    "explain": "Community berarti masyarakat atau komunitas setempat yang bisa bekerja sama. Population hanya jumlah penduduk, bukan kelompok yang bertindak bersama."
+   },
+   {
+    "q": "Dance is an important part of the country's ___ heritage.",
+    "options": [
+     "physical",
+     "medical",
+     "political",
+     "cultural"
+    ],
+    "answer": 3,
+    "explain": "Cultural heritage berarti warisan budaya, dan tarian adalah bagian dari budaya. Physical berarti jasmani, jadi tidak cocok menerangkan warisan tari."
+   },
+   {
+    "q": "It is a ___ in her family to eat together on Sundays.",
+    "options": [
+     "accident",
+     "problem",
+     "decision",
+     "tradition"
+    ],
+    "answer": 3,
+    "explain": "Tradition adalah kebiasaan yang diteruskan dalam keluarga atau masyarakat. Decision hanya keputusan sesaat, bukan kebiasaan yang diwariskan."
+   },
+   {
+    "q": "My grandparents' ___ grew up without smartphones.",
+    "options": [
+     "childhood",
+     "community",
+     "generation",
+     "tradition"
+    ],
+    "answer": 2,
+    "explain": "Generation berarti generasi atau angkatan orang yang hidup pada masa yang sama. Childhood berarti masa kecil seseorang, bukan kelompok angkatan."
+   },
+   {
+    "q": "___ areas usually have more traffic than rural areas.",
+    "options": [
+     "Rural",
+     "Coastal",
+     "Mountain",
+     "Urban"
+    ],
+    "answer": 3,
+    "explain": "Urban berarti perkotaan dan berlawanan langsung dengan rural yang berarti pedesaan. Coastal berarti pesisir, yang tidak selalu berarti perkotaan."
+   }
+  ]
+ }
+}

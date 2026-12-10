@@ -1,0 +1,1724 @@
+{
+ "id": "dasar-gerund-phrase",
+ "section": "Phrases",
+ "title": "Gerund Phrase",
+ "subtitle": "Verb-ing sebagai kata benda: subjek, objek, sesudah preposisi",
+ "minutes": 15,
+ "lesson": {
+  "intro": "Gerund adalah verb-ing yang berfungsi kata benda. Gerund phrase bisa menjadi subjek, objek, atau pelengkap preposisi.",
+  "points": [
+   {
+    "h": "Subjek",
+    "body": "Di awal kalimat gerund phrase menjadi subjek tunggal.",
+    "example": "Reading academic texts improves vocabulary. (Membaca teks akademik meningkatkan kosakata.)"
+   },
+   {
+    "h": "Objek kata kerja tertentu",
+    "body": "Enjoy, avoid, finish, mind, suggest, keep, practice, consider wajib gerund.",
+    "example": "She enjoys solving difficult problems. (Dia menikmati memecahkan soal sulit.)"
+   },
+   {
+    "h": "Sesudah preposisi",
+    "body": "Sesudah in, on, at, of, for, without, before, after selalu gerund.",
+    "example": "He left without saying goodbye. (Dia pergi tanpa berpamitan.)"
+   },
+   {
+    "h": "Gerund vs continuous",
+    "body": "Verb-ing sesudah be adalah continuous; gerund berfungsi benda dan bisa diganti it.",
+    "example": "Swimming is healthy. (Berenang itu sehat.)"
+   },
+   {
+    "h": "Pola tetap",
+    "body": "Be used to, look forward to, it is no use, have difficulty semuanya + gerund. To di sini preposisi.",
+    "example": "I look forward to meeting you. (Saya menantikan bertemu Anda.)"
+   }
+  ],
+  "tips": [
+   "Sesudah preposisi selalu verb-ing.",
+   "Enjoy, avoid, finish, mind, suggest wajib gerund.",
+   "Gerund subjek membuat kata kerja tunggal."
+  ],
+  "comparisons": [
+   {
+    "title": "Gerund vs infinitive sesudah kata kerja",
+    "left": "enjoys listening",
+    "right": "wants to listen",
+    "note": "Enjoy/avoid/finish/mind/suggest gerund; want/decide/hope to infinitive. Kata kerja utama mengunci bentuknya."
+   },
+   {
+    "title": "Gerund vs continuous",
+    "left": "Swimming is healthy. (subjek benda)",
+    "right": "She is swimming. (predikat sedang)",
+    "note": "Bisa diganti it berarti gerund. Didahului be sebagai predikat berarti continuous."
+   },
+   {
+    "title": "Sesudah preposisi",
+    "left": "good at solving / without saying",
+    "right": "good at solve / without to say",
+    "note": "Sesudah preposisi selalu gerund. Verb dasar/to infinitive di sana selalu salah."
+   },
+   {
+    "title": "To preposisi vs infinitive",
+    "left": "look forward to seeing",
+    "right": "want to see",
+    "note": "Look forward to/be used to: to preposisi + gerund. Mengira to selalu infinitive membuat salah."
+   }
+  ]
+ },
+ "test": {
+  "kind": "mcq",
+  "instructions": "Langsung soal: pilih jawaban paling tepat, bertingkat mudah ke sulit. Kunci dan penjelasan perbedaan tampil sesudah menjawab.",
+  "questions": [
+   {
+    "q": "Which is a gerund in: 'Swimming keeps you fit.'?",
+    "options": [
+     "keeps",
+     "Swimming",
+     "fit",
+     "you"
+    ],
+    "answer": 1,
+    "explain": "Swimming subjek berfungsi benda. Keeps adalah predikat."
+   },
+   {
+    "q": "'She enjoys ___ to music.'",
+    "options": [
+     "listen",
+     "to listen",
+     "listening",
+     "listens"
+    ],
+    "answer": 2,
+    "explain": "Enjoy wajib gerund listening. To listen pola want, bukan enjoy."
+   },
+   {
+    "q": "'He is good at ___ problems.'",
+    "options": [
+     "solving",
+     "solve",
+     "to solve",
+     "solves"
+    ],
+    "answer": 0,
+    "explain": "Sesudah preposisi at: solving. Verb dasar sesudah preposisi selalu salah."
+   },
+   {
+    "q": "Choose the correct sentence.",
+    "options": [
+     "Reading books are useful.",
+     "Read books is useful.",
+     "To reading books is useful.",
+     "Reading books is useful."
+    ],
+    "answer": 3,
+    "explain": "Gerund subjek tunggal: is. Are tertipu kata books."
+   },
+   {
+    "q": "'They avoided ___ the crowded road.'",
+    "options": [
+     "take",
+     "to take",
+     "taking",
+     "took"
+    ],
+    "answer": 2,
+    "explain": "Avoid wajib gerund taking. To take pola decide."
+   },
+   {
+    "q": "Which has a gerund phrase as object?",
+    "options": [
+     "She is running fast.",
+     "She finished writing the essay.",
+     "She runs every day.",
+     "She will run tomorrow."
+    ],
+    "answer": 1,
+    "explain": "Writing the essay objek finished. Is running adalah continuous."
+   },
+   {
+    "q": "'Thank you for ___ me.'",
+    "options": [
+     "help",
+     "to help",
+     "helps",
+     "helping"
+    ],
+    "answer": 3,
+    "explain": "Sesudah for: helping. To help tidak bisa sesudah preposisi."
+   },
+   {
+    "q": "'I do not mind ___ early.'",
+    "options": [
+     "waking up",
+     "wake up",
+     "to wake up",
+     "wakes up"
+    ],
+    "answer": 0,
+    "explain": "Mind wajib gerund waking up. To wake up pola want."
+   },
+   {
+    "q": "'___ a new language takes patience.'",
+    "options": [
+     "Learn",
+     "Learns",
+     "Learned",
+     "Learning"
+    ],
+    "answer": 3,
+    "explain": "Subjek memakai gerund Learning. Learn dasar tidak bisa jadi subjek begitu."
+   },
+   {
+    "q": "Which is correct?",
+    "options": [
+     "He suggested to leave early.",
+     "He suggested leaving early.",
+     "He suggested leave early.",
+     "He suggested leaves early."
+    ],
+    "answer": 1,
+    "explain": "Suggest + gerund leaving. To leave tertukar pola decide."
+   },
+   {
+    "q": "'She left without ___ a word.'",
+    "options": [
+     "saying",
+     "say",
+     "to say",
+     "says"
+    ],
+    "answer": 0,
+    "explain": "Without preposisi + saying. Say dasar salah sesudah preposisi."
+   },
+   {
+    "q": "'Keep ___ until you reach the bridge.'",
+    "options": [
+     "walk",
+     "to walk",
+     "walking",
+     "walks"
+    ],
+    "answer": 2,
+    "explain": "Keep + gerund walking. To walk pola want."
+   },
+   {
+    "q": "'His hobby is ___ stamps.'",
+    "options": [
+     "collect",
+     "collecting",
+     "to collects",
+     "collects"
+    ],
+    "answer": 1,
+    "explain": "Pelengkap is memakai gerund collecting. Collects adalah predikat orang ketiga."
+   },
+   {
+    "q": "Which verb-ing is continuous, not gerund?",
+    "options": [
+     "Cooking dinner takes time.",
+     "Cooking is her hobby.",
+     "He enjoys cooking.",
+     "She is cooking dinner."
+    ],
+    "answer": 3,
+    "explain": "Is cooking predikat continuous. Lainnya gerund benda."
+   },
+   {
+    "q": "'I am interested in ___ abroad.'",
+    "options": [
+     "studying",
+     "study",
+     "to study",
+     "studies"
+    ],
+    "answer": 0,
+    "explain": "Interested in + studying. In adalah preposisi."
+   },
+   {
+    "q": "'They finished ___ the house before noon.'",
+    "options": [
+     "paint",
+     "to paint",
+     "painting",
+     "paints"
+    ],
+    "answer": 2,
+    "explain": "Finish wajib painting. To paint pola plan."
+   },
+   {
+    "q": "'___ too much coffee can disturb your sleep.'",
+    "options": [
+     "Drink",
+     "Drinks",
+     "Drank",
+     "Drinking"
+    ],
+    "answer": 3,
+    "explain": "Gerund subjek Drinking. Drink perintah, bukan subjek."
+   },
+   {
+    "q": "Which is correct (case 2)?",
+    "options": [
+     "I look forward to see you.",
+     "I look forward to seeing you.",
+     "I look forward see you.",
+     "I look forward to sees you."
+    ],
+    "answer": 1,
+    "explain": "Look forward to + seeing, to di sini preposisi. To see mengira to infinitive."
+   },
+   {
+    "q": "'She has difficulty ___ the instructions.'",
+    "options": [
+     "understand",
+     "to understand",
+     "understanding",
+     "understands"
+    ],
+    "answer": 2,
+    "explain": "Have difficulty + understanding. Pola tetap gerund."
+   },
+   {
+    "q": "'Before ___ , check your answers.'",
+    "options": [
+     "submitting",
+     "submit",
+     "to submit",
+     "submits"
+    ],
+    "answer": 0,
+    "explain": "Before preposisi + submitting. To submit tidak sesudah preposisi."
+   },
+   {
+    "q": "'He admitted ___ the mistake.'",
+    "options": [
+     "make",
+     "making",
+     "to make",
+     "makes"
+    ],
+    "answer": 1,
+    "explain": "Admit + making. To make pola decide."
+   },
+   {
+    "q": "Which gerund phrase is the subject?",
+    "options": [
+     "She likes playing chess.",
+     "He is playing chess.",
+     "They stopped playing chess.",
+     "Playing chess improves concentration."
+    ],
+    "answer": 3,
+    "explain": "Playing chess di awal subjek. Lainnya objek atau continuous."
+   },
+   {
+    "q": "'It is no use ___ about the past.'",
+    "options": [
+     "worry",
+     "to worry",
+     "worrying",
+     "worries"
+    ],
+    "answer": 2,
+    "explain": "It is no use + worrying. Pola tetap gerund."
+   },
+   {
+    "q": "'We are used to ___ up early.'",
+    "options": [
+     "getting",
+     "get",
+     "to get",
+     "gets"
+    ],
+    "answer": 0,
+    "explain": "Be used to + getting, to preposisi. To get mengira infinitive."
+   },
+   {
+    "q": "'She practices ___ the piano every day.'",
+    "options": [
+     "play",
+     "playing",
+     "to play",
+     "plays"
+    ],
+    "answer": 1,
+    "explain": "Practice + playing. To play pola want."
+   },
+   {
+    "q": "She denied ___ the window.",
+    "options": [
+     "break",
+     "to break",
+     "breaking",
+     "broke"
+    ],
+    "answer": 2,
+    "explain": "Deny diikuti gerund karena kegiatannya diperlakukan sebagai hal yang disangkal. Bentuk to break tidak dipakai sesudah deny, berbeda dengan refuse yang memakai to infinitive."
+   },
+   {
+    "q": "He considered ___ to another city.",
+    "options": [
+     "moving",
+     "move",
+     "to move",
+     "moves"
+    ],
+    "answer": 0,
+    "explain": "Consider dalam arti mempertimbangkan diikuti gerund. To move terdengar seperti tujuan, padahal yang dibutuhkan adalah nama kegiatan yang dipertimbangkan."
+   },
+   {
+    "q": "They postponed ___ the meeting until Friday.",
+    "options": [
+     "hold",
+     "holding",
+     "to hold",
+     "holds"
+    ],
+    "answer": 1,
+    "explain": "Postpone diikuti gerund karena acara yang ditunda disebut sebagai kegiatan. Bentuk dasar hold tidak bisa menjadi objek sesudah postponed."
+   },
+   {
+    "q": "I cannot stand ___ in long queues.",
+    "options": [
+     "wait",
+     "to wait",
+     "waits",
+     "waiting"
+    ],
+    "answer": 3,
+    "explain": "Ungkapan cannot stand diikuti gerund untuk kegiatan yang tidak disukai. To wait tidak lazim sesudah stand dalam pola ini."
+   },
+   {
+    "q": "She imagined ___ on a quiet beach.",
+    "options": [
+     "lie",
+     "to lie",
+     "lying",
+     "lies"
+    ],
+    "answer": 2,
+    "explain": "Imagine diikuti gerund untuk membayangkan suatu kegiatan atau keadaan. Bentuk lie saja tidak cukup karena imagine membutuhkan bentuk -ing sebagai objek."
+   },
+   {
+    "q": "He risked ___ his job by speaking up.",
+    "options": [
+     "lose",
+     "to lose",
+     "loses",
+     "losing"
+    ],
+    "answer": 3,
+    "explain": "Risk diikuti gerund karena risikonya adalah kegiatan atau kejadian yang mungkin terjadi. To lose tidak dipakai sesudah risk."
+   },
+   {
+    "q": "We missed ___ the last train.",
+    "options": [
+     "catch",
+     "to catch",
+     "catches",
+     "catching"
+    ],
+    "answer": 3,
+    "explain": "Miss dalam arti gagal menaiki atau menghadiri diikuti gerund. Bentuk to catch mengubah pola dan tidak sesuai sesudah missed."
+   },
+   {
+    "q": "She quit ___ last year.",
+    "options": [
+     "smoke",
+     "to smoke",
+     "smoking",
+     "smokes"
+    ],
+    "answer": 2,
+    "explain": "Quit diikuti gerund untuk kegiatan yang dihentikan. To smoke memberi kesan tujuan, bukan kegiatan yang ditinggalkan."
+   },
+   {
+    "q": "He mentioned ___ you at the office.",
+    "options": [
+     "seeing",
+     "see",
+     "to see",
+     "sees"
+    ],
+    "answer": 0,
+    "explain": "Mention diikuti gerund bila menyebut kejadian yang sudah terjadi. Bentuk to see tidak dipakai sebagai objek mention."
+   },
+   {
+    "q": "The job involves ___ with children.",
+    "options": [
+     "work",
+     "to work",
+     "works",
+     "working"
+    ],
+    "answer": 3,
+    "explain": "Involve diikuti gerund karena kegiatannya adalah bagian dari pekerjaan. Bentuk work saja tidak bisa mengikuti involves."
+   },
+   {
+    "q": "She delayed ___ the report.",
+    "options": [
+     "send",
+     "to send",
+     "sending",
+     "sends"
+    ],
+    "answer": 2,
+    "explain": "Delay diikuti gerund untuk kegiatan yang ditunda. To send tidak sesuai karena delay bukan kata kerja tujuan."
+   },
+   {
+    "q": "He recalled ___ the letter before.",
+    "options": [
+     "read",
+     "reading",
+     "to read",
+     "reads"
+    ],
+    "answer": 1,
+    "explain": "Recall diikuti gerund untuk mengingat kejadian lampau. To read menunjuk rencana, bukan ingatan tentang kegiatan yang sudah terjadi."
+   },
+   {
+    "q": "They discussed ___ a new bridge.",
+    "options": [
+     "building",
+     "build",
+     "to build",
+     "builds"
+    ],
+    "answer": 0,
+    "explain": "Discuss diikuti gerund atau kata benda, bukan to infinitive. Building menyebut kegiatan yang dibicarakan."
+   },
+   {
+    "q": "I appreciate your ___ me with the move.",
+    "options": [
+     "help",
+     "helping",
+     "to help",
+     "helps"
+    ],
+    "answer": 1,
+    "explain": "Sesudah kata kepemilikan your, gerund helping berfungsi seperti kata benda. Bentuk help tidak cocok dalam posisi objek appreciate your."
+   },
+   {
+    "q": "She does not mind my ___ late.",
+    "options": [
+     "arrive",
+     "to arrive",
+     "arrives",
+     "arriving"
+    ],
+    "answer": 3,
+    "explain": "Mind dapat diikuti possessive dan gerund untuk kegiatan orang lain. My arriving berarti kedatangan saya, sedangkan my arrive tidak gramatikal."
+   },
+   {
+    "q": "No ___ in this area.",
+    "options": [
+     "park",
+     "to park",
+     "parking",
+     "parks"
+    ],
+    "answer": 2,
+    "explain": "Larangan singkat memakai No ditambah gerund, seperti No smoking. Bentuk park saja adalah kata kerja perintah, bukan nama kegiatan."
+   },
+   {
+    "q": "There is no ___ that he is talented.",
+    "options": [
+     "deny",
+     "to deny",
+     "denies",
+     "denying"
+    ],
+    "answer": 3,
+    "explain": "Ungkapan there is no denying memakai gerund sesudah no. To deny tidak mengikuti pola tetap ini."
+   },
+   {
+    "q": "He is accustomed to ___ alone.",
+    "options": [
+     "working",
+     "work",
+     "to work",
+     "works"
+    ],
+    "answer": 0,
+    "explain": "Pada accustomed to, kata to adalah preposisi sehingga diikuti gerund. Ini berbeda dari used to untuk kebiasaan lampau yang diikuti kata kerja dasar."
+   },
+   {
+    "q": "She is committed to ___ the project.",
+    "options": [
+     "finish",
+     "to finish",
+     "finishes",
+     "finishing"
+    ],
+    "answer": 3,
+    "explain": "Committed to memakai to sebagai preposisi, jadi lanjutannya gerund. To finish akan membuat dua penanda infinitive yang tidak perlu."
+   },
+   {
+    "q": "They objected to ___ extra fees.",
+    "options": [
+     "pay",
+     "paying",
+     "to pay",
+     "pays"
+    ],
+    "answer": 1,
+    "explain": "Object to berarti keberatan terhadap sesuatu, dan to di sini preposisi. Karena itu paying yang benar, bukan to pay."
+   },
+   {
+    "q": "He resorted to ___ money from friends.",
+    "options": [
+     "borrow",
+     "borrowing",
+     "to borrow",
+     "borrows"
+    ],
+    "answer": 1,
+    "explain": "Resort to berarti terpaksa melakukan sesuatu dan to-nya preposisi. Lanjutannya harus gerund borrowing."
+   },
+   {
+    "q": "In addition to ___ English, she speaks French.",
+    "options": [
+     "speaking",
+     "speak",
+     "to speak",
+     "speaks"
+    ],
+    "answer": 0,
+    "explain": "In addition to adalah frasa preposisi, sehingga diikuti gerund. Bentuk speak saja tidak bisa mengikuti to dalam frasa ini."
+   },
+   {
+    "q": "With a view to ___ costs, they changed suppliers.",
+    "options": [
+     "reducing",
+     "reduce",
+     "to reduce",
+     "reduces"
+    ],
+    "answer": 0,
+    "explain": "With a view to adalah ungkapan tetap dengan to sebagai preposisi. Karena itu reducing dipakai, bukan to reduce."
+   },
+   {
+    "q": "She is afraid of ___ (choose the best form) mistakes.",
+    "options": [
+     "make",
+     "to make",
+     "making",
+     "makes"
+    ],
+    "answer": 2,
+    "explain": "Sesudah preposisi of, kata kerja berubah menjadi gerund. Afraid to make juga ada, tetapi polanya tanpa of dan maknanya takut melakukan tindakan itu."
+   },
+   {
+    "q": "He apologized for ___ late.",
+    "options": [
+     "arrive",
+     "arriving",
+     "to arrive",
+     "arrives"
+    ],
+    "answer": 1,
+    "explain": "For adalah preposisi, jadi sesudahnya gerund arriving. To arrive tidak mengikuti for dalam pola permintaan maaf ini."
+   },
+   {
+    "q": "She succeeded in ___ the exam.",
+    "options": [
+     "passing",
+     "pass",
+     "to pass",
+     "passes"
+    ],
+    "answer": 0,
+    "explain": "In adalah preposisi pada succeed in, sehingga diikuti gerund. Bentuk to pass tidak cocok sesudah in."
+   },
+   {
+    "q": "They insisted on ___ the bill.",
+    "options": [
+     "paying",
+     "pay",
+     "to pay",
+     "pays"
+    ],
+    "answer": 0,
+    "explain": "Insist on memakai preposisi on, maka lanjutannya gerund paying. To pay tidak mengikuti on."
+   },
+   {
+    "q": "He was accused of ___ the money.",
+    "options": [
+     "steal",
+     "to steal",
+     "steals",
+     "stealing"
+    ],
+    "answer": 3,
+    "explain": "Accused of diikuti gerund karena of adalah preposisi. Stealing menyebut perbuatan yang dituduhkan."
+   },
+   {
+    "q": "She is capable of ___ the team.",
+    "options": [
+     "leading",
+     "lead",
+     "to lead",
+     "leads"
+    ],
+    "answer": 0,
+    "explain": "Capable of selalu diikuti gerund. Berbeda dengan able to yang memakai to infinitive."
+   },
+   {
+    "q": "He is tired of ___ the same excuse.",
+    "options": [
+     "hear",
+     "to hear",
+     "hearing",
+     "hears"
+    ],
+    "answer": 2,
+    "explain": "Tired of diikuti gerund untuk kegiatan yang membosankan. To hear tidak mengikuti of."
+   },
+   {
+    "q": "___ every morning improves my mood.",
+    "options": [
+     "Walking",
+     "Walk",
+     "To walks",
+     "Walked"
+    ],
+    "answer": 0,
+    "explain": "Gerund phrase di awal kalimat berfungsi sebagai subjek dan kata kerjanya tunggal improves. Walk saja adalah perintah, bukan subjek."
+   },
+   {
+    "q": "___ by train is often relaxing.",
+    "options": [
+     "Travel",
+     "Travelling",
+     "Travels",
+     "Travelled"
+    ],
+    "answer": 1,
+    "explain": "Travelling by train adalah gerund phrase sebagai subjek. Travel by train terdengar perintah, sedangkan travelled adalah bentuk lampau."
+   },
+   {
+    "q": "His favourite activity is ___ in the sea.",
+    "options": [
+     "swim",
+     "to swims",
+     "swimming",
+     "swam"
+    ],
+    "answer": 2,
+    "explain": "Sesudah is, gerund swimming berfungsi sebagai pelengkap yang menyebut kegiatan. Bentuk swim saja tidak sejajar sebagai nama kegiatan di sini."
+   },
+   {
+    "q": "The hardest part was ___ awake.",
+    "options": [
+     "stay",
+     "staying",
+     "to stays",
+     "stayed"
+    ],
+    "answer": 1,
+    "explain": "Staying awake adalah gerund phrase sebagai pelengkap sesudah was. Stayed adalah kata kerja lampau dan tidak cocok sesudah was dalam makna ini."
+   },
+   {
+    "q": "She went ___ with her friends.",
+    "options": [
+     "shop",
+     "shopping",
+     "to shops",
+     "shopped"
+    ],
+    "answer": 1,
+    "explain": "Go shopping adalah pola kegiatan dengan gerund. Go to shop juga mungkin dalam konteks lain, tetapi go shopping adalah ungkapan kegiatan yang lazim."
+   },
+   {
+    "q": "They spend hours ___ video games.",
+    "options": [
+     "play",
+     "to play",
+     "plays",
+     "playing"
+    ],
+    "answer": 3,
+    "explain": "Spend time diikuti gerund untuk kegiatan yang menghabiskan waktu. To play tidak mengikuti pola spend hours."
+   },
+   {
+    "q": "He wasted money ___ expensive shoes.",
+    "options": [
+     "buy",
+     "to buy",
+     "buying",
+     "buys"
+    ],
+    "answer": 2,
+    "explain": "Waste money diikuti gerund untuk kegiatan yang membuang uang. Buying menjelaskan uang terbuang untuk apa."
+   },
+   {
+    "q": "It is worth ___ this museum.",
+    "options": [
+     "visit",
+     "to visit",
+     "visiting",
+     "visits"
+    ],
+    "answer": 2,
+    "explain": "It is worth diikuti gerund. Bentuk to visit tidak dipakai sesudah worth."
+   },
+   {
+    "q": "She is busy ___ for the exam.",
+    "options": [
+     "prepare",
+     "to prepare",
+     "preparing",
+     "prepares"
+    ],
+    "answer": 2,
+    "explain": "Busy diikuti gerund untuk kegiatan yang sedang menyibukkan. To prepare tidak mengikuti busy dalam pola ini."
+   },
+   {
+    "q": "He had trouble ___ the door.",
+    "options": [
+     "open",
+     "to open",
+     "opens",
+     "opening"
+    ],
+    "answer": 3,
+    "explain": "Have trouble diikuti gerund. Opening menyebut kegiatan yang sulit dilakukan."
+   },
+   {
+    "q": "There is no point in ___ now.",
+    "options": [
+     "leave",
+     "to leave",
+     "leaving",
+     "leaves"
+    ],
+    "answer": 2,
+    "explain": "No point in memakai preposisi in, jadi diikuti gerund leaving. To leave tidak mengikuti in."
+   },
+   {
+    "q": "I cannot help ___ when she tells that story.",
+    "options": [
+     "laugh",
+     "laughing",
+     "to laugh",
+     "laughs"
+    ],
+    "answer": 1,
+    "explain": "Cannot help diikuti gerund dan berarti tidak bisa menahan diri. To laugh mengubah pola tetap ini."
+   },
+   {
+    "q": "Do you feel like ___ out tonight?",
+    "options": [
+     "eat",
+     "to eat",
+     "eats",
+     "eating"
+    ],
+    "answer": 3,
+    "explain": "Feel like diikuti gerund untuk keinginan melakukan kegiatan. To eat tidak dipakai sesudah like dalam ungkapan ini."
+   },
+   {
+    "q": "She looks forward to ___ from you.",
+    "options": [
+     "hearing",
+     "hear",
+     "to hear",
+     "hears"
+    ],
+    "answer": 0,
+    "explain": "Look forward to memakai to sebagai preposisi, sehingga hearing yang benar. Ini sering tertukar dengan to infinitive tujuan."
+   },
+   {
+    "q": "He stopped ___ because he was tired.",
+    "options": [
+     "run",
+     "running",
+     "to run",
+     "runs"
+    ],
+    "answer": 1,
+    "explain": "Stop running berarti berhenti dari kegiatan berlari. Stop to run berarti berhenti untuk mulai berlari, maknanya berlawanan."
+   },
+   {
+    "q": "She remembered ___ the door before leaving.",
+    "options": [
+     "locking",
+     "lock",
+     "to lock",
+     "locks"
+    ],
+    "answer": 0,
+    "explain": "Remember locking berarti ingat sudah mengunci. Remember to lock berarti ingat untuk mengunci nanti, jadi konteks before leaving memilih gerund."
+   },
+   {
+    "q": "He tried ___ the window, but it was stuck.",
+    "options": [
+     "open",
+     "opening",
+     "to open",
+     "opens"
+    ],
+    "answer": 1,
+    "explain": "Try opening berarti mencoba cara membuka untuk melihat hasilnya. Try to open menekankan usaha, tetapi konteks jendela macet lebih cocok dengan percobaan cara."
+   },
+   {
+    "q": "The soup needs ___ before serving.",
+    "options": [
+     "heat",
+     "heating",
+     "to heat",
+     "heats"
+    ],
+    "answer": 1,
+    "explain": "Need diikuti gerund memberi makna pasif, sup perlu dipanaskan. Need to heat berarti subjeknya yang harus memanaskan, tidak cocok untuk sup."
+   },
+   {
+    "q": "She denied ___ anything about the plan.",
+    "options": [
+     "know",
+     "to know",
+     "knows",
+     "knowing"
+    ],
+    "answer": 3,
+    "explain": "Deny knowing berarti menyangkal pengetahuan tentang rencana. To know tidak mengikuti deny."
+   },
+   {
+    "q": "___ the instructions carefully will save time.",
+    "options": [
+     "Reading",
+     "Read",
+     "Reads",
+     "Readed"
+    ],
+    "answer": 0,
+    "explain": "Reading the instructions adalah gerund phrase sebagai subjek. Read saja berbentuk perintah dan readed bukan bentuk yang benar."
+   },
+   {
+    "q": "In 'Writing a daily journal helps me think clearly,' what is the function of 'Writing a daily journal'?",
+    "options": [
+     "Subject of the sentence",
+     "Object of the verb",
+     "Complement after be",
+     "Adverb of time"
+    ],
+    "answer": 0,
+    "explain": "Frasa gerund di awal kalimat berfungsi sebagai subjek, sama seperti kata benda. Ia bukan objek karena tidak menerima tindakan dari kata helps, melainkan pelaku yang dibicarakan."
+   },
+   {
+    "q": "'The best part of the trip was ___ the sunrise from the hill.'",
+    "options": [
+     "visit",
+     "visiting",
+     "to visits",
+     "visited"
+    ],
+    "answer": 1,
+    "explain": "Sesudah was, gerund visiting berfungsi sebagai pelengkap yang menamai kegiatan terbaik. Bentuk visited adalah kata kerja lampau sehingga tidak bisa menjadi pelengkap penamaan kegiatan di sini."
+   },
+   {
+    "q": "'He dislikes ___ in traffic for hours.'",
+    "options": [
+     "wait",
+     "waits",
+     "waiting",
+     "waited"
+    ],
+    "answer": 2,
+    "explain": "Dislike diikuti gerund waiting sebagai objek yang menamai kegiatan yang tidak disukai. Bentuk waits adalah predikat orang ketiga, bukan objek sesudah dislikes."
+   },
+   {
+    "q": "'___ at old photographs brings back many memories.'",
+    "options": [
+     "Look",
+     "Looks",
+     "Looked",
+     "Looking"
+    ],
+    "answer": 3,
+    "explain": "Gerund looking menjadi subjek dan kata kerja utamanya tunggal, brings. Bentuk look saja terdengar seperti perintah, bukan subjek kalimat pernyataan."
+   },
+   {
+    "q": "'What she enjoys most is ___ in a choir.'",
+    "options": [
+     "singing",
+     "sing",
+     "sings",
+     "sang"
+    ],
+    "answer": 0,
+    "explain": "Sesudah is, gerund singing menjadi pelengkap yang menyebut kegiatan yang dinikmati. Bentuk sings adalah predikat, sehingga tidak sejajar sebagai nama kegiatan sesudah is."
+   },
+   {
+    "q": "Which sentence has a gerund phrase as the object?",
+    "options": [
+     "She is painting the fence.",
+     "They finished painting the fence.",
+     "Painting the fence took an hour.",
+     "He was painting the fence."
+    ],
+    "answer": 1,
+    "explain": "Pada kalimat kedua, painting the fence adalah objek dari finished. Kalimat lain memakai is atau was painting sebagai predikat continuous, atau gerund sebagai subjek."
+   },
+   {
+    "q": "'___ too late at night makes me sleepy the next day.'",
+    "options": [
+     "Eat",
+     "Eats",
+     "Eating",
+     "Ate"
+    ],
+    "answer": 2,
+    "explain": "Gerund eating di awal kalimat berfungsi sebagai subjek tunggal sehingga diikuti makes. Bentuk eat saja adalah perintah dan tidak menamai kegiatan sebagai subjek."
+   },
+   {
+    "q": "'Her responsibility is ___ new staff members.'",
+    "options": [
+     "train",
+     "trains",
+     "trained",
+     "training"
+    ],
+    "answer": 3,
+    "explain": "Gerund training sesudah is berfungsi sebagai pelengkap yang menjelaskan tanggung jawabnya. Bentuk trained menunjukkan keadaan selesai dan tidak menamai kegiatan yang menjadi tugasnya."
+   },
+   {
+    "q": "In 'My hobby is collecting coins,' what is the function of 'collecting coins'?",
+    "options": [
+     "Subject complement",
+     "Subject",
+     "Object of a preposition",
+     "Adverb of manner"
+    ],
+    "answer": 0,
+    "explain": "Collecting coins sesudah is adalah pelengkap subjek yang menjelaskan hobby. Ia bukan subjek karena subjek kalimatnya adalah my hobby."
+   },
+   {
+    "q": "'___ a foreign film without subtitles is challenging.'",
+    "options": [
+     "Watch",
+     "Watching",
+     "Watches",
+     "Watched"
+    ],
+    "answer": 1,
+    "explain": "Gerund watching menjadi subjek dan berpasangan dengan is yang tunggal. Bentuk watches adalah predikat orang ketiga sehingga tidak bisa membuka kalimat sebagai subjek."
+   },
+   {
+    "q": "'We enjoyed ___ along the river at sunset.'",
+    "options": [
+     "walk",
+     "to walk",
+     "walking",
+     "walks"
+    ],
+    "answer": 2,
+    "explain": "Enjoy wajib diikuti gerund, jadi walking yang benar. Bentuk to walk dipakai sesudah kata kerja seperti want atau decide, bukan enjoy."
+   },
+   {
+    "q": "'Avoid ___ your password with anyone.'",
+    "options": [
+     "share",
+     "to share",
+     "shares",
+     "sharing"
+    ],
+    "answer": 3,
+    "explain": "Avoid wajib diikuti gerund sharing sebagai kegiatan yang dihindari. Bentuk to share adalah pola kata kerja tujuan seperti plan, bukan pola avoid."
+   },
+   {
+    "q": "'Have you finished ___ your homework yet?'",
+    "options": [
+     "doing",
+     "do",
+     "to do",
+     "does"
+    ],
+    "answer": 0,
+    "explain": "Finish wajib diikuti gerund doing karena kegiatan yang diselesaikan disebut sebagai objek. Bentuk to do tidak dipakai sesudah finish."
+   },
+   {
+    "q": "'The doctor suggested ___ more water every day.'",
+    "options": [
+     "drink",
+     "drinking",
+     "to drink",
+     "drinks"
+    ],
+    "answer": 1,
+    "explain": "Suggest diikuti gerund drinking untuk kegiatan yang disarankan. Bentuk to drink tertukar dengan pola advise someone to do, yang strukturnya berbeda."
+   },
+   {
+    "q": "'Would you mind ___ the window, please?'",
+    "options": [
+     "close",
+     "to close",
+     "closing",
+     "closes"
+    ],
+    "answer": 2,
+    "explain": "Mind dalam permintaan sopan diikuti gerund closing. Bentuk to close tidak mengikuti mind, berbeda dengan would you like to close yang memang memakai infinitive."
+   },
+   {
+    "q": "'We are considering ___ a small workshop next year.'",
+    "options": [
+     "open",
+     "to open",
+     "opens",
+     "opening"
+    ],
+    "answer": 3,
+    "explain": "Consider dalam arti mempertimbangkan diikuti gerund opening. Bentuk to open memberi kesan tujuan yang sudah diputuskan, padahal kegiatannya masih dipertimbangkan."
+   },
+   {
+    "q": "'Keep ___ your notes until the day of the exam.'",
+    "options": [
+     "reviewing",
+     "review",
+     "to review",
+     "reviews"
+    ],
+    "answer": 0,
+    "explain": "Keep diikuti gerund reviewing untuk kegiatan yang terus dilakukan. Bentuk review saja tidak bisa menjadi objek sesudah keep dalam pola ini."
+   },
+   {
+    "q": "'Athletes practice ___ under pressure before big matches.'",
+    "options": [
+     "perform",
+     "performing",
+     "to perform",
+     "performs"
+    ],
+    "answer": 1,
+    "explain": "Practice diikuti gerund performing karena yang dilatih adalah kegiatannya. Bentuk to perform tidak dipakai sesudah practice."
+   },
+   {
+    "q": "'He admitted ___ the wrong file to his manager.'",
+    "options": [
+     "send",
+     "to send",
+     "sending",
+     "sends"
+    ],
+    "answer": 2,
+    "explain": "Admit diikuti gerund sending untuk perbuatan yang diakui. Bentuk to send menunjuk rencana, bukan pengakuan atas kejadian yang sudah terjadi."
+   },
+   {
+    "q": "'They postponed ___ the picnic because of the rain.'",
+    "options": [
+     "have",
+     "to have",
+     "has",
+     "having"
+    ],
+    "answer": 3,
+    "explain": "Postpone diikuti gerund having karena acara yang ditunda disebut sebagai kegiatan. Bentuk to have tidak mengikuti postpone."
+   },
+   {
+    "q": "'She is keen on ___ history in her free time.'",
+    "options": [
+     "reading",
+     "read",
+     "to read",
+     "reads"
+    ],
+    "answer": 0,
+    "explain": "On adalah preposisi pada keen on, sehingga lanjutannya gerund reading. Bentuk to read tidak bisa mengikuti preposisi on."
+   },
+   {
+    "q": "'Instead of ___ by bus, we walked to school.'",
+    "options": [
+     "go",
+     "going",
+     "to go",
+     "goes"
+    ],
+    "answer": 1,
+    "explain": "Of pada instead of adalah preposisi, jadi diikuti gerund going. Bentuk go saja tidak dapat mengikuti of."
+   },
+   {
+    "q": "'He thanked her for ___ the documents so carefully.'",
+    "options": [
+     "check",
+     "to check",
+     "checking",
+     "checks"
+    ],
+    "answer": 2,
+    "explain": "For adalah preposisi, sehingga sesudahnya harus gerund checking. Bentuk to check tidak mengikuti for dalam pola ucapan terima kasih ini."
+   },
+   {
+    "q": "'After ___ dinner, they washed the dishes together.'",
+    "options": [
+     "eat",
+     "to eat",
+     "eats",
+     "eating"
+    ],
+    "answer": 3,
+    "explain": "After sebagai preposisi di sini diikuti gerund eating. Bentuk eat saja hanya cocok bila subjeknya disebut, misalnya after they ate dinner."
+   },
+   {
+    "q": "'She is responsible for ___ the weekly schedule.'",
+    "options": [
+     "managing",
+     "manage",
+     "to manage",
+     "manages"
+    ],
+    "answer": 0,
+    "explain": "For adalah preposisi pada responsible for, jadi lanjutannya gerund managing. Bentuk to manage tidak mengikuti for."
+   },
+   {
+    "q": "'He is proud of ___ the singing competition.'",
+    "options": [
+     "win",
+     "winning",
+     "to win",
+     "wins"
+    ],
+    "answer": 1,
+    "explain": "Of adalah preposisi, sehingga diikuti gerund winning. Bentuk to win tidak bisa berdiri sesudah of."
+   },
+   {
+    "q": "'Without ___ a map, we quickly got lost.'",
+    "options": [
+     "use",
+     "to use",
+     "using",
+     "uses"
+    ],
+    "answer": 2,
+    "explain": "Without adalah preposisi dan selalu diikuti gerund using. Bentuk use saja adalah kata kerja dasar yang tidak bisa mengikuti preposisi."
+   },
+   {
+    "q": "'She dreams of ___ her own bakery one day.'",
+    "options": [
+     "open",
+     "to open",
+     "opens",
+     "opening"
+    ],
+    "answer": 3,
+    "explain": "Of pada dreams of adalah preposisi, jadi lanjutannya gerund opening. Bentuk to open tertukar dengan pola hope to open yang tanpa of."
+   },
+   {
+    "q": "'They talked about ___ to the countryside.'",
+    "options": [
+     "moving",
+     "move",
+     "to move",
+     "moves"
+    ],
+    "answer": 0,
+    "explain": "About adalah preposisi, sehingga diikuti gerund moving. Bentuk to move tidak mengikuti about."
+   },
+   {
+    "q": "'This knife is used for ___ vegetables.'",
+    "options": [
+     "cut",
+     "cutting",
+     "to cut",
+     "cuts"
+    ],
+    "answer": 1,
+    "explain": "For menunjukkan fungsi dan merupakan preposisi, jadi diikuti gerund cutting. Ini berbeda dari used to untuk kebiasaan lampau yang diikuti kata kerja dasar."
+   },
+   {
+    "q": "'She is used to ___ in a noisy dormitory.'",
+    "options": [
+     "sleep",
+     "to sleep",
+     "sleeping",
+     "sleeps"
+    ],
+    "answer": 2,
+    "explain": "Pada be used to, kata to adalah preposisi sehingga diikuti gerund sleeping. Bentuk to sleep mengira to selalu penanda infinitive, padahal di sini bukan."
+   },
+   {
+    "q": "'We look forward to ___ your reply soon.'",
+    "options": [
+     "receive",
+     "to receive",
+     "receives",
+     "receiving"
+    ],
+    "answer": 3,
+    "explain": "Look forward to memakai to sebagai preposisi, jadi lanjutannya gerund receiving. Bentuk to receive adalah pengecoh yang paling sering dipilih karena to dikira infinitive."
+   },
+   {
+    "q": "'This article is worth ___ twice.'",
+    "options": [
+     "reading",
+     "read",
+     "to read",
+     "reads"
+    ],
+    "answer": 0,
+    "explain": "Worth diikuti gerund reading dan maknanya artikel itu layak dibaca. Bentuk to read tidak dipakai sesudah worth."
+   },
+   {
+    "q": "'I had trouble ___ the printer to the network.'",
+    "options": [
+     "connect",
+     "connecting",
+     "to connect",
+     "connects"
+    ],
+    "answer": 1,
+    "explain": "Ungkapan have trouble diikuti gerund connecting untuk kegiatan yang sulit dilakukan. Bentuk to connect tidak mengikuti pola trouble ini."
+   },
+   {
+    "q": "'She spends her weekends ___ in the garden.'",
+    "options": [
+     "work",
+     "to work",
+     "working",
+     "works"
+    ],
+    "answer": 2,
+    "explain": "Spend time diikuti gerund working untuk kegiatan yang mengisi waktu. Bentuk to work tidak mengikuti pola spend her weekends."
+   },
+   {
+    "q": "'They are busy ___ the hall for the ceremony.'",
+    "options": [
+     "decorate",
+     "to decorate",
+     "decorates",
+     "decorating"
+    ],
+    "answer": 3,
+    "explain": "Busy diikuti gerund decorating untuk kegiatan yang sedang menyibukkan mereka. Bentuk to decorate tidak mengikuti busy dalam pola ini."
+   },
+   {
+    "q": "'It is no use ___ to change his mind.'",
+    "options": [
+     "trying",
+     "try",
+     "to try",
+     "tries"
+    ],
+    "answer": 0,
+    "explain": "Ungkapan it is no use diikuti gerund trying. Bentuk to try tidak dipakai dalam ungkapan tetap ini."
+   },
+   {
+    "q": "'He could not help ___ at the joke.'",
+    "options": [
+     "laugh",
+     "laughing",
+     "to laugh",
+     "laughs"
+    ],
+    "answer": 1,
+    "explain": "Cannot help diikuti gerund laughing dan berarti tidak bisa menahan tawa. Bentuk to laugh mengubah pola tetap cannot help."
+   },
+   {
+    "q": "'Do you feel like ___ a walk after dinner?'",
+    "options": [
+     "take",
+     "to take",
+     "taking",
+     "takes"
+    ],
+    "answer": 2,
+    "explain": "Feel like diikuti gerund taking untuk keinginan melakukan kegiatan. Bentuk to take tidak dipakai sesudah like dalam ungkapan ini."
+   },
+   {
+    "q": "'She has difficulty ___ small print without glasses.'",
+    "options": [
+     "read",
+     "to read",
+     "reads",
+     "reading"
+    ],
+    "answer": 3,
+    "explain": "Have difficulty diikuti gerund reading untuk kegiatan yang terasa sulit. Bentuk to read tidak mengikuti pola difficulty ini."
+   },
+   {
+    "q": "'I appreciate your ___ the time to explain this.'",
+    "options": [
+     "taking",
+     "take",
+     "to take",
+     "takes"
+    ],
+    "answer": 0,
+    "explain": "Sesudah possessive your, gerund taking berfungsi seperti kata benda sebagai objek appreciate. Bentuk take saja tidak cocok sesudah your."
+   },
+   {
+    "q": "'We were surprised by his ___ so early.'",
+    "options": [
+     "arrive",
+     "arriving",
+     "to arrive",
+     "arrives"
+    ],
+    "answer": 1,
+    "explain": "Possessive his diikuti gerund arriving untuk menamai kedatangannya sebagai hal yang mengejutkan. Bentuk his arrive tidak gramatikal karena arrive bukan kata benda."
+   },
+   {
+    "q": "'Do you mind my ___ your dictionary for a moment?'",
+    "options": [
+     "borrow",
+     "to borrow",
+     "borrowing",
+     "borrows"
+    ],
+    "answer": 2,
+    "explain": "Mind dapat diikuti possessive my dan gerund borrowing untuk kegiatan orang lain. Bentuk my borrow salah karena sesudah possessive dibutuhkan bentuk benda, yaitu gerund."
+   },
+   {
+    "q": "'Her ___ the award surprised everyone in the class.'",
+    "options": [
+     "win",
+     "to win",
+     "wins",
+     "winning"
+    ],
+    "answer": 3,
+    "explain": "Her winning the award adalah frasa gerund dengan possessive sebagai subjek kalimat. Bentuk her win tidak bisa menjadi subjek karena win bukan kata benda."
+   },
+   {
+    "q": "Which sentence uses a possessive before a gerund correctly?",
+    "options": [
+     "I dislike his interrupting me during meetings.",
+     "I dislike him interrupt me during meetings.",
+     "I dislike his to interrupt me during meetings.",
+     "I dislike he interrupting me during meetings."
+    ],
+    "answer": 0,
+    "explain": "Possessive his diikuti gerund interrupting sebagai objek dislike. Bentuk him interrupt salah karena interrupt kata kerja dasar, dan he interrupting memakai subjek yang tidak tepat di posisi objek."
+   },
+   {
+    "q": "'They objected to our ___ the room without permission.'",
+    "options": [
+     "use",
+     "using",
+     "to use",
+     "uses"
+    ],
+    "answer": 1,
+    "explain": "Our adalah possessive sehingga diikuti gerund using, dan to pada objected to juga preposisi. Bentuk our use dalam konteks ini tidak menamai kegiatan pemakaian ruangan secara tepat."
+   },
+   {
+    "q": "'Thank you for your ___ so patient with us.'",
+    "options": [
+     "be",
+     "to be",
+     "being",
+     "been"
+    ],
+    "answer": 2,
+    "explain": "Sesudah possessive your dipakai gerund being untuk menamai sikap sabar sebagai hal yang disyukuri. Bentuk your be tidak gramatikal."
+   },
+   {
+    "q": "'The teacher praised the students' ___ hard all semester.'",
+    "options": [
+     "work",
+     "to work",
+     "works",
+     "working"
+    ],
+    "answer": 3,
+    "explain": "Possessive jamak students' diikuti gerund working sebagai objek praised. Bentuk works adalah predikat orang ketiga, bukan nama kegiatan sesudah possessive."
+   },
+   {
+    "q": "'She dislikes ___ by strangers in public places.'",
+    "options": [
+     "being photographed",
+     "photographing",
+     "to photograph",
+     "photographs"
+    ],
+    "answer": 0,
+    "explain": "Gerund pasif being photographed dipakai karena dia yang difoto oleh orang asing. Bentuk photographing berarti dia yang memotret, sehingga tidak cocok dengan by strangers."
+   },
+   {
+    "q": "'He avoided ___ by the security guard.'",
+    "options": [
+     "notice",
+     "being noticed",
+     "noticing",
+     "notices"
+    ],
+    "answer": 1,
+    "explain": "Being noticed adalah gerund pasif karena dia yang dilihat penjaga. Bentuk noticing berarti dia yang memperhatikan, dan tidak cocok diikuti by the security guard."
+   },
+   {
+    "q": "'She admitted ___ the email earlier that morning.'",
+    "options": [
+     "send",
+     "to send",
+     "having sent",
+     "sends"
+    ],
+    "answer": 2,
+    "explain": "Perfect gerund having sent menekankan pengiriman terjadi lebih dulu daripada pengakuannya. Bentuk to send menunjuk rencana, bukan kejadian lampau yang diakui."
+   },
+   {
+    "q": "'He denied ___ the contract before the meeting.'",
+    "options": [
+     "sign",
+     "to sign",
+     "signs",
+     "having signed"
+    ],
+    "answer": 3,
+    "explain": "Having signed adalah perfect gerund untuk perbuatan lampau yang disangkal. Bentuk to sign tidak mengikuti deny dan maknanya menunjuk masa depan."
+   },
+   {
+    "q": "'After ___ the report, she sent it to her manager.'",
+    "options": [
+     "having finished",
+     "finish",
+     "to finish",
+     "finishes"
+    ],
+    "answer": 0,
+    "explain": "Perfect gerund having finished menunjukkan laporan selesai sebelum dikirim. Bentuk finish saja tidak bisa mengikuti after tanpa subjek."
+   },
+   {
+    "q": "'___ by a famous artist increased the painting's value.'",
+    "options": [
+     "Paint",
+     "Being painted",
+     "Painting",
+     "Paints"
+    ],
+    "answer": 1,
+    "explain": "Gerund pasif being painted menjadi subjek karena lukisan yang dilukis seniman terkenal. Bentuk painting by a famous artist salah arah, seolah lukisan yang melukis."
+   },
+   {
+    "q": "'She is afraid of ___ during the interview.'",
+    "options": [
+     "embarrass",
+     "to embarrass",
+     "being embarrassed",
+     "embarrasses"
+    ],
+    "answer": 2,
+    "explain": "Sesudah of dipakai gerund, dan bentuk pasif being embarrassed cocok karena dia takut dipermalukan. Bentuk embarrass berarti dia yang mempermalukan orang lain."
+   },
+   {
+    "q": "'He mentioned ___ about the change in advance.'",
+    "options": [
+     "inform",
+     "to inform",
+     "informs",
+     "having been informed"
+    ],
+    "answer": 3,
+    "explain": "Having been informed adalah perfect gerund pasif, artinya dia sudah diberi tahu sebelumnya. Bentuk inform saja tidak bisa menjadi objek mentioned."
+   },
+   {
+    "q": "In 'The man standing at the gate is my uncle,' the word 'standing' is a ___ .",
+    "options": [
+     "present participle describing the man",
+     "gerund as subject",
+     "gerund as object",
+     "noun naming a place"
+    ],
+    "answer": 0,
+    "explain": "Standing di sini menerangkan the man, jadi present participle sebagai penjelas kata benda. Ia bukan gerund karena tidak berfungsi sebagai kata benda dalam kalimat."
+   },
+   {
+    "q": "In 'The building across the street is a library,' the word 'building' is a ___ .",
+    "options": [
+     "verb in the continuous tense",
+     "ordinary noun naming a place",
+     "gerund as object",
+     "present participle describing street"
+    ],
+    "answer": 1,
+    "explain": "Building di sini adalah kata benda biasa yang menamai gedung, bukan kegiatan. Ia berbeda dari gerund seperti building a house yang menamai kegiatan membangun."
+   },
+   {
+    "q": "Which sentence uses the -ing form as a gerund?",
+    "options": [
+     "The crying baby needs milk.",
+     "She came running into the room.",
+     "Crying will not solve the problem.",
+     "The man waiting outside is tired."
+    ],
+    "answer": 2,
+    "explain": "Crying pada kalimat ketiga adalah subjek, jadi gerund yang berfungsi kata benda. Pada kalimat lain, bentuk -ing menerangkan kata benda atau cara bergerak, jadi participle."
+   },
+   {
+    "q": "'___ the instructions carefully, she started the machine.'",
+    "options": [
+     "Read",
+     "Reads",
+     "To reads",
+     "Reading"
+    ],
+    "answer": 3,
+    "explain": "Reading the instructions adalah frasa participle yang menerangkan she, bukan gerund subjek. Bentuk read saja tidak bisa membuka frasa penjelas seperti ini tanpa subjek."
+   },
+   {
+    "q": "In 'The meeting starts at nine,' the word 'meeting' is best described as a ___ .",
+    "options": [
+     "noun naming an event",
+     "gerund as object",
+     "continuous verb",
+     "adverb of time"
+    ],
+    "answer": 0,
+    "explain": "Meeting di sini kata benda yang menamai acara pertemuan. Ia berbeda dari gerund meeting new people yang menamai kegiatan bertemu orang."
+   },
+   {
+    "q": "In 'She is reading now,' the word 'reading' is a ___ .",
+    "options": [
+     "gerund as subject",
+     "present participle in the continuous tense",
+     "noun naming an event",
+     "adjective describing she"
+    ],
+    "answer": 1,
+    "explain": "Sesudah is, reading membentuk predikat continuous yang menunjukkan kegiatan sedang berlangsung. Ia bukan gerund karena tidak berfungsi sebagai kata benda."
+   },
+   {
+    "q": "In 'It was an exciting match,' the word 'exciting' is a ___ .",
+    "options": [
+     "gerund as object",
+     "noun",
+     "present participle used as an adjective",
+     "adverb"
+    ],
+    "answer": 2,
+    "explain": "Exciting menerangkan match, jadi participle yang berfungsi kata sifat. Ia bukan gerund karena tidak menamai kegiatan sebagai kata benda."
+   },
+   {
+    "q": "In 'She bought a washing machine,' the word 'washing' is ___ .",
+    "options": [
+     "a gerund as object",
+     "part of the continuous tense",
+     "the subject of the sentence",
+     "part of a compound noun naming the machine's purpose"
+    ],
+    "answer": 3,
+    "explain": "Washing machine adalah kata benda majemuk yang menamai alat untuk mencuci. Washing di sini bukan objek bought, karena objeknya adalah keseluruhan washing machine."
+   },
+   {
+    "q": "'He stopped ___ coffee because it kept him awake.'",
+    "options": [
+     "drinking",
+     "to drink",
+     "drink",
+     "drinks"
+    ],
+    "answer": 0,
+    "explain": "Stop drinking berarti berhenti dari kebiasaan minum kopi. Stop to drink justru berarti berhenti untuk minum kopi, maknanya berlawanan dengan konteksnya."
+   },
+   {
+    "q": "'On the way home, she stopped ___ some milk.'",
+    "options": [
+     "buy",
+     "to buy",
+     "buying",
+     "buys"
+    ],
+    "answer": 1,
+    "explain": "Stop to buy berarti berhenti dalam perjalanan dengan tujuan membeli susu. Stop buying berarti berhenti dari kebiasaan membeli, tidak cocok dengan konteks singgah di jalan."
+   },
+   {
+    "q": "'I remember ___ him at the conference last year.'",
+    "options": [
+     "meet",
+     "to meet",
+     "meeting",
+     "meets"
+    ],
+    "answer": 2,
+    "explain": "Remember meeting berarti ingat kejadian bertemu yang sudah lampau. Remember to meet berarti ingat untuk bertemu nanti, bertentangan dengan last year."
+   },
+   {
+    "q": "'Remember ___ the lights before you leave tonight.'",
+    "options": [
+     "turning off",
+     "turn off",
+     "turns off",
+     "to turn off"
+    ],
+    "answer": 3,
+    "explain": "Remember to turn off adalah pengingat untuk tugas yang belum dilakukan. Remember turning off berarti ingat sudah mematikannya, tidak cocok sebagai pengingat sebelum pergi."
+   },
+   {
+    "q": "'She will never forget ___ the ocean for the first time.'",
+    "options": [
+     "seeing",
+     "to see",
+     "see",
+     "sees"
+    ],
+    "answer": 0,
+    "explain": "Forget seeing berarti melupakan pengalaman melihat yang sudah terjadi, dan di sini pengalaman itu tak terlupakan. Forget to see berarti lupa melakukan tugas melihat, bukan pengalaman berkesan."
+   },
+   {
+    "q": "'He forgot ___ his umbrella, so he got wet.'",
+    "options": [
+     "bringing",
+     "to bring",
+     "bring",
+     "brings"
+    ],
+    "answer": 1,
+    "explain": "Forgot to bring berarti lupa membawa payung sehingga ia kehujanan. Forgot bringing berarti lupa bahwa ia sebenarnya sudah membawa, maknanya berbeda."
+   },
+   {
+    "q": "'If the soup is bland, try ___ a little salt.'",
+    "options": [
+     "add",
+     "to add",
+     "adding",
+     "adds"
+    ],
+    "answer": 2,
+    "explain": "Try adding berarti mencoba cara menambah garam untuk melihat hasilnya. Try to add menekankan usaha menambah, bukan percobaan cara memperbaiki rasa."
+   },
+   {
+    "q": "'She tried ___ the heavy box, but she could not lift it.'",
+    "options": [
+     "moving",
+     "move",
+     "moves",
+     "to move"
+    ],
+    "answer": 3,
+    "explain": "Try to move menekankan usaha memindahkan kotak berat yang akhirnya gagal. Try moving berarti mencoba cara memindahkan sebagai percobaan, kurang cocok dengan konteks tidak kuat mengangkat."
+   },
+   {
+    "q": "'He regrets ___ his job last year.'",
+    "options": [
+     "quitting",
+     "to quit",
+     "quit",
+     "quits"
+    ],
+    "answer": 0,
+    "explain": "Regret quitting berarti menyesali keputusan berhenti yang sudah terjadi. Regret to quit dipakai untuk menyampaikan kabar buruk secara formal, bukan penyesalan atas masa lalu."
+   },
+   {
+    "q": "'Despite the noise, she went on ___ her book.'",
+    "options": [
+     "read",
+     "reading",
+     "to read",
+     "reads"
+    ],
+    "answer": 1,
+    "explain": "Go on reading berarti melanjutkan kegiatan membaca yang sama. Go on to read berarti beralih ke kegiatan membaca berikutnya setelah kegiatan lain."
+   },
+   {
+    "q": "Which sentence is correct?",
+    "options": [
+     "She suggested me to take a rest.",
+     "He enjoys to swim in the morning.",
+     "They avoided making the same mistake again.",
+     "I look forward to meet you tomorrow."
+    ],
+    "answer": 2,
+    "explain": "Avoid wajib diikuti gerund making, jadi kalimat ketiga benar. Enjoy dan look forward to juga wajib gerund, sedangkan suggest tidak memakai pola suggested me to do."
+   }
+  ]
+ }
+}

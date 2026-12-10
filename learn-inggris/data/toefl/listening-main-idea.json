@@ -1,0 +1,178 @@
+{
+  "id": "listening-main-idea",
+  "lesson": {
+    "intro": "Soal main idea menanyakan topik dan tujuan utama seluruh audio, bukan satu detail kecil. Jawaban yang benar biasanya merangkum sebagian besar isi dalam satu kalimat umum.",
+    "points": [
+      {
+        "body": "Pembicara biasanya membuka dengan alasan berbicara dan menutup dengan kesimpulan atau rencana. Dua bagian ini sering menunjukkan gagasan utama.",
+        "example": "I came to ask about changing my lab section. Artinya: Saya datang untuk bertanya tentang pindah kelompok laboratorium.",
+        "h": "Dengarkan awal dan akhir"
+      },
+      {
+        "body": "Topik menjawab pertanyaan audio ini tentang apa. Detail seperti jam, nama gedung, atau harga hanya mendukung topik tersebut.",
+        "example": "The talk is mainly about how wetlands clean water. Artinya: Pembicaraan terutama tentang cara lahan basah membersihkan air.",
+        "h": "Bedakan topik dan detail"
+      },
+      {
+        "body": "Kata atau frasa yang muncul beberapa kali biasanya menjadi pusat pembahasan. Catat kata kunci itu, bukan setiap kalimat.",
+        "example": "erosion, soil, and river banks are repeated. Artinya: erosi, tanah, dan tepi sungai disebut berulang.",
+        "h": "Perhatikan kata yang berulang"
+      },
+      {
+        "body": "Pilihan yang hanya menyebut satu contoh mungkin benar sebagai detail, tetapi tidak mencakup seluruh audio. Main idea harus cukup luas.",
+        "example": "One example is a frog species. Artinya: Satu contoh adalah spesies katak, bukan gagasan seluruh kuliah.",
+        "h": "Hindari pilihan yang terlalu sempit"
+      },
+      {
+        "body": "Pilihan yang membahas bidang besar tanpa batas juga salah bila audio hanya membahas satu proses. Pilih rumusan yang seimbang.",
+        "example": "Not all biology, but how bees communicate. Artinya: Bukan semua biologi, melainkan cara lebah berkomunikasi.",
+        "h": "Hindari pilihan yang terlalu luas"
+      }
+    ],
+    "tips": [
+      "Tulis tiga kata kunci saat audio berjalan.",
+      "Setelah audio selesai, buat ringkasan satu kalimat sebelum melihat pilihan.",
+      "Tolak pilihan yang hanya benar untuk satu bagian kecil."
+    ]
+  },
+  "minutes": 15,
+  "section": "Listening",
+  "subtitle": "Menangkap gagasan utama percakapan dan kuliah",
+  "test": {
+    "audios": [
+      {
+        "title": "Changing a Lab Section",
+        "transcript": "Woman: Excuse me, I am in Professor Lee's biology class, and I need to change my Thursday lab section. Man: Is there a problem with the time? Woman: Yes. I just started a part-time job at the campus bookstore, and my shift begins at three. The lab ends at three thirty, so I would always be late for work. Man: Let me check the other sections. Tuesday morning is full, but Friday at ten still has two places. Woman: Friday morning works for me. Will I miss any assignments if I switch now? Man: No. Both sections are doing the same experiment this week, and your current lab partner can send you the notes from Thursday. Woman: Great. Could you move me to Friday? Man: Done. Please bring your lab notebook on Friday so the instructor can record the change."
+      },
+      {
+        "title": "How Wetlands Clean Water",
+        "transcript": "Professor: Today we will look at why wetlands are often called natural water filters. When rainwater flows slowly through a wetland, soil and plant roots trap sand and other particles. Microbes living around the roots break down some fertilizers and waste materials. Plants also absorb nutrients that would otherwise feed too much algae in lakes. Because the water moves slowly, floods downstream can become less severe. Wetlands do not remove every pollutant, and a very large spill can overwhelm them. Still, protecting a wetland can improve water quality while also providing homes for birds, fish, and insects. For that reason, many cities now restore wetlands instead of covering them with concrete. Students will visit a restored wetland next week and measure how clear the water is before and after it passes through the plants."
+      }
+    ],
+    "instructions": "Dengarkan tiap audio, lalu jawab 5 soal tentang gagasan utamanya. Transkrip tidak ditampilkan sebelum tes selesai.",
+    "kind": "listening",
+    "questions": [
+      {
+        "answer": 0,
+        "audio": 0,
+        "explain": "Seluruh percakapan berpusat pada permintaan pindah kelompok laboratorium karena bentrok dengan pekerjaan.",
+        "options": [
+          "A student changing her laboratory section",
+          "A student applying for a bookstore job",
+          "A professor explaining an experiment",
+          "A student buying a lab notebook"
+        ],
+        "q": "What is the conversation mainly about?"
+      },
+      {
+        "answer": 1,
+        "audio": 0,
+        "explain": "Shift kerjanya mulai pukul tiga, sedangkan lab Kamis selesai pukul tiga tiga puluh.",
+        "options": [
+          "The Thursday instructor is absent",
+          "Her work shift overlaps with the lab",
+          "The Friday experiment is easier",
+          "Her lab partner moved away"
+        ],
+        "q": "Why does the woman need a different lab section?"
+      },
+      {
+        "answer": 2,
+        "audio": 0,
+        "explain": "Bagian Jumat pukul sepuluh masih memiliki tempat dan cocok untuknya.",
+        "options": [
+          "Tuesday morning",
+          "Thursday afternoon",
+          "Friday at ten",
+          "Friday afternoon"
+        ],
+        "q": "Which section will the woman join?"
+      },
+      {
+        "answer": 3,
+        "audio": 0,
+        "explain": "Kedua kelompok melakukan eksperimen yang sama minggu ini, jadi ia tidak ketinggalan tugas.",
+        "options": [
+          "She must repeat the experiment",
+          "She will lose points for switching",
+          "She needs a new partner",
+          "She will not miss assignments"
+        ],
+        "q": "What does the man say about assignments?"
+      },
+      {
+        "answer": 0,
+        "audio": 0,
+        "explain": "Ia diminta membawa buku catatan lab agar perubahan dapat dicatat instruktur.",
+        "options": [
+          "Her lab notebook",
+          "Her work schedule",
+          "A bookstore uniform",
+          "A letter from Professor Lee"
+        ],
+        "q": "What should the woman bring on Friday?"
+      },
+      {
+        "answer": 1,
+        "audio": 1,
+        "explain": "Kuliah menjelaskan beberapa cara lahan basah menyaring air dan manfaatnya.",
+        "options": [
+          "How cities build concrete channels",
+          "Why wetlands improve water quality",
+          "How algae grow in every lake",
+          "Why birds migrate to wetlands"
+        ],
+        "q": "What is the lecture mainly about?"
+      },
+      {
+        "answer": 2,
+        "audio": 1,
+        "explain": "Akar menjebak partikel dan menjadi tempat mikroba mengurai bahan tertentu.",
+        "options": [
+          "They heat the water",
+          "They attract algae",
+          "They trap particles and support microbes",
+          "They stop all rainfall"
+        ],
+        "q": "How do plant roots help clean water?"
+      },
+      {
+        "answer": 0,
+        "audio": 1,
+        "explain": "Aliran air yang lambat dapat mengurangi banjir di daerah hilir.",
+        "options": [
+          "Downstream flooding",
+          "All pollution",
+          "Rainfall in cities",
+          "The number of insects"
+        ],
+        "q": "According to the professor, what can wetlands reduce?"
+      },
+      {
+        "answer": 3,
+        "audio": 1,
+        "explain": "Lahan basah tidak menghilangkan semua polutan dan dapat kewalahan oleh tumpahan besar.",
+        "options": [
+          "They contain no microbes",
+          "They cannot help lakes",
+          "They only work in winter",
+          "A large spill can overwhelm them"
+        ],
+        "q": "What limitation of wetlands does the professor mention?"
+      },
+      {
+        "answer": 1,
+        "audio": 1,
+        "explain": "Restorasi memberi manfaat kualitas air sekaligus habitat satwa.",
+        "options": [
+          "To replace all parks",
+          "For cleaner water and wildlife habitat",
+          "To increase fertilizer use",
+          "To make rivers flow faster"
+        ],
+        "q": "Why are some cities restoring wetlands?"
+      }
+    ]
+  },
+  "title": "Main Idea"
+}

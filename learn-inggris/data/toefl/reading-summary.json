@@ -1,0 +1,178 @@
+{
+ "id": "reading-summary",
+ "lesson": {
+  "intro": "Soal summary meminta ringkasan yang mencakup gagasan utama tiap bagian bacaan, sedangkan soal organization menanyakan bagaimana penulis menyusun informasi. Keduanya menuntut peta bacaan secara utuh.",
+  "points": [
+   {
+    "body": "Tulis satu frasa pendek untuk gagasan utama tiap paragraf saat membaca. Ringkasan yang benar harus menyentuh semua frasa itu. Pilihan yang melewatkan satu paragraf penuh biasanya tidak lengkap.",
+    "example": "Peta: masalah kota panas, peran pohon, bukti penelitian. Ringkasan benar menyebut ketiganya.",
+    "h": "Buat peta paragraf"
+   },
+   {
+    "body": "Angka, nama contoh, dan rincian pendukung tidak masuk ringkasan yang baik. Pilihan yang penuh detail spesifik biasanya salah, sekalipun semua detailnya benar. Ringkasan mempertahankan gagasan, bukan bukti rinci.",
+    "example": "\"Trees cool streets\" adalah ringkasan; \"One street was 3 degrees cooler in July\" adalah detail.",
+    "h": "Ringkasan tidak memuat detail kecil"
+   },
+   {
+    "body": "Pilihan yang menyimpulkan hal yang tidak dibahas penulis adalah salah, meskipun terdengar masuk akal. Bandingkan tiap klaim pilihan dengan peta paragrafmu. Klaim tanpa pasangan di bacaan harus dicoret.",
+    "example": "Bacaan tentang peta lama tidak mendukung ringkasan bahwa peta modern lebih baik untuk navigasi, bila itu tidak dibahas.",
+    "h": "Ringkasan tidak menambah informasi baru"
+   },
+   {
+    "body": "Pola yang sering muncul adalah sebab-akibat, masalah-solusi, perbandingan, urutan waktu, dan klasifikasi. Kata penanda seperti because, however, first, dan in contrast mengungkapkan polanya. Soal organization sering menanyakan fungsi satu paragraf dalam pola itu.",
+    "example": "Paragraf masalah diikuti paragraf solusi: fungsi paragraf kedua adalah menawarkan penyelesaian.",
+    "h": "Kenali pola organisasi umum"
+   },
+   {
+    "body": "Tanyakan mengapa penulis meletakkan paragraf ini di sini, bukan hanya apa isinya. Paragraf contoh berfungsi mengilustrasikan klaim sebelumnya. Paragraf keberatan berfungsi mengakui pandangan lain sebelum penulis menjawabnya.",
+    "example": "\"For example, one city planted...\" berfungsi memberi contoh, bukan memperkenalkan topik baru.",
+    "h": "Fungsi paragraf ditentukan konteksnya"
+   }
+  ],
+  "tips": [
+   "Untuk soal ringkasan, periksa cakupan semua paragraf dan ketiadaan detail kecil.",
+   "Coret pilihan ringkasan yang memuat klaim yang tidak ada di bacaan.",
+   "Untuk soal organisasi, cari kata penanda hubungan antarparagraf."
+  ]
+ },
+ "minutes": 15,
+ "section": "Reading",
+ "subtitle": "Meringkas bacaan dan mengenali struktur teks",
+ "test": {
+  "instructions": "Baca dua bacaan berikut. Pilih ringkasan terbaik dan jawaban tentang organisasi teks yang paling tepat.",
+  "kind": "reading",
+  "passages": [
+   {
+    "text": "Many cities receive heavy rain in short bursts, yet still face water shortages in dry months. Rain that falls on roofs and pavement runs quickly into drains and rivers, carrying pollution with it, instead of soaking into the ground. At the same time, cities pump groundwater and import water from distant reservoirs, an arrangement that is expensive and sometimes unreliable.\n\nOne response is to treat rain as a resource rather than a waste product. Buildings can collect roof water in tanks for gardens and toilets. Streets can be lined with shallow planted channels, called rain gardens, that slow runoff and let it filter into the soil. Permeable pavement allows water to pass through its surface instead of pooling on top.\n\nStudies of neighborhoods that adopted these measures found less flooding during storms and lower demand on city water supplies. The measures are not a complete solution: tanks fill during long storms, and rain gardens need maintenance to keep working. Even so, researchers argue that capturing rain where it falls makes cities less dependent on distant water and less vulnerable to both drought and flood.",
+    "title": "Cities That Harvest Rain"
+   },
+   {
+    "text": "Early mapmakers drew coastlines from the reports of sailors, so their maps mixed observation with guesswork. A coastline might be accurate where ships landed often and distorted where few travelers had gone. Mapmakers also filled unknown regions with imagined mountains or creatures, partly from ignorance and partly because blank spaces looked unfinished.\n\nThe invention of precise instruments changed mapping during the eighteenth and nineteenth centuries. Surveyors measured angles between landmarks and used astronomy to fix positions. Governments funded large surveys because accurate maps served taxation, road building, and military planning. Maps became less decorative and more standardized, with symbols that readers could interpret consistently.\n\nSatellites transformed mapping again in the twentieth century. Images from orbit revealed coastlines, forests, and cities in detail and could be updated frequently. Today, digital maps combine satellite images with data from phones and vehicles, changing almost in real time. Navigation applications can even warn drivers about traffic and suggest new routes within seconds. Yet the basic purpose remains what it was for the earliest mapmakers: to represent a complex world in a form people can use.",
+    "title": "From Sketches to Satellites: Mapping the Earth"
+   }
+  ],
+  "questions": [
+   {
+    "answer": 2,
+    "explain": "Ringkasan ini mencakup masalah, solusi, bukti, dan keterbatasannya.",
+    "options": [
+     "Cities should import more water from distant reservoirs to avoid shortages.",
+     "Rain gardens and permeable pavement completely solve urban flooding.",
+     "Cities can reduce flooding and water demand by capturing rain where it falls, although such measures have limits.",
+     "Roof tanks are the cheapest way to supply water for gardens and toilets."
+    ],
+    "passage": 0,
+    "q": "Which of the following best summarizes the passage about rain in cities?"
+   },
+   {
+    "answer": 0,
+    "explain": "Paragraf pertama masalah, kedua tanggapan, ketiga hasil dan batasnya.",
+    "options": [
+     "A problem is described, responses are presented, and their effects and limits are discussed.",
+     "Two cities are compared throughout the passage.",
+     "Events are narrated in chronological order.",
+     "A theory is stated and then disproved."
+    ],
+    "passage": 0,
+    "q": "How is the passage about rain in cities organized?"
+   },
+   {
+    "answer": 1,
+    "explain": "Paragraf pertama memaparkan masalah air hujan yang terbuang dan kekurangan air.",
+    "options": [
+     "To describe how rain gardens are built",
+     "To present the problem that the rest of the passage addresses",
+     "To report the results of neighborhood studies",
+     "To argue against using groundwater"
+    ],
+    "passage": 0,
+    "q": "What is the function of the first paragraph?"
+   },
+   {
+    "answer": 0,
+    "explain": "Detail itu mengakui keterbatasan solusi yang diusulkan.",
+    "options": [
+     "To show that rain capture has limitations",
+     "To explain how tanks are cleaned",
+     "To compare tanks with rain gardens",
+     "To prove that storms are becoming longer"
+    ],
+    "passage": 0,
+    "q": "Why does the author mention that tanks fill during long storms?"
+   },
+   {
+    "answer": 2,
+    "explain": "Kalimat ini merangkum klaim utama penulis tentang ketahanan kota.",
+    "options": [
+     "Rain gardens require regular maintenance by city workers.",
+     "Pavement in most cities is impermeable.",
+     "Treating rain as a resource can make cities more resilient.",
+     "Reservoirs are often located far from cities."
+    ],
+    "passage": 0,
+    "q": "Which statement would best fit as a concluding sentence for the passage?"
+   },
+   {
+    "answer": 1,
+    "explain": "Ringkasan ini mencakup tiga tahap perkembangan peta dan kesimpulan penulis.",
+    "options": [
+     "Satellite images have made all earlier maps useless.",
+     "Mapping has moved from guesswork to precise surveys to satellites, while its basic purpose has stayed the same.",
+     "Governments funded surveys mainly to improve taxation.",
+     "Early mapmakers decorated maps with imaginary creatures."
+    ],
+    "passage": 1,
+    "q": "Which of the following best summarizes the passage about mapping the Earth?"
+   },
+   {
+    "answer": 2,
+    "explain": "Bacaan bergerak menurut urutan waktu dari peta awal sampai peta digital.",
+    "options": [
+     "By comparing two mapmaking instruments",
+     "By presenting a problem and its solution",
+     "In chronological order, from early maps to digital maps",
+     "By classifying types of maps by size"
+    ],
+    "passage": 1,
+    "q": "How is the passage about the history of mapping organized?"
+   },
+   {
+    "answer": 0,
+    "explain": "Paragraf kedua membahas tahap survei presisi pada abad ke-18 dan ke-19.",
+    "options": [
+     "To explain how precise instruments and surveys changed mapping",
+     "To describe satellite images in detail",
+     "To criticize early mapmakers",
+     "To define the purpose of maps"
+    ],
+    "passage": 1,
+    "q": "What is the function of the second paragraph?"
+   },
+   {
+    "answer": 0,
+    "explain": "Ketiganya adalah alasan pemerintah mendanai survei besar.",
+    "options": [
+     "To show why governments paid for accurate surveys",
+     "To list the main uses of satellite maps",
+     "To explain why maps became decorative",
+     "To compare surveyors with sailors"
+    ],
+    "passage": 1,
+    "q": "Why does the author mention taxation, road building, and military planning?"
+   },
+   {
+    "answer": 1,
+    "explain": "Kalimat terakhir mengaitkan sejarah pemetaan dengan tujuan dasarnya yang tetap sama.",
+    "options": [
+     "introduce a new topic about phones",
+     "connect the history of mapping to its continuing purpose",
+     "summarize the defects of early maps",
+     "predict the future of satellites"
+    ],
+    "passage": 1,
+    "q": "The last sentence serves to"
+   }
+  ]
+ },
+ "title": "Summary & Organization"
+}

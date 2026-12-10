@@ -1,0 +1,178 @@
+{
+ "id": "reading-inference",
+ "lesson": {
+  "intro": "Soal inference menanyakan kesimpulan yang tidak dinyatakan langsung, tetapi pasti atau sangat mungkin benar berdasarkan bukti bacaan. Kesimpulan yang benar selalu bisa ditunjuk buktinya; ia bukan tebakan bebas.",
+  "points": [
+   {
+    "body": "Jawaban yang benar biasanya hanya selangkah dari kalimat bacaan. Jika pilihan memerlukan banyak asumsi tambahan, pilihan itu terlalu jauh. Tanyakan: kalimat mana yang membuat pilihan ini hampir pasti benar?",
+    "example": "Bacaan: \"The library stayed open all night during exam week, and every seat was taken.\" Inferensi aman: permintaan tempat belajar tinggi saat ujian.",
+    "h": "Inferensi adalah langkah kecil dari teks"
+   },
+   {
+    "body": "Kata seperti surprisingly, unfortunately, merely, dan even menunjukkan penilaian penulis. Soal sering menanyakan sikap atau maksud penulis, dan jawabannya tersembunyi di kata-kata kecil ini. Kata netral menunjukkan penulis hanya melaporkan.",
+    "example": "\"The plan was merely a list of hopes\" menunjukkan penulis menilai rencana itu lemah, bukan sekadar menggambarkannya.",
+    "h": "Perhatikan kata penanda sikap penulis"
+   },
+   {
+    "body": "Inferensi yang benar biasanya memakai kata hati-hati seperti probably, likely, atau suggests. Pilihan dengan always, never, atau completely jarang didukung bacaan. Bacaan akademik hampir tidak pernah membuktikan kepastian mutlak.",
+    "example": "Dari satu eksperimen berhasil, kesimpulan aman adalah \"the method can work\", bukan \"the method always works\".",
+    "h": "Hindari pilihan yang terlalu mutlak"
+   },
+   {
+    "body": "Sebagian inferensi lahir dari menggabungkan dua detail yang terpisah. Misalnya sebab di paragraf pertama dan akibat di paragraf ketiga bersama-sama menunjukkan kesimpulan. Baca kembali bagian yang relevan sebelum memilih.",
+    "example": "Harga naik dan penjualan tetap tinggi bersama-sama menunjukkan pembeli sangat membutuhkan barang itu.",
+    "h": "Gabungkan dua bukti"
+   },
+   {
+    "body": "Jika pilihan menyalin persis kalimat bacaan, itu detail, bukan inferensi, dan biasanya bukan jawaban soal inference. Sebaliknya, pilihan yang bertentangan dengan bacaan jelas salah. Jawaban berada di tengah: baru, tetapi didukung.",
+    "example": "Bacaan menyebut es mencair lebih cepat; inferensinya adalah suhu rata-rata wilayah itu meningkat, bukan pengulangan kalimat es.",
+    "h": "Bedakan inferensi dan detail"
+   }
+  ],
+  "tips": [
+   "Uji tiap pilihan dengan pertanyaan: bukti kalimat mana yang mendukungnya?",
+   "Coret pilihan yang masuk akal di dunia nyata tetapi tidak didukung bacaan ini.",
+   "Pilih kesimpulan yang paling hati-hati bila dua pilihan sama-sama mungkin."
+  ]
+ },
+ "minutes": 15,
+ "section": "Reading",
+ "subtitle": "Menarik kesimpulan yang didukung bukti bacaan",
+ "test": {
+  "instructions": "Baca dua bacaan berikut. Pilih kesimpulan yang paling didukung oleh bukti dalam bacaan.",
+  "kind": "reading",
+  "passages": [
+   {
+    "text": "Elephants produce deep rumbles that travel not only through the air but also through the ground. These low-frequency calls can move several kilometers through soil and rock, far beyond the range of ordinary hearing. Other elephants detect the vibrations through sensitive areas in their feet and trunks. When a distant rumble arrives, an elephant may freeze, lift one foot slightly, and turn toward the source.\n\nResearchers buried microphones and vibration sensors near watering holes and recorded signals when herds approached. Elephants often responded to rumbles from herds they could not see, changing direction long before the other group appeared. Mothers also seemed to recognize the calls of their own calves. In one study, a mother answered her calf's rumble even when wind carried the airborne sound away from her, suggesting that she had felt the signal through the ground.\n\nGround-borne communication may help elephant families stay in contact while spread out over large areas in search of food and water. It may also warn of danger, since the footsteps of predators and vehicles create vibrations too. Scientists caution that much remains unknown about what information the rumbles carry. Still, the findings suggest that the elephant's world is partly one of signals felt through the feet, a channel humans barely notice.",
+    "title": "Listening to Elephants Through the Ground"
+   },
+   {
+    "text": "In Greenland and Antarctica, snow falls year after year and is pressed into ice. Each layer traps tiny bubbles of the air that was present when the snow fell. By drilling deep cylinders of ice, called ice cores, scientists can recover air that has been sealed away for thousands of years. The deeper the layer, the older the air inside it.\n\nLaboratory analysis of these bubbles shows how the composition of the atmosphere has changed. Ice from before the industrial era contains far less carbon dioxide than air today. The cores also preserve dust, ash from volcanic eruptions, and traces of sea salt. A layer rich in ash can be matched to a known eruption, which helps scientists date the surrounding layers with confidence.\n\nIce cores are not perfect records. In warmer regions, meltwater can seep down and mix layers, blurring the record. Drilling and transporting cores is also expensive, so the number of sites is limited. Even so, ice cores remain one of the few direct samples of ancient air. They allow scientists to compare today's atmosphere with the past using physical evidence rather than estimates alone.",
+    "title": "Ice Cores and Ancient Air"
+   }
+  ],
+  "questions": [
+   {
+    "answer": 1,
+    "explain": "Bacaan menekankan rambatan beberapa kilometer melalui tanah, jauh melampaui pendengaran biasa.",
+    "options": [
+     "are louder than other animal calls",
+     "travel farther than ordinary sounds",
+     "frighten predators away",
+     "can be heard only by calves"
+    ],
+    "passage": 0,
+    "q": "It can be inferred from the passage that elephant rumbles are useful mainly because they"
+   },
+   {
+    "answer": 3,
+    "explain": "Gerakan itu muncul saat getaran jauh tiba, menunjukkan gajah sedang merasakan sinyal melalui kaki.",
+    "options": [
+     "greeting another elephant",
+     "searching for water",
+     "preparing to run",
+     "trying to detect vibrations"
+    ],
+    "passage": 0,
+    "q": "The behavior of an elephant that freezes and lifts one foot suggests that it is"
+   },
+   {
+    "answer": 2,
+    "explain": "Ibu menjawab meski angin membawa suara udara menjauh, jadi sinyal kemungkinan terasa lewat tanah.",
+    "options": [
+     "Wind improves elephant hearing.",
+     "Calves call more loudly than adults.",
+     "The mother probably received the signal through the ground.",
+     "Mothers cannot recognize their calves by sound."
+    ],
+    "passage": 0,
+    "q": "What can be inferred from the study of the mother and her calf?"
+   },
+   {
+    "answer": 0,
+    "explain": "Langkah pemangsa dan kendaraan juga menimbulkan getaran, sehingga dapat menjadi peringatan bahaya.",
+    "options": [
+     "detect possible danger",
+     "remember watering holes",
+     "communicate with other species",
+     "find food buried underground"
+    ],
+    "passage": 0,
+    "q": "The author implies that ground vibrations might help elephants to"
+   },
+   {
+    "answer": 1,
+    "explain": "Penulis menyebut saluran sinyal itu hampir tidak disadari manusia.",
+    "options": [
+     "have better hearing than elephants",
+     "pay little attention to ground-borne signals",
+     "should bury sensors near watering holes",
+     "cannot study elephant communication"
+    ],
+    "passage": 0,
+    "q": "The last sentence suggests that humans"
+   },
+   {
+    "answer": 3,
+    "explain": "Bacaan menyatakan semakin dalam lapisan, semakin tua udara di dalamnya.",
+    "options": [
+     "impossible to analyze in a laboratory",
+     "the same age as volcanic ash",
+     "cleaner than surface air in every way",
+     "older than the air in shallow layers"
+    ],
+    "passage": 1,
+    "q": "It can be inferred that the air in deep ice layers is"
+   },
+   {
+    "answer": 0,
+    "explain": "Es sebelum era industri mengandung jauh lebih sedikit karbon dioksida daripada udara sekarang.",
+    "options": [
+     "carbon dioxide has increased since the industrial era",
+     "ancient air contained no carbon dioxide",
+     "ice cores exaggerate pollution levels",
+     "volcanoes produced most modern carbon dioxide"
+    ],
+    "passage": 1,
+    "q": "The comparison of old and modern air suggests that"
+   },
+   {
+    "answer": 0,
+    "explain": "Lapisan abu dapat dicocokkan dengan letusan yang diketahui sehingga membantu penanggalan lapisan sekitarnya.",
+    "options": [
+     "To explain how layers can be dated",
+     "To prove that sea salt preserves air",
+     "To compare Greenland with Antarctica",
+     "To show that eruptions damage ice cores"
+    ],
+    "passage": 1,
+    "q": "Why does the author mention ash layers?"
+   },
+   {
+    "answer": 1,
+    "explain": "Air lelehan dapat merembes dan mencampur lapisan sehingga catatan menjadi kabur.",
+    "options": [
+     "more expensive to drill",
+     "less reliable as records",
+     "richer in carbon dioxide",
+     "deeper than polar cores"
+    ],
+    "passage": 1,
+    "q": "It can be inferred that ice cores from warmer regions are"
+   },
+   {
+    "answer": 3,
+    "explain": "Nilai utamanya adalah sampel fisik langsung udara kuno, bukan sekadar perkiraan.",
+    "options": [
+     "confirm every estimate scientists make",
+     "contain the oldest ice on Earth",
+     "are available at many sites",
+     "provide direct physical samples of past air"
+    ],
+    "passage": 1,
+    "q": "The author implies that ice cores are especially valuable because they"
+   }
+  ]
+ },
+ "title": "Inference"
+}

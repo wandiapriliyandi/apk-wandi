@@ -1,0 +1,1036 @@
+{
+  "id": "dasar-percakapan-kampus",
+  "section": "Percakapan",
+  "title": "Percakapan: Dialog Kampus",
+  "subtitle": "Dialog mahasiswa di perpustakaan, kelas, dan layanan kampus",
+  "minutes": 15,
+  "lesson": {
+    "intro": "Dialog kampus melatih menangkap alasan, jadwal, pembagian tugas, dan saran dalam percakapan mahasiswa sehari-hari.",
+    "points": [
+      {
+        "h": "Tangkap tujuan pembicara",
+        "body": "Tentukan dulu apa yang diinginkan pembicara: memperpanjang, bertanya, mendaftar, atau meminta saran.",
+        "example": "Can I renew this book for another week?"
+      },
+      {
+        "h": "Bedakan jadwal yang mirip",
+        "body": "Hari presentasi, hari latihan, dan batas pengembalian sering disebut bersamaan sebagai pengecoh.",
+        "example": "The presentation is on Monday. We practice tomorrow."
+      },
+      {
+        "h": "Catat pembagian tugas",
+        "body": "Dalam dialog kelompok, cocokkan tiap orang dengan tugasnya masing-masing.",
+        "example": "I will make the slides. Budi will present the data."
+      },
+      {
+        "h": "Perhatikan syarat dan pengecualian",
+        "body": "Kata but, only, dan if menandai batas penting, misalnya gratis tetapi buku harus dibeli.",
+        "example": "It is free, but you must buy the workbook."
+      },
+      {
+        "h": "Ikuti urutan saran",
+        "body": "Saran sering berurutan: cek dulu di satu tempat, lalu lakukan langkah berikutnya bila gagal.",
+        "example": "Check with security first. If not, call your bank."
+      }
+    ],
+    "tips": [
+      "Dengarkan siapa melakukan apa, bukan hanya kata benda yang terdengar.",
+      "Tandai angka, hari, dan jam karena sering menjadi kunci dan pengecoh.",
+      "Jawaban benar harus didukung kalimat dalam dialog, bukan tebakan umum."
+    ],
+    "comparisons": [
+      {
+        "title": "Batas lama vs lama sebelumnya",
+        "left": "You can keep it until Friday.",
+        "right": "You borrowed it two weeks ago.",
+        "note": "Until Friday adalah batas baru; two weeks ago adalah waktu peminjaman lama."
+      },
+      {
+        "title": "Gratis vs harus membeli",
+        "left": "The course is free.",
+        "right": "You must buy the workbook.",
+        "note": "Biaya kursus dan harga buku adalah dua hal berbeda dalam dialog yang sama."
+      },
+      {
+        "title": "Dilarang vs disediakan",
+        "left": "No dictionaries are allowed.",
+        "right": "I will provide a formula sheet.",
+        "note": "Satu benda dilarang dibawa, benda lain justru disediakan pengajar."
+      },
+      {
+        "title": "Langkah pertama vs langkah berikutnya",
+        "left": "Check with security first.",
+        "right": "Then call your bank.",
+        "note": "First dan then menunjukkan urutan tindakan yang tidak boleh dibalik."
+      }
+    ]
+  },
+  "test": {
+    "kind": "listening",
+    "instructions": "Dengarkan dialognya, lalu langsung jawab berdasarkan bukti dalam percakapan.",
+    "audios": [
+      {
+        "title": "Memperpanjang Pinjaman Buku",
+        "transcript": "Woman: Hi, I borrowed this economics book two weeks ago, and I still need it for my paper. Can I renew it for another week? Man: Let me check. Nobody has reserved it, so yes, you can keep it until next Friday. Woman: Great. Is there a fine if I return it late? Man: Yes, fifty cents for each day, so please bring it back on time. Woman: I will. Also, where can I print my paper in this library? Man: The printers are on the third floor, near the computer room. You need your student card to pay."
+      },
+      {
+        "title": "Bertanya kepada Profesor",
+        "transcript": "Man: Professor Adams, may I ask about the midterm exam next week? Woman: Of course. What would you like to know? Man: Will the exam cover chapter five, or only chapters one to four? Woman: Only chapters one to four. Chapter five will be on the final exam. Man: Thank you. Can we bring a dictionary into the exam room? Woman: No dictionaries are allowed, but I will provide a formula sheet. Man: That helps. I was worried about remembering all the formulas. Woman: Study the practice questions, and you should be fine. Come to my office hours if anything is still unclear."
+      },
+      {
+        "title": "Kelompok Belajar",
+        "transcript": "Woman: Our group presentation is on Monday, but we have not divided the work yet. Man: I can prepare the introduction and the conclusion. Woman: Then I will make the slides and find pictures. Man: What about Budi? He is good at explaining charts. Woman: He can present the data section. Let us meet tomorrow at four in the library to practice. Man: Four is fine, but I must leave at five for my part-time job. Woman: One hour should be enough if everyone brings their part ready and we start on time."
+      },
+      {
+        "title": "Pendaftaran Kelas Bahasa",
+        "transcript": "Man: I want to join the advanced speaking class this semester. Woman: Have you taken the placement test yet? Man: Yes, I took it last week and scored level four. Woman: Then you can register for the advanced class. It meets on Tuesday and Thursday evenings. Man: Perfect, because I work in the morning. How much is the course fee? Woman: It is free for enrolled students, but you must buy the workbook. Man: Where can I get the workbook? Woman: At the campus bookstore, starting next Monday morning, before classes begin."
+      },
+      {
+        "title": "Kehilangan Dompet di Kantin",
+        "transcript": "Woman: I think I left my wallet in the cafeteria at lunch. Man: Did you go back and check your table? Woman: Yes, but it was not there. It is a small brown wallet with my student card inside. Man: Someone may have taken it to the security office. It is next to the main gate. Woman: I will go there now. Should I also cancel my bank card? Man: Wait until you check with security first. If they do not have it, then call your bank right away. Woman: Thank you, that is good advice."
+      },
+      {
+        "title": "Mengajukan Beasiswa Prestasi",
+        "transcript": "Woman: Excuse me, I want to apply for the merit scholarship, but I am not sure about the deadline. Man: The deadline is March fifteenth, and you must submit your transcript and one recommendation letter. Woman: My grade point average is three point six. Is that high enough? Man: Yes, the minimum is three point five, so you qualify. Woman: Do I also need to write an essay? Man: Yes, a short essay of five hundred words about your study goals. Woman: Where should I upload the documents? Man: Through the student portal, under the scholarship menu. Woman: Thank you. I will ask my lecturer for the letter today."
+      },
+      {
+        "title": "Mikroskop Laboratorium Rusak",
+        "transcript": "Man: Professor, our chemistry group cannot finish the experiment today because the microscope is broken. Woman: Did you report it to the laboratory assistant? Man: Yes, but he said all the spare microscopes are being used by another class. Woman: Then you may continue tomorrow morning at nine, before the next class starts. Man: Should we leave our samples in the laboratory overnight? Woman: Yes, put them in the locked cabinet and label each bottle with your group name. Man: What about the report deadline? Woman: I will extend it by one day for your group only. Man: Thank you very much, Professor."
+      },
+      {
+        "title": "Air Panas Asrama Bermasalah",
+        "transcript": "Woman: Hello, I just moved into the dormitory, but the shower in my bathroom has no hot water. Man: I am sorry about that. Which room are you in? Woman: Room two hundred four, on the second floor. Man: Our technician can come tomorrow afternoon between two and four. Will you be there? Woman: I have a class until three, so four o'clock is better. Man: All right, I will schedule him for four. Meanwhile, you may use the shared bathroom at the end of the hall. Woman: Thank you. Is there any charge for the repair? Man: No, dormitory repairs are free for residents."
+      },
+      {
+        "title": "Bergabung dengan Klub Lingkungan",
+        "transcript": "Man: Hi, I saw your poster about the environmental club. Can first-year students join? Woman: Of course. We welcome students from every year and every major. Man: What activities does the club usually do? Woman: We plant trees on campus, clean the river once a month, and run a recycling campaign. Man: When do you meet? Woman: Every Wednesday at five in the student center, room twelve. Man: I have a part-time job on Wednesdays, but I can join the weekend activities. Woman: That is fine. Many members only come on Saturdays. Man: Great, please write my name on the member list."
+      },
+      {
+        "title": "Jadwal Magang dan Ujian Akhir",
+        "transcript": "Woman: I received an internship offer from a bank, but it starts during our final exams. Man: Have you asked the bank if you can start one week later? Woman: Not yet. I am afraid they will give the position to someone else. Man: Most companies understand exam schedules. Send a polite email explaining your situation today. Woman: Should I also tell the campus career office? Man: Yes, they can give you a letter confirming your exam dates. Woman: That sounds helpful. How long is the internship? Man: Usually two months, with a small monthly allowance. Woman: I will email them this afternoon."
+      },
+      {
+        "title": "Area Parkir Baru Kampus",
+        "transcript": "Man: Excuse me, my motorcycle was moved from the parking area near the library. Woman: Students may no longer park there because construction starts today. Man: Where should I park now? Woman: Use the new parking lot behind the sports hall. It is free this month. Man: Do I need a new parking sticker? Woman: Yes, bring your student card to this office and we will give you one today. Man: Is the new lot open at night? Woman: It closes at ten in the evening, so move your motorcycle before then. Man: Thank you for the information."
+      },
+      {
+        "title": "Bimbingan Skripsi Bab Tiga",
+        "transcript": "Woman: Professor, I have revised chapter three of my thesis based on your comments. Man: Good. Did you also add the new references I suggested? Woman: Yes, I added five journal articles from the last three years. Man: Then send the file to my email tonight, and I will read it this weekend. Woman: Can we discuss it on Monday? Man: Monday is full, but Tuesday at ten is available. Woman: Tuesday is perfect. Should I prepare a presentation? Man: Only a short summary of your changes, about ten minutes. Woman: I will prepare it and bring a printed copy too."
+      },
+      {
+        "title": "Berobat di Klinik Kampus",
+        "transcript": "Man: I have had a headache and a fever since yesterday. Can I see a doctor today? Woman: Yes, the campus clinic is open until eight tonight. Do you have your student card? Man: I forgot it in my dormitory room. Woman: You can still register with your student number, but bring the card next time. Man: How long is the waiting time? Woman: About twenty minutes. The doctor will examine you and give medicine if needed. Man: Is the medicine free? Woman: Basic medicine is free for students, but special medicine must be bought at a pharmacy. Man: Thank you, I will wait here."
+      },
+      {
+        "title": "Naik Bus Kampus",
+        "transcript": "Woman: Excuse me, does the campus bus go to the engineering building? Man: Yes, the blue bus stops there every fifteen minutes. Woman: I have a class at eight, and it is already seven forty. Man: Then take the next bus from this stop. The trip takes about ten minutes. Woman: Do I need to pay? Man: The ride is free if you show your student card. Woman: I left my card at home today. Man: You can pay two thousand rupiah in cash, or use the campus application. Woman: I will use the application. Thank you very much."
+      },
+      {
+        "title": "Meminjam Toga Wisuda",
+        "transcript": "Man: Hello, I will graduate next month. Where can I borrow a graduation gown? Woman: At the student affairs office, starting one week before the ceremony. Man: What should I bring? Woman: Your student card and the receipt for the graduation fee. Man: How much is the deposit for the gown? Woman: One hundred thousand rupiah, and we return it when you bring the gown back. Man: When must I return it? Woman: Within three days after the ceremony, or you will lose the deposit. Man: Can my parents attend the ceremony? Woman: Yes, each graduate receives two invitations for family members."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Why does the woman want to renew the book?",
+        "options": [
+          "She still needs it for her paper.",
+          "She lost her student card.",
+          "Someone reserved it.",
+          "She wants to print it."
+        ],
+        "answer": 0,
+        "explain": "Perempuan berkata ia masih membutuhkan buku ekonomi untuk makalahnya, jadi itulah alasan perpanjangan. Kartu hilang dan mencetak adalah topik lain, sedangkan reservasi justru tidak ada.",
+        "audio": 0
+      },
+      {
+        "q": "Until when can she keep the book?",
+        "options": [
+          "Until tomorrow.",
+          "For two more weeks.",
+          "Until next Friday.",
+          "Until the end of the month."
+        ],
+        "answer": 2,
+        "explain": "Petugas mengizinkan buku disimpan sampai Jumat depan karena tidak ada yang memesan. Dua minggu adalah lama pinjaman sebelumnya, bukan batas baru.",
+        "audio": 0
+      },
+      {
+        "q": "What happens if she returns the book late?",
+        "options": [
+          "She cannot borrow again.",
+          "She pays fifty cents per day.",
+          "She must buy the book.",
+          "She loses her student card."
+        ],
+        "answer": 1,
+        "explain": "Denda keterlambatan disebutkan jelas lima puluh sen per hari. Pilihan lain tidak disebutkan sebagai hukuman dalam dialog.",
+        "audio": 0
+      },
+      {
+        "q": "Where are the printers?",
+        "options": [
+          "On the first floor.",
+          "Near the entrance.",
+          "In the economics section.",
+          "On the third floor."
+        ],
+        "answer": 3,
+        "explain": "Printer berada di lantai tiga dekat ruang komputer. Lantai lain dan bagian ekonomi adalah pengecoh lokasi yang tidak sesuai bukti audio.",
+        "audio": 0
+      },
+      {
+        "q": "What does she need to pay for printing?",
+        "options": [
+          "Cash only.",
+          "A library book.",
+          "Her student card.",
+          "A reservation."
+        ],
+        "answer": 2,
+        "explain": "Petugas mengatakan kartu mahasiswa diperlukan untuk membayar cetakan. Uang tunai dan reservasi tidak disebut sebagai syarat membayar.",
+        "audio": 0
+      },
+      {
+        "q": "What does the man ask the professor about?",
+        "options": [
+          "The midterm exam.",
+          "His final grade.",
+          "A dictionary.",
+          "His homework."
+        ],
+        "answer": 0,
+        "explain": "Mahasiswa membuka percakapan dengan pertanyaan tentang ujian tengah semester minggu depan. Nilai akhir dan pekerjaan rumah tidak menjadi topik utama.",
+        "audio": 1
+      },
+      {
+        "q": "Which chapters will be on the midterm?",
+        "options": [
+          "Chapters one to five.",
+          "Only chapter five.",
+          "Chapters four and five.",
+          "Chapters one to four."
+        ],
+        "answer": 3,
+        "explain": "Profesor menegaskan ujian hanya bab satu sampai empat, sedangkan bab lima untuk ujian akhir. Pilihan yang memasukkan bab lima bertentangan dengan penjelasan itu.",
+        "audio": 1
+      },
+      {
+        "q": "What is not allowed in the exam room?",
+        "options": [
+          "A formula sheet.",
+          "A dictionary.",
+          "A pencil.",
+          "Practice questions."
+        ],
+        "answer": 1,
+        "explain": "Kamus secara eksplisit tidak diperbolehkan, tetapi lembar rumus disediakan profesor. Jadi kamus adalah benda terlarang, bukan lembar rumus.",
+        "audio": 1
+      },
+      {
+        "q": "What will the professor provide?",
+        "options": [
+          "A dictionary.",
+          "Extra time.",
+          "The answers.",
+          "A formula sheet."
+        ],
+        "answer": 3,
+        "explain": "Profesor akan menyediakan lembar rumus agar mahasiswa tidak harus menghafal semua rumus. Kamus justru dilarang dan waktu tambahan tidak dijanjikan.",
+        "audio": 1
+      },
+      {
+        "q": "What does the professor advise the man to do?",
+        "options": [
+          "Memorize every formula.",
+          "Study the practice questions.",
+          "Skip chapter five forever.",
+          "Bring a dictionary."
+        ],
+        "answer": 1,
+        "explain": "Saran terakhir profesor adalah mempelajari soal latihan. Menghafal semua rumus tidak perlu karena lembar rumus disediakan, dan membawa kamus dilarang.",
+        "audio": 1
+      },
+      {
+        "q": "When is the group presentation?",
+        "options": [
+          "On Monday.",
+          "Tomorrow.",
+          "On Friday.",
+          "Next week."
+        ],
+        "answer": 0,
+        "explain": "Presentasi kelompok dijadwalkan Senin, sedangkan besok adalah waktu latihan. Membedakan hari presentasi dan hari latihan adalah kunci soal ini.",
+        "audio": 2
+      },
+      {
+        "q": "What will the man prepare?",
+        "options": [
+          "The slides.",
+          "The data section.",
+          "The introduction and conclusion.",
+          "The pictures."
+        ],
+        "answer": 2,
+        "explain": "Laki-laki menawarkan membuat pendahuluan dan kesimpulan. Slide dan gambar bagian perempuan, sedangkan data bagian Budi.",
+        "audio": 2
+      },
+      {
+        "q": "What will the woman do?",
+        "options": [
+          "Present the charts.",
+          "Make slides and find pictures.",
+          "Write the conclusion.",
+          "Book the library."
+        ],
+        "answer": 1,
+        "explain": "Perempuan mengambil tugas membuat slide dan mencari gambar. Menjelaskan bagan adalah keahlian Budi, bukan tugasnya.",
+        "audio": 2
+      },
+      {
+        "q": "Why will Budi present the data section?",
+        "options": [
+          "He made the slides.",
+          "He works part-time.",
+          "He wrote the introduction.",
+          "He is good at explaining charts."
+        ],
+        "answer": 3,
+        "explain": "Alasan Budi dipilih adalah ia pandai menjelaskan bagan, yang cocok untuk bagian data. Pekerjaan paruh waktu adalah milik laki-laki pembicara.",
+        "audio": 2
+      },
+      {
+        "q": "Why must the man leave the practice at five?",
+        "options": [
+          "He has a class.",
+          "The library closes.",
+          "He has a part-time job.",
+          "He must print slides."
+        ],
+        "answer": 2,
+        "explain": "Ia harus pergi pukul lima karena pekerjaan paruh waktu. Perpustakaan tutup dan kelas tidak disebutkan sebagai alasan.",
+        "audio": 2
+      },
+      {
+        "q": "Which class does the man want to join?",
+        "options": [
+          "Advanced speaking.",
+          "Beginner writing.",
+          "Morning grammar.",
+          "Placement test class."
+        ],
+        "answer": 0,
+        "explain": "Ia ingin mengikuti kelas berbicara tingkat lanjut semester ini. Tes penempatan sudah ia ambil minggu lalu, bukan kelas yang ingin didaftari.",
+        "audio": 3
+      },
+      {
+        "q": "What was his placement test result?",
+        "options": [
+          "Level four.",
+          "Level two.",
+          "Level three.",
+          "He has not taken it."
+        ],
+        "answer": 0,
+        "explain": "Hasil tes penempatannya level empat, dan hasil itu membuatnya boleh masuk kelas lanjut. Pilihan belum tes bertentangan dengan pengakuannya.",
+        "audio": 3
+      },
+      {
+        "q": "When does the advanced class meet?",
+        "options": [
+          "Monday and Wednesday mornings.",
+          "Every evening.",
+          "Saturday afternoon.",
+          "Tuesday and Thursday evenings."
+        ],
+        "answer": 3,
+        "explain": "Kelas bertemu Selasa dan Kamis malam, cocok karena ia bekerja pagi hari. Jadwal pagi justru bertabrakan dengan pekerjaannya.",
+        "audio": 3
+      },
+      {
+        "q": "How much is the course fee for enrolled students?",
+        "options": [
+          "Fifty dollars.",
+          "It is free.",
+          "The price of the workbook only is charged as fee.",
+          "It depends on the test."
+        ],
+        "answer": 1,
+        "explain": "Biaya kursus gratis bagi mahasiswa terdaftar; yang harus dibeli hanya buku kerja. Jadi membedakan biaya kursus dan harga buku adalah inti soal.",
+        "audio": 3
+      },
+      {
+        "q": "Where can he buy the workbook?",
+        "options": [
+          "At the library.",
+          "At the security office.",
+          "At the campus bookstore.",
+          "In the classroom."
+        ],
+        "answer": 2,
+        "explain": "Buku kerja dijual di toko buku kampus mulai Senin depan. Perpustakaan dan kantor keamanan adalah lokasi dari dialog lain.",
+        "audio": 3
+      },
+      {
+        "q": "Where does the woman think she left her wallet?",
+        "options": [
+          "In the library.",
+          "At the main gate.",
+          "In the cafeteria.",
+          "In her classroom."
+        ],
+        "answer": 2,
+        "explain": "Ia merasa meninggalkan dompet di kantin saat makan siang dan sudah memeriksa mejanya. Gerbang utama adalah lokasi kantor keamanan, bukan tempat dompet tertinggal.",
+        "audio": 4
+      },
+      {
+        "q": "What does the wallet look like?",
+        "options": [
+          "Large and black.",
+          "Small and brown.",
+          "Red with a zipper.",
+          "Blue and long."
+        ],
+        "answer": 1,
+        "explain": "Dompet digambarkan kecil berwarna cokelat dan berisi kartu mahasiswa. Warna serta ukuran lain tidak sesuai deskripsi.",
+        "audio": 4
+      },
+      {
+        "q": "Where should she check first?",
+        "options": [
+          "Her bank.",
+          "The cafeteria kitchen.",
+          "The bookstore.",
+          "The security office."
+        ],
+        "answer": 3,
+        "explain": "Saran pertama adalah memeriksa kantor keamanan di samping gerbang utama karena mungkin ada yang menyerahkan dompet. Bank baru dihubungi bila dompet tidak ditemukan.",
+        "audio": 4
+      },
+      {
+        "q": "Where is the security office?",
+        "options": [
+          "Next to the main gate.",
+          "On the third floor.",
+          "In the cafeteria.",
+          "Near the bookstore."
+        ],
+        "answer": 0,
+        "explain": "Kantor keamanan berada di samping gerbang utama. Lantai tiga dan kantin adalah lokasi lain yang disebut dalam konteks berbeda.",
+        "audio": 4
+      },
+      {
+        "q": "When should she call her bank?",
+        "options": [
+          "Immediately before checking anywhere.",
+          "Only if security does not have the wallet.",
+          "After lunch tomorrow.",
+          "She never needs to call."
+        ],
+        "answer": 1,
+        "explain": "Ia disarankan menunggu hasil cek keamanan; bila dompet tidak ada, barulah segera menelepon bank. Jadi urutan tindakannya bersyarat, bukan langsung membatalkan kartu.",
+        "audio": 4
+      },
+      {
+        "q": "What is the conversation mainly about?",
+        "options": [
+          "Applying for a dormitory room.",
+          "Applying for a merit scholarship.",
+          "Choosing a new major.",
+          "Paying the tuition fee."
+        ],
+        "answer": 1,
+        "explain": "Perempuan membuka dialog dengan keinginan mengajukan beasiswa prestasi dan menanyakan batas waktunya, lalu pembicaraan berlanjut ke syaratnya. Asrama dan biaya kuliah tidak dibahas sama sekali.",
+        "audio": 5
+      },
+      {
+        "q": "When is the scholarship deadline?",
+        "options": [
+          "March fifteenth.",
+          "March fifth.",
+          "April fifteenth.",
+          "The end of the semester."
+        ],
+        "answer": 0,
+        "explain": "Petugas menyebut batasnya March fifteenth, yaitu 15 Maret. Pengecoh terdekat March fifth hanya mirip bunyi, tetapi tanggal lima tidak pernah disebutkan.",
+        "audio": 5
+      },
+      {
+        "q": "What letter must she submit with her transcript?",
+        "options": [
+          "A family letter.",
+          "A graduation letter.",
+          "A bank statement.",
+          "One recommendation letter."
+        ],
+        "answer": 3,
+        "explain": "Dokumen yang disebut bersama transkrip adalah satu surat rekomendasi. Esai memang juga wajib, tetapi yang ditanyakan di sini adalah suratnya, bukan surat keterangan bank atau keluarga.",
+        "audio": 5
+      },
+      {
+        "q": "What is the minimum grade point average for the scholarship?",
+        "options": [
+          "Three point zero.",
+          "Three point six.",
+          "Three point five.",
+          "Four point zero."
+        ],
+        "answer": 2,
+        "explain": "Minimumnya tiga koma lima, sehingga IPK perempuan yang tiga koma enam memenuhi syarat. Angka tiga koma enam adalah IPK miliknya, bukan batas minimumnya.",
+        "audio": 5
+      },
+      {
+        "q": "What will the woman do today?",
+        "options": [
+          "Upload all the documents.",
+          "Ask her lecturer for the recommendation letter.",
+          "Pay the scholarship fee.",
+          "Visit the bank."
+        ],
+        "answer": 1,
+        "explain": "Di akhir dialog ia berkata akan meminta surat rekomendasi kepada dosennya hari ini. Mengunggah lewat portal baru bisa dilakukan setelah dokumen lengkap, jadi itu bukan langkah hari ini.",
+        "audio": 5
+      },
+      {
+        "q": "What is the group's main problem?",
+        "options": [
+          "Their samples are lost.",
+          "Their report is already late.",
+          "The microscope is broken.",
+          "Their class is cancelled."
+        ],
+        "answer": 2,
+        "explain": "Mahasiswa menjelaskan kelompok kimianya tidak bisa menyelesaikan percobaan karena mikroskop rusak. Sampel tidak hilang dan kelas tidak dibatalkan, hanya dilanjutkan besok.",
+        "audio": 6
+      },
+      {
+        "q": "Why can they not use a spare microscope?",
+        "options": [
+          "The spare microscopes are locked away.",
+          "The laboratory assistant is absent.",
+          "Spare microscopes are too expensive.",
+          "All spare microscopes are being used by another class."
+        ],
+        "answer": 3,
+        "explain": "Asisten laboratorium mengatakan semua mikroskop cadangan sedang dipakai kelas lain. Jadi masalahnya ketersediaan alat, bukan asisten yang tidak ada atau alat yang dikunci.",
+        "audio": 6
+      },
+      {
+        "q": "When may the group continue the experiment?",
+        "options": [
+          "Tomorrow morning at nine.",
+          "Tonight after dinner.",
+          "Next week.",
+          "Tomorrow afternoon."
+        ],
+        "answer": 0,
+        "explain": "Profesor mengizinkan mereka melanjutkan besok pagi pukul sembilan sebelum kelas berikutnya mulai. Besok siang adalah pengecoh waktu yang tidak sesuai izin tersebut.",
+        "audio": 6
+      },
+      {
+        "q": "Where should they leave their samples overnight?",
+        "options": [
+          "In the professor's office.",
+          "In the locked cabinet.",
+          "On the classroom desk.",
+          "In their bags."
+        ],
+        "answer": 1,
+        "explain": "Sampel harus disimpan di lemari terkunci dan tiap botol diberi label nama kelompok. Meja kelas dan tas tidak aman dan tidak pernah disarankan profesor.",
+        "audio": 6
+      },
+      {
+        "q": "What happens to the report deadline?",
+        "options": [
+          "It stays the same.",
+          "It is extended by one week.",
+          "It is extended by one day for their group.",
+          "The report is cancelled."
+        ],
+        "answer": 2,
+        "explain": "Profesor memperpanjang batas laporan satu hari khusus untuk kelompok itu karena alat rusak. Perpanjangan seminggu terlalu lama dan laporan tetap wajib dikumpulkan.",
+        "audio": 6
+      },
+      {
+        "q": "What is the woman's problem in the dormitory?",
+        "options": [
+          "Her door is locked.",
+          "Her roommate is too noisy.",
+          "Her rent is too expensive.",
+          "Her shower has no hot water."
+        ],
+        "answer": 3,
+        "explain": "Ia baru pindah ke asrama dan melaporkan pancuran kamar mandinya tidak mengeluarkan air panas. Pintu, teman sekamar, dan harga sewa tidak menjadi keluhannya.",
+        "audio": 7
+      },
+      {
+        "q": "Which room does she live in?",
+        "options": [
+          "Room four hundred two.",
+          "Room two hundred forty.",
+          "Room two hundred four.",
+          "Room twenty-four."
+        ],
+        "answer": 2,
+        "explain": "Ia menyebut room two hundred four di lantai dua, yaitu kamar 204. Angka 402 membalik urutan digitnya, sedangkan 240 dan 24 mengubah jumlah digitnya.",
+        "audio": 7
+      },
+      {
+        "q": "When will the technician come?",
+        "options": [
+          "Tomorrow at two.",
+          "Tomorrow at four.",
+          "Tonight at four.",
+          "Today at two."
+        ],
+        "answer": 1,
+        "explain": "Teknisi awalnya bisa datang antara pukul dua dan empat, tetapi perempuan kuliah sampai pukul tiga sehingga dipilih pukul empat besok. Pukul dua adalah awal rentang tawaran, bukan jadwal akhirnya.",
+        "audio": 7
+      },
+      {
+        "q": "What may she use while waiting for the repair?",
+        "options": [
+          "The shared bathroom at the end of the hall.",
+          "Her neighbor's private bathroom.",
+          "The bathroom in the sports hall.",
+          "A hotel bathroom."
+        ],
+        "answer": 0,
+        "explain": "Petugas menyarankan kamar mandi bersama di ujung lorong selama perbaikan belum dilakukan. Kamar mandi tetangga dan gedung olahraga tidak ditawarkan dalam dialog.",
+        "audio": 7
+      },
+      {
+        "q": "How much must she pay for the repair?",
+        "options": [
+          "Fifty thousand rupiah.",
+          "A deposit.",
+          "A monthly fee.",
+          "Nothing, because repairs are free for residents."
+        ],
+        "answer": 3,
+        "explain": "Petugas menegaskan perbaikan asrama gratis bagi penghuni. Jadi tidak ada biaya, deposit, atau iuran bulanan yang harus ia bayar untuk perbaikan ini.",
+        "audio": 7
+      },
+      {
+        "q": "What are the speakers mainly discussing?",
+        "options": [
+          "Joining the environmental club.",
+          "Buying a poster.",
+          "Finding a part-time job.",
+          "Selling recycled goods."
+        ],
+        "answer": 0,
+        "explain": "Laki-laki melihat poster klub lingkungan lalu bertanya tentang keanggotaan, kegiatan, dan jadwalnya sampai meminta namanya dicatat. Pekerjaan paruh waktu hanya alasan jadwalnya, bukan topik utama.",
+        "audio": 8
+      },
+      {
+        "q": "Who can join the club?",
+        "options": [
+          "Only senior students.",
+          "Students from every year and every major.",
+          "Only science students.",
+          "Only first-year students."
+        ],
+        "answer": 1,
+        "explain": "Perempuan berkata klub menerima mahasiswa dari semua angkatan dan semua jurusan. Mahasiswa tahun pertama memang boleh ikut, tetapi keanggotaan tidak terbatas hanya untuk mereka.",
+        "audio": 8
+      },
+      {
+        "q": "Which activity does the club do?",
+        "options": [
+          "Selling plants to students.",
+          "Cooking for the campus.",
+          "Cleaning the river once a month.",
+          "Teaching children every day."
+        ],
+        "answer": 2,
+        "explain": "Kegiatan yang disebutkan adalah menanam pohon, membersihkan sungai sebulan sekali, dan kampanye daur ulang. Menjual tanaman dan memasak tidak termasuk kegiatan klub.",
+        "audio": 8
+      },
+      {
+        "q": "When and where does the club meet?",
+        "options": [
+          "Monday in the student center.",
+          "Wednesday in the library.",
+          "Saturday in room twelve.",
+          "Wednesday at five in the student center, room twelve."
+        ],
+        "answer": 3,
+        "explain": "Pertemuan rutinnya Rabu pukul lima di pusat mahasiswa ruang dua belas. Sabtu adalah waktu kegiatan akhir pekan bagi sebagian anggota, bukan jadwal pertemuan rutinnya.",
+        "audio": 8
+      },
+      {
+        "q": "Why will the man join only the weekend activities?",
+        "options": [
+          "He has a part-time job on Wednesdays.",
+          "He is not allowed to join the club.",
+          "He is moving to another dormitory.",
+          "He does not like nature."
+        ],
+        "answer": 0,
+        "explain": "Ia bekerja paruh waktu pada hari Rabu sehingga tidak bisa datang ke pertemuan rutin, tetapi ia tetap bisa ikut kegiatan akhir pekan. Ia tidak ditolak menjadi anggota, namanya justru dicatat.",
+        "audio": 8
+      },
+      {
+        "q": "What is the woman's main problem?",
+        "options": [
+          "Her internship starts during her final exams.",
+          "The bank is too far from campus.",
+          "The allowance is too small.",
+          "She has no internship offer."
+        ],
+        "answer": 0,
+        "explain": "Ia sudah menerima tawaran magang di bank, tetapi mulainya bersamaan dengan ujian akhir. Jadi masalahnya benturan jadwal, bukan ketiadaan tawaran atau jarak bank.",
+        "audio": 9
+      },
+      {
+        "q": "What does the man suggest she do first?",
+        "options": [
+          "Reject the internship offer.",
+          "Ask the career office to replace her.",
+          "Email the bank and ask to start one week later.",
+          "Skip her final exams."
+        ],
+        "answer": 2,
+        "explain": "Saran utamanya adalah mengirim email sopan ke bank untuk meminta mulai satu minggu lebih lambat karena ujian. Menolak tawaran atau melewatkan ujian justru merugikannya dan tidak disarankan.",
+        "audio": 9
+      },
+      {
+        "q": "How can the campus career office help her?",
+        "options": [
+          "By paying her allowance.",
+          "By giving a letter confirming her exam dates.",
+          "By taking the exams for her.",
+          "By contacting her parents."
+        ],
+        "answer": 1,
+        "explain": "Kantor karier dapat memberi surat yang membuktikan tanggal ujiannya untuk mendukung permintaan ke bank. Tunjangan berasal dari program magang, bukan dibayar kantor karier.",
+        "audio": 9
+      },
+      {
+        "q": "How long is the internship?",
+        "options": [
+          "One week.",
+          "Six months.",
+          "One year.",
+          "Two months."
+        ],
+        "answer": 3,
+        "explain": "Laki-laki menyebut magang biasanya berlangsung dua bulan dengan tunjangan bulanan kecil. Satu minggu adalah lama penundaan yang diminta, bukan lama magangnya.",
+        "audio": 9
+      },
+      {
+        "q": "What will the woman do this afternoon?",
+        "options": [
+          "Email the bank about her exam schedule.",
+          "Visit the bank to resign.",
+          "Register for a new course.",
+          "Cancel her final exams."
+        ],
+        "answer": 0,
+        "explain": "Ia menutup dialog dengan keputusan mengirim email ke bank sore ini, sesuai saran yang baru ia terima. Ia tidak membatalkan magang maupun ujiannya.",
+        "audio": 9
+      },
+      {
+        "q": "Why was the man's motorcycle moved?",
+        "options": [
+          "His parking sticker had expired.",
+          "Construction starts today, so students may no longer park near the library.",
+          "The parking lot was full.",
+          "His motorcycle was broken."
+        ],
+        "answer": 1,
+        "explain": "Petugas menjelaskan area dekat perpustakaan tidak boleh lagi dipakai parkir karena pembangunan dimulai hari ini. Stiker kedaluwarsa dan motor rusak tidak disebut sebagai sebabnya.",
+        "audio": 10
+      },
+      {
+        "q": "Where should he park now?",
+        "options": [
+          "Near the library.",
+          "At the dormitory.",
+          "Near the main gate.",
+          "Behind the sports hall."
+        ],
+        "answer": 3,
+        "explain": "Area parkir baru berada di belakang gedung olahraga. Area dekat perpustakaan adalah tempat lama yang justru sekarang dilarang untuk parkir.",
+        "audio": 10
+      },
+      {
+        "q": "What must he bring to get a new parking sticker?",
+        "options": [
+          "Cash.",
+          "A photograph.",
+          "His student card.",
+          "A copy of his license."
+        ],
+        "answer": 2,
+        "explain": "Ia diminta membawa kartu mahasiswa ke kantor itu dan stiker baru diberikan hari itu juga. Uang tunai dan foto tidak disebutkan sebagai syaratnya.",
+        "audio": 10
+      },
+      {
+        "q": "When does the new parking lot close?",
+        "options": [
+          "At ten in the evening.",
+          "At midnight.",
+          "At eight in the evening.",
+          "At six in the evening."
+        ],
+        "answer": 0,
+        "explain": "Area parkir baru tutup pukul sepuluh malam, jadi motor harus dipindahkan sebelum jam itu. Tengah malam adalah pengecoh yang lebih larut dari jam tutup sebenarnya.",
+        "audio": 10
+      },
+      {
+        "q": "How much does parking in the new lot cost this month?",
+        "options": [
+          "It is paid every day.",
+          "It is free this month.",
+          "It is free forever.",
+          "It requires a deposit."
+        ],
+        "answer": 1,
+        "explain": "Petugas berkata area baru gratis bulan ini, yang berarti keterangan gratisnya terbatas pada bulan berjalan. Pilihan gratis selamanya memperluas janji melebihi isi dialog.",
+        "audio": 10
+      },
+      {
+        "q": "What has the woman revised?",
+        "options": [
+          "Chapter one of her thesis.",
+          "The abstract of her thesis.",
+          "Chapter three of her thesis.",
+          "Only the reference list."
+        ],
+        "answer": 2,
+        "explain": "Ia melaporkan sudah merevisi bab tiga skripsinya berdasarkan komentar profesor. Daftar referensi memang ditambah, tetapi revisi utamanya adalah bab tiga, bukan hanya referensi.",
+        "audio": 11
+      },
+      {
+        "q": "What references did she add?",
+        "options": [
+          "Five journal articles from the last three years.",
+          "Five old books.",
+          "Ten journal articles.",
+          "Old newspaper articles."
+        ],
+        "answer": 0,
+        "explain": "Ia menambahkan lima artikel jurnal dari tiga tahun terakhir sesuai saran profesor. Jumlah lima benar, tetapi jenisnya artikel jurnal baru, bukan buku lama.",
+        "audio": 11
+      },
+      {
+        "q": "How and when should she send the revised file?",
+        "options": [
+          "Print it on Monday.",
+          "Email it next week.",
+          "Bring it only on Tuesday.",
+          "Email it tonight."
+        ],
+        "answer": 3,
+        "explain": "Profesor memintanya mengirim berkas lewat email malam ini agar bisa dibaca akhir pekan. Salinan cetak yang ia bawa nanti adalah tambahan, bukan pengganti pengiriman email.",
+        "audio": 11
+      },
+      {
+        "q": "When will they discuss the revision?",
+        "options": [
+          "Monday at ten.",
+          "Tuesday at ten.",
+          "Tuesday afternoon.",
+          "On the weekend."
+        ],
+        "answer": 1,
+        "explain": "Senin jadwal profesor penuh, sehingga diskusi disepakati Selasa pukul sepuluh. Akhir pekan adalah waktu profesor membaca berkasnya, bukan waktu diskusi mereka.",
+        "audio": 11
+      },
+      {
+        "q": "What should she prepare for the meeting?",
+        "options": [
+          "A full thesis defense.",
+          "A one-hour presentation.",
+          "A short summary of her changes, about ten minutes.",
+          "A completely new chapter."
+        ],
+        "answer": 2,
+        "explain": "Profesor hanya meminta ringkasan singkat perubahan sekitar sepuluh menit. Presentasi panjang ala sidang penuh tidak diminta untuk pertemuan bimbingan ini.",
+        "audio": 11
+      },
+      {
+        "q": "What are the man's symptoms?",
+        "options": [
+          "A cough and a sore throat.",
+          "A stomachache.",
+          "A broken arm.",
+          "A headache and a fever since yesterday."
+        ],
+        "answer": 3,
+        "explain": "Ia berkata sakit kepala dan demam sejak kemarin, lalu ingin berobat hari ini. Batuk, sakit perut, dan patah tulang tidak ia keluhkan.",
+        "audio": 12
+      },
+      {
+        "q": "Until what time is the campus clinic open?",
+        "options": [
+          "Until six tonight.",
+          "Until eight tonight.",
+          "Until midnight.",
+          "Until noon."
+        ],
+        "answer": 1,
+        "explain": "Petugas menyebut klinik kampus buka sampai pukul delapan malam ini. Jadi ia masih bisa berobat hari ini, dan tengah malam adalah pengecoh yang terlalu larut.",
+        "audio": 12
+      },
+      {
+        "q": "What can he do because he forgot his student card?",
+        "options": [
+          "Register with his student number.",
+          "Go home before registering.",
+          "Pay twice as much.",
+          "Wait until tomorrow."
+        ],
+        "answer": 0,
+        "explain": "Ia tetap bisa mendaftar memakai nomor mahasiswanya, hanya diminta membawa kartu pada kunjungan berikutnya. Ia tidak harus pulang dulu atau menunda berobat sampai besok.",
+        "audio": 12
+      },
+      {
+        "q": "How long is the waiting time?",
+        "options": [
+          "About five minutes.",
+          "About one hour.",
+          "About twenty minutes.",
+          "About two hours."
+        ],
+        "answer": 2,
+        "explain": "Waktu tunggunya sekitar dua puluh menit sebelum diperiksa dokter. Satu jam dan dua jam jauh lebih lama dari yang disebutkan petugas.",
+        "audio": 12
+      },
+      {
+        "q": "What is true about the medicine cost?",
+        "options": [
+          "All medicine is free.",
+          "All medicine must be bought at a pharmacy.",
+          "Medicine is free only with a student card.",
+          "Basic medicine is free, but special medicine must be bought at a pharmacy."
+        ],
+        "answer": 3,
+        "explain": "Petugas membedakan obat dasar yang gratis bagi mahasiswa dan obat khusus yang harus dibeli di apotek. Jadi tidak semua obat gratis, tetapi juga tidak semuanya berbayar.",
+        "audio": 12
+      },
+      {
+        "q": "What is the main topic of this conversation?",
+        "options": [
+          "Taking the campus bus to the engineering building.",
+          "Renting a bus for a trip.",
+          "Buying a student card.",
+          "Changing a class schedule."
+        ],
+        "answer": 0,
+        "explain": "Perempuan bertanya apakah bus kampus menuju gedung teknik, lalu membahas jadwal, lama perjalanan, dan cara membayarnya. Ia tidak menyewa bus atau mengubah jadwal kuliah.",
+        "audio": 13
+      },
+      {
+        "q": "How often does the blue bus stop there?",
+        "options": [
+          "Every five minutes.",
+          "Every fifteen minutes.",
+          "Every thirty minutes.",
+          "Every hour."
+        ],
+        "answer": 1,
+        "explain": "Bus biru berhenti di gedung teknik setiap lima belas menit. Angka sepuluh menit dalam dialog adalah lama perjalanan, bukan jarak antarbus.",
+        "audio": 13
+      },
+      {
+        "q": "How long does the trip take?",
+        "options": [
+          "About five minutes.",
+          "About fifteen minutes.",
+          "About ten minutes.",
+          "About forty minutes."
+        ],
+        "answer": 2,
+        "explain": "Perjalanannya sekitar sepuluh menit dari halte itu. Lima belas menit adalah selang kedatangan bus, sedangkan tujuh empat puluh adalah jam saat ini, bukan lama perjalanan.",
+        "audio": 13
+      },
+      {
+        "q": "How can she pay without her student card?",
+        "options": [
+          "She cannot ride the bus.",
+          "She must show a library book.",
+          "She must pay the driver a salary.",
+          "She can pay cash or use the campus application."
+        ],
+        "answer": 3,
+        "explain": "Karena kartunya tertinggal di rumah, ia boleh membayar tunai dua ribu rupiah atau memakai aplikasi kampus. Ia tetap boleh naik, hanya tidak bisa menikmati tarif gratis kartu mahasiswa.",
+        "audio": 13
+      },
+      {
+        "q": "What will she use to pay?",
+        "options": [
+          "The campus application.",
+          "Her student card.",
+          "Cash.",
+          "A credit card."
+        ],
+        "answer": 0,
+        "explain": "Ia memilih memakai aplikasi kampus di akhir dialog. Uang tunai memang ditawarkan sebagai pilihan lain, tetapi bukan pilihan yang ia ambil, dan kartunya tertinggal di rumah.",
+        "audio": 13
+      },
+      {
+        "q": "What is this conversation mostly about?",
+        "options": [
+          "Buying a graduation gown.",
+          "Borrowing a graduation gown and attending the ceremony.",
+          "Choosing a major.",
+          "Paying tuition for next semester."
+        ],
+        "answer": 1,
+        "explain": "Laki-laki akan wisuda bulan depan dan bertanya cara meminjam toga, syarat, deposit, pengembalian, serta undangan orang tua. Toganya dipinjam dengan deposit, bukan dibeli.",
+        "audio": 14
+      },
+      {
+        "q": "When can he borrow the gown?",
+        "options": [
+          "On the ceremony day only.",
+          "One month before the ceremony.",
+          "Starting one week before the ceremony.",
+          "After the ceremony."
+        ],
+        "answer": 2,
+        "explain": "Peminjaman toga di kantor kemahasiswaan dimulai satu minggu sebelum upacara. Bulan depan adalah waktu wisudanya, bukan awal masa peminjaman toga.",
+        "audio": 14
+      },
+      {
+        "q": "What must he bring to borrow the gown?",
+        "options": [
+          "A photograph and a family card.",
+          "His transcript.",
+          "An invitation.",
+          "His student card and the graduation fee receipt."
+        ],
+        "answer": 3,
+        "explain": "Syarat yang disebut adalah kartu mahasiswa dan kuitansi biaya wisuda. Undangan justru diterima untuk keluarga, bukan dibawa sebagai syarat meminjam toga.",
+        "audio": 14
+      },
+      {
+        "q": "How much is the deposit for the gown?",
+        "options": [
+          "One hundred thousand rupiah.",
+          "Fifty thousand rupiah.",
+          "Two hundred thousand rupiah.",
+          "It is free with no deposit."
+        ],
+        "answer": 0,
+        "explain": "Depositnya seratus ribu rupiah dan dikembalikan saat toga dibawa kembali. Jadi toga tidak sepenuhnya gratis di awal, meskipun uangnya kembali bila dikembalikan tepat waktu.",
+        "audio": 14
+      },
+      {
+        "q": "When must he return the gown?",
+        "options": [
+          "On the same day.",
+          "Within three days after the ceremony.",
+          "One week after the ceremony.",
+          "One month after the ceremony."
+        ],
+        "answer": 1,
+        "explain": "Toga harus dikembalikan dalam tiga hari setelah upacara atau depositnya hangus. Satu minggu adalah awal masa peminjaman sebelum upacara, bukan batas pengembaliannya.",
+        "audio": 14
+      }
+    ]
+  }
+}

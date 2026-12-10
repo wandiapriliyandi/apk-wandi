@@ -1,0 +1,547 @@
+{
+  "app": "Learn English",
+  "track": "toefl-dasar",
+  "version": "1.9.12",
+  "materials": [
+    {
+      "id": "dasar-vocab-akademik",
+      "file": "dasar-vocab-akademik.json",
+      "section": "Level 1 · Kata — Kosakata Akademik Dasar",
+      "title": "Kosakata Akademik Dasar",
+      "subtitle": "Kata akademik inti dalam kalimat",
+      "kind": "mcq",
+      "questions": 150,
+      "packages": 15
+    },
+    {
+      "id": "dasar-noun",
+      "file": "dasar-noun.json",
+      "section": "Level 1 · Kata — Parts of Speech",
+      "title": "Noun (Kata Benda)",
+      "subtitle": "Jenis, jamak, dan fungsi noun dalam kalimat",
+      "kind": "mcq",
+      "questions": 150,
+      "packages": 15
+    },
+    {
+      "id": "dasar-pronoun",
+      "file": "dasar-pronoun.json",
+      "section": "Level 1 · Kata — Parts of Speech",
+      "title": "Pronoun (Kata Ganti)",
+      "subtitle": "Kata ganti subjek, objek, kepemilikan, dan refleksif",
+      "kind": "mcq",
+      "questions": 150,
+      "packages": 15
+    },
+    {
+      "id": "dasar-verb",
+      "file": "dasar-verb.json",
+      "section": "Level 1 · Kata — Parts of Speech",
+      "title": "Verb (Kata Kerja)",
+      "subtitle": "Kata kerja aksi, penghubung, bantu, dan bentuk dasar",
+      "kind": "mcq",
+      "questions": 150,
+      "packages": 15
+    },
+    {
+      "id": "dasar-adjective",
+      "file": "dasar-adjective.json",
+      "section": "Level 1 · Kata — Parts of Speech",
+      "title": "Adjective (Kata Sifat)",
+      "subtitle": "Posisi, urutan, dan bentuk kata sifat",
+      "kind": "mcq",
+      "questions": 150,
+      "packages": 15
+    },
+    {
+      "id": "dasar-adverb",
+      "file": "dasar-adverb.json",
+      "section": "Level 1 · Kata — Parts of Speech",
+      "title": "Adverb (Kata Keterangan)",
+      "subtitle": "Cara, waktu, tempat, frekuensi, dan derajat",
+      "kind": "mcq",
+      "questions": 150,
+      "packages": 15
+    },
+    {
+      "id": "dasar-preposition",
+      "file": "dasar-preposition.json",
+      "section": "Level 1 · Kata — Parts of Speech",
+      "title": "Preposition (Kata Depan)",
+      "subtitle": "In, on, at dan pasangan tetap preposisi",
+      "kind": "mcq",
+      "questions": 150,
+      "packages": 15
+    },
+    {
+      "id": "dasar-conjunction",
+      "file": "dasar-conjunction.json",
+      "section": "Level 1 · Kata — Parts of Speech",
+      "title": "Conjunction (Kata Penghubung)",
+      "subtitle": "And, but, or, so, because, although, dan pasangan korelatif",
+      "kind": "mcq",
+      "questions": 150,
+      "packages": 15
+    },
+    {
+      "id": "dasar-noun-phrase",
+      "file": "dasar-noun-phrase.json",
+      "section": "Level 2 · Frase — Phrases",
+      "title": "Noun Phrase",
+      "subtitle": "Frasa benda: penentu, penjelas, dan kepala frasa",
+      "kind": "mcq",
+      "questions": 150,
+      "packages": 15
+    },
+    {
+      "id": "dasar-verb-phrase",
+      "file": "dasar-verb-phrase.json",
+      "section": "Level 2 · Frase — Phrases",
+      "title": "Verb Phrase",
+      "subtitle": "Kelompok kata kerja: kata kerja bantu + kata kerja utama",
+      "kind": "mcq",
+      "questions": 150,
+      "packages": 15
+    },
+    {
+      "id": "dasar-gerund-phrase",
+      "file": "dasar-gerund-phrase.json",
+      "section": "Level 2 · Frase — Phrases",
+      "title": "Gerund Phrase",
+      "subtitle": "Verb-ing sebagai kata benda: subjek, objek, sesudah preposisi",
+      "kind": "mcq",
+      "questions": 150,
+      "packages": 15
+    },
+    {
+      "id": "dasar-infinitive-phrase",
+      "file": "dasar-infinitive-phrase.json",
+      "section": "Level 2 · Frase — Phrases",
+      "title": "Infinitive Phrase",
+      "subtitle": "To + verb dasar: tujuan, objek, pelengkap kata sifat",
+      "kind": "mcq",
+      "questions": 150,
+      "packages": 15
+    },
+    {
+      "id": "dasar-prepositional-phrase",
+      "file": "dasar-prepositional-phrase.json",
+      "section": "Level 2 · Frase — Phrases",
+      "title": "Prepositional Phrase",
+      "subtitle": "Frasa preposisi: preposisi + objeknya, penjelas tempat, waktu, dan cara",
+      "kind": "mcq",
+      "questions": 150,
+      "packages": 15
+    },
+    {
+      "id": "dasar-adjective-phrase",
+      "file": "dasar-adjective-phrase.json",
+      "section": "Level 2 · Frase — Phrases",
+      "title": "Adjective Phrase",
+      "subtitle": "Frasa sifat: penjelas noun sebelum dan sesudah kepala",
+      "kind": "mcq",
+      "questions": 150,
+      "packages": 15
+    },
+    {
+      "id": "dasar-adverbial-phrase",
+      "file": "dasar-adverbial-phrase.json",
+      "section": "Level 2 · Frase — Phrases",
+      "title": "Adverbial Phrase",
+      "subtitle": "Frasa keterangan: cara, waktu, tempat, dan tujuan tindakan",
+      "kind": "mcq",
+      "questions": 150,
+      "packages": 15
+    },
+    {
+      "id": "dasar-participle-phrase",
+      "file": "dasar-participle-phrase.json",
+      "section": "Level 2 · Frase — Phrases",
+      "title": "Participle Phrase",
+      "subtitle": "Frasa partisip: -ing aktif dan -ed pasif sebagai penjelas ringkas",
+      "kind": "mcq",
+      "questions": 150,
+      "packages": 15
+    },
+    {
+      "id": "dasar-sentence-types",
+      "file": "dasar-sentence-types.json",
+      "section": "Level 3 · Kalimat — Clauses & Sentences",
+      "title": "Simple, Compound & Complex Sentences",
+      "subtitle": "Kalimat sederhana, majemuk setara, dan majemuk bertingkat",
+      "kind": "mcq",
+      "questions": 75,
+      "packages": 8
+    },
+    {
+      "id": "dasar-compound-complex",
+      "file": "dasar-compound-complex.json",
+      "section": "Level 3 · Kalimat — Clauses & Sentences",
+      "title": "Kalimat: Compound-Complex",
+      "subtitle": "Dua klausa mandiri plus klausa terikat dalam satu kalimat",
+      "kind": "mcq",
+      "questions": 75,
+      "packages": 8
+    },
+    {
+      "id": "dasar-relative-clause",
+      "file": "dasar-relative-clause.json",
+      "section": "Level 3 · Kalimat — Clauses & Sentences",
+      "title": "Relative Clause",
+      "subtitle": "Who, which, that, whose, whom, where, when menerangkan kata benda",
+      "kind": "mcq",
+      "questions": 75,
+      "packages": 8
+    },
+    {
+      "id": "dasar-adverb-clause",
+      "file": "dasar-adverb-clause.json",
+      "section": "Level 3 · Kalimat — Clauses & Sentences",
+      "title": "Adverb Clause",
+      "subtitle": "Keterangan sebab, pertentangan, waktu, syarat, tujuan, hasil",
+      "kind": "mcq",
+      "questions": 75,
+      "packages": 8
+    },
+    {
+      "id": "dasar-noun-clause",
+      "file": "dasar-noun-clause.json",
+      "section": "Level 3 · Kalimat — Clauses & Sentences",
+      "title": "Noun Clause",
+      "subtitle": "Klausa benda subjek/objek: that, what, whether, kata tanya",
+      "kind": "mcq",
+      "questions": 75,
+      "packages": 8
+    },
+    {
+      "id": "dasar-reduced-clause",
+      "file": "dasar-reduced-clause.json",
+      "section": "Level 3 · Kalimat — Clauses & Sentences",
+      "title": "Kalimat: Reduced Clauses",
+      "subtitle": "Memendekkan klausa menjadi frasa -ing dan -ed",
+      "kind": "mcq",
+      "questions": 75,
+      "packages": 8
+    },
+    {
+      "id": "dasar-inverted",
+      "file": "dasar-inverted.json",
+      "section": "Level 3 · Kalimat — Clauses & Sentences",
+      "title": "Kalimat: Inverted Subject-Verb",
+      "subtitle": "Pembalikan subjek dan kata kerja bantu sesudah kata negatif",
+      "kind": "mcq",
+      "questions": 75,
+      "packages": 8
+    },
+    {
+      "id": "dasar-present-tenses",
+      "file": "dasar-present-tenses.json",
+      "section": "Level 3 · Kalimat — Tenses",
+      "title": "Present Tenses",
+      "subtitle": "Simple, continuous, perfect: kebiasaan, sedang, hasil sekarang",
+      "kind": "mcq",
+      "questions": 75,
+      "packages": 8
+    },
+    {
+      "id": "dasar-past-tenses",
+      "file": "dasar-past-tenses.json",
+      "section": "Level 3 · Kalimat — Tenses",
+      "title": "Past Tenses",
+      "subtitle": "Simple, continuous, dan perfect di masa lampau",
+      "kind": "mcq",
+      "questions": 75,
+      "packages": 8
+    },
+    {
+      "id": "dasar-future-tenses",
+      "file": "dasar-future-tenses.json",
+      "section": "Level 3 · Kalimat — Tenses",
+      "title": "Future Tenses",
+      "subtitle": "Will, going to, dan bentuk future lainnya",
+      "kind": "mcq",
+      "questions": 75,
+      "packages": 8
+    },
+    {
+      "id": "dasar-perfect-tenses",
+      "file": "dasar-perfect-tenses.json",
+      "section": "Level 3 · Kalimat — Tenses",
+      "title": "Perfect Tenses",
+      "subtitle": "Present, past, dan future perfect serta durasi",
+      "kind": "mcq",
+      "questions": 75,
+      "packages": 8
+    },
+    {
+      "id": "dasar-gerund-infinitive",
+      "file": "dasar-gerund-infinitive.json",
+      "section": "Level 3 · Kalimat — Grammar Dasar",
+      "title": "Gerund & Infinitive",
+      "subtitle": "Kata kerja -ing dan to + kata kerja dasar",
+      "kind": "mcq",
+      "questions": 150,
+      "packages": 15
+    },
+    {
+      "id": "dasar-modal-verbs",
+      "file": "dasar-modal-verbs.json",
+      "section": "Level 3 · Kalimat — Grammar Dasar",
+      "title": "Modal Verbs",
+      "subtitle": "Can, must, should, may, dan kawan-kawannya",
+      "kind": "mcq",
+      "questions": 150,
+      "packages": 15
+    },
+    {
+      "id": "dasar-passive",
+      "file": "dasar-passive.json",
+      "section": "Level 3 · Kalimat — Grammar Dasar",
+      "title": "Passive Voice",
+      "subtitle": "Kalimat pasif di berbagai tense",
+      "kind": "mcq",
+      "questions": 150,
+      "packages": 15
+    },
+    {
+      "id": "dasar-reported-speech",
+      "file": "dasar-reported-speech.json",
+      "section": "Level 3 · Kalimat — Grammar Dasar",
+      "title": "Reported Speech",
+      "subtitle": "Mengutip ucapan orang lain",
+      "kind": "mcq",
+      "questions": 150,
+      "packages": 15
+    },
+    {
+      "id": "dasar-conditionals",
+      "file": "dasar-conditionals.json",
+      "section": "Level 3 · Kalimat — Grammar Dasar",
+      "title": "Conditionals",
+      "subtitle": "Kalimat pengandaian tipe 0, 1, 2, dan 3",
+      "kind": "mcq",
+      "questions": 150,
+      "packages": 15
+    },
+    {
+      "id": "dasar-articles",
+      "file": "dasar-articles.json",
+      "section": "Level 3 · Kalimat — Grammar Dasar",
+      "title": "Articles (a, an, the)",
+      "subtitle": "Memilih a, an, the, atau tanpa article",
+      "kind": "mcq",
+      "questions": 150,
+      "packages": 15
+    },
+    {
+      "id": "dasar-countable",
+      "file": "dasar-countable.json",
+      "section": "Level 3 · Kalimat — Grammar Dasar",
+      "title": "Countable & Uncountable Nouns",
+      "subtitle": "Benda yang bisa dihitung dan yang tidak",
+      "kind": "mcq",
+      "questions": 150,
+      "packages": 15
+    },
+    {
+      "id": "dasar-comparison",
+      "file": "dasar-comparison.json",
+      "section": "Level 3 · Kalimat — Grammar Dasar",
+      "title": "Comparison",
+      "subtitle": "Comparative dan superlative",
+      "kind": "mcq",
+      "questions": 150,
+      "packages": 15
+    },
+    {
+      "id": "dasar-question-formation",
+      "file": "dasar-question-formation.json",
+      "section": "Level 3 · Kalimat — Grammar Dasar",
+      "title": "Question Formation",
+      "subtitle": "Membentuk pertanyaan yang benar",
+      "kind": "mcq",
+      "questions": 150,
+      "packages": 15
+    },
+    {
+      "id": "dasar-word-order",
+      "file": "dasar-word-order.json",
+      "section": "Level 3 · Kalimat — Grammar Dasar",
+      "title": "Word Order",
+      "subtitle": "Urutan kata yang benar",
+      "kind": "mcq",
+      "questions": 150,
+      "packages": 15
+    },
+    {
+      "id": "dasar-parallel",
+      "file": "dasar-parallel.json",
+      "section": "Level 3 · Kalimat — Grammar Dasar",
+      "title": "Parallel Structure",
+      "subtitle": "Bentuk sejajar dalam rangkaian",
+      "kind": "mcq",
+      "questions": 150,
+      "packages": 15
+    },
+    {
+      "id": "dasar-sva",
+      "file": "dasar-sva.json",
+      "section": "Level 3 · Kalimat — Grammar Dasar",
+      "title": "Subject-Verb Agreement",
+      "subtitle": "Kata kerja mengikuti subjek",
+      "kind": "mcq",
+      "questions": 150,
+      "packages": 15
+    },
+    {
+      "id": "dasar-percakapan-qr",
+      "file": "dasar-percakapan-qr.json",
+      "section": "Level 4 · Percakapan — Percakapan",
+      "title": "Percakapan: Question-Response",
+      "subtitle": "Memilih respons paling tepat untuk pertanyaan pendek",
+      "kind": "listening",
+      "questions": 75,
+      "packages": 8
+    },
+    {
+      "id": "dasar-percakapan-kampus",
+      "file": "dasar-percakapan-kampus.json",
+      "section": "Level 4 · Percakapan — Percakapan",
+      "title": "Percakapan: Dialog Kampus",
+      "subtitle": "Dialog mahasiswa di perpustakaan, kelas, dan layanan kampus",
+      "kind": "listening",
+      "questions": 75,
+      "packages": 8
+    },
+    {
+      "id": "dasar-percakapan-kantor",
+      "file": "dasar-percakapan-kantor.json",
+      "section": "Level 4 · Percakapan — Percakapan",
+      "title": "Percakapan: Dialog Kantor",
+      "subtitle": "Rapat, laporan, karyawan baru, dan usulan kerja",
+      "kind": "listening",
+      "questions": 75,
+      "packages": 8
+    },
+    {
+      "id": "dasar-percakapan-layanan",
+      "file": "dasar-percakapan-layanan.json",
+      "section": "Level 4 · Percakapan — Percakapan",
+      "title": "Percakapan: Telepon & Layanan",
+      "subtitle": "Pemesanan, janji temu, pengiriman, hotel, dan internet",
+      "kind": "listening",
+      "questions": 75,
+      "packages": 8
+    },
+    {
+      "id": "dasar-paragraf-ide",
+      "file": "dasar-paragraf-ide.json",
+      "section": "Level 5 · Paragraf — Paragraf",
+      "title": "Paragraf: Ide Pokok & Kalimat Topik",
+      "subtitle": "Menemukan gagasan utama paragraf dan membedakannya dari detail pendukung",
+      "kind": "mcq",
+      "questions": 75,
+      "packages": 8
+    },
+    {
+      "id": "dasar-paragraf-detail",
+      "file": "dasar-paragraf-detail.json",
+      "section": "Level 5 · Paragraf — Paragraf",
+      "title": "Paragraf: Detail Pendukung",
+      "subtitle": "Detail mayor dan minor, contoh, fakta vs opini, dan relevansi",
+      "kind": "mcq",
+      "questions": 75,
+      "packages": 8
+    },
+    {
+      "id": "dasar-paragraf-transisi",
+      "file": "dasar-paragraf-transisi.json",
+      "section": "Level 5 · Paragraf — Paragraf",
+      "title": "Paragraf: Transisi & Koherensi",
+      "subtitle": "Kata transisi, rujukan kata ganti, dan pengulangan kata kunci agar paragraf mengalir logis",
+      "kind": "mcq",
+      "questions": 75,
+      "packages": 8
+    },
+    {
+      "id": "dasar-paragraf-susun",
+      "file": "dasar-paragraf-susun.json",
+      "section": "Level 5 · Paragraf — Paragraf",
+      "title": "Paragraf: Menyusun Paragraf",
+      "subtitle": "Urutan kalimat, kalimat pembuka dan penutup, kalimat yang dihapus, dan kalimat sisipan terbaik",
+      "kind": "mcq",
+      "questions": 75,
+      "packages": 8
+    },
+    {
+      "id": "dasar-paragraf-ringkasan",
+      "file": "dasar-paragraf-ringkasan.json",
+      "section": "Level 5 · Paragraf — Paragraf",
+      "title": "Paragraf: Ringkasan & Kesimpulan",
+      "subtitle": "Memilih ringkasan terbaik, memparafrase, menarik kesimpulan, dan membedakan ringkasan dari detail serta opini baru",
+      "kind": "mcq",
+      "questions": 75,
+      "packages": 8
+    },
+    {
+      "id": "dasar-listening-percakapan",
+      "file": "dasar-listening-percakapan.json",
+      "section": "Level 6 · Seksi — Listening Dasar",
+      "title": "Listening: Percakapan Kampus",
+      "subtitle": "10 percakapan kampus: ide utama, detail, inferensi, sikap, dan maksud pembicara",
+      "kind": "listening",
+      "questions": 50,
+      "packages": 5
+    },
+    {
+      "id": "dasar-listening-kuliah",
+      "file": "dasar-listening-kuliah.json",
+      "section": "Level 6 · Seksi — Listening Dasar",
+      "title": "Listening: Kuliah Akademik",
+      "subtitle": "Menangkap ide utama, organisasi, detail, sebab-akibat, dan inferensi dalam kuliah profesor",
+      "kind": "listening",
+      "questions": 50,
+      "packages": 5
+    },
+    {
+      "id": "dasar-reading-utama",
+      "file": "dasar-reading-utama.json",
+      "section": "Level 6 · Seksi — Reading Dasar",
+      "title": "Reading: Ide Utama & Detail",
+      "subtitle": "Menemukan gagasan utama, detail pendukung, struktur organisasi, dan ringkasan bacaan akademik",
+      "kind": "reading",
+      "questions": 50,
+      "packages": 5
+    },
+    {
+      "id": "dasar-reading-inferensi",
+      "file": "dasar-reading-inferensi.json",
+      "section": "Level 6 · Seksi — Reading Dasar",
+      "title": "Reading: Inferensi & Kosakata",
+      "subtitle": "Menarik kesimpulan dari bukti bacaan, menebak makna kata dari konteks, dan melacak rujukan kata ganti",
+      "kind": "reading",
+      "questions": 50,
+      "packages": 5
+    },
+    {
+      "id": "dasar-writing-email",
+      "file": "dasar-writing-email.json",
+      "section": "Level 6 · Seksi — Writing Dasar",
+      "title": "Writing: Email Singkat",
+      "subtitle": "Email kampus dan kerja yang jelas, sopan, dan langsung ke tujuan",
+      "kind": "writing",
+      "questions": 25,
+      "packages": 5
+    },
+    {
+      "id": "dasar-writing-diskusi",
+      "file": "dasar-writing-diskusi.json",
+      "section": "Level 6 · Seksi — Writing Dasar",
+      "title": "Writing: Diskusi Akademik",
+      "subtitle": "Menanggapi pertanyaan profesor dan pendapat teman dengan alasan dan contoh",
+      "kind": "writing",
+      "questions": 25,
+      "packages": 5
+    }
+  ]
+}

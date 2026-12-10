@@ -1,0 +1,899 @@
+{
+  "id": "dasar-reduced-clause",
+  "section": "Clauses & Sentences",
+  "title": "Kalimat: Reduced Clauses",
+  "subtitle": "Memendekkan klausa menjadi frasa -ing dan -ed",
+  "minutes": 15,
+  "lesson": {
+    "intro": "Reduced clause adalah klausa yang dipersingkat menjadi frasa, biasanya dengan bentuk -ing, -ed, atau frasa sifat. Subjek klausa yang dipersingkat harus sama dengan subjek kalimat utama.",
+    "points": [
+      {
+        "h": "Reduced adverb clause aktif",
+        "body": "Klausa keterangan aktif dipersingkat menjadi bentuk -ing bila subjeknya sama.",
+        "example": "Walking to school, she met an old friend."
+      },
+      {
+        "h": "Reduced adverb clause pasif",
+        "body": "Klausa pasif dipersingkat menjadi past participle -ed.",
+        "example": "Written in simple English, the book is easy to read."
+      },
+      {
+        "h": "Reduced relative clause aktif",
+        "body": "Who atau which + kata kerja aktif menjadi bentuk -ing.",
+        "example": "The man sitting by the window is my uncle."
+      },
+      {
+        "h": "Reduced relative clause pasif",
+        "body": "Who atau which + be + past participle menjadi past participle saja.",
+        "example": "The letter sent yesterday arrived this morning."
+      },
+      {
+        "h": "Having + past participle",
+        "body": "Untuk tindakan yang selesai lebih dulu, gunakan Having + past participle.",
+        "example": "Having finished her homework, Rina went to bed."
+      }
+    ],
+    "tips": [
+      "Cek subjek: frasa pembuka harus menerangkan subjek kalimat utama.",
+      "Aktif memakai -ing, pasif memakai -ed.",
+      "Being + kata sifat dipakai untuk alasan, misalnya Being tired, he rested."
+    ],
+    "comparisons": [
+      {
+        "title": "Aktif -ing vs pasif -ed",
+        "left": "Aktif: The girl holding the umbrella is Ana.",
+        "right": "Pasif: The umbrella held by Ana is red.",
+        "note": "Holding menunjukkan pelaku tindakan, sedangkan held menunjukkan benda yang dikenai tindakan."
+      },
+      {
+        "title": "Reduced vs klausa penuh",
+        "left": "Reduced: While walking home, he sang.",
+        "right": "Penuh: While he was walking home, he sang.",
+        "note": "Keduanya benar dan bermakna sama; bentuk reduced menghilangkan subjek dan be karena subjeknya sama."
+      },
+      {
+        "title": "Having done vs doing",
+        "left": "Having eaten lunch, she returned to work.",
+        "right": "Eating lunch, she talked with friends.",
+        "note": "Having eaten menekankan tindakan selesai lebih dulu, sedangkan eating menunjukkan tindakan bersamaan."
+      },
+      {
+        "title": "Subjek sama vs menggantung",
+        "left": "Benar: Opening the door, she saw a cat.",
+        "right": "Salah: Opening the door, a cat was seen.",
+        "note": "Pada kalimat salah, yang membuka pintu seolah-olah kucing; ini dangling modifier."
+      }
+    ]
+  },
+  "test": {
+    "kind": "mcq",
+    "instructions": "Langsung kerjakan soalnya. Pilih jawaban yang paling tepat, lalu baca penjelasan detail perbedaannya sesudah menjawab.",
+    "questions": [
+      {
+        "q": "Choose the correct sentence.",
+        "options": [
+          "Walking along the beach, a beautiful shell was found.",
+          "Walking along the beach, we found a beautiful shell.",
+          "Walked along the beach, we found a beautiful shell.",
+          "To walking along the beach, we found a beautiful shell."
+        ],
+        "answer": 1,
+        "explain": "Walking adalah bentuk aktif -ing dan subjeknya we, sama dengan subjek utama. Kalimat dengan shell sebagai subjek membuat frasa pembuka menggantung."
+      },
+      {
+        "q": "The man _____ by the door is the manager.",
+        "options": [
+          "stood",
+          "stands",
+          "standing",
+          "to stand"
+        ],
+        "answer": 2,
+        "explain": "Klausa relatif aktif who is standing dipersingkat menjadi standing. Stood adalah bentuk lampau dan tidak bisa dipakai sebagai pemersingkat di posisi ini."
+      },
+      {
+        "q": "The report _____ last night is on your desk.",
+        "options": [
+          "written",
+          "writing",
+          "writes",
+          "write"
+        ],
+        "answer": 0,
+        "explain": "Report dikenai tindakan menulis, jadi bentuk pasif written yang benar. Writing akan berarti laporan itu yang menulis."
+      },
+      {
+        "q": "_____ finished the exam, she left the room quietly.",
+        "options": [
+          "Have",
+          "Has",
+          "Had been finish",
+          "Having"
+        ],
+        "answer": 3,
+        "explain": "Having + past participle menunjukkan tindakan selesai lebih dulu. Have dan has tidak bisa mengawali frasa reduced seperti ini."
+      },
+      {
+        "q": "Choose the correct sentence.",
+        "options": [
+          "Be tired after the long trip, he went straight to bed.",
+          "Been tired after the long trip, he went straight to bed.",
+          "Being tired after the long trip, he went straight to bed.",
+          "Tiring after the long trip, he went straight to bed."
+        ],
+        "answer": 2,
+        "explain": "Being + kata sifat menyatakan alasan dan subjeknya he. Tiring berarti membuat lelah, bukan merasa lelah."
+      },
+      {
+        "q": "The students _____ in the library must be quiet.",
+        "options": [
+          "studied",
+          "studying",
+          "study",
+          "studies"
+        ],
+        "answer": 1,
+        "explain": "Students melakukan tindakan belajar, jadi bentuk aktif studying. Studied akan bermakna pasif dan tidak cocok dengan makna kalimat."
+      },
+      {
+        "q": "_____ in 1890, the bridge is still used today.",
+        "options": [
+          "Building",
+          "Build",
+          "To building",
+          "Built"
+        ],
+        "answer": 3,
+        "explain": "Bridge dibangun oleh orang lain, jadi bentuk pasif Built yang benar. Building akan berarti jembatan itu yang membangun sesuatu."
+      },
+      {
+        "q": "Choose the sentence with a dangling modifier.",
+        "options": [
+          "Reading the newspaper, the coffee got cold.",
+          "Reading the newspaper, she drank her coffee.",
+          "While reading the newspaper, she drank her coffee.",
+          "She read the newspaper and drank her coffee."
+        ],
+        "answer": 0,
+        "explain": "Pada kalimat salah, subjek utama the coffee seolah membaca koran. Frasa reduced harus menerangkan subjek kalimat utama."
+      },
+      {
+        "q": "While _____ for the bus, I listened to music.",
+        "options": [
+          "waiting",
+          "waited",
+          "waits",
+          "wait"
+        ],
+        "answer": 0,
+        "explain": "Sesudah while, klausa dapat dipersingkat menjadi waiting karena subjeknya sama, yaitu I. Bentuk penuhnya adalah while I was waiting."
+      },
+      {
+        "q": "The cake _____ by my grandmother tastes delicious.",
+        "options": [
+          "making",
+          "makes",
+          "make",
+          "made"
+        ],
+        "answer": 3,
+        "explain": "Cake dibuat oleh nenek, jadi bentuk pasif made. Making akan berarti kue itu yang membuat sesuatu."
+      },
+      {
+        "q": "_____ the instructions carefully, he assembled the chair without difficulty.",
+        "options": [
+          "Followed",
+          "Following",
+          "Follows",
+          "To following"
+        ],
+        "answer": 1,
+        "explain": "He mengikuti instruksi secara aktif, jadi Following yang benar. Followed adalah bentuk pasif atau lampau yang tidak cocok di awal frasa ini."
+      },
+      {
+        "q": "Choose the correct sentence.",
+        "options": [
+          "Surprising by the news, she could not speak for a moment.",
+          "Surprise by the news, she could not speak for a moment.",
+          "Surprised by the news, she could not speak for a moment.",
+          "To surprised by the news, she could not speak for a moment."
+        ],
+        "answer": 2,
+        "explain": "She merasa terkejut, jadi bentuk -ed surprised untuk perasaan yang dialami. Surprising berarti mengejutkan orang lain."
+      },
+      {
+        "q": "The woman _____ a red dress is my teacher.",
+        "options": [
+          "worn",
+          "wears",
+          "wear",
+          "wearing"
+        ],
+        "answer": 3,
+        "explain": "Woman memakai gaun secara aktif, jadi wearing. Worn adalah bentuk pasif yang cocok untuk bendanya, bukan orangnya."
+      },
+      {
+        "q": "_____ twice, the letter was finally sent.",
+        "options": [
+          "Having been checked",
+          "Having check",
+          "Check",
+          "Checking been"
+        ],
+        "answer": 0,
+        "explain": "Letter diperiksa, jadi pasif Having been checked untuk tindakan yang sudah selesai. Checking akan berarti surat itu yang memeriksa."
+      },
+      {
+        "q": "After _____ the movie, we discussed the ending.",
+        "options": [
+          "watched",
+          "watches",
+          "watching",
+          "watch"
+        ],
+        "answer": 2,
+        "explain": "Sesudah after, bentuk -ing dipakai bila subjeknya sama. Bentuk penuhnya after we watched the movie."
+      },
+      {
+        "q": "Choose the correct sentence.",
+        "options": [
+          "The house painting blue belongs to my aunt.",
+          "The house painted blue belongs to my aunt.",
+          "The house paints blue belongs to my aunt.",
+          "The house paint blue belongs to my aunt."
+        ],
+        "answer": 1,
+        "explain": "House dicat, jadi bentuk pasif painted menerangkan house. Painting akan berarti rumah itu yang mengecat."
+      },
+      {
+        "q": "_____ what to say, he remained silent.",
+        "options": [
+          "Not know",
+          "Not knowing",
+          "Not known",
+          "No knowing"
+        ],
+        "answer": 1,
+        "explain": "Bentuk negatif frasa -ing adalah Not knowing. Not known bermakna pasif tidak diketahui, berbeda dari tidak tahu."
+      },
+      {
+        "q": "The children _____ in the garden are my neighbors.",
+        "options": [
+          "playing",
+          "played",
+          "play",
+          "plays"
+        ],
+        "answer": 0,
+        "explain": "Children bermain secara aktif, jadi playing. Played akan terdengar pasif dan tidak sesuai makna."
+      },
+      {
+        "q": "_____ by the loud noise, the baby started to cry.",
+        "options": [
+          "Frightening",
+          "Frighten",
+          "To frighten",
+          "Frightened"
+        ],
+        "answer": 3,
+        "explain": "Baby merasa takut karena suara, jadi Frightened. Frightening berarti menakutkan bagi orang lain."
+      },
+      {
+        "q": "Choose the correct reduction of 'Because she felt ill, she stayed home.'",
+        "options": [
+          "Felt ill, she stayed home.",
+          "Feel ill, she stayed home.",
+          "Feeling ill, she stayed home.",
+          "Feeling ill, home was stayed by her."
+        ],
+        "answer": 2,
+        "explain": "Klausa alasan aktif dipersingkat menjadi Feeling ill dengan subjek she yang sama. Felt adalah bentuk lampau, bukan frasa reduced."
+      },
+      {
+        "q": "The documents _____ on the table need your signature.",
+        "options": [
+          "laying",
+          "laid",
+          "lying",
+          "lies"
+        ],
+        "answer": 2,
+        "explain": "Documents terletak di meja, kata kerjanya lie sehingga bentuknya lying. Laying berarti meletakkan sesuatu dan butuh objek."
+      },
+      {
+        "q": "_____ in a small village, he learned to speak two languages.",
+        "options": [
+          "Grown up",
+          "Grow up",
+          "To growing up",
+          "Growing up"
+        ],
+        "answer": 3,
+        "explain": "He tumbuh besar secara aktif, jadi Growing up. Grown up adalah kata sifat dan tidak membentuk frasa keterangan di sini."
+      },
+      {
+        "q": "Choose the correct sentence.",
+        "options": [
+          "Locked in the drawer, the money was safe.",
+          "Locking in the drawer, the money was safe.",
+          "Lock in the drawer, the money was safe.",
+          "To locking in the drawer, the money was safe."
+        ],
+        "answer": 0,
+        "explain": "Money dikunci, jadi bentuk pasif Locked. Locking akan berarti uang itu yang mengunci sesuatu."
+      },
+      {
+        "q": "_____ the door, she realized she had forgotten her keys.",
+        "options": [
+          "Closed",
+          "Closing",
+          "Closes",
+          "To closing"
+        ],
+        "answer": 1,
+        "explain": "She menutup pintu secara aktif, jadi Closing. Closed di awal akan bermakna pasif dan subjeknya menjadi tidak masuk akal."
+      },
+      {
+        "q": "The girl _____ the piano is only ten years old.",
+        "options": [
+          "played",
+          "plays",
+          "play",
+          "playing"
+        ],
+        "answer": 3,
+        "explain": "Girl memainkan piano secara aktif, jadi playing sebagai reduced relative clause. Played akan berarti gadis itu dimainkan, yang tidak masuk akal."
+      },
+      {
+        "q": "The scientist _____ the experiment recorded the results carefully.",
+        "options": [
+          "conducted",
+          "conducting",
+          "conducts",
+          "to conduct"
+        ],
+        "answer": 1,
+        "explain": "Conducting adalah reduced relative clause aktif dari who was conducting, sehingga menerangkan scientist sebagai pelaku. Conducted adalah kata kerja lampau kedua tanpa penghubung, bukan pemersingkat yang benar di posisi ini."
+      },
+      {
+        "q": "The novel _____ into Indonesian last year became very popular.",
+        "options": [
+          "translated",
+          "translating",
+          "translate",
+          "translates"
+        ],
+        "answer": 0,
+        "explain": "Novel dikenai tindakan penerjemahan, jadi bentuk pasif translated yang dipakai. Translating akan berarti novel itu sendiri yang menerjemahkan, sehingga maknanya terbalik."
+      },
+      {
+        "q": "_____ the email twice, she finally wrote a reply.",
+        "options": [
+          "Having been read",
+          "Having read",
+          "Have read",
+          "Read"
+        ],
+        "answer": 1,
+        "explain": "Having read menunjukkan ia selesai membaca sebelum membalas, dan subjeknya aktif. Having been read bersifat pasif dan akan berarti ia yang dibaca, bukan emailnya."
+      },
+      {
+        "q": "Choose the correct sentence.",
+        "options": [
+          "Turning the corner, the library appeared in front of the bus.",
+          "Turning the corner, he saw the library.",
+          "Turned the corner, he saw the library.",
+          "To turning the corner, he saw the library."
+        ],
+        "answer": 1,
+        "explain": "Turning menerangkan he sebagai orang yang berbelok, jadi subjek frasa dan kalimat utama sama. Pilihan dengan library sebagai subjek membuat frasa turning menggantung karena perpustakaan tidak berbelok."
+      },
+      {
+        "q": "The dog _____ under the tree belongs to our neighbor.",
+        "options": [
+          "slept",
+          "sleeps",
+          "to sleep",
+          "sleeping"
+        ],
+        "answer": 3,
+        "explain": "Sleeping memersingkat who is sleeping dan menerangkan dog yang sedang tidur. Slept adalah kata kerja lampau utama, sehingga kalimat akan mempunyai dua kata kerja tanpa penghubung."
+      },
+      {
+        "q": "The window _____ during the storm needs to be repaired.",
+        "options": [
+          "breaking",
+          "broke",
+          "broken",
+          "break"
+        ],
+        "answer": 2,
+        "explain": "Window mengalami kerusakan, jadi past participle pasif broken yang tepat. Breaking bersifat aktif dan akan berarti jendela itu memecahkan sesuatu."
+      },
+      {
+        "q": "_____ by the long journey, the travelers rested at the hotel.",
+        "options": [
+          "Exhausting",
+          "Exhaust",
+          "To exhausting",
+          "Exhausted"
+        ],
+        "answer": 3,
+        "explain": "Travelers merasa lelah akibat perjalanan, jadi exhausted yang bermakna pasif atau keadaan. Exhausting justru berarti para pelancong membuat orang lain lelah."
+      },
+      {
+        "q": "While _____ dinner, she listened to the radio.",
+        "options": [
+          "cooking",
+          "cooked",
+          "cook",
+          "to cooking"
+        ],
+        "answer": 0,
+        "explain": "Sesudah while, klausa aktif dengan subjek yang sama dipersingkat menjadi cooking. Cooked adalah bentuk lampau dan tidak dapat mengikuti while dalam pola reduced ini."
+      },
+      {
+        "q": "After _____ his degree, he applied for a job abroad.",
+        "options": [
+          "completing",
+          "complete",
+          "completed",
+          "to completing"
+        ],
+        "answer": 0,
+        "explain": "After diikuti bentuk -ing completing karena subjeknya sama dengan he dan tindakannya aktif. Completed sesudah after tanpa subjek dan kata bantu bukan pola reduced yang baku di sini."
+      },
+      {
+        "q": "The teacher _____ near the board explained the lesson clearly.",
+        "options": [
+          "standing",
+          "stood",
+          "stands",
+          "to stand"
+        ],
+        "answer": 0,
+        "explain": "Standing memersingkat who was standing dan menerangkan teacher. Stood akan menjadi kata kerja lampau kedua yang bertabrakan dengan explained."
+      },
+      {
+        "q": "The products _____ in this factory are exported to many countries.",
+        "options": [
+          "making",
+          "make",
+          "made",
+          "makes"
+        ],
+        "answer": 2,
+        "explain": "Products dibuat di pabrik, jadi bentuk pasif made yang benar. Making akan berarti produk-produk itu membuat sesuatu, padahal mereka adalah hasil buatan."
+      },
+      {
+        "q": "_____ what the sign meant, we asked a police officer for help.",
+        "options": [
+          "Not understood",
+          "Not understanding",
+          "No understanding",
+          "Not understand"
+        ],
+        "answer": 1,
+        "explain": "Bentuk negatif reduced clause aktif adalah Not understanding, dengan not sebelum -ing. Not understood bersifat pasif dan akan berarti kami tidak dipahami, bukan kami yang tidak paham."
+      },
+      {
+        "q": "Choose the correct reduction of 'Because he was late, he missed the train.'",
+        "options": [
+          "Been late, he missed the train.",
+          "Being late, he missed the train.",
+          "Be late, he missed the train.",
+          "Being lately, he missed the train."
+        ],
+        "answer": 1,
+        "explain": "Alasan berupa kata sifat late dipersingkat dengan Being late. Been late tidak dapat membuka frasa reduced seperti ini, sedangkan lately berarti akhir-akhir ini, bukan terlambat."
+      },
+      {
+        "q": "The man _____ a blue jacket is waiting outside.",
+        "options": [
+          "worn",
+          "wearing",
+          "wears",
+          "wear"
+        ],
+        "answer": 1,
+        "explain": "Man memakai jaket secara aktif, jadi wearing yang dipakai sebagai reduced relative clause. Worn bersifat pasif dan cocok untuk jaket yang dipakai, bukan untuk orang yang memakainya."
+      },
+      {
+        "q": "The car _____ by the mechanic yesterday is ready now.",
+        "options": [
+          "repairing",
+          "repair",
+          "repairs",
+          "repaired"
+        ],
+        "answer": 3,
+        "explain": "Car diperbaiki oleh mekanik, jadi past participle repaired yang menunjukkan pasif. Repairing akan berarti mobil itu memperbaiki sesuatu, yang bertentangan dengan by the mechanic."
+      },
+      {
+        "q": "_____ in a quiet town, she enjoyed a peaceful life.",
+        "options": [
+          "Lived",
+          "Living",
+          "Live",
+          "To living"
+        ],
+        "answer": 1,
+        "explain": "Living adalah frasa aktif -ing yang subjeknya she, sama dengan subjek utama. Lived adalah kata kerja lampau dan membuat kalimat seperti dua klausa yang hanya dipisah koma."
+      },
+      {
+        "q": "_____ the map carefully, they found the correct route.",
+        "options": [
+          "Having studied",
+          "Having been studied",
+          "Have studied",
+          "Studied"
+        ],
+        "answer": 0,
+        "explain": "Having studied menekankan mereka selesai mempelajari peta sebelum menemukan rute, dan mereka pelakunya. Having been studied bersifat pasif, seolah-olah mereka yang dipelajari."
+      },
+      {
+        "q": "The letter _____ in blue ink was difficult to read.",
+        "options": [
+          "writing",
+          "write",
+          "writes",
+          "written"
+        ],
+        "answer": 3,
+        "explain": "Letter ditulis dengan tinta biru, jadi bentuk pasif written yang tepat. Writing akan berarti surat itu sedang menulis, padahal surat adalah benda yang ditulis."
+      },
+      {
+        "q": "When _____ a foreign language, you should practice every day.",
+        "options": [
+          "learned",
+          "learn",
+          "learning",
+          "to learning"
+        ],
+        "answer": 2,
+        "explain": "When learning memersingkat when you are learning, dengan subjek yang sama yaitu you. Learned adalah bentuk lampau dan tidak mengikuti when dalam pola reduced aktif ini."
+      },
+      {
+        "q": "Choose the sentence with a dangling modifier.",
+        "options": [
+          "Walking to the station, the rain started to fall.",
+          "Walking to the station, she opened her umbrella.",
+          "Carrying a heavy bag, he walked slowly.",
+          "Smiling at the children, the teacher opened the door."
+        ],
+        "answer": 0,
+        "explain": "Pada kalimat dangling, walking seharusnya menerangkan orang, tetapi subjek utamanya the rain yang tidak bisa berjalan. Pilihan lain benar karena frasa -ing dan subjek utamanya menunjuk orang yang sama."
+      },
+      {
+        "q": "The students _____ for the scholarship must submit their documents.",
+        "options": [
+          "applied",
+          "apply",
+          "applies",
+          "applying"
+        ],
+        "answer": 3,
+        "explain": "Applying memersingkat who are applying dan menunjukkan siswa sebagai pelaku pengajuan. Applied sebagai past participle akan berarti siswa dikenai tindakan, bukan mengajukan beasiswa."
+      },
+      {
+        "q": "_____ by a famous architect, the museum attracts many visitors.",
+        "options": [
+          "Designing",
+          "Designed",
+          "Design",
+          "To designing"
+        ],
+        "answer": 1,
+        "explain": "Museum dirancang oleh arsitek, jadi designed yang pasif dan sesuai dengan by a famous architect. Designing akan berarti museum yang merancang, sehingga perannya terbalik."
+      },
+      {
+        "q": "_____ a careful driver, he always checks the mirrors before driving.",
+        "options": [
+          "Being",
+          "Been",
+          "Be",
+          "To being"
+        ],
+        "answer": 0,
+        "explain": "Being a careful driver menyatakan alasan atau sifat subjek he dalam bentuk reduced. Been tidak bisa membuka frasa ini tanpa kata bantu have atau has di depannya."
+      },
+      {
+        "q": "The files _____ on the desk belong to the manager.",
+        "options": [
+          "laying",
+          "lay",
+          "lying",
+          "laid"
+        ],
+        "answer": 2,
+        "explain": "Lying berarti terletak dan tidak memerlukan objek, sehingga cocok untuk files on the desk. Laying berarti meletakkan sesuatu dan harus diikuti objek yang diletakkan."
+      },
+      {
+        "q": "_____ her keys in her bag, she locked the door and left.",
+        "options": [
+          "Having been put",
+          "Have put",
+          "Having put",
+          "Put"
+        ],
+        "answer": 2,
+        "explain": "Having put menunjukkan ia selesai memasukkan kunci sebelum mengunci pintu, dan ia pelakunya. Having been put bersifat pasif dan akan berarti ia yang dimasukkan ke dalam tas."
+      },
+      {
+        "q": "The boy _____ by the teacher for cheating apologized to the class.",
+        "options": [
+          "catching",
+          "catch",
+          "caught",
+          "catches"
+        ],
+        "answer": 2,
+        "explain": "Boy ditangkap basah oleh guru, jadi caught yang pasif dan cocok dengan by the teacher. Catching akan berarti anak itu menangkap guru, berlawanan dengan makna kalimat."
+      },
+      {
+        "q": "Before _____ the house, remember to lock all the windows.",
+        "options": [
+          "leave",
+          "left",
+          "to leaving",
+          "leaving"
+        ],
+        "answer": 3,
+        "explain": "Before diikuti leaving dalam reduced clause karena subjeknya sama dengan orang yang diperintah. Left adalah bentuk lampau dan tidak dapat mengikuti before dalam pola ini."
+      },
+      {
+        "q": "The information _____ in the report is accurate and complete.",
+        "options": [
+          "giving",
+          "given",
+          "give",
+          "gives"
+        ],
+        "answer": 1,
+        "explain": "Information diberikan di dalam laporan, jadi given yang pasif. Giving akan berarti informasi itu memberikan sesuatu, padahal informasi adalah isi yang disajikan."
+      },
+      {
+        "q": "_____ the loud noise, the neighbors came out and complained.",
+        "options": [
+          "Heard",
+          "Hearing",
+          "Hear",
+          "To hearing"
+        ],
+        "answer": 1,
+        "explain": "Hearing adalah frasa aktif -ing yang subjeknya the neighbors, sama dengan subjek utama. Heard akan menjadi kata kerja lampau kedua yang hanya dipisah koma dari came."
+      },
+      {
+        "q": "Choose the correct sentence.",
+        "options": [
+          "Surrounding by mountains, the village is quiet and cool.",
+          "Surrounded by mountains, the village is quiet and cool.",
+          "Surrounded by mountains, the villagers enjoy the quiet village.",
+          "To surrounded by mountains, the village is quiet and cool."
+        ],
+        "answer": 1,
+        "explain": "Village dikelilingi pegunungan, jadi surrounded yang pasif menerangkan village dengan tepat. Pilihan dengan villagers sebagai subjek membuat surrounded menggantung karena yang dikelilingi adalah desa, bukan penduduknya."
+      },
+      {
+        "q": "The woman _____ to the manager now is an important client.",
+        "options": [
+          "talked",
+          "talks",
+          "to talk",
+          "talking"
+        ],
+        "answer": 3,
+        "explain": "Talking memersingkat who is talking dan menunjukkan woman sedang berbicara. Talked adalah kata kerja lampau utama, sehingga akan bertabrakan dengan is dalam kalimat ini."
+      },
+      {
+        "q": "The house _____ in 1920 needs major renovation.",
+        "options": [
+          "building",
+          "build",
+          "built",
+          "builds"
+        ],
+        "answer": 2,
+        "explain": "House dibangun pada tahun 1920, jadi built yang pasif. Building akan berarti rumah itu sedang membangun sesuatu, padahal rumah adalah hasil pembangunan."
+      },
+      {
+        "q": "_____ been warned about the icy road, he drove very slowly.",
+        "options": [
+          "Having",
+          "Had",
+          "Have",
+          "Has"
+        ],
+        "answer": 0,
+        "explain": "Pola selesai dan pasif adalah Having been warned, dengan having di awal frasa. Had been warned adalah klausa lampau sempurna yang memerlukan subjek dan tidak membuka reduced clause seperti ini."
+      },
+      {
+        "q": "If _____ regularly, the machine will last much longer.",
+        "options": [
+          "maintained",
+          "maintaining",
+          "maintain",
+          "maintains"
+        ],
+        "answer": 0,
+        "explain": "Machine dirawat oleh orang, jadi maintained yang pasif sesudah if dalam reduced clause. Maintaining akan berarti mesin itu merawat sesuatu, bukan dirawat."
+      },
+      {
+        "q": "The passengers _____ for the train stood near the platform.",
+        "options": [
+          "waiting",
+          "waited",
+          "wait",
+          "waits"
+        ],
+        "answer": 0,
+        "explain": "Waiting memersingkat who were waiting dan menerangkan passengers. Waited akan menjadi kata kerja lampau kedua sebelum stood tanpa kata penghubung."
+      },
+      {
+        "q": "_____ to catch the bus, he dropped his ticket on the road.",
+        "options": [
+          "Ran",
+          "Running",
+          "Run",
+          "To running"
+        ],
+        "answer": 1,
+        "explain": "Running adalah frasa aktif -ing yang subjeknya he, sama dengan subjek kalimat utama. Ran adalah kata kerja lampau dan membuat kalimat terdiri atas dua klausa yang hanya dipisah koma."
+      },
+      {
+        "q": "The recipe _____ in the magazine is easy to follow.",
+        "options": [
+          "printing",
+          "print",
+          "prints",
+          "printed"
+        ],
+        "answer": 3,
+        "explain": "Recipe dicetak di majalah, jadi printed yang pasif. Printing akan berarti resep itu mencetak sesuatu, padahal resep adalah isi yang dicetak."
+      },
+      {
+        "q": "_____ studied the night before, he felt unprepared for the test.",
+        "options": [
+          "Not having",
+          "Not have",
+          "No having",
+          "Not had"
+        ],
+        "answer": 0,
+        "explain": "Bentuk negatif dari having studied adalah Not having studied, dengan not sebelum having. Not had studied bukan pola reduced, karena had memerlukan subjek dalam klausa penuh."
+      },
+      {
+        "q": "Choose the correct reduction of 'When she saw the results, she smiled happily.'",
+        "options": [
+          "Seen the results, she smiled happily.",
+          "To seeing the results, she smiled happily.",
+          "Saw the results, she smiled happily.",
+          "Seeing the results, she smiled happily."
+        ],
+        "answer": 3,
+        "explain": "Seeing adalah bentuk aktif -ing karena she melihat hasil itu, dan subjeknya sama. Seen bersifat pasif dan akan berarti she yang dilihat, bukan yang melihat."
+      },
+      {
+        "q": "The actor _____ in the film won an international award.",
+        "options": [
+          "starred",
+          "star",
+          "stars",
+          "starring"
+        ],
+        "answer": 3,
+        "explain": "Starring memersingkat who starred atau who is starring dan menerangkan actor sebagai pemeran. Starred akan menjadi kata kerja lampau kedua sebelum won tanpa penghubung."
+      },
+      {
+        "q": "The bridge _____ the two islands was completed last year.",
+        "options": [
+          "connected",
+          "connect",
+          "connecting",
+          "connects"
+        ],
+        "answer": 2,
+        "explain": "Bridge menghubungkan dua pulau secara aktif dalam makna fungsi, jadi connecting yang tepat. Connected the two islands akan terbaca sebagai kata kerja lampau kedua sebelum was completed."
+      },
+      {
+        "q": "_____ by her friends, she felt confident during the presentation.",
+        "options": [
+          "Supporting",
+          "Support",
+          "To supporting",
+          "Supported"
+        ],
+        "answer": 3,
+        "explain": "She didukung oleh teman-temannya, jadi supported yang pasif dan cocok dengan by her friends. Supporting akan berarti ia yang mendukung, berlawanan dengan makna kalimat."
+      },
+      {
+        "q": "After _____ by the doctor, the patient was allowed to go home.",
+        "options": [
+          "being examined",
+          "examining",
+          "examine",
+          "to examining"
+        ],
+        "answer": 0,
+        "explain": "Patient diperiksa dokter, jadi after being examined yang pasif. Examining saja akan berarti pasien memeriksa dokter, sehingga peran keduanya tertukar."
+      },
+      {
+        "q": "The girl _____ beside me is my younger sister.",
+        "options": [
+          "sitting",
+          "sat",
+          "sits",
+          "to sit"
+        ],
+        "answer": 0,
+        "explain": "Sitting memersingkat who is sitting dan menerangkan girl. Sat adalah kata kerja lampau utama, sehingga kalimat akan mempunyai sat dan is tanpa penghubung."
+      },
+      {
+        "q": "Despite _____ the instructions twice, he still made a mistake.",
+        "options": [
+          "read",
+          "reads",
+          "reading",
+          "to reading"
+        ],
+        "answer": 2,
+        "explain": "Despite adalah kata depan, jadi diikuti gerund reading dalam frasa ini. Read adalah kata kerja bentuk dasar atau lampau dan tidak dapat mengikuti despite secara langsung."
+      },
+      {
+        "q": "The window _____ open let in the cold night air.",
+        "options": [
+          "leaving",
+          "leave",
+          "left",
+          "leaves"
+        ],
+        "answer": 2,
+        "explain": "Left open berarti jendela dibiarkan terbuka, jadi left adalah past participle yang menerangkan window. Leaving open akan berarti jendela membiarkan sesuatu terbuka, yang tidak sesuai."
+      },
+      {
+        "q": "Having _____ the tickets, we entered the theatre together.",
+        "options": [
+          "been bought",
+          "buy",
+          "buying",
+          "bought"
+        ],
+        "answer": 3,
+        "explain": "Sesudah having untuk tindakan aktif yang selesai dipakai past participle bought. Been bought akan membuat frasa pasif, seolah-olah kami yang dibeli, bukan tiketnya."
+      },
+      {
+        "q": "Choose the correct sentence.",
+        "options": [
+          "Preparing with fresh herbs, the soup tasted wonderful.",
+          "Prepared with fresh herbs, the cook tasted the soup.",
+          "Prepared with fresh herbs, the soup tasted wonderful.",
+          "Prepare with fresh herbs, the soup tasted wonderful."
+        ],
+        "answer": 2,
+        "explain": "Soup disiapkan dengan herba, jadi prepared yang pasif menerangkan soup dengan tepat. Pilihan dengan cook sebagai subjek menggantung karena yang disiapkan adalah sup, bukan kokinya."
+      },
+      {
+        "q": "The man _____ for the job has ten years of experience.",
+        "options": [
+          "choosing",
+          "choose",
+          "chosen",
+          "chooses"
+        ],
+        "answer": 2,
+        "explain": "Man dipilih untuk pekerjaan itu, jadi chosen yang pasif. Choosing for the job tidak tepat karena ia bukan orang yang memilih pekerjaan dalam kalimat ini."
+      },
+      {
+        "q": "_____ in the sun for hours, she felt dizzy and tired.",
+        "options": [
+          "Sat",
+          "Sit",
+          "Sitting",
+          "To sitting"
+        ],
+        "answer": 2,
+        "explain": "Sitting adalah frasa aktif -ing yang subjeknya she dan menunjukkan keadaan yang menyebabkan pusing. Sat adalah kata kerja lampau dan membuat kalimat seperti dua klausa tanpa penghubung."
+      }
+    ]
+  }
+}

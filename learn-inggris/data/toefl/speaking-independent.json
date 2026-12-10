@@ -1,0 +1,123 @@
+{
+ "id": "speaking-independent",
+ "lesson": {
+  "intro": "Pada Independent Speaking kamu menjawab pertanyaan pendapat tanpa bahan bacaan atau audio. Kamu punya 15 detik untuk bersiap dan 45 detik untuk berbicara. Penilai menilai kejelasan pendapat, alasan yang mendukung, dan kelancaran penyampaian, bukan benar atau salahnya pendapatmu.",
+  "points": [
+   {
+    "body": "Jangan menimbang dua sisi terlalu lama. Pilih sisi yang paling mudah kamu beri contoh, bukan sisi yang menurutmu paling benar. Posisi yang jelas sejak kalimat pertama membuat seluruh jawaban terarah.",
+    "example": "I prefer studying in the morning because my mind is still fresh.",
+    "h": "Ambil posisi dalam 5 detik pertama"
+   },
+   {
+    "body": "Struktur paling aman adalah satu kalimat pendapat, dua alasan, dan satu contoh konkret untuk tiap alasan. Pola ini mengisi 45 detik tanpa berputar-putar dan mudah diikuti penilai.",
+    "example": "First, the library is quiet, so I can concentrate. For example, last semester I finished my essay there in one evening.",
+    "h": "Pakai pola pendapat, alasan, contoh"
+   },
+   {
+    "body": "Selama 15 detik persiapan, tulis hanya tiga atau empat kata kunci. Membaca kalimat penuh membuat suara terdengar seperti membaca dan sering membuatmu kehilangan waktu. Kata kunci menjaga bicara tetap alami.",
+    "example": "morning - fresh mind - quiet library - essay example",
+    "h": "Catat kata kunci, bukan kalimat penuh"
+   },
+   {
+    "body": "Kata seperti first, second, dan for example memberi sinyal struktur kepada penilai. Penanda ini juga membantumu mengingat urutan gagasan saat gugup. Cukup dua atau tiga penanda, jangan berlebihan.",
+    "example": "First of all, ... In addition, ... That is why I believe ...",
+    "h": "Gunakan penanda urutan"
+   },
+   {
+    "body": "Sisakan sekitar lima detik terakhir untuk kesimpulan satu kalimat. Kesimpulan yang mengulang pendapat dengan kata berbeda memberi kesan jawaban selesai, bukan terpotong. Jika waktu hampir habis, langsung lompat ke penutup.",
+    "example": "So, for these reasons, studying in the morning works best for me.",
+    "h": "Tutup dengan kalimat penegas singkat"
+   }
+  ],
+  "tips": [
+   "Berlatih dengan pengatur waktu sungguhan agar terbiasa dengan batas 45 detik.",
+   "Rekam suaramu dan dengarkan kembali untuk menemukan jeda panjang dan pengulangan kata.",
+   "Siapkan bank contoh pribadi tentang sekolah, keluarga, dan hobi yang bisa dipakai untuk banyak topik."
+  ]
+ },
+ "minutes": 15,
+ "section": "Speaking",
+ "subtitle": "Menyatakan pendapat dan alasan dalam 45 detik",
+ "test": {
+  "instructions": "Baca pertanyaan, siapkan jawaban selama 15 detik, lalu berbicara selama 45 detik. Gunakan pola pendapat, dua alasan, dan contoh. Setelah itu jawab kuis strategi 5 soal.",
+  "kind": "speaking",
+  "questions": [
+   {
+    "answer": 0,
+    "explain": "Kata kunci menjaga bicara tetap alami dan membantumu mengingat urutan alasan. Menulis kalimat penuh membuatmu terdengar membaca.",
+    "options": [
+     "Writing three or four key words for your reasons",
+     "Writing full sentences to read aloud",
+     "Memorizing a conclusion word for word",
+     "Thinking silently without writing anything"
+    ],
+    "q": "What is the best use of the 15 seconds of preparation time?"
+   },
+   {
+    "answer": 2,
+    "explain": "Kalimat pembuka terbaik langsung menyatakan posisi dan alasan utama, sehingga penilai segera tahu arah jawabanmu.",
+    "options": [
+     "There are many opinions about this topic.",
+     "This is a very difficult question for me.",
+     "I prefer online classes because they save time.",
+     "Some people agree and some people disagree."
+    ],
+    "q": "Which opening sentence is strongest for an opinion question?"
+   },
+   {
+    "answer": 1,
+    "explain": "Contoh konkret membuktikan alasanmu dan menunjukkan kemampuan mengembangkan gagasan, bukan sekadar mengulang pendapat.",
+    "options": [
+     "It makes the answer longer without new ideas.",
+     "It proves your reason with a concrete situation.",
+     "It replaces the need for a clear opinion.",
+     "It shows that you memorized the topic."
+    ],
+    "q": "Why should you include a specific example in your answer?"
+   },
+   {
+    "answer": 3,
+    "explain": "Penutup singkat memberi kesan jawaban selesai. Berbicara terlalu cepat justru merusak kejelasan.",
+    "options": [
+     "Speak much faster to finish every detail.",
+     "Stop talking and wait for the timer.",
+     "Start the answer again from the beginning.",
+     "Give a short concluding sentence right away."
+    ],
+    "q": "You realize only five seconds remain and you are still on your second reason. What should you do?"
+   },
+   {
+    "answer": 2,
+    "explain": "Penanda first, in addition, dan so for these reasons menandai alasan pertama, alasan kedua, dan kesimpulan dengan jelas.",
+    "options": [
+     "However, nevertheless, on the contrary",
+     "Meanwhile, afterwards, eventually",
+     "First, in addition, so for these reasons",
+     "In my opinion, in my opinion, in my opinion"
+    ],
+    "q": "Which set of transition words best organizes a 45-second answer?"
+   }
+  ],
+  "task": {
+   "checklist": [
+    "Pendapatku jelas dalam kalimat pertama.",
+    "Aku memberi dua alasan yang berbeda.",
+    "Setiap alasan didukung contoh konkret.",
+    "Aku memakai penanda urutan seperti first dan in addition.",
+    "Jawabanku selesai dengan kalimat penutup sebelum waktu habis.",
+    "Aku berbicara terus tanpa jeda panjang lebih dari tiga detik."
+   ],
+   "example": "I prefer studying alone because it helps me focus and manage my time. First, when I study by myself, there are no distractions, so I can concentrate on difficult material. For example, last week I reviewed my biology notes alone and understood them much faster than usual. In addition, studying alone lets me follow my own schedule. I can take a break whenever I feel tired instead of waiting for other people. So, for these reasons, studying alone is the better choice for me.",
+   "framework": [
+    "Kalimat pendapat: I prefer studying alone / in a group because ...",
+    "Alasan pertama dengan penanda First, lalu satu contoh konkret.",
+    "Alasan kedua dengan penanda In addition atau Second, lalu contoh singkat.",
+    "Penutup satu kalimat: So, for these reasons, ..."
+   ],
+   "prepSec": 15,
+   "prompt": "Some students prefer to study alone, while others prefer to study in a group. Which do you prefer and why? Use specific reasons and examples to support your answer.",
+   "speakSec": 45
+  }
+ },
+ "title": "Independent Speaking"
+}

@@ -1,0 +1,124 @@
+{
+ "id": "speaking-academic",
+ "lesson": {
+  "intro": "Pada Integrated Academic Speaking kamu membaca definisi singkat sebuah konsep akademik, lalu mendengar dosen memberi contoh nyata konsep itu. Tugasmu menjelaskan konsep tersebut dengan memakai contoh dari kuliah, dalam 60 detik setelah 30 detik persiapan.",
+  "points": [
+   {
+    "body": "Baca definisi lalu tulis ulang dengan bahasamu sendiri dalam catatan. Menyalin definisi persis terdengar seperti membaca dan tidak menunjukkan pemahaman. Satu kalimat definisi yang sederhana sudah cukup.",
+    "example": "Habitat loss means that animals lose the natural places where they live and find food.",
+    "h": "Definisikan konsep dengan kata sendiri"
+   },
+   {
+    "body": "Dosen biasanya memberi satu atau dua contoh dengan langkah sebab akibat. Catat urutannya dengan panah agar mudah diceritakan ulang. Detail kecil seperti nama tempat boleh disingkat.",
+    "example": "forest cut down -> birds lose nests -> population falls",
+    "h": "Catat contoh dosen secara berurutan"
+   },
+   {
+    "body": "Jangan hanya menceritakan contoh; jelaskan mengapa contoh itu membuktikan konsepnya. Kalimat penghubung seperti This shows that ... adalah bagian yang dinilai. Tanpa kalimat ini jawaban terasa seperti dua potongan terpisah.",
+    "example": "This example shows how losing a habitat can quickly reduce a species.",
+    "h": "Hubungkan contoh kembali ke konsep"
+   },
+   {
+    "body": "Kata seperti because, as a result, dan therefore membuat penjelasan akademik mengalir logis. Gunakan juga penanda contoh seperti for instance. Penanda ini membantu penilai mengikuti alur pikirmu.",
+    "example": "The river dried up. As a result, the fish could not survive.",
+    "h": "Pakai kata penghubung sebab akibat"
+   },
+   {
+    "body": "Habiskan sekitar 15 detik untuk definisi dan 45 detik untuk contoh beserta hubungannya. Jika dosen memberi dua contoh, ceritakan keduanya lebih ringkas. Jangan menghabiskan waktu pada detail yang tidak penting.",
+    "example": "The concept is ... The professor gives an example of ... This illustrates ...",
+    "h": "Atur waktu: definisi singkat, contoh utama"
+   }
+  ],
+  "tips": [
+   "Latih parafrase definisi dari buku pelajaran apa pun dalam satu kalimat.",
+   "Gunakan simbol panah dan singkatan dalam catatan agar cepat.",
+   "Dengarkan kata penanda dosen seperti for example dan in other words; di situlah contoh dimulai."
+  ]
+ },
+ "minutes": 15,
+ "section": "Speaking",
+ "subtitle": "Menjelaskan konsep akademik dengan contoh dari kuliah",
+ "test": {
+  "instructions": "Konsepnya adalah urban heat island: kota lebih panas daripada daerah sekitarnya karena permukaan beton dan aspal menyerap panas. Dalam kuliah, dosen mencontohkan sebuah kota yang suhunya beberapa derajat lebih tinggi pada malam hari dibanding desa di dekatnya, sehingga warga memakai lebih banyak listrik untuk pendingin ruangan. Siapkan 30 detik, berbicara 60 detik, lalu jawab kuis 5 soal.",
+  "kind": "speaking",
+  "questions": [
+   {
+    "answer": 1,
+    "explain": "Tugasnya menjelaskan konsep akademik dan membuktikannya dengan contoh dari kuliah.",
+    "options": [
+     "Giving a personal opinion about the topic",
+     "Explaining a concept using the lecture example",
+     "Reading the definition aloud accurately",
+     "Arguing against the professor's example"
+    ],
+    "q": "What is the main job of the speaker in this task?"
+   },
+   {
+    "answer": 3,
+    "explain": "Parafrase menunjukkan pemahaman dan membuat bicara terdengar alami, bukan membaca.",
+    "options": [
+     "It makes the answer shorter in every case.",
+     "It allows you to skip the example.",
+     "It hides mistakes in pronunciation.",
+     "It shows understanding and sounds natural."
+    ],
+    "q": "Why is paraphrasing the definition better than copying it?"
+   },
+   {
+    "answer": 0,
+    "explain": "Kalimat penghubung menjelaskan mengapa contoh membuktikan konsep, bagian yang sangat dinilai.",
+    "options": [
+     "This shows how the concept works in real life.",
+     "That is the end of the example.",
+     "The professor also said other things.",
+     "I found the lecture very interesting."
+    ],
+    "q": "Which sentence best connects an example back to the concept?"
+   },
+   {
+    "answer": 2,
+    "explain": "Definisi cukup singkat; sebagian besar waktu untuk contoh dan hubungannya dengan konsep.",
+    "options": [
+     "50 seconds on the definition, 10 on the example",
+     "30 seconds of silence, then speak quickly",
+     "About 15 seconds on the definition, 45 on the example",
+     "Equal time for your opinion and the example"
+    ],
+    "q": "How should you divide your 60 seconds?"
+   },
+   {
+    "answer": 3,
+    "explain": "Panah dan frasa pendek menangkap urutan sebab akibat dengan cepat untuk diceritakan ulang.",
+    "options": [
+     "Full sentences copied from the reading",
+     "Only the names of places mentioned",
+     "No notes, to focus on listening",
+     "Arrows and short phrases showing cause and effect"
+    ],
+    "q": "Which note-taking style works best during the lecture?"
+   }
+  ],
+  "task": {
+   "checklist": [
+    "Definisiku memakai kata sendiri, bukan menyalin bacaan.",
+    "Aku menjelaskan penyebab konsepnya, bukan hanya namanya.",
+    "Contoh dari kuliah kuceritakan dengan urutan yang benar.",
+    "Aku menghubungkan contoh kembali ke konsep dengan kalimat penjelas.",
+    "Aku memakai penanda sebab akibat seperti because dan as a result.",
+    "Jawabanku selesai dalam 60 detik."
+   ],
+   "example": "An urban heat island is a situation in which a city becomes warmer than the areas around it. This happens because concrete and asphalt absorb heat during the day and release it slowly at night. In the lecture, the professor describes a city where nighttime temperatures are several degrees higher than in a nearby village, even though the two places have the same weather. Because of this extra heat, people in the city use more electricity for air conditioning. This example shows how the surfaces of a city can change its local climate.",
+   "framework": [
+    "Definisi satu kalimat dengan kata sendiri: An urban heat island is ...",
+    "Sebabnya: beton dan aspal menyerap panas siang hari dan melepaskannya perlahan.",
+    "Contoh dosen: suhu malam kota lebih tinggi daripada desa di dekatnya.",
+    "Akibat contoh: warga memakai lebih banyak listrik untuk pendingin ruangan.",
+    "Kalimat penghubung: This example shows that ..."
+   ],
+   "prepSec": 30,
+   "prompt": "Explain the concept of the urban heat island, using the example from the lecture about higher nighttime temperatures in a city compared with a nearby village.",
+   "speakSec": 60
+  }
+ },
+ "title": "Integrated Academic"
+}

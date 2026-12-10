@@ -1,0 +1,1724 @@
+{
+  "id": "dasar-adjective",
+  "section": "Parts of Speech",
+  "title": "Adjective (Kata Sifat)",
+  "subtitle": "Posisi, urutan, dan bentuk kata sifat",
+  "minutes": 15,
+  "lesson": {
+    "intro": "Adjective menjelaskan noun atau pronoun. Dalam teks akademik, adjective membuat gagasan lebih tepat dan spesifik.",
+    "points": [
+      {
+        "h": "Posisi adjective",
+        "body": "Adjective biasanya sebelum noun seperti a difficult problem, atau sesudah linking verb seperti the problem is difficult.",
+        "example": "The problem is difficult. (Masalah itu sulit.)"
+      },
+      {
+        "h": "Adjective berakhiran -ing dan -ed",
+        "body": "Bentuk -ing menjelaskan penyebab perasaan, misalnya boring lecture. Bentuk -ed menjelaskan perasaan orang, misalnya bored students.",
+        "example": "The lecture was boring, so the students felt bored. (Kuliah membosankan, jadi siswa merasa bosan.)"
+      },
+      {
+        "h": "Urutan adjective",
+        "body": "Urutan umum: pendapat, ukuran, usia, bentuk, warna, asal, bahan, tujuan. Misalnya a beautiful large old house.",
+        "example": "She bought a beautiful large old house. (Dia membeli rumah tua besar yang indah.)"
+      },
+      {
+        "h": "Adjective dari noun dan verb",
+        "body": "Banyak adjective dibentuk dengan akhiran -al, -ic, -ive, -ous, -ful, -less: national, economic, creative, famous, useful, careless.",
+        "example": "This is a useful method. (Ini metode yang berguna.)"
+      },
+      {
+        "h": "Adjective sesudah kata tertentu",
+        "body": "Sesudah something, anything, nothing, adjective diletakkan sesudahnya: something important. Adjective juga tidak berubah bentuk untuk jamak.",
+        "example": "I learned something important. (Saya mempelajari sesuatu yang penting.)"
+      }
+    ],
+    "tips": [
+      "Jangan tambah -s pada adjective: important books, bukan importants books.",
+      "Bedakan -ing untuk penyebab dan -ed untuk perasaan.",
+      "Sesudah be, seem, become, feel biasanya adjective, bukan adverb."
+    ],
+    "comparisons": [
+      {
+        "title": "Adjective vs Adverb",
+        "left": "Adjective: She is careful. / a careful driver",
+        "right": "Adverb: She drives carefully.",
+        "note": "Adjective menjelaskan noun/pronoun, adverb menjelaskan verb. She drives careful salah karena careful tidak menerangkan aksi drives."
+      },
+      {
+        "title": "-ing vs -ed Adjective",
+        "left": "-ing: a boring lecture (penyebab perasaan)",
+        "right": "-ed: bored students (yang merasakan)",
+        "note": "Bentuk -ing untuk hal yang menimbulkan perasaan, -ed untuk orang yang merasakannya. I am boring berarti saya membosankan orang lain."
+      },
+      {
+        "title": "Urutan Adjective",
+        "left": "Benar: a beautiful large old house",
+        "right": "Salah: an old large beautiful house",
+        "note": "Urutan baku pendapat, ukuran, usia, bentuk, warna, asal, bahan. Mengacak urutan terdengar salah bagi penutur asli meskipun tiap kata benar."
+      },
+      {
+        "title": "Good vs Well",
+        "left": "Good: She is a good singer. (adjective)",
+        "right": "Well: She sings well. (adverb)",
+        "note": "Good menjelaskan noun atau keadaan sesudah linking verb. Well menerangkan cara melakukan verb; She sings good salah dalam bahasa baku."
+      }
+    ]
+  },
+  "test": {
+    "kind": "mcq",
+    "instructions": "Pilih jawaban yang paling tepat. Soal bertingkat dari dasar ke lebih sulit; kunci dan penjelasan tampil sesudah menjawab.",
+    "questions": [
+      {
+        "q": "Which word is an adjective in 'The tall student answered quickly'?",
+        "options": [
+          "tall",
+          "student",
+          "answered",
+          "quickly"
+        ],
+        "answer": 0,
+        "explain": "Tall menjelaskan noun student. Bandingkan yang dijelaskan: noun memakai adjective, verb memakai adverb berakhiran -ly."
+      },
+      {
+        "q": "She is a ___ teacher.",
+        "options": [
+          "kinded",
+          "kind",
+          "kindly",
+          "kindness"
+        ],
+        "answer": 1,
+        "explain": "Sebelum noun teacher dipakai adjective kind. Bentuk -ing menunjuk penyebab perasaan, bentuk -ed menunjuk orang yang merasakannya."
+      },
+      {
+        "q": "The movie was so ___ that we left early.",
+        "options": [
+          "boring",
+          "boredom",
+          "bore",
+          "bored"
+        ],
+        "answer": 0,
+        "explain": "Movie adalah penyebab rasa bosan sehingga boring. Adjective tidak berubah untuk noun jamak; yang berubah adalah noun dan kata kerjanya."
+      },
+      {
+        "q": "I feel ___ after the long journey.",
+        "options": [
+          "tireless",
+          "tire",
+          "tired",
+          "tiring"
+        ],
+        "answer": 2,
+        "explain": "Perasaan orang memakai tired. Urutan adjective baku adalah pendapat, ukuran, usia, warna, asal, bahan sebelum head noun."
+      },
+      {
+        "q": "Choose the correct phrase.",
+        "options": [
+          "big a red car",
+          "a red big car",
+          "a big red car",
+          "a car big red"
+        ],
+        "answer": 2,
+        "explain": "Urutan ukuran sebelum warna: big red car. Sesudah linking verb seperti be, seem, feel, dan taste dipakai adjective, bukan adverb."
+      },
+      {
+        "q": "This is an ___ problem for beginners.",
+        "options": [
+          "easily",
+          "ease",
+          "easiness",
+          "easy"
+        ],
+        "answer": 3,
+        "explain": "Sebelum noun problem dipakai adjective easy. Bandingkan yang dijelaskan: noun memakai adjective, verb memakai adverb berakhiran -ly."
+      },
+      {
+        "q": "The results were ___ to the researchers.",
+        "options": [
+          "surprise",
+          "surprising",
+          "surprised",
+          "surprisingly"
+        ],
+        "answer": 1,
+        "explain": "Results penyebab keterkejutan sehingga surprising. Bentuk -ing menunjuk penyebab perasaan, bentuk -ed menunjuk orang yang merasakannya."
+      },
+      {
+        "q": "She bought a ___ dress.",
+        "options": [
+          "silk beautiful blue",
+          "blue beautiful silk",
+          "beautiful silk blue",
+          "beautiful blue silk"
+        ],
+        "answer": 3,
+        "explain": "Urutan pendapat, warna, bahan: beautiful blue silk. Adjective tidak berubah untuk noun jamak; yang berubah adalah noun dan kata kerjanya."
+      },
+      {
+        "q": "Which sentence is correct?",
+        "options": [
+          "The children are happy.",
+          "The children are happily.",
+          "The happy children is.",
+          "The childs are happy."
+        ],
+        "answer": 0,
+        "explain": "Children jamak dengan are dan adjective happy sesudah linking verb. Urutan adjective baku adalah pendapat, ukuran, usia, warna, asal, bahan sebelum head noun."
+      },
+      {
+        "q": "I need something ___ to drink.",
+        "options": [
+          "colder than",
+          "cold",
+          "coldly",
+          "coldness"
+        ],
+        "answer": 1,
+        "explain": "Sesudah something adjective diletakkan sesudahnya: something cold. Sesudah linking verb seperti be, seem, feel, dan taste dipakai adjective, bukan adverb."
+      },
+      {
+        "q": "The ___ development of technology changed education.",
+        "options": [
+          "rapidness",
+          "rapid",
+          "rapidly",
+          "rapidity"
+        ],
+        "answer": 1,
+        "explain": "Sebelum noun development dipakai adjective rapid. Bandingkan yang dijelaskan: noun memakai adjective, verb memakai adverb berakhiran -ly."
+      },
+      {
+        "q": "He is interested ___ history.",
+        "options": [
+          "on",
+          "at",
+          "for",
+          "in"
+        ],
+        "answer": 3,
+        "explain": "Pasangan tetap interested in. Bentuk -ing menunjuk penyebab perasaan, bentuk -ed menunjuk orang yang merasakannya."
+      },
+      {
+        "q": "The exam was ___ than I expected.",
+        "options": [
+          "more difficult",
+          "most difficult",
+          "difficulty",
+          "difficult"
+        ],
+        "answer": 0,
+        "explain": "Perbandingan dua hal memakai more difficult than. Adjective tidak berubah untuk noun jamak; yang berubah adalah noun dan kata kerjanya."
+      },
+      {
+        "q": "Which adjective is formed from a noun?",
+        "options": [
+          "national",
+          "quickly",
+          "run",
+          "very"
+        ],
+        "answer": 0,
+        "explain": "National dibentuk dari nation + -al. Urutan adjective baku adalah pendapat, ukuran, usia, warna, asal, bahan sebelum head noun."
+      },
+      {
+        "q": "The soup smells ___.",
+        "options": [
+          "goodly",
+          "goodness",
+          "good",
+          "well"
+        ],
+        "answer": 2,
+        "explain": "Smell sebagai linking verb diikuti adjective good. Sesudah linking verb seperti be, seem, feel, dan taste dipakai adjective, bukan adverb."
+      },
+      {
+        "q": "She has ___ hair.",
+        "options": [
+          "beautiful long black",
+          "black beautiful long",
+          "long beautiful black",
+          "long black beautiful"
+        ],
+        "answer": 0,
+        "explain": "Urutan pendapat, ukuran/panjang, warna: beautiful long black. Bandingkan yang dijelaskan: noun memakai adjective, verb memakai adverb berakhiran -ly."
+      },
+      {
+        "q": "The students were ___ about the announcement.",
+        "options": [
+          "excited",
+          "excitement",
+          "excite",
+          "exciting"
+        ],
+        "answer": 0,
+        "explain": "Perasaan students memakai excited. Bentuk -ing menunjuk penyebab perasaan, bentuk -ed menunjuk orang yang merasakannya."
+      },
+      {
+        "q": "Choose the correct sentence with an article.",
+        "options": [
+          "This is important decision.",
+          "This is an importantly decision.",
+          "This is a important decision.",
+          "This is an important decision."
+        ],
+        "answer": 3,
+        "explain": "Important diawali bunyi vokal sehingga an dan adjective sebelum noun. Adjective tidak berubah untuk noun jamak; yang berubah adalah noun dan kata kerjanya."
+      },
+      {
+        "q": "The ___ report was submitted yesterday.",
+        "options": [
+          "finality",
+          "final",
+          "finally",
+          "finalize"
+        ],
+        "answer": 1,
+        "explain": "Sebelum noun report dipakai adjective final. Urutan adjective baku adalah pendapat, ukuran, usia, warna, asal, bahan sebelum head noun."
+      },
+      {
+        "q": "He is afraid ___ spiders.",
+        "options": [
+          "with",
+          "by",
+          "of",
+          "from"
+        ],
+        "answer": 2,
+        "explain": "Pasangan tetap afraid of. Sesudah linking verb seperti be, seem, feel, dan taste dipakai adjective, bukan adverb."
+      },
+      {
+        "q": "Which phrase has correct adjective order?",
+        "options": [
+          "a wooden small old table",
+          "an old small wooden table",
+          "an old wooden small table",
+          "a small old wooden table"
+        ],
+        "answer": 3,
+        "explain": "Urutan ukuran, usia, bahan: small old wooden. Bandingkan yang dijelaskan: noun memakai adjective, verb memakai adverb berakhiran -ly."
+      },
+      {
+        "q": "The lecture was ___; many students took notes eagerly.",
+        "options": [
+          "fascination",
+          "fascinate",
+          "fascinating",
+          "fascinated"
+        ],
+        "answer": 2,
+        "explain": "Lecture penyebab ketertarikan sehingga fascinating. Bentuk -ing menunjuk penyebab perasaan, bentuk -ed menunjuk orang yang merasakannya."
+      },
+      {
+        "q": "She is good ___ mathematics.",
+        "options": [
+          "on",
+          "for",
+          "at",
+          "in"
+        ],
+        "answer": 2,
+        "explain": "Pasangan tetap good at untuk kemampuan. Adjective tidak berubah untuk noun jamak; yang berubah adalah noun dan kata kerjanya."
+      },
+      {
+        "q": "The ___ evidence supports the theory.",
+        "options": [
+          "availably",
+          "availability",
+          "avail",
+          "available"
+        ],
+        "answer": 3,
+        "explain": "Sebelum noun evidence dipakai adjective available. Urutan adjective baku adalah pendapat, ukuran, usia, warna, asal, bahan sebelum head noun."
+      },
+      {
+        "q": "Choose the correct sentence with an uncountable noun.",
+        "options": [
+          "The informations are useful.",
+          "The information is useful.",
+          "The information are usefully.",
+          "Useful information are."
+        ],
+        "answer": 1,
+        "explain": "Information uncountable tunggal dan useful adjective. Sesudah linking verb seperti be, seem, feel, dan taste dipakai adjective, bukan adverb."
+      },
+      {
+        "q": "The baby is ___; please speak softly.",
+        "options": [
+          "asleepness",
+          "asleep",
+          "sleep",
+          "sleeply"
+        ],
+        "answer": 1,
+        "explain": "Asleep adalah adjective yang hanya dipakai sesudah linking verb atau sesudah noun, bukan sebelum noun. Sleep adalah verb atau noun, jadi tidak bisa mengisi posisi sesudah is di sini."
+      },
+      {
+        "q": "Which phrase is correct?",
+        "options": [
+          "a baby asleep is",
+          "the asleep of baby",
+          "an asleep baby",
+          "a sleeping baby"
+        ],
+        "answer": 3,
+        "explain": "Sebelum noun dipakai sleeping, bukan asleep. Asleep hanya muncul sesudah linking verb seperti the baby is asleep, sedangkan sleeping bebas berdiri sebelum noun."
+      },
+      {
+        "q": "She felt ___ after hearing the good news.",
+        "options": [
+          "glad",
+          "gladly",
+          "gladness",
+          "gladden"
+        ],
+        "answer": 0,
+        "explain": "Sesudah linking verb feel dipakai adjective glad yang menjelaskan perasaan subjek. Gladly adalah adverb untuk verb, dan gladness adalah noun, jadi keduanya tidak cocok di posisi ini."
+      },
+      {
+        "q": "The two sisters look very ___.",
+        "options": [
+          "likeness",
+          "alike to",
+          "alike",
+          "likely"
+        ],
+        "answer": 2,
+        "explain": "Alike berarti mirip dan dipakai sesudah linking verb look. Likely berarti mungkin terjadi, jadi maknanya berbeda jauh walaupun bentuknya mirip."
+      },
+      {
+        "q": "He is the ___ of the two brothers.",
+        "options": [
+          "most old",
+          "elder",
+          "eldest",
+          "oldest"
+        ],
+        "answer": 1,
+        "explain": "Untuk dua saudara dipakai elder, sedangkan eldest dan oldest adalah superlative untuk tiga atau lebih. Most old juga bukan bentuk comparative yang baku."
+      },
+      {
+        "q": "This is the ___ news I have heard all week.",
+        "options": [
+          "last",
+          "later",
+          "latter",
+          "latest"
+        ],
+        "answer": 3,
+        "explain": "Latest berarti paling baru atau terkini, cocok untuk berita minggu ini. Last berarti terakhir atau sebelumnya, dan latter berarti yang kedua dari dua hal yang disebut."
+      },
+      {
+        "q": "Of the two options, I prefer the ___.",
+        "options": [
+          "latter",
+          "later",
+          "latest",
+          "lastly"
+        ],
+        "answer": 0,
+        "explain": "Latter menunjuk pilihan kedua dari dua hal yang sudah disebut. Later berarti lebih kemudian soal waktu, dan latest berarti paling baru, jadi keduanya tidak menunjuk pilihan."
+      },
+      {
+        "q": "He read the ___ page and closed the book.",
+        "options": [
+          "latter",
+          "lately",
+          "last",
+          "latest"
+        ],
+        "answer": 2,
+        "explain": "Last page berarti halaman terakhir penutup buku. Latest page akan terdengar seperti halaman paling baru, dan lately adalah adverb waktu yang tidak bisa sebelum noun."
+      },
+      {
+        "q": "He is a five-___-old boy.",
+        "options": [
+          "years'",
+          "year",
+          "years",
+          "year's"
+        ],
+        "answer": 1,
+        "explain": "Dalam compound adjective five-year-old, kata year tetap tunggal karena seluruh frasa berfungsi sebagai satu adjective. Bentuk jamak years hanya dipakai bila berdiri sendiri sebagai noun."
+      },
+      {
+        "q": "She is a well-___ scientist in her field.",
+        "options": [
+          "knowing",
+          "know",
+          "knows",
+          "known"
+        ],
+        "answer": 3,
+        "explain": "Compound adjective well-known memakai past participle known. Knowing adalah present participle yang maknanya aktif mengetahui, berbeda dari dikenal orang."
+      },
+      {
+        "q": "We need an English-___ guide for the tour.",
+        "options": [
+          "speaking",
+          "speak",
+          "spoken",
+          "speaks"
+        ],
+        "answer": 0,
+        "explain": "English-speaking berarti berbahasa Inggris dan memakai present participle speaking. Spoken dipakai untuk bahasa yang dituturkan, misalnya spoken English, bukan untuk orangnya."
+      },
+      {
+        "q": "He is responsible ___ the department budget.",
+        "options": [
+          "to",
+          "with",
+          "for",
+          "of"
+        ],
+        "answer": 2,
+        "explain": "Pasangan baku adalah responsible for yang berarti bertanggung jawab atas sesuatu. Responsible to dipakai untuk orang atasan, misalnya responsible to the manager."
+      },
+      {
+        "q": "They are proud ___ their daughter's achievement.",
+        "options": [
+          "at",
+          "of",
+          "for",
+          "with"
+        ],
+        "answer": 1,
+        "explain": "Adjective proud selalu berpasangan dengan of untuk hal yang dibanggakan. Proud for tidak baku, dan with atau at tidak membentuk kolokasi yang benar di sini."
+      },
+      {
+        "q": "This bag is similar ___ mine.",
+        "options": [
+          "with",
+          "than",
+          "as",
+          "to"
+        ],
+        "answer": 3,
+        "explain": "Similar berpasangan dengan to, berbeda dari different yang berpasangan dengan from. Than hanya mengikuti comparative seperti bigger than, bukan similar."
+      },
+      {
+        "q": "Your answer is different ___ mine.",
+        "options": [
+          "from",
+          "with",
+          "by",
+          "of"
+        ],
+        "answer": 0,
+        "explain": "Different from adalah pasangan baku untuk menyatakan perbedaan dari sesuatu. Bandingkan similar to yang arah preposisinya berlawanan, jadi keduanya mudah tertukar."
+      },
+      {
+        "q": "She is married ___ a doctor.",
+        "options": [
+          "by",
+          "for",
+          "to",
+          "with"
+        ],
+        "answer": 2,
+        "explain": "Married to dipakai untuk pasangan suami atau istri. Married with sering dipakai penutur Indonesia karena terjemahan dengan, tetapi dalam bahasa Inggris baku pasangannya to."
+      },
+      {
+        "q": "He is capable ___ solving the problem alone.",
+        "options": [
+          "in",
+          "of",
+          "to",
+          "for"
+        ],
+        "answer": 1,
+        "explain": "Capable of diikuti gerund solving dan berarti mampu melakukan sesuatu. Able to adalah pasangan lain yang memakai infinitive, jadi capable to tidak baku."
+      },
+      {
+        "q": "Are you aware ___ the new school rule?",
+        "options": [
+          "from",
+          "by",
+          "at",
+          "of"
+        ],
+        "answer": 3,
+        "explain": "Aware of berarti menyadari atau mengetahui sesuatu. Aware tidak berpasangan dengan from, by, atau at dalam makna ini."
+      },
+      {
+        "q": "I am familiar ___ this software.",
+        "options": [
+          "with",
+          "to",
+          "of",
+          "for"
+        ],
+        "answer": 0,
+        "explain": "Familiar with berarti mengenal atau terbiasa dengan sesuatu. Familiar to berarti dikenal oleh seseorang, arah maknanya terbalik, jadi perhatikan subjeknya."
+      },
+      {
+        "q": "The city is famous ___ its old temples.",
+        "options": [
+          "with",
+          "by",
+          "for",
+          "of"
+        ],
+        "answer": 2,
+        "explain": "Famous for dipakai untuk hal yang membuat sesuatu terkenal. Famous of dan famous with bukan kolokasi baku dalam bahasa Inggris."
+      },
+      {
+        "q": "The bottle is full ___ water.",
+        "options": [
+          "from",
+          "of",
+          "with",
+          "by"
+        ],
+        "answer": 1,
+        "explain": "Full of adalah pasangan adjective full dengan isi wadahnya. Bentuk filled with memakai past participle filled, jadi preposisinya berbeda."
+      },
+      {
+        "q": "I am tired ___ waiting in a long line.",
+        "options": [
+          "from",
+          "with",
+          "by",
+          "of"
+        ],
+        "answer": 3,
+        "explain": "Tired of berarti bosan atau jemu melakukan sesuatu berulang kali. Tired from berarti lelah fisik akibat suatu aktivitas, misalnya tired from running."
+      },
+      {
+        "q": "The soup tastes ___.",
+        "options": [
+          "bitter",
+          "bitterly",
+          "bitterness",
+          "bitterer than"
+        ],
+        "answer": 0,
+        "explain": "Taste di sini linking verb, jadi diikuti adjective bitter yang menjelaskan soup. Bitterly adalah adverb untuk verb aksi, misalnya he complained bitterly."
+      },
+      {
+        "q": "Your idea sounds ___.",
+        "options": [
+          "interestingly",
+          "interest",
+          "interesting",
+          "interested"
+        ],
+        "answer": 2,
+        "explain": "Sounds adalah linking verb dan idea adalah penyebab rasa tertarik, jadi dipakai interesting. Interested menjelaskan perasaan orang, bukan benda atau gagasan."
+      },
+      {
+        "q": "This fabric feels ___.",
+        "options": [
+          "soften",
+          "soft",
+          "softly",
+          "softness"
+        ],
+        "answer": 1,
+        "explain": "Feel sebagai linking verb diikuti adjective soft yang menjelaskan kainnya. Softly menjelaskan cara melakukan aksi, misalnya she spoke softly."
+      },
+      {
+        "q": "Which sentence is correct?",
+        "options": [
+          "The flowers smell sweetly.",
+          "The flowers are smell sweet.",
+          "The flowers smell sweetness.",
+          "The flowers smell sweet."
+        ],
+        "answer": 3,
+        "explain": "Smell di sini linking verb sehingga diikuti adjective sweet. Sweetly akan berarti bunga mencium dengan manis, yang mengubah makna kalimat."
+      },
+      {
+        "q": "He is old ___ to drive a car.",
+        "options": [
+          "enough",
+          "too",
+          "very",
+          "so"
+        ],
+        "answer": 0,
+        "explain": "Enough diletakkan sesudah adjective, jadi old enough to drive. Too diletakkan sebelum adjective dan maknanya berlebihan, misalnya too young to drive."
+      },
+      {
+        "q": "The box is too heavy ___ lift alone.",
+        "options": [
+          "than",
+          "so",
+          "to",
+          "for"
+        ],
+        "answer": 2,
+        "explain": "Pola too + adjective + to infinitive menyatakan terlalu berat untuk diangkat. For baru dipakai bila ada pelaku, misalnya too heavy for me to lift."
+      },
+      {
+        "q": "It was such ___ interesting book that I finished it in one day.",
+        "options": [
+          "very",
+          "an",
+          "a",
+          "the"
+        ],
+        "answer": 1,
+        "explain": "Pola such an + adjective + noun tunggal dipakai sebelum interesting book. Such a hanya untuk noun berawalan bunyi konsonan, dan the tidak cocok dalam pola such ini."
+      },
+      {
+        "q": "The lecture was so ___ that several students fell asleep.",
+        "options": [
+          "dully",
+          "dullness",
+          "dullest",
+          "dull"
+        ],
+        "answer": 3,
+        "explain": "Pola so + adjective + that memakai dull untuk menjelaskan lecture. Dullest adalah superlative yang butuh kelompok pembanding, bukan pola so that."
+      },
+      {
+        "q": "___ poor need more support from the government.",
+        "options": [
+          "The",
+          "A",
+          "An",
+          "Poorly"
+        ],
+        "answer": 0,
+        "explain": "The + adjective seperti the poor berarti kelompok orang miskin secara umum. A atau an tidak bisa dipakai karena poor di sini bukan noun tunggal yang bisa dihitung."
+      },
+      {
+        "q": "Is there anything ___ in the report?",
+        "options": [
+          "news",
+          "newness",
+          "new",
+          "newly"
+        ],
+        "answer": 2,
+        "explain": "Sesudah anything, adjective diletakkan di belakang, jadi anything new. Newly adalah adverb, dan news adalah noun yang tidak bisa menjelaskan anything."
+      },
+      {
+        "q": "I need a ___ pair of shoes for hiking.",
+        "options": [
+          "comforting",
+          "comfortable",
+          "comfortably",
+          "comfort"
+        ],
+        "answer": 1,
+        "explain": "Sebelum noun pair dipakai adjective comfortable. Comforting berarti menenangkan perasaan, berbeda dari comfortable yang berarti nyaman dipakai."
+      },
+      {
+        "q": "Be ___ when you cross the street.",
+        "options": [
+          "careless",
+          "carefully",
+          "care",
+          "careful"
+        ],
+        "answer": 3,
+        "explain": "Careful berarti berhati-hati, sedangkan careless berarti ceroboh, lawan maknanya karena akhiran -ful dan -less. Carefully adalah adverb, tidak cocok sesudah be di sini."
+      },
+      {
+        "q": "The instructions were ___; nobody understood them.",
+        "options": [
+          "unclear",
+          "clear",
+          "clearly",
+          "clarity"
+        ],
+        "answer": 0,
+        "explain": "Awalan un- membalik makna clear menjadi unclear, sesuai konteks tidak ada yang paham. Clearly adalah adverb dan clarity adalah noun, jadi tidak mengisi posisi sesudah were."
+      },
+      {
+        "q": "This machine is ___; it never breaks down.",
+        "options": [
+          "reliably",
+          "reliance",
+          "reliable",
+          "rely"
+        ],
+        "answer": 2,
+        "explain": "Reliable adalah adjective berakhiran -able yang berarti dapat diandalkan. Rely adalah verb dan reliance adalah noun, jadi tidak cocok sesudah is."
+      },
+      {
+        "q": "The view from the hill is ___.",
+        "options": [
+          "spectator",
+          "spectacular",
+          "spectacle",
+          "spectacularly"
+        ],
+        "answer": 1,
+        "explain": "Spectacular adalah adjective penjelas view. Spectacle dan spectator adalah noun, sedangkan spectacularly adalah adverb untuk verb."
+      },
+      {
+        "q": "She gave a ___ answer and left the room.",
+        "options": [
+          "briefly",
+          "brevity",
+          "briefness",
+          "brief"
+        ],
+        "answer": 3,
+        "explain": "Sebelum noun answer dipakai adjective brief yang berarti singkat. Briefly adalah adverb yang menjelaskan verb, misalnya she answered briefly."
+      },
+      {
+        "q": "Which word is an adjective formed with the suffix -ous?",
+        "options": [
+          "dangerous",
+          "danger",
+          "dangerously",
+          "endanger"
+        ],
+        "answer": 0,
+        "explain": "Dangerous terbentuk dari noun danger ditambah akhiran -ous menjadi adjective. Dangerously adalah adverb dan endanger adalah verb, jadi hanya dangerous yang adjective."
+      },
+      {
+        "q": "The ___ store is closed on Sundays.",
+        "options": [
+          "shoe's",
+          "shoely",
+          "shoe",
+          "shoes"
+        ],
+        "answer": 2,
+        "explain": "Noun penjelas sebelum noun lain tetap tunggal, jadi shoe store. Bentuk jamak shoes hanya dipakai bila berdiri sendiri, misalnya these shoes are new."
+      },
+      {
+        "q": "We took a three-___ bus ride to the village.",
+        "options": [
+          "hours'",
+          "hour",
+          "hours",
+          "hour's"
+        ],
+        "answer": 1,
+        "explain": "Dalam compound adjective three-hour, kata hour tetap tunggal walaupun angkanya tiga. Bentuk hours dipakai bila frasanya berdiri sendiri, misalnya the ride took three hours."
+      },
+      {
+        "q": "Which phrase has the correct adjective order?",
+        "options": [
+          "a little lovely old cottage",
+          "an old little lovely cottage",
+          "a lovely old little cottage",
+          "a lovely little old cottage"
+        ],
+        "answer": 3,
+        "explain": "Urutan baku adalah pendapat, ukuran, lalu usia, jadi lovely little old cottage. Usia old harus sesudah ukuran little, bukan sebelumnya."
+      },
+      {
+        "q": "She wore a ___ scarf.",
+        "options": [
+          "long red woolen",
+          "red long woolen",
+          "woolen red long",
+          "long woolen red"
+        ],
+        "answer": 0,
+        "explain": "Urutan baku adalah ukuran, warna, lalu bahan, jadi long red woolen scarf. Bahan woolen selalu paling dekat dengan noun yang dijelaskan."
+      },
+      {
+        "q": "He bought a ___ car.",
+        "options": [
+          "Japanese new small",
+          "small Japanese new",
+          "small new Japanese",
+          "new small Japanese"
+        ],
+        "answer": 2,
+        "explain": "Urutan baku adalah ukuran, usia, lalu asal, jadi small new Japanese car. Asal Japanese diletakkan paling dekat dengan noun car."
+      },
+      {
+        "q": "The problem is ___ than we thought.",
+        "options": [
+          "seriousest",
+          "more serious",
+          "seriouser",
+          "most serious"
+        ],
+        "answer": 1,
+        "explain": "Adjective panjang seperti serious memakai more untuk comparative, bukan akhiran -er. Most serious adalah superlative yang tidak berpasangan dengan than."
+      },
+      {
+        "q": "This is the ___ building in the city.",
+        "options": [
+          "more tall",
+          "tallest than",
+          "most tallest",
+          "tallest"
+        ],
+        "answer": 3,
+        "explain": "Superlative tallest dipakai untuk yang paling tinggi di kota dan diawali the. Most tallest adalah superlative ganda yang tidak baku."
+      },
+      {
+        "q": "My bag is ___ than yours.",
+        "options": [
+          "heavier",
+          "more heavy",
+          "heaviest",
+          "heavyer"
+        ],
+        "answer": 0,
+        "explain": "Heavy berubah menjadi heavier karena huruf y berubah menjadi i sebelum -er. Heaviest adalah superlative, tidak berpasangan dengan than."
+      },
+      {
+        "q": "The second test was ___ than the first.",
+        "options": [
+          "easiest",
+          "easyer",
+          "easier",
+          "more easy"
+        ],
+        "answer": 2,
+        "explain": "Easy menjadi easier dengan y berubah menjadi i, sama seperti heavy menjadi heavier. Easiest adalah superlative untuk tiga atau lebih."
+      },
+      {
+        "q": "Which phrase is correct?",
+        "options": [
+          "impossibler",
+          "absolutely impossible",
+          "very impossible",
+          "more impossible"
+        ],
+        "answer": 1,
+        "explain": "Impossible adalah adjective mutlak yang tidak bertingkat, jadi penguatnya absolutely, bukan very. Comparative more impossible juga tidak baku untuk makna mutlak ini."
+      },
+      {
+        "q": "___ students passed the exam this year.",
+        "options": [
+          "Most of",
+          "The most of",
+          "Almost",
+          "Most"
+        ],
+        "answer": 3,
+        "explain": "Most langsung diikuti noun students berarti sebagian besar siswa. Most of harus diikuti the atau pronoun, misalnya most of the students, dan almost adalah adverb."
+      },
+      {
+        "q": "Which word is an adjective in 'The ancient bridge still stands near the river'?",
+        "options": [
+          "bridge",
+          "stands",
+          "river",
+          "ancient"
+        ],
+        "answer": 3,
+        "explain": "Ancient adalah adjective yang menjelaskan noun bridge. Bridge dan river adalah noun, sedangkan stands adalah verb, jadi ketiganya tidak menjelaskan noun lain."
+      },
+      {
+        "q": "She gave a ___ explanation of the new rule.",
+        "options": [
+          "clearly",
+          "clarity",
+          "clarify",
+          "clear"
+        ],
+        "answer": 3,
+        "explain": "Sebelum noun explanation dipakai adjective clear. Clearly adalah adverb untuk verb, sedangkan clarity adalah noun dan clarify adalah verb."
+      },
+      {
+        "q": "The children seem ___ after lunch.",
+        "options": [
+          "sleep",
+          "sleepily",
+          "sleepy",
+          "sleepness"
+        ],
+        "answer": 2,
+        "explain": "Sesudah linking verb seem dipakai adjective sleepy untuk keadaan children. Sleep adalah noun atau verb, dan sleepily adalah adverb, jadi tidak cocok sesudah seem."
+      },
+      {
+        "q": "The documentary was ___; it kept everyone watching until the end.",
+        "options": [
+          "gripping",
+          "gripped",
+          "grip",
+          "grippingly"
+        ],
+        "answer": 0,
+        "explain": "Documentary adalah penyebab perasaan sehingga memakai gripping berakhiran -ing. Gripped berakhiran -ed menjelaskan orang yang merasakan, misalnya audience yang terpikat."
+      },
+      {
+        "q": "The audience was ___ by the final scene.",
+        "options": [
+          "moving",
+          "moved",
+          "move",
+          "movement"
+        ],
+        "answer": 1,
+        "explain": "Audience adalah pihak yang merasakan sehingga memakai moved berakhiran -ed. Moving berakhiran -ing menjelaskan penyebab perasaan, misalnya scene yang mengharukan."
+      },
+      {
+        "q": "She put a ___ vase on the table.",
+        "options": [
+          "beautiful small round ceramic",
+          "small beautiful ceramic round",
+          "ceramic round small beautiful",
+          "round ceramic beautiful small"
+        ],
+        "answer": 0,
+        "explain": "Urutan adjective baku adalah pendapat, ukuran, lalu bentuk, sehingga beautiful small round ceramic vase. Ceramic sebagai bahan diletakkan paling dekat dengan noun vase, bukan di awal rangkaian."
+      },
+      {
+        "q": "He wore a ___ mask at the festival.",
+        "options": [
+          "beautiful traditional Indonesian wooden",
+          "wooden Indonesian traditional beautiful",
+          "Indonesian beautiful wooden traditional",
+          "traditional wooden beautiful Indonesian"
+        ],
+        "answer": 0,
+        "explain": "Urutan baku menempatkan pendapat sebelum gaya atau usia, asal, lalu bahan, sehingga beautiful traditional Indonesian wooden mask. Wooden sebagai bahan harus paling dekat dengan mask, sedangkan Indonesian sebagai asal mendahului bahan."
+      },
+      {
+        "q": "She gave me ___ advice that solved the problem.",
+        "options": [
+          "helpless",
+          "helpful",
+          "helpfully",
+          "helpfulness"
+        ],
+        "answer": 1,
+        "explain": "Akhiran -ful membentuk adjective helpful yang berarti memberi bantuan atau berguna. Helpless berlawanan makna karena akhiran -less berarti tanpa bantuan atau tidak berdaya."
+      },
+      {
+        "q": "Families who have no home are called ___ families.",
+        "options": [
+          "homely",
+          "homelessness",
+          "homelessly",
+          "homeless"
+        ],
+        "answer": 3,
+        "explain": "Akhiran -less pada homeless berarti tanpa rumah, sesuai definisi dalam soal. Homely berarti sederhana atau kurang menarik, bukan tidak memiliki tempat tinggal."
+      },
+      {
+        "q": "She was ___ to attend the meeting because she was ill.",
+        "options": [
+          "able",
+          "inability",
+          "unably",
+          "unable"
+        ],
+        "answer": 3,
+        "explain": "Awalan un- membalik able menjadi unable yang berarti tidak mampu. Able saja berlawanan dengan konteks sakit yang membuat subjek tidak bisa hadir."
+      },
+      {
+        "q": "He gave a ___ answer and hid the real facts.",
+        "options": [
+          "honest",
+          "dishonesty",
+          "dishonestly",
+          "dishonest"
+        ],
+        "answer": 3,
+        "explain": "Awalan dis- membentuk dishonest yang berarti tidak jujur. Honest berlawanan makna, sedangkan dishonesty adalah noun dan dishonestly adalah adverb."
+      },
+      {
+        "q": "He grew ___ while waiting in line for a long time.",
+        "options": [
+          "patient",
+          "impatience",
+          "impatient",
+          "impatiently"
+        ],
+        "answer": 2,
+        "explain": "Awalan im- membentuk impatient yang berarti tidak sabar. Patient berarti sabar atau pasien, sehingga maknanya berlawanan dengan konteks menunggu lama."
+      },
+      {
+        "q": "This leaf has an ___ shape; no two sides are the same.",
+        "options": [
+          "regular",
+          "irregularity",
+          "irregularly",
+          "irregular"
+        ],
+        "answer": 3,
+        "explain": "Awalan ir- membentuk irregular yang berarti tidak beraturan. Regular berlawanan makna, sedangkan irregularity adalah noun dan irregularly adalah adverb."
+      },
+      {
+        "q": "Please fix the ___ spelling in the title.",
+        "options": [
+          "correct",
+          "incorrectly",
+          "incorrect",
+          "correction"
+        ],
+        "answer": 2,
+        "explain": "Awalan in- membentuk incorrect yang berarti salah atau tidak benar. Correct berlawanan makna, dan incorrectly adalah adverb untuk verb."
+      },
+      {
+        "q": "The large print makes this book ___ for older readers.",
+        "options": [
+          "unreadable",
+          "readability",
+          "readably",
+          "readable"
+        ],
+        "answer": 3,
+        "explain": "Akhiran -able membentuk readable yang berarti mudah dibaca. Unreadable berlawanan makna, sedangkan readability adalah noun dan readably adalah adverb."
+      },
+      {
+        "q": "An ___ lifestyle includes regular exercise.",
+        "options": [
+          "activity",
+          "actively",
+          "active",
+          "act"
+        ],
+        "answer": 2,
+        "explain": "Akhiran -ive membentuk adjective active sebelum noun lifestyle. Activity adalah noun dan actively adalah adverb, jadi keduanya tidak bisa menjelaskan lifestyle secara langsung."
+      },
+      {
+        "q": "The village holds a ___ festival every year.",
+        "options": [
+          "cultural",
+          "culture",
+          "culturally",
+          "culturing"
+        ],
+        "answer": 0,
+        "explain": "Akhiran -al membentuk cultural dari noun culture untuk menjelaskan festival. Culture sendiri adalah noun, dan culturally adalah adverb."
+      },
+      {
+        "q": "We used a ___ method to test the water.",
+        "options": [
+          "science",
+          "scientist",
+          "scientific",
+          "scientifically"
+        ],
+        "answer": 2,
+        "explain": "Akhiran -ic membentuk scientific untuk menjelaskan method. Science adalah noun dan scientist adalah noun orang, sedangkan scientifically adalah adverb."
+      },
+      {
+        "q": "She felt ___ before the job interview.",
+        "options": [
+          "nervously",
+          "nervousness",
+          "nerve",
+          "nervous"
+        ],
+        "answer": 3,
+        "explain": "Akhiran -ous membentuk nervous yang menjelaskan keadaan subjek sebelum wawancara. Nervously adalah adverb cara, dan nervousness adalah noun perasaan itu sendiri."
+      },
+      {
+        "q": "He has a ___ job at a cafe on weekends.",
+        "options": [
+          "part-times",
+          "part-time",
+          "parts-time",
+          "part-timing"
+        ],
+        "answer": 1,
+        "explain": "Compound adjective part-time memakai tanda hubung dan menjelaskan job. Bentuk part-times dan parts-time salah karena unsur compound adjective tidak dijamakkan."
+      },
+      {
+        "q": "Let us take a ___ break before the next lesson.",
+        "options": [
+          "ten-minutes",
+          "tens-minute",
+          "ten-minutes'",
+          "ten-minute"
+        ],
+        "answer": 3,
+        "explain": "Dalam compound adjective ten-minute, kata minute tetap tunggal walaupun angkanya sepuluh. Bentuk minutes hanya dipakai bila frasa waktu berdiri sendiri sebagai noun."
+      },
+      {
+        "q": "She is a ___ student who always finishes homework early.",
+        "options": [
+          "hard-working",
+          "hardly-working",
+          "hard-works",
+          "working-hard"
+        ],
+        "answer": 0,
+        "explain": "Hard-working berarti rajin bekerja dan cocok dengan konteks menyelesaikan tugas lebih awal. Hardly-working berarti hampir tidak bekerja karena hardly berarti hampir tidak, jadi maknanya berlawanan."
+      },
+      {
+        "q": "Please put the hot tea in a ___ cup.",
+        "options": [
+          "coffees",
+          "coffee's",
+          "coffee",
+          "coffeely"
+        ],
+        "answer": 2,
+        "explain": "Noun penjelas sebelum noun lain tetap tunggal, sehingga coffee cup. Bentuk coffees dipakai untuk jamak yang berdiri sendiri, bukan sebagai penjelas cup."
+      },
+      {
+        "q": "Young children are dependent ___ their parents.",
+        "options": [
+          "in",
+          "at",
+          "on",
+          "for"
+        ],
+        "answer": 2,
+        "explain": "Dependent berpasangan tetap dengan on untuk pihak yang menjadi sandaran. Dependent in, at, dan for bukan kolokasi baku dalam makna bergantung ini."
+      },
+      {
+        "q": "The manager is satisfied ___ the final result.",
+        "options": [
+          "from",
+          "at",
+          "for",
+          "with"
+        ],
+        "answer": 3,
+        "explain": "Satisfied berpasangan dengan with untuk hasil yang memuaskan. Satisfied from dan satisfied at tidak baku, sedangkan satisfied for tidak menunjuk hasil yang dinilai."
+      },
+      {
+        "q": "Passengers were angry ___ the long delay.",
+        "options": [
+          "with",
+          "for",
+          "to",
+          "about"
+        ],
+        "answer": 3,
+        "explain": "Angry about dipakai untuk hal atau peristiwa yang membuat marah, yaitu delay. Angry with biasanya menunjuk orang yang menjadi sasaran kemarahan."
+      },
+      {
+        "q": "I am sorry ___ being late this morning.",
+        "options": [
+          "for",
+          "to",
+          "with",
+          "from"
+        ],
+        "answer": 0,
+        "explain": "Sorry for dipakai untuk perbuatan yang disesali, yaitu being late. Sorry to biasanya diikuti verb, misalnya sorry to hear, bukan gerund being late dalam pola penyesalan ini."
+      },
+      {
+        "q": "She is keen ___ learning new languages.",
+        "options": [
+          "in",
+          "on",
+          "at",
+          "for"
+        ],
+        "answer": 1,
+        "explain": "Keen on berarti sangat berminat pada sesuatu dan diikuti gerund learning. Keen in dan keen at bukan pasangan baku untuk minat ini."
+      },
+      {
+        "q": "He is allergic ___ peanuts, so he avoids them.",
+        "options": [
+          "to",
+          "with",
+          "from",
+          "against"
+        ],
+        "answer": 0,
+        "explain": "Allergic to adalah pasangan baku untuk zat penyebab alergi. Allergic with dan allergic from tidak dipakai untuk menyatakan alergi terhadap makanan."
+      },
+      {
+        "q": "Are you ready ___ the exam tomorrow?",
+        "options": [
+          "to",
+          "with",
+          "for",
+          "at"
+        ],
+        "answer": 2,
+        "explain": "Ready for diikuti noun exam dan berarti siap menghadapi ujian. Ready to harus diikuti verb, misalnya ready to take the exam."
+      },
+      {
+        "q": "This film is suitable ___ young children.",
+        "options": [
+          "for",
+          "with",
+          "at",
+          "from"
+        ],
+        "answer": 0,
+        "explain": "Suitable for berarti cocok untuk kelompok pengguna, yaitu children. Suitable with dan suitable at tidak membentuk kolokasi baku dalam makna ini."
+      },
+      {
+        "q": "He is jealous ___ his friend's success.",
+        "options": [
+          "of",
+          "with",
+          "at",
+          "for"
+        ],
+        "answer": 0,
+        "explain": "Jealous of dipakai untuk orang atau hal yang menimbulkan rasa iri. Jealous with dan jealous at bukan pasangan baku adjective ini."
+      },
+      {
+        "q": "She is fond ___ traditional music.",
+        "options": [
+          "with",
+          "of",
+          "at",
+          "for"
+        ],
+        "answer": 1,
+        "explain": "Fond of berarti menyukai sesuatu, yaitu music. Fond with dan fond at tidak baku, sedangkan fond for tidak menyatakan kesukaan."
+      },
+      {
+        "q": "Two students were absent ___ class yesterday.",
+        "options": [
+          "in",
+          "from",
+          "at",
+          "to"
+        ],
+        "answer": 1,
+        "explain": "Absent from berarti tidak hadir di tempat atau kegiatan, yaitu class. Absent in dan absent at tidak dipakai dalam kolokasi baku ini."
+      },
+      {
+        "q": "Many parents were present ___ the school ceremony.",
+        "options": [
+          "in",
+          "at",
+          "on",
+          "to"
+        ],
+        "answer": 1,
+        "explain": "Present at berarti hadir pada acara seperti ceremony. Present in lebih cocok untuk berada di dalam tempat atau teks, bukan menghadiri acara."
+      },
+      {
+        "q": "This amount is equal ___ half of the total.",
+        "options": [
+          "to",
+          "than",
+          "as",
+          "from"
+        ],
+        "answer": 0,
+        "explain": "Equal to berarti sama nilainya dengan jumlah lain. Than mengikuti comparative, sedangkan equal tidak memakai than karena bukan bentuk comparative."
+      },
+      {
+        "q": "This method is superior ___ the old one.",
+        "options": [
+          "than",
+          "to",
+          "from",
+          "with"
+        ],
+        "answer": 1,
+        "explain": "Superior to berarti lebih unggul daripada sesuatu, walaupun maknanya comparative. Superior than salah karena adjective Latin seperti superior memakai to, bukan than."
+      },
+      {
+        "q": "Ms. Lee is senior ___ Mr. Park in this office.",
+        "options": [
+          "than",
+          "to",
+          "from",
+          "over"
+        ],
+        "answer": 1,
+        "explain": "Senior to berarti lebih senior daripada orang lain dalam jabatan atau usia. Senior than salah karena senior termasuk adjective yang berpasangan dengan to."
+      },
+      {
+        "q": "She is engaged ___ a teacher and plans to marry next year.",
+        "options": [
+          "with",
+          "for",
+          "by",
+          "to"
+        ],
+        "answer": 3,
+        "explain": "Engaged to berarti bertunangan dengan seseorang. Engaged with berarti sibuk atau terlibat dengan sesuatu, bukan bertunangan."
+      },
+      {
+        "q": "The problem is related ___ low income in the area.",
+        "options": [
+          "with",
+          "from",
+          "at",
+          "to"
+        ],
+        "answer": 3,
+        "explain": "Related to berarti berkaitan dengan hal lain, yaitu low income. Related with bukan pasangan baku untuk menyatakan hubungan sebab atau kaitan ini."
+      },
+      {
+        "q": "The milk turned ___ after two days outside the fridge.",
+        "options": [
+          "sourly",
+          "sourness",
+          "sour",
+          "sours"
+        ],
+        "answer": 2,
+        "explain": "Turned adalah linking verb perubahan keadaan sehingga diikuti adjective sour. Sourly adalah adverb cara dan sourness adalah noun rasa asam itu sendiri."
+      },
+      {
+        "q": "The sky became ___ before the storm.",
+        "options": [
+          "dark",
+          "darkly",
+          "darkness",
+          "darken"
+        ],
+        "answer": 0,
+        "explain": "Became adalah linking verb sehingga diikuti adjective dark yang menjelaskan sky. Darken adalah verb yang berarti menjadi gelap, tetapi tidak bisa langsung sesudah became."
+      },
+      {
+        "q": "He looks ___ today after working all night.",
+        "options": [
+          "tiring",
+          "tired",
+          "tiredly",
+          "tiredness"
+        ],
+        "answer": 1,
+        "explain": "Looks adalah linking verb sehingga diikuti adjective tired yang menjelaskan keadaan subjek. Tiring berakhiran -ing menjelaskan penyebab kelelahan, bukan orang yang terlihat lelah."
+      },
+      {
+        "q": "Her voice sounds ___; I think I have heard it before.",
+        "options": [
+          "familiarly",
+          "familiar",
+          "familiarity",
+          "familiarize"
+        ],
+        "answer": 1,
+        "explain": "Sounds adalah linking verb sehingga diikuti adjective familiar yang menjelaskan voice. Familiarly adalah adverb cara dan familiarity adalah noun."
+      },
+      {
+        "q": "This bread feels ___ and warm.",
+        "options": [
+          "freshly",
+          "fresh",
+          "freshness",
+          "freshen"
+        ],
+        "answer": 1,
+        "explain": "Feels adalah linking verb sehingga diikuti adjective fresh yang menjelaskan bread. Freshly adalah adverb, misalnya freshly baked bread, dan tidak menjelaskan keadaan sesudah feels."
+      },
+      {
+        "q": "This perfume smells ___; a little is enough.",
+        "options": [
+          "strong",
+          "strongly",
+          "strength",
+          "strengthen"
+        ],
+        "answer": 0,
+        "explain": "Smells adalah linking verb sehingga diikuti adjective strong yang menjelaskan perfume. Strongly adalah adverb untuk aksi mencium, bukan keadaan parfumnya."
+      },
+      {
+        "q": "This route is ___ than the highway route.",
+        "options": [
+          "short",
+          "shorter",
+          "shortest",
+          "shortness"
+        ],
+        "answer": 1,
+        "explain": "Comparative shorter dipakai untuk membandingkan dua rute dan berpasangan dengan than. Shortest adalah superlative untuk tiga atau lebih, jadi tidak cocok dengan than."
+      },
+      {
+        "q": "She is ___ than her brother when driving.",
+        "options": [
+          "more careful",
+          "carefuler",
+          "most careful",
+          "carefulest"
+        ],
+        "answer": 0,
+        "explain": "Adjective panjang careful memakai more untuk comparative, sehingga more careful than. Most careful adalah superlative dan tidak berpasangan dengan than."
+      },
+      {
+        "q": "Your second answer is ___ than the first one.",
+        "options": [
+          "better",
+          "best",
+          "gooder",
+          "more good"
+        ],
+        "answer": 0,
+        "explain": "Comparative tidak beraturan dari good adalah better. Best adalah superlative, sedangkan gooder dan more good bukan bentuk baku."
+      },
+      {
+        "q": "The weather today is ___ than yesterday.",
+        "options": [
+          "worst",
+          "badder",
+          "worse",
+          "more bad"
+        ],
+        "answer": 2,
+        "explain": "Comparative tidak beraturan dari bad adalah worse. Worst adalah superlative untuk yang paling buruk, jadi tidak dipakai dengan than."
+      },
+      {
+        "q": "Her school is ___ than mine from the station.",
+        "options": [
+          "farthest",
+          "farther",
+          "far",
+          "more far"
+        ],
+        "answer": 1,
+        "explain": "Farther dipakai untuk jarak fisik yang lebih jauh dan berpasangan dengan than. Farthest adalah superlative, sedangkan more far bukan bentuk baku."
+      },
+      {
+        "q": "Of the two phones, this one is ___ than that one.",
+        "options": [
+          "least expensive",
+          "less expensive",
+          "expensiver",
+          "most expensive"
+        ],
+        "answer": 1,
+        "explain": "Less expensive berarti lebih murah di antara dua pilihan dan berpasangan dengan than. Least expensive adalah superlative untuk kelompok yang lebih besar."
+      },
+      {
+        "q": "She is as tall ___ her older brother.",
+        "options": [
+          "as",
+          "than",
+          "to",
+          "from"
+        ],
+        "answer": 0,
+        "explain": "Pola perbandingan setara adalah as + adjective + as, sehingga as tall as. Than hanya dipakai sesudah comparative seperti taller than."
+      },
+      {
+        "q": "This exercise is not as difficult ___ the previous one.",
+        "options": [
+          "than",
+          "to",
+          "from",
+          "as"
+        ],
+        "answer": 3,
+        "explain": "Pola not as + adjective + as menyatakan tidak seberapa dibandingkan hal lain. Than tidak dipakai karena difficult di sini bukan bentuk comparative."
+      },
+      {
+        "q": "The harder you practice, the ___ you become.",
+        "options": [
+          "best",
+          "good",
+          "better",
+          "more good"
+        ],
+        "answer": 2,
+        "explain": "Pola the + comparative, the + comparative memakai better sesudah the kedua. Best adalah superlative dan tidak cocok dalam pola perubahan sejajar ini."
+      },
+      {
+        "q": "This is the ___ tool of all in the box.",
+        "options": [
+          "more useful",
+          "most useful",
+          "usefulest",
+          "usefullest"
+        ],
+        "answer": 1,
+        "explain": "Superlative most useful dipakai untuk yang paling berguna di antara semua alat. More useful adalah comparative untuk dua hal, sedangkan usefulest bukan bentuk baku."
+      },
+      {
+        "q": "He is the ___ player on the whole team.",
+        "options": [
+          "better",
+          "best",
+          "goodest",
+          "most good"
+        ],
+        "answer": 1,
+        "explain": "Superlative tidak beraturan dari good adalah best untuk pemain terbaik dalam tim. Better adalah comparative dua pemain, jadi tidak cocok dengan konteks seluruh tim."
+      },
+      {
+        "q": "Forgetting the tickets was the ___ mistake of the trip.",
+        "options": [
+          "worst",
+          "worse",
+          "baddest",
+          "most bad"
+        ],
+        "answer": 0,
+        "explain": "Superlative tidak beraturan dari bad adalah worst untuk kesalahan paling buruk. Worse adalah comparative dan membutuhkan pembanding dengan than."
+      },
+      {
+        "q": "Monday is the ___ day of the week at this market.",
+        "options": [
+          "less crowded",
+          "crowdeder",
+          "least crowded",
+          "most crowd"
+        ],
+        "answer": 2,
+        "explain": "Least crowded berarti paling tidak ramai di antara semua hari dalam seminggu. Less crowded adalah comparative dua hari, jadi tidak cocok dengan cakupan seminggu."
+      },
+      {
+        "q": "The room is large ___ for thirty students.",
+        "options": [
+          "enough large",
+          "very enough",
+          "enough",
+          "too enough"
+        ],
+        "answer": 2,
+        "explain": "Enough diletakkan sesudah adjective, sehingga large enough. Enough large salah urutan karena enough sebagai adverb penguat mengikuti adjective yang dikuatkan."
+      },
+      {
+        "q": "The coffee is too hot ___ drink right now.",
+        "options": [
+          "than",
+          "so",
+          "to",
+          "very"
+        ],
+        "answer": 2,
+        "explain": "Pola too + adjective + to infinitive menyatakan terlalu panas untuk diminum. Than mengikuti comparative, bukan pola too yang menyatakan kelebihan."
+      },
+      {
+        "q": "It was ___ that the lake froze overnight.",
+        "options": [
+          "such cold",
+          "cold enough",
+          "too cold",
+          "so cold"
+        ],
+        "answer": 3,
+        "explain": "Pola so + adjective + that menyatakan akibat, sehingga so cold that. Such cold salah karena such membutuhkan noun sesudah adjective, misalnya such cold weather."
+      },
+      {
+        "q": "She gave such ___ advice that everyone followed it.",
+        "options": [
+          "a good",
+          "an good",
+          "good",
+          "goods"
+        ],
+        "answer": 2,
+        "explain": "Such diikuti adjective dan noun tanpa article bila noun tidak bisa dihitung seperti advice. A good advice salah karena advice adalah uncountable noun."
+      },
+      {
+        "q": "Nothing ___ happened during the night shift.",
+        "options": [
+          "unusual",
+          "unusually",
+          "unusualness",
+          "unusuals"
+        ],
+        "answer": 0,
+        "explain": "Sesudah nothing, adjective diletakkan di belakang sehingga nothing unusual. Unusually adalah adverb dan unusualness adalah noun, jadi tidak menjelaskan nothing."
+      },
+      {
+        "q": "Is there anything ___ you need before we leave?",
+        "options": [
+          "other",
+          "another",
+          "else",
+          "others"
+        ],
+        "answer": 2,
+        "explain": "Else diletakkan sesudah anything untuk berarti hal lain. Other diletakkan sebelum noun, misalnya other things, dan tidak bisa langsung sesudah anything."
+      },
+      {
+        "q": "___ injured were taken to the hospital first.",
+        "options": [
+          "The",
+          "A",
+          "An",
+          "Injuredly"
+        ],
+        "answer": 0,
+        "explain": "The + adjective injured berarti kelompok orang yang terluka secara umum. A atau an tidak bisa dipakai karena injured di sini menunjuk kelompok, bukan satu noun tunggal."
+      },
+      {
+        "q": "The fish is still ___; put it back in the water.",
+        "options": [
+          "live",
+          "alive",
+          "lively",
+          "aliveness"
+        ],
+        "answer": 1,
+        "explain": "Alive adalah adjective keadaan yang dipakai sesudah linking verb is. Live umumnya diletakkan sebelum noun, misalnya live fish, dan lively berarti penuh semangat."
+      },
+      {
+        "q": "The baby is ___ now and is looking around.",
+        "options": [
+          "wake",
+          "awaken",
+          "awake",
+          "awakely"
+        ],
+        "answer": 2,
+        "explain": "Awake adalah adjective keadaan sesudah is dan berarti sudah bangun. Wake dan awaken adalah verb, sedangkan awakely bukan bentuk baku."
+      },
+      {
+        "q": "She is ___ today, so she stayed home from school.",
+        "options": [
+          "illness",
+          "illy",
+          "ill",
+          "illing"
+        ],
+        "answer": 2,
+        "explain": "Ill adalah adjective keadaan sesudah is yang berarti sakit. Illness adalah noun penyakitnya, dan illy bukan adverb baku untuk posisi ini."
+      },
+      {
+        "q": "The ___ president spoke at the university yesterday.",
+        "options": [
+          "former",
+          "formerly",
+          "formerness",
+          "form"
+        ],
+        "answer": 0,
+        "explain": "Former diletakkan sebelum noun untuk berarti mantan, sehingga former president. Formerly adalah adverb waktu yang berarti dahulu, bukan penjelas noun."
+      },
+      {
+        "q": "The ___ reason for the delay was heavy rain.",
+        "options": [
+          "mainly",
+          "main",
+          "mainness",
+          "mains"
+        ],
+        "answer": 1,
+        "explain": "Main adalah adjective yang berarti utama dan diletakkan sebelum reason. Mainly adalah adverb yang berarti terutama untuk menjelaskan verb atau klausa."
+      },
+      {
+        "q": "She was the ___ student who passed with a perfect score.",
+        "options": [
+          "alone",
+          "lonely",
+          "onliest",
+          "only"
+        ],
+        "answer": 3,
+        "explain": "Only sebelum noun student berarti satu-satunya siswa yang memenuhi syarat. Alone berarti sendirian dan lonely berarti kesepian, jadi maknanya berbeda."
+      },
+      {
+        "q": "Choose the correct sentence with every.",
+        "options": [
+          "All student has a book.",
+          "Each students has a book.",
+          "Every students has a book.",
+          "Every student has a book."
+        ],
+        "answer": 3,
+        "explain": "Every diikuti noun tunggal student dan verb tunggal has. All membutuhkan noun jamak dalam makna ini, sedangkan each students salah karena each diikuti noun tunggal."
+      },
+      {
+        "q": "He has ___ friends in this new city, only two or three.",
+        "options": [
+          "little",
+          "much",
+          "few",
+          "a little"
+        ],
+        "answer": 2,
+        "explain": "Few dipakai untuk noun bisa dihitung jamak seperti friends. Little dipakai untuk noun tidak bisa dihitung, sedangkan much friends salah karena much untuk uncountable."
+      },
+      {
+        "q": "There is ___ water left in the bottle, barely a sip.",
+        "options": [
+          "few",
+          "many",
+          "a few",
+          "little"
+        ],
+        "answer": 3,
+        "explain": "Little dipakai untuk noun tidak bisa dihitung seperti water. Few dan many dipakai untuk noun bisa dihitung jamak, jadi tidak cocok dengan water."
+      }
+    ]
+  }
+}

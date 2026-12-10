@@ -1,0 +1,716 @@
+{
+  "id": "dasar-listening-percakapan",
+  "section": "Listening Dasar",
+  "title": "Listening: Percakapan Kampus",
+  "subtitle": "10 percakapan kampus: ide utama, detail, inferensi, sikap, dan maksud pembicara",
+  "minutes": 20,
+  "lesson": {
+    "intro": "Percakapan kampus biasanya berisi masalah mahasiswa dan solusi dari dosen atau staf. Dengarkan tujuan pembicara, detail penting seperti waktu dan syarat, lalu simpulkan sikap atau maksud yang tidak diucapkan langsung.",
+    "points": [
+      {
+        "h": "Tangkap masalah dan tujuan",
+        "body": "Kalimat awal sering menyebut masalah, kebutuhan, atau permintaan. Catat siapa berbicara, di mana, dan apa yang ia inginkan sebelum detail lain muncul.",
+        "example": "Student: My lab partner withdrew from the course yesterday."
+      },
+      {
+        "h": "Catat detail yang bisa diuji",
+        "body": "Waktu, tempat, jumlah, syarat, dan langkah berikutnya adalah detail favorit soal. Tulis singkat dengan kata kunci, jangan menulis kalimat penuh.",
+        "example": "Staff: A plumber can come tomorrow between ten and noon."
+      },
+      {
+        "h": "Bedakan fakta dan inferensi",
+        "body": "Detail dijawab dari ucapan langsung, sedangkan inferensi disimpulkan dari gabungan petunjuk. Jawaban inferensi harus didukung audio, bukan tebakan bebas.",
+        "example": "Student: Next Tuesday is too late. My outline is due on Friday."
+      },
+      {
+        "h": "Dengarkan sikap dan maksud",
+        "body": "Kata seperti thank you, I am worried, that is fair, dan nada membantu menunjukkan sikap. Maksud tersirat sering muncul saat pembicara memberi saran atau menenangkan.",
+        "example": "Professor: Show how the workers changed the town, not only what happened."
+      },
+      {
+        "h": "Ikuti solusi dan langkah akhir",
+        "body": "Akhir percakapan biasanya berisi keputusan: siapa melakukan apa dan kapan. Soal terakhir sering menanyakan langkah berikutnya, jadi jangan berhenti mendengarkan di tengah.",
+        "example": "Student: I will sign up today and attend the workshop next Tuesday."
+      }
+    ],
+    "tips": [
+      "Sebelum audio diputar, baca soal sekilas untuk tahu detail apa yang harus ditangkap, misalnya waktu, syarat, atau alasan.",
+      "Waspadai pengecoh berupa angka atau kata yang memang disebut, tetapi untuk hal yang berbeda dari yang ditanyakan.",
+      "Untuk soal sikap atau inferensi, cari petunjuk gabungan seperti kekhawatiran, penolakan halus, atau penerimaan solusi, lalu pilih simpulan paling aman."
+    ],
+    "comparisons": [
+      {
+        "title": "Main idea vs detail",
+        "left": "Main idea: masalah utama mahasiswa, misalnya buku yang dibutuhkan tidak ada di rak.",
+        "right": "Detail: buku kembali Selasa dan outline due Jumat.",
+        "note": "Ide utama merangkum seluruh percakapan, detail hanya satu potong informasi di dalamnya."
+      },
+      {
+        "title": "Fakta langsung vs inferensi",
+        "left": "Fakta: lantai masih kering dan ember ditaruh di bawah pipa.",
+        "right": "Inferensi: keadaan mendesak tetapi belum darurat.",
+        "note": "Inferensi tidak diucapkan persis, tetapi harus lahir dari fakta yang terdengar."
+      },
+      {
+        "title": "Sikap vs isi ucapan",
+        "left": "Isi: profesor menyuruh mempertahankan bab kedua.",
+        "right": "Sikap: profesor mendukung dan praktis karena memberi solusi jelas.",
+        "note": "Soal sikap menilai cara dan nada membantu, bukan hanya informasi yang disampaikan."
+      },
+      {
+        "title": "Saran vs keputusan akhir",
+        "left": "Saran: baca edisi lama di ruang referensi malam ini.",
+        "right": "Keputusan: mahasiswa mulai dari edisi lama dan staf memasang hold.",
+        "note": "Saran adalah tawaran, keputusan adalah langkah yang akhirnya disepakati."
+      }
+    ]
+  },
+  "test": {
+    "kind": "listening",
+    "instructions": "Dengarkan setiap audio percakapan kampus, lalu jawab lima soalnya. Transkrip hanya tampil sesudah tes selesai, jadi catat kata kunci tentang masalah, detail, sikap, dan langkah akhir selama mendengarkan.",
+    "audios": [
+      {
+        "title": "A Reserved Book at the Library",
+        "transcript": "Student: Excuse me, I am looking for a book on coastal wetlands for my biology paper, but the shelf where it should be is empty. Staff: Let me check the catalog for you. Ah, that copy was borrowed yesterday, and it is due back next Tuesday. Student: Next Tuesday is too late. My outline is due on Friday, and I need the chapter on salt marsh plants. Staff: We have an older edition in the reference room. You cannot take it home, but you can read it there and scan up to twenty pages. Student: That would help. Is the reference room still open this evening? Staff: Yes, until nine. I will also place a hold on the newer copy, so you will get an email when it returns. Student: Perfect. I will start with the older edition tonight."
+      },
+      {
+        "title": "Office Hours and a Thesis Draft",
+        "transcript": "Student: Professor Lee, thank you for seeing me. I finished the first draft of my history thesis, but my conclusion feels weak. Professor: I read the draft last night. Your evidence about the railway workers is strong, yet the conclusion only repeats your introduction. Student: Should I add a new source, or should I explain the meaning of my evidence more clearly? Professor: Explain the meaning. Show how the workers changed the town, not only what happened to them. Student: I see. I also worried that my second chapter is too long. Professor: It is detailed, but every part supports your argument, so keep it. Revise the conclusion by Monday, and then we will discuss your presentation. Student: I will rewrite it this weekend and bring two possible endings."
+      },
+      {
+        "title": "A Leaking Sink in the Dormitory",
+        "transcript": "Student: Hello, I live in Room 214 in Maple Hall, and the sink in our bathroom has been leaking since last night. Staff: Is water spreading across the floor, or is it only dripping slowly? Student: It drips steadily, so we put a bucket under the pipe. The floor is still dry. Staff: Thank you for doing that. A plumber can come tomorrow between ten and noon. Will someone be in the room then? Student: My roommate has class, but I finish my lecture at eleven, so I can return by eleven fifteen. Staff: Good. Please clear the cabinet under the sink before the visit, and keep the bucket there tonight. Student: I will move our towels and cleaning supplies this afternoon. Staff: If the drip becomes faster, call the front desk immediately."
+      },
+      {
+        "title": "Work-Study at the Financial Aid Office",
+        "transcript": "Student: Good morning. I received a work-study award, but I do not understand how to find a campus job. Staff: First, complete the employment form online and bring your identification card to our office. After that, you can apply for jobs listed on the student portal. Student: I saw a position at the campus museum. It offers eight hours a week. Would that affect my classes? Staff: Eight hours is common for first-year students. Your supervisor must schedule shifts around your class timetable. Student: My award is two thousand dollars for the year. Does the museum pay me directly? Staff: Yes, you receive a paycheck every two weeks, and the amount counts toward your award. Student: Then I will apply today and bring my card tomorrow morning."
+      },
+      {
+        "title": "Choosing a Biology Lab Partner",
+        "transcript": "Student: Professor Ahmed, my lab partner withdrew from the course yesterday, and our experiment begins next week. Professor: I am sorry to hear that. There are two students in the afternoon section who also need partners. Student: Could I join them as a group of three, or must every group have exactly two people? Professor: Groups of three are allowed when enrollment changes. However, each person must write an individual lab report. Student: That is fair. Will we still use the same equipment and follow the same safety rules? Professor: Yes. Please meet them after Friday's lecture, review the procedure together, and confirm your group by email. Student: I will introduce myself on Friday and read the safety instructions before we meet. Professor: Good. Bring your questions to the lab session."
+      },
+      {
+        "title": "Changing a Major at the Registrar",
+        "transcript": "Student: I would like to change my major from economics to environmental studies. What forms do I need? Staff: You need approval from your current adviser and from the head of environmental studies. Both signatures go on this blue form. Student: I already spoke with my adviser, and she supports the change. I have not met the department head yet. Staff: Her office hours are on Wednesday afternoon. Bring your transcript, because she will check whether you completed the introductory science course. Student: I finished that course last spring with a B. Will my economics credits still count? Staff: Most will count as electives, but only two can count toward the new major. Student: I understand. I will visit her on Wednesday and return the form before Friday."
+      },
+      {
+        "title": "A Shift at the Campus Cafe",
+        "transcript": "Student: Hi, Maya. I work at the campus cafe on Saturday mornings, but I have a chemistry exam that day. Could we exchange shifts? Student: I can take your Saturday shift if you take my Sunday evening shift. I need Sunday free for my sister's birthday dinner. Student: Sunday evening works for me. My exam ends at noon, so I will have time to rest before work. Student: Great. We must tell our manager before Thursday, or the schedule cannot be changed. Student: I will send her an email now and copy you. Also, the Saturday shift starts at seven, and the delivery truck usually arrives at seven thirty. Student: Thanks for warning me. I will arrive early and check the milk and bread when the truck comes."
+      },
+      {
+        "title": "Laptop Trouble at the Help Desk",
+        "transcript": "Student: My laptop connects to the dormitory Wi-Fi, but it will not open the course website. Staff: Does the same website open on your phone? Student: Yes, it opens immediately on my phone, so I think the problem is only with my laptop. Staff: Your laptop may be using an old network setting. Let us forget the campus network and connect again. Student: Will that delete my saved files or my browser bookmarks? Staff: No, it only removes the network password. You will sign in again with your student account. Student: I tried restarting the laptop twice, but I did not change the network settings. Staff: Restarting was a sensible first step. Try the new connection now. Student: It works. The course page loaded, and I can see Friday's assignment."
+      },
+      {
+        "title": "Planning a Semester Abroad",
+        "transcript": "Student: I want to study in Spain next spring, but I am worried about graduating on time. Advisor: Your plan is possible if you choose courses that your department approves before you leave. Student: I need two history courses and one language course. The university in Spain offers all three in English and Spanish. Advisor: Take the language course in Spanish, since you have already studied it for two years. For history, send me the course descriptions by October. Student: Will the grades appear on my transcript here? Advisor: Yes, if the courses are approved in advance and you pass them. Without approval, the credits may not transfer. Student: Then I will collect the descriptions this week and meet you again before I apply."
+      },
+      {
+        "title": "Joining the Photography Club",
+        "transcript": "Student: Excuse me, is this the table for the photography club? I saw your exhibition in the student union last week. Staff: Yes, welcome. Are you interested in joining, or do you want information about our workshops? Student: Both, actually. I own a camera, but I have only used automatic settings. Staff: Our beginner workshop meets on Tuesday evenings. Members can also borrow tripods and lenses from the club room. Student: Do I need to submit photographs before I can become a member? Staff: No. Membership is open to all students. Later, if you want your work in the spring exhibition, you submit three photographs for selection. Student: That sounds encouraging. I will sign up today and attend the first workshop next Tuesday."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What is the student's main problem?",
+        "options": [
+          "The library is closing early tonight",
+          "The book she needs is not on the shelf",
+          "Her biology paper has no clear topic",
+          "The reference room has no older edition"
+        ],
+        "answer": 1,
+        "explain": "Bukti: buku yang dicari tidak ada di rak karena dipinjam kemarin dan baru kembali Selasa depan. Pengecoh perpustakaan tutup salah karena ruang referensi justru buka sampai pukul sembilan.",
+        "audio": 0
+      },
+      {
+        "q": "When is the student's outline due?",
+        "options": [
+          "On Tuesday",
+          "Tonight at nine",
+          "On Friday",
+          "Next week"
+        ],
+        "answer": 2,
+        "explain": "Bukti: mahasiswa berkata outline-nya due on Friday sehingga menunggu sampai Selasa terlalu terlambat. Selasa adalah tanggal buku kembali, bukan batas outline.",
+        "audio": 0
+      },
+      {
+        "q": "What does the staff member suggest the student do tonight?",
+        "options": [
+          "Read the older edition in the reference room",
+          "Wait for an email before starting work",
+          "Borrow the newer edition from another student",
+          "Write the outline without any sources"
+        ],
+        "answer": 0,
+        "explain": "Bukti: staf menawarkan edisi lama di ruang referensi untuk dibaca dan dipindai sampai dua puluh halaman. Email hanya untuk pemberitahuan saat edisi baru kembali, bukan untuk menunggu tanpa bekerja.",
+        "audio": 0
+      },
+      {
+        "q": "What can be inferred about the student?",
+        "options": [
+          "She is unwilling to use older sources",
+          "She prefers scanning to reading",
+          "She has already finished her outline",
+          "She needs a practical solution before her deadline"
+        ],
+        "answer": 3,
+        "explain": "Inferensi: ia menolak menunggu sampai Selasa dan langsung menerima edisi lama karena outline due Jumat. Ia tidak menolak sumber lama; justru solusi praktis itu yang ia terima.",
+        "audio": 0
+      },
+      {
+        "q": "What will the staff member do for the student?",
+        "options": [
+          "Extend the outline deadline",
+          "Scan twenty pages for her",
+          "Place a hold on the newer copy",
+          "Move the book to another shelf"
+        ],
+        "answer": 2,
+        "explain": "Bukti: staf berkata akan place a hold agar mahasiswa mendapat email saat buku kembali. Perpanjangan deadline adalah urusan dosen dan tidak pernah ditawarkan staf.",
+        "audio": 0
+      },
+      {
+        "q": "What is the main purpose of the student's visit?",
+        "options": [
+          "To discuss weaknesses in a thesis draft",
+          "To ask for a new thesis topic",
+          "To request a later presentation date",
+          "To borrow a source from Professor Lee"
+        ],
+        "answer": 0,
+        "explain": "Bukti: mahasiswa datang karena kesimpulan draf tesisnya terasa lemah dan ingin membahasnya. Ia tidak meminta topik baru atau penundaan presentasi.",
+        "audio": 1
+      },
+      {
+        "q": "According to Professor Lee, what is wrong with the conclusion?",
+        "options": [
+          "It introduces evidence that is too new",
+          "It is longer than the second chapter",
+          "It disagrees with the railway workers",
+          "It only repeats the introduction"
+        ],
+        "answer": 3,
+        "explain": "Bukti: profesor berkata kesimpulan hanya mengulang pendahuluan. Bab kedua memang panjang, tetapi profesor menilai isinya mendukung argumen sehingga harus dipertahankan.",
+        "audio": 1
+      },
+      {
+        "q": "What advice does Professor Lee give about the second chapter?",
+        "options": [
+          "Shorten it by removing details",
+          "Keep it because it supports the argument",
+          "Move it to the end of the thesis",
+          "Replace it with a new source"
+        ],
+        "answer": 1,
+        "explain": "Bukti: profesor berkata keep it karena setiap bagian mendukung argumen. Menambah sumber baru juga ditolak secara tidak langsung; yang diminta adalah menjelaskan makna bukti.",
+        "audio": 1
+      },
+      {
+        "q": "What does Professor Lee imply the student should focus on?",
+        "options": [
+          "Writing a longer introduction",
+          "Collecting more facts about the town",
+          "Explaining the significance of the evidence",
+          "Changing the thesis topic completely"
+        ],
+        "answer": 2,
+        "explain": "Maksud tersirat: profesor menekankan show how the workers changed the town, artinya makna bukti lebih penting daripada menambah fakta. Pengecoh mengumpulkan fakta berlawanan dengan nasihat itu.",
+        "audio": 1
+      },
+      {
+        "q": "What will the student do by Monday?",
+        "options": [
+          "Revise the conclusion",
+          "Present the thesis to the class",
+          "Interview railway workers",
+          "Submit two complete theses"
+        ],
+        "answer": 0,
+        "explain": "Bukti: profesor meminta revisi kesimpulan selesai Senin dan mahasiswa berjanji menulis ulang akhir pekan ini. Dua possible endings adalah dua versi penutup, bukan dua tesis lengkap.",
+        "audio": 1
+      },
+      {
+        "q": "Why does the student contact the staff member?",
+        "options": [
+          "To change rooms in Maple Hall",
+          "To complain about a roommate",
+          "To ask about a cleaning schedule",
+          "To report a leaking sink"
+        ],
+        "answer": 3,
+        "explain": "Bukti: mahasiswa melaporkan wastafel di kamar 214 bocor sejak semalam. Tidak ada permintaan pindah kamar atau keluhan tentang teman sekamar.",
+        "audio": 2
+      },
+      {
+        "q": "What has the student already done about the leak?",
+        "options": [
+          "Turned off the water for the whole building",
+          "Placed a bucket under the pipe",
+          "Repaired the pipe herself",
+          "Moved towels into the hallway"
+        ],
+        "answer": 1,
+        "explain": "Bukti: mereka menaruh ember di bawah pipa sehingga lantai tetap kering. Handuk baru akan dipindahkan sore hari, bukan sudah dipindah ke lorong.",
+        "audio": 2
+      },
+      {
+        "q": "When can the plumber come?",
+        "options": [
+          "Tonight before nine",
+          "After the student's lecture on Friday",
+          "Tomorrow between ten and noon",
+          "Immediately after the call"
+        ],
+        "answer": 2,
+        "explain": "Bukti: staf menyebut tukang ledeng bisa datang besok antara pukul sepuluh dan dua belas. Mahasiswa baru pulang pukul sebelas lewat lima belas, masih dalam rentang itu.",
+        "audio": 2
+      },
+      {
+        "q": "What can be inferred about the situation?",
+        "options": [
+          "It is urgent but not yet an emergency",
+          "The bathroom floor is already flooded",
+          "The student caused the leak",
+          "The plumber has visited before"
+        ],
+        "answer": 0,
+        "explain": "Inferensi: tetesan stabil dan lantai kering menunjukkan belum darurat, tetapi tetap perlu perbaikan besok. Banjir di lantai bertentangan dengan keterangan lantai masih kering.",
+        "audio": 2
+      },
+      {
+        "q": "What must the student do before the plumber arrives?",
+        "options": [
+          "Buy a new bucket",
+          "Call the front desk every hour",
+          "Leave the room for the whole day",
+          "Clear the cabinet under the sink"
+        ],
+        "answer": 3,
+        "explain": "Bukti: staf meminta kabinet di bawah wastafel dikosongkan sebelum kunjungan. Menelpon front desk hanya bila tetesan menjadi lebih cepat.",
+        "audio": 2
+      },
+      {
+        "q": "What does the student want to understand?",
+        "options": [
+          "How to increase a scholarship",
+          "How to find a campus job through work-study",
+          "How to change a class timetable",
+          "How to open a bank account"
+        ],
+        "answer": 1,
+        "explain": "Bukti: mahasiswa menerima work-study award tetapi tidak tahu cara mencari pekerjaan kampus. Ia tidak meminta beasiswa lebih besar atau rekening bank.",
+        "audio": 3
+      },
+      {
+        "q": "What must the student do first?",
+        "options": [
+          "Complete an online form and bring identification",
+          "Apply at the campus museum",
+          "Work eight hours without pay",
+          "Ask a supervisor to change classes"
+        ],
+        "answer": 0,
+        "explain": "Bukti: staf berkata first complete the employment form online dan bawa kartu identitas. Melamar di museum adalah langkah sesudahnya melalui portal.",
+        "audio": 3
+      },
+      {
+        "q": "How many hours a week does the museum job offer?",
+        "options": [
+          "Two hours",
+          "Forty hours",
+          "Twenty hours",
+          "Eight hours"
+        ],
+        "answer": 3,
+        "explain": "Bukti: posisi museum disebut offers eight hours a week dan staf menilai itu umum untuk mahasiswa tahun pertama. Angka dua ribu adalah nilai award, bukan jam kerja.",
+        "audio": 3
+      },
+      {
+        "q": "What can be inferred about the student's concern?",
+        "options": [
+          "She wants to earn more than her award",
+          "She dislikes working in a museum",
+          "She worries work may conflict with classes",
+          "She has already missed several classes"
+        ],
+        "answer": 2,
+        "explain": "Inferensi: pertanyaan would that affect my classes menunjukkan kekhawatiran jadwal bentrok. Staf menenangkan bahwa supervisor wajib menyesuaikan shift dengan jadwal kuliah.",
+        "audio": 3
+      },
+      {
+        "q": "How will the student be paid?",
+        "options": [
+          "Only at the end of the academic year",
+          "Directly by the museum every two weeks",
+          "Through a reduction in tuition only",
+          "In cash after every shift"
+        ],
+        "answer": 1,
+        "explain": "Bukti: staf berkata paycheck every two weeks dari pekerjaan itu dan jumlahnya dihitung ke award. Jadi bukan hanya potongan kuliah di akhir tahun.",
+        "audio": 3
+      },
+      {
+        "q": "What problem does the student bring to Professor Ahmed?",
+        "options": [
+          "The lab equipment is broken",
+          "He failed the safety test",
+          "His lab partner left the course",
+          "The experiment starts too early"
+        ],
+        "answer": 2,
+        "explain": "Bukti: partner lab mengundurkan diri dari mata kuliah kemarin padahal eksperimen mulai minggu depan. Tidak ada kerusakan alat atau kegagalan tes keselamatan.",
+        "audio": 4
+      },
+      {
+        "q": "What solution does Professor Ahmed propose?",
+        "options": [
+          "Cancel the experiment",
+          "Work completely alone",
+          "Move to another university section",
+          "Join two students as a group of three"
+        ],
+        "answer": 3,
+        "explain": "Bukti: ada dua mahasiswa seksi sore yang juga butuh partner dan kelompok tiga diperbolehkan. Mahasiswa tidak disuruh bekerja sendiri.",
+        "audio": 4
+      },
+      {
+        "q": "What requirement remains individual in a group of three?",
+        "options": [
+          "Writing the lab report",
+          "Buying equipment",
+          "Attending lectures",
+          "Reading safety rules aloud"
+        ],
+        "answer": 0,
+        "explain": "Bukti: profesor menegaskan each person must write an individual lab report. Aturan keselamatan dan alat tetap sama untuk kelompok.",
+        "audio": 4
+      },
+      {
+        "q": "What attitude does Professor Ahmed show toward the problem?",
+        "options": [
+          "Annoyed and unwilling to help",
+          "Supportive and practical",
+          "Uncertain about the rules",
+          "Strict about groups of exactly two"
+        ],
+        "answer": 1,
+        "explain": "Sikap: profesor bersimpati, memberi solusi konkret, dan menjelaskan syaratnya dengan jelas. Ia justru melonggarkan aturan tepat dua orang karena perubahan enrollment.",
+        "audio": 4
+      },
+      {
+        "q": "What will the student do on Friday?",
+        "options": [
+          "Submit the final lab report",
+          "Choose different equipment",
+          "Take a new safety examination",
+          "Meet the two students after the lecture"
+        ],
+        "answer": 3,
+        "explain": "Bukti: mahasiswa akan memperkenalkan diri Jumat sesudah kuliah dan membaca instruksi keselamatan sebelum bertemu. Laporan final belum dibuat karena eksperimen belum mulai.",
+        "audio": 4
+      },
+      {
+        "q": "What does the student want to do?",
+        "options": [
+          "Change his major",
+          "Leave the university",
+          "Drop an economics course",
+          "Meet his current adviser"
+        ],
+        "answer": 0,
+        "explain": "Bukti: mahasiswa ingin pindah jurusan dari ekonomi ke studi lingkungan. Ia sudah berbicara dengan adviser saat ini, jadi itu bukan tujuan kunjungannya.",
+        "audio": 5
+      },
+      {
+        "q": "Whose signatures are required on the blue form?",
+        "options": [
+          "The registrar and a roommate",
+          "Two economics professors",
+          "The current adviser and the department head",
+          "The student and a librarian"
+        ],
+        "answer": 2,
+        "explain": "Bukti: staf menyebut approval dari adviser saat ini dan kepala studi lingkungan pada formulir biru. Registrar hanya menerima formulir yang sudah lengkap.",
+        "audio": 5
+      },
+      {
+        "q": "What will the department head check?",
+        "options": [
+          "Whether the student paid tuition",
+          "Whether he completed introductory science",
+          "Whether he speaks Spanish",
+          "Whether he lived in a dormitory"
+        ],
+        "answer": 1,
+        "explain": "Bukti: kepala jurusan akan memeriksa transkrip untuk mata kuliah sains pengantar, yang sudah selesai musim semi lalu dengan nilai B. Itu sebabnya transkrip harus dibawa.",
+        "audio": 5
+      },
+      {
+        "q": "What can be inferred about the student's economics credits?",
+        "options": [
+          "None of them will count at all",
+          "They will be removed from his transcript",
+          "All will count toward the new major",
+          "Most can still be useful as electives"
+        ],
+        "answer": 3,
+        "explain": "Inferensi: staf berkata most will count as electives tetapi hanya dua untuk jurusan baru. Jadi kredit tidak hilang, hanya perannya berubah.",
+        "audio": 5
+      },
+      {
+        "q": "When does the student plan to return the form?",
+        "options": [
+          "Before Friday",
+          "Next spring",
+          "On Wednesday morning",
+          "After graduation"
+        ],
+        "answer": 0,
+        "explain": "Bukti: ia akan menemui kepala jurusan Rabu sore lalu mengembalikan formulir before Friday. Rabu adalah waktu office hours, bukan waktu pengembalian.",
+        "audio": 5
+      },
+      {
+        "q": "Why does the first student ask to exchange shifts?",
+        "options": [
+          "Her manager changed the schedule",
+          "She wants to attend a birthday dinner",
+          "She has a chemistry exam on Saturday",
+          "She prefers working in the morning"
+        ],
+        "answer": 2,
+        "explain": "Bukti: pembicara pertama punya ujian kimia Sabtu, hari shift paginya. Ulang tahun saudari adalah alasan Maya ingin bebas Minggu malam.",
+        "audio": 6
+      },
+      {
+        "q": "Which shift will Maya take?",
+        "options": [
+          "Sunday evening",
+          "Saturday morning",
+          "Thursday afternoon",
+          "Friday night"
+        ],
+        "answer": 1,
+        "explain": "Bukti: Maya berkata I can take your Saturday shift bila temannya mengambil shift Minggu malamnya. Jadi tukarannya jelas dua arah.",
+        "audio": 6
+      },
+      {
+        "q": "By when must they inform their manager?",
+        "options": [
+          "Next Sunday evening",
+          "On Saturday at seven",
+          "After the chemistry exam",
+          "Before Thursday"
+        ],
+        "answer": 3,
+        "explain": "Bukti: mereka harus memberi tahu manajer before Thursday atau jadwal tidak bisa diubah. Pukul tujuh Sabtu adalah jam mulai shift, bukan batas pemberitahuan.",
+        "audio": 6
+      },
+      {
+        "q": "What can be inferred about the two students?",
+        "options": [
+          "They are willing to help each other",
+          "They both dislike the cafe manager",
+          "Neither can work on weekends",
+          "They plan to quit their jobs"
+        ],
+        "answer": 0,
+        "explain": "Inferensi: keduanya saling menyesuaikan kebutuhan ujian dan acara keluarga. Tidak ada tanda mereka ingin berhenti atau membenci manajer.",
+        "audio": 6
+      },
+      {
+        "q": "What warning does the first student give Maya?",
+        "options": [
+          "The cafe closes early on Saturday",
+          "The manager checks email on Sunday",
+          "A delivery truck arrives at seven thirty",
+          "Milk and bread are unavailable"
+        ],
+        "answer": 2,
+        "explain": "Bukti: truk pengiriman biasanya datang pukul tujuh tiga puluh, sehingga Maya berencana datang awal untuk memeriksa susu dan roti. Kafe tidak disebut tutup lebih awal.",
+        "audio": 6
+      },
+      {
+        "q": "What is the student's problem?",
+        "options": [
+          "Her laptop will not turn on",
+          "She forgot her student password",
+          "Her phone has no Internet connection",
+          "Her laptop cannot open the course website"
+        ],
+        "answer": 3,
+        "explain": "Bukti: laptop terhubung Wi-Fi asrama tetapi course website tidak terbuka, sedangkan di ponsel langsung terbuka. Jadi masalahnya spesifik pada laptop.",
+        "audio": 7
+      },
+      {
+        "q": "How does the student know the website itself is working?",
+        "options": [
+          "It opens immediately on her phone",
+          "The staff member opened it first",
+          "Her classmates sent her a screenshot",
+          "She saw it in the library"
+        ],
+        "answer": 0,
+        "explain": "Bukti: ia berkata website opens immediately on my phone. Itu petunjuk penting bahwa situs tidak down dan masalah ada di pengaturan laptop.",
+        "audio": 7
+      },
+      {
+        "q": "What solution does the staff member suggest?",
+        "options": [
+          "Deleting saved files and bookmarks",
+          "Forgetting the network and connecting again",
+          "Buying a new laptop",
+          "Restarting the phone twice"
+        ],
+        "answer": 1,
+        "explain": "Bukti: staf menyarankan forget the campus network lalu connect again karena pengaturan lama. Restart laptop sudah dicoba dua kali dan tidak berhasil.",
+        "audio": 7
+      },
+      {
+        "q": "What does the student seem worried about?",
+        "options": [
+          "Paying for technical support",
+          "Missing Friday's assignment only",
+          "Losing files or bookmarks",
+          "Sharing her password with classmates"
+        ],
+        "answer": 2,
+        "explain": "Sikap tersirat: pertanyaan will that delete my saved files menunjukkan kekhawatiran kehilangan data. Staf menenangkan bahwa yang terhapus hanya kata sandi jaringan.",
+        "audio": 7
+      },
+      {
+        "q": "What is the result at the end of the conversation?",
+        "options": [
+          "The laptop still cannot connect",
+          "The student must return tomorrow",
+          "The assignment deadline is extended",
+          "The course page loads successfully"
+        ],
+        "answer": 3,
+        "explain": "Bukti: mahasiswa berkata it works dan halaman mata kuliah termuat sehingga tugas Jumat terlihat. Tidak ada perpanjangan deadline yang dibahas.",
+        "audio": 7
+      },
+      {
+        "q": "What is the student's main concern about studying abroad?",
+        "options": [
+          "Learning Spanish from the beginning",
+          "Graduating on time",
+          "Finding housing in Spain",
+          "Paying for a flight"
+        ],
+        "answer": 1,
+        "explain": "Bukti: ia ingin ke Spanyol musim semi depan tetapi worried about graduating on time. Kekhawatiran itu dijawab dengan persetujuan mata kuliah di muka.",
+        "audio": 8
+      },
+      {
+        "q": "Which courses does the student need?",
+        "options": [
+          "Only courses taught in English",
+          "Three language courses",
+          "One history course and two science courses",
+          "Two history courses and one language course"
+        ],
+        "answer": 3,
+        "explain": "Bukti: ia menyebut two history courses and one language course. Universitas di Spanyol menawarkan ketiganya dalam bahasa Inggris dan Spanyol.",
+        "audio": 8
+      },
+      {
+        "q": "What does the advisor recommend for the language course?",
+        "options": [
+          "Take it in English to save time",
+          "Postpone it until graduation",
+          "Take it in Spanish",
+          "Take it online after returning"
+        ],
+        "answer": 2,
+        "explain": "Bukti: adviser menyarankan bahasa Spanyol karena mahasiswa sudah belajar dua tahun. Mengambil dalam bahasa Inggris justru melewatkan kesempatan memakai kemampuan itu.",
+        "audio": 8
+      },
+      {
+        "q": "What can be inferred if courses are not approved in advance?",
+        "options": [
+          "Credits may not transfer",
+          "Grades will automatically transfer",
+          "The student cannot travel to Spain",
+          "History courses become language courses"
+        ],
+        "answer": 0,
+        "explain": "Inferensi: adviser menegaskan without approval, the credits may not transfer. Persetujuan di muka adalah syarat agar nilai masuk transkrip.",
+        "audio": 8
+      },
+      {
+        "q": "What will the student do next?",
+        "options": [
+          "Apply immediately without descriptions",
+          "Collect course descriptions this week",
+          "Send grades from Spain",
+          "Meet the history department in October"
+        ],
+        "answer": 1,
+        "explain": "Bukti: ia akan mengumpulkan deskripsi mata kuliah minggu ini dan bertemu adviser lagi sebelum mendaftar. Oktober adalah batas mengirim deskripsi sejarah.",
+        "audio": 8
+      },
+      {
+        "q": "Why does the student approach the table?",
+        "options": [
+          "To buy a camera",
+          "To submit exhibition photographs immediately",
+          "To join the photography club and learn about workshops",
+          "To complain about an exhibition"
+        ],
+        "answer": 2,
+        "explain": "Bukti: ia bertanya apakah itu meja klub fotografi dan berkata tertarik both joining and workshops. Ia sudah punya kamera, jadi bukan untuk membeli.",
+        "audio": 9
+      },
+      {
+        "q": "What experience does the student have with a camera?",
+        "options": [
+          "She has only used automatic settings",
+          "She teaches beginner workshops",
+          "She borrows lenses every week",
+          "She exhibited work last week"
+        ],
+        "answer": 0,
+        "explain": "Bukti: ia memiliki kamera tetapi only used automatic settings. Pameran minggu lalu adalah karya klub yang ia lihat, bukan karyanya.",
+        "audio": 9
+      },
+      {
+        "q": "What can club members borrow?",
+        "options": [
+          "Cameras and computers",
+          "Rooms in the student union",
+          "Books and printers",
+          "Tripods and lenses"
+        ],
+        "answer": 3,
+        "explain": "Bukti: anggota dapat meminjam tripods and lenses dari ruang klub. Workshop pemula bertemu Selasa malam.",
+        "audio": 9
+      },
+      {
+        "q": "What can be inferred about the club?",
+        "options": [
+          "It accepts only advanced photographers",
+          "It welcomes beginners",
+          "It requires an exhibition portfolio to join",
+          "It meets only once a year"
+        ],
+        "answer": 1,
+        "explain": "Inferensi: keanggotaan terbuka untuk semua mahasiswa dan ada workshop pemula, jadi pemula disambut. Portofolio tiga foto hanya untuk seleksi pameran musim semi.",
+        "audio": 9
+      },
+      {
+        "q": "What does the student decide to do?",
+        "options": [
+          "Wait until spring to sign up",
+          "Submit three photographs today",
+          "Sign up today and attend next Tuesday's workshop",
+          "Borrow a lens before joining"
+        ],
+        "answer": 2,
+        "explain": "Bukti: ia berkata will sign up today and attend the first workshop next Tuesday. Tiga foto adalah syarat pameran nanti, bukan pendaftaran.",
+        "audio": 9
+      }
+    ]
+  }
+}

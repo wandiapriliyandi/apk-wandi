@@ -1,0 +1,178 @@
+{
+  "id": "listening-detail",
+  "lesson": {
+    "intro": "Soal detail menanyakan fakta yang disebut langsung, seperti waktu, tempat, alasan, langkah, atau contoh. Kuncinya adalah mencatat informasi yang mungkin ditanyakan tanpa menulis semua kata.",
+    "points": [
+      {
+        "body": "Angka, tanggal, nama orang, dan nama tempat mudah hilang dari ingatan. Tulis singkat begitu terdengar.",
+        "example": "The workshop begins at 2:30 in Room 118. Artinya: Lokakarya mulai pukul 2.30 di Ruang 118.",
+        "h": "Catat angka dan nama"
+      },
+      {
+        "body": "Kata because, so, therefore, dan as a result menghubungkan alasan dengan hasil. Soal detail sering menanyakan hubungan ini.",
+        "example": "The path closed because ice made it unsafe. Artinya: Jalur ditutup karena es membuatnya tidak aman.",
+        "h": "Tandai hubungan sebab akibat"
+      },
+      {
+        "body": "First, second, next, dan finally menandai langkah atau contoh. Catat kata benda utamanya saja.",
+        "example": "First collect samples, then label them. Artinya: Pertama kumpulkan sampel, lalu beri label.",
+        "h": "Dengarkan daftar dan urutan"
+      },
+      {
+        "body": "Pembicara dapat mengubah informasi, misalnya mengganti hari atau harga. Informasi terakhir biasanya yang berlaku.",
+        "example": "It meets Monday, actually Tuesday. Artinya: Pertemuan Senin, sebenarnya Selasa.",
+        "h": "Waspadai koreksi pembicara"
+      },
+      {
+        "body": "Jawaban harus berasal dari audio, bukan dari apa yang biasanya terjadi. Pilihan yang masuk akal belum tentu disebutkan.",
+        "example": "According to the speaker... Artinya: Menurut pembicara, jadi gunakan isi audio.",
+        "h": "Jangan menebak dari pengetahuan umum"
+      }
+    ],
+    "tips": [
+      "Gunakan singkatan dalam catatan.",
+      "Lingkari angka dan nama tempat.",
+      "Perhatikan kata not, never, dan except."
+    ]
+  },
+  "minutes": 15,
+  "section": "Listening",
+  "subtitle": "Menemukan fakta spesifik dari audio",
+  "test": {
+    "audios": [
+      {
+        "title": "Reserving a Study Room",
+        "transcript": "Man: Hi, I would like to reserve a group study room for tomorrow afternoon. Woman: How many people will use it? Man: Six. We are preparing a history presentation, and we need a screen for our slides. Woman: Room 204 seats eight and has a large screen. It is available from two until four, but not after four because a language club meets there. Man: Two hours is enough. Can we bring coffee? Woman: Covered drinks are allowed, but food is not. Also, one person must leave a student card at the desk when you pick up the key. Man: I will bring mine. Do we need to return the key here? Woman: Yes, by four fifteen at the latest. If you finish early, please turn off the screen and close the door."
+      },
+      {
+        "title": "A Simple Rain Garden",
+        "transcript": "Professor: A rain garden is a shallow planted area that collects water from roofs and paths. To build one, gardeners first choose a low place at least three meters from a house foundation. Next, they dig a basin about fifteen centimeters deep. They fill it with loose soil mixed with sand so water can enter the ground. Native grasses and flowers are planted because their roots tolerate both wet and dry periods. A layer of wood chips on top reduces weeds. After a storm, water should disappear within two days. If it remains longer, the soil may need more sand or the basin may be too deep. A well-designed rain garden reduces runoff and gives pollinators a place to feed. The garden should also be visible from a path so problems can be noticed early."
+      }
+    ],
+    "instructions": "Dengarkan tiap audio dan jawab soal detailnya. Catat angka, nama, alasan, dan urutan penting.",
+    "kind": "listening",
+    "questions": [
+      {
+        "answer": 1,
+        "audio": 0,
+        "explain": "Pria itu mengatakan kelompoknya berjumlah enam orang.",
+        "options": [
+          "Four",
+          "Six",
+          "Eight",
+          "Ten"
+        ],
+        "q": "How many people will use the study room?"
+      },
+      {
+        "answer": 2,
+        "audio": 0,
+        "explain": "Mereka menyiapkan presentasi sejarah dan perlu menampilkan slide.",
+        "options": [
+          "To watch a film",
+          "To record a lecture",
+          "To show presentation slides",
+          "To practice a language"
+        ],
+        "q": "Why does the group need a screen?"
+      },
+      {
+        "answer": 0,
+        "audio": 0,
+        "explain": "Ruangan tersedia pukul dua sampai empat sebelum dipakai klub bahasa.",
+        "options": [
+          "From two until four",
+          "From four until six",
+          "Only in the morning",
+          "All afternoon"
+        ],
+        "q": "When is Room 204 available?"
+      },
+      {
+        "answer": 3,
+        "audio": 0,
+        "explain": "Satu orang harus meninggalkan kartu mahasiswa saat mengambil kunci.",
+        "options": [
+          "A history book",
+          "A coffee cup",
+          "A room key",
+          "A student card"
+        ],
+        "q": "What must one student leave at the desk?"
+      },
+      {
+        "answer": 1,
+        "audio": 0,
+        "explain": "Minuman tertutup boleh, tetapi makanan tidak boleh dibawa.",
+        "options": [
+          "Covered drinks",
+          "Food",
+          "Slides",
+          "Group discussion"
+        ],
+        "q": "What is not allowed in the room?"
+      },
+      {
+        "answer": 2,
+        "audio": 1,
+        "explain": "Lokasi rendah harus berjarak minimal tiga meter dari fondasi rumah.",
+        "options": [
+          "Next to a foundation",
+          "On a roof",
+          "At least three meters from a foundation",
+          "Under a large tree only"
+        ],
+        "q": "Where should a rain garden be placed?"
+      },
+      {
+        "answer": 0,
+        "audio": 1,
+        "explain": "Cekungan digali sekitar lima belas sentimeter.",
+        "options": [
+          "About fifteen centimeters",
+          "About fifty centimeters",
+          "One meter",
+          "Three meters"
+        ],
+        "q": "How deep is the basin in the lecture?"
+      },
+      {
+        "answer": 1,
+        "audio": 1,
+        "explain": "Akar tanaman asli tahan pada masa basah dan kering.",
+        "options": [
+          "They never need water",
+          "Their roots tolerate wet and dry periods",
+          "They grow without soil",
+          "They prevent all weeds"
+        ],
+        "q": "Why are native plants recommended?"
+      },
+      {
+        "answer": 3,
+        "audio": 1,
+        "explain": "Lapisan serpih kayu di permukaan mengurangi gulma.",
+        "options": [
+          "Collects roof water",
+          "Makes the basin deeper",
+          "Attracts storms",
+          "Reduces weeds"
+        ],
+        "q": "What does the wood-chip layer do?"
+      },
+      {
+        "answer": 0,
+        "audio": 1,
+        "explain": "Air yang bertahan terlalu lama dapat berarti cekungan terlalu dalam atau tanah perlu lebih banyak pasir.",
+        "options": [
+          "The basin may be too deep",
+          "The flowers may be native",
+          "The garden may be too far from paths",
+          "The soil may contain roots"
+        ],
+        "q": "If water remains after two days, what may be wrong?"
+      }
+    ]
+  },
+  "title": "Detail Questions"
+}

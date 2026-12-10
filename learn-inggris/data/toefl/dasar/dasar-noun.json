@@ -1,0 +1,1724 @@
+{
+ "id": "dasar-noun",
+ "section": "Parts of Speech",
+ "title": "Noun (Kata Benda)",
+ "subtitle": "Jenis, jamak, dan fungsi noun dalam kalimat",
+ "minutes": 15,
+ "lesson": {
+  "intro": "Noun adalah kata benda: orang, tempat, benda, atau gagasan. Menguasai noun membantu kamu menemukan subjek dan objek kalimat akademik.",
+  "points": [
+   {
+    "h": "Noun konkret dan abstrak",
+    "body": "Noun konkret dapat dilihat atau disentuh, misalnya book dan river. Noun abstrak adalah gagasan seperti freedom, knowledge, dan development yang sering muncul dalam teks TOEFL.",
+    "example": "The development of the city was rapid. (Perkembangan kota itu cepat.)"
+   },
+   {
+    "h": "Countable dan uncountable",
+    "body": "Countable noun dapat dihitung dan berbentuk jamak, misalnya two reports. Uncountable noun seperti information, advice, dan research tidak ditambah -s dan memakai kata kerja tunggal.",
+    "example": "The information is useful. (Informasi itu berguna.)"
+   },
+   {
+    "h": "Bentuk jamak tidak beraturan",
+    "body": "Sebagian noun berubah total saat jamak: child menjadi children, man menjadi men, phenomenon menjadi phenomena, analysis menjadi analyses. Bentuk ini sering diuji.",
+    "example": "These phenomena are difficult to explain. (Fenomena ini sulit dijelaskan.)"
+   },
+   {
+    "h": "Noun sebagai subjek dan objek",
+    "body": "Noun dapat menjadi subjek sebelum kata kerja, objek sesudah kata kerja, atau objek preposisi. Kenali posisinya agar tidak tertukar dengan kata sifat.",
+    "example": "Scientists study the climate. (Para ilmuwan mempelajari iklim.)"
+   },
+   {
+    "h": "Noun majemuk dan kepemilikan",
+    "body": "Noun majemuk seperti research method memakai noun pertama sebagai penjelas dan biasanya tetap tunggal. Kepemilikan memakai 's untuk orang dan of untuk benda atau gagasan.",
+    "example": "The results of the study were clear. (Hasil penelitian itu jelas.)"
+   }
+  ],
+  "tips": [
+   "Tandai kata sesudah a, an, the, this, dan many; biasanya itu noun atau frasa noun.",
+   "Hafalkan uncountable noun akademik: information, evidence, research, advice, equipment.",
+   "Periksa akhiran -tion, -ness, -ment, -ity; sering menandai noun abstrak."
+  ],
+  "comparisons": [
+   {
+    "title": "Countable vs Uncountable Noun",
+    "left": "Countable: two reports, many students",
+    "right": "Uncountable: much information, some advice",
+    "note": "Countable dapat dihitung, memakai a/an dan bentuk jamak. Uncountable tidak ditambah -s dan memakai kata kerja tunggal; informations dan advices selalu salah."
+   },
+   {
+    "title": "Concrete vs Abstract Noun",
+    "left": "Concrete: book, river, teacher (dapat dilihat)",
+    "right": "Abstract: freedom, growth, knowledge (gagasan)",
+    "note": "Concrete menamai benda nyata, abstract menamai gagasan atau proses. Teks akademik penuh abstract noun berakhiran -tion, -ment, -ness, -ity."
+   },
+   {
+    "title": "Singular vs Irregular Plural",
+    "left": "Regular: book-books, report-reports",
+    "right": "Irregular: child-children, phenomenon-phenomena, analysis-analyses",
+    "note": "Sebagian noun tidak cukup ditambah -s. Childs dan phenomenons salah karena bentuk jamaknya berubah total."
+   },
+   {
+    "title": "Noun vs Adjective Penjelas",
+    "left": "Noun kepala: a research problem (problem kepala)",
+    "right": "Adjective: a difficult problem (difficult penjelas)",
+    "note": "Dalam frasa, noun terakhir adalah kepala yang menentukan kata kerja. Kata sebelum kepala hanya penjelas, baik adjective maupun noun modifier."
+   }
+  ]
+ },
+ "test": {
+  "kind": "mcq",
+  "instructions": "Pilih jawaban yang paling tepat. Soal bertingkat dari dasar ke lebih sulit; kunci dan penjelasan tampil sesudah menjawab.",
+  "questions": [
+   {
+    "q": "Which word is a noun in the sentence 'The teacher explained the lesson clearly'?",
+    "options": [
+     "teacher",
+     "explained",
+     "clearly",
+     "the"
+    ],
+    "answer": 0,
+    "explain": "Teacher adalah kata benda orang; explained kata kerja dan clearly kata keterangan. Bandingkan dengan pengecoh terdekatnya: bentuk lain melanggar aturan countable/uncountable atau posisi noun dalam kalimat ini."
+   },
+   {
+    "q": "Choose the correct plural form: 'one child, two ___'.",
+    "options": [
+     "childrens",
+     "childs",
+     "children",
+     "childes"
+    ],
+    "answer": 2,
+    "explain": "Bentuk jamak child adalah children, tidak beraturan. Perhatikan penanda di sekitarnya seperti a, many, much, atau kata kerja; penanda itu yang membedakan jawaban benar dari pengecoh."
+   },
+   {
+    "q": "The ___ on the table belongs to Maria.",
+    "options": [
+     "books",
+     "book",
+     "booking",
+     "booked"
+    ],
+    "answer": 1,
+    "explain": "Sesudah The dan sebelum on, dibutuhkan noun tunggal book karena kata kerja belongs tunggal. Bentuk jamak dan kepemilikan noun tidak selalu cukup ditambah -s, jadi periksa apakah noun ini termasuk yang berubah bentuk."
+   },
+   {
+    "q": "Which noun is uncountable?",
+    "options": [
+     "information",
+     "city",
+     "report",
+     "student"
+    ],
+    "answer": 0,
+    "explain": "Information tidak dapat dihitung dan tidak berbentuk jamak informations. Dalam frasa panjang, kepala noun menentukan kata kerja; noun penjelas sesudah of tidak ikut menentukan."
+   },
+   {
+    "q": "The ___ of the experiment surprised the researchers.",
+    "options": [
+     "result",
+     "results",
+     "resulting",
+     "resulted"
+    ],
+    "answer": 0,
+    "explain": "Subjek tunggal result cocok dengan kata kerja surprised dan frasa of the experiment. Akhiran seperti -tion, -ness, dan -ment menandai noun abstrak, berbeda dari adjective berakhiran -ive atau -ous."
+   },
+   {
+    "q": "Many ___ attended the international conference.",
+    "options": [
+     "delegate",
+     "delegates",
+     "delegation",
+     "delegated"
+    ],
+    "answer": 1,
+    "explain": "Many harus diikuti countable noun jamak, yaitu delegates. Bandingkan dengan pengecoh terdekatnya: bentuk lain melanggar aturan countable/uncountable atau posisi noun dalam kalimat ini."
+   },
+   {
+    "q": "Which sentence uses the noun correctly?",
+    "options": [
+     "She gave me two advice.",
+     "She gave me an advice.",
+     "She gave me some advice.",
+     "She gave me many advices."
+    ],
+    "answer": 2,
+    "explain": "Advice adalah uncountable noun sehingga memakai some, bukan an atau many. Perhatikan penanda di sekitarnya seperti a, many, much, atau kata kerja; penanda itu yang membedakan jawaban benar dari pengecoh."
+   },
+   {
+    "q": "The plural of 'phenomenon' is ___.",
+    "options": [
+     "phenomenon",
+     "phenomenons",
+     "phenomena",
+     "phenomenas"
+    ],
+    "answer": 2,
+    "explain": "Phenomenon berasal dari Yunani; jamaknya phenomena. Bentuk jamak dan kepemilikan noun tidak selalu cukup ditambah -s, jadi periksa apakah noun ini termasuk yang berubah bentuk."
+   },
+   {
+    "q": "In 'the growth of online education', the word 'growth' is a ___ noun.",
+    "options": [
+     "proper",
+     "abstract",
+     "collective",
+     "concrete"
+    ],
+    "answer": 1,
+    "explain": "Growth adalah gagasan atau proses, jadi noun abstrak. Dalam frasa panjang, kepala noun menentukan kata kerja; noun penjelas sesudah of tidak ikut menentukan."
+   },
+   {
+    "q": "Choose the correct sentence.",
+    "options": [
+     "A furniture is new.",
+     "The furnitures are new.",
+     "The furniture is new.",
+     "Furnitures is new."
+    ],
+    "answer": 2,
+    "explain": "Furniture adalah uncountable noun dan memakai kata kerja tunggal is. Akhiran seperti -tion, -ness, dan -ment menandai noun abstrak, berbeda dari adjective berakhiran -ive atau -ous."
+   },
+   {
+    "q": "The committee published its ___ yesterday.",
+    "options": [
+     "decisive",
+     "decidedly",
+     "decide",
+     "decision"
+    ],
+    "answer": 3,
+    "explain": "Sesudah its dibutuhkan noun decision. Bandingkan dengan pengecoh terdekatnya: bentuk lain melanggar aturan countable/uncountable atau posisi noun dalam kalimat ini."
+   },
+   {
+    "q": "Which word can follow 'much' correctly?",
+    "options": [
+     "books",
+     "ideas",
+     "students",
+     "progress"
+    ],
+    "answer": 3,
+    "explain": "Much dipakai untuk uncountable noun seperti progress. Perhatikan penanda di sekitarnya seperti a, many, much, atau kata kerja; penanda itu yang membedakan jawaban benar dari pengecoh."
+   },
+   {
+    "q": "The ___ of the river changes after heavy rain.",
+    "options": [
+     "deep",
+     "depth",
+     "deeply",
+     "deepen"
+    ],
+    "answer": 1,
+    "explain": "Sesudah The dan sebelum of dibutuhkan noun depth. Bentuk jamak dan kepemilikan noun tidak selalu cukup ditambah -s, jadi periksa apakah noun ini termasuk yang berubah bentuk."
+   },
+   {
+    "q": "Select the correct form: 'Two ___ of water are on the desk.'",
+    "options": [
+     "glasss",
+     "glassing",
+     "glass",
+     "glasses"
+    ],
+    "answer": 3,
+    "explain": "Two diikuti jamak glasses; di sini berarti dua gelas air. Dalam frasa panjang, kepala noun menentukan kata kerja; noun penjelas sesudah of tidak ikut menentukan."
+   },
+   {
+    "q": "In 'a research method', the word 'research' functions as ___.",
+    "options": [
+     "a verb",
+     "a noun modifier",
+     "an adverb",
+     "a pronoun"
+    ],
+    "answer": 1,
+    "explain": "Research adalah noun yang menjelaskan noun method, jadi noun modifier. Akhiran seperti -tion, -ness, dan -ment menandai noun abstrak, berbeda dari adjective berakhiran -ive atau -ous."
+   },
+   {
+    "q": "Which noun is collective?",
+    "options": [
+     "stadium",
+     "victory",
+     "team",
+     "player"
+    ],
+    "answer": 2,
+    "explain": "Team menamai sekelompok orang sebagai satu kesatuan. Bandingkan dengan pengecoh terdekatnya: bentuk lain melanggar aturan countable/uncountable atau posisi noun dalam kalimat ini."
+   },
+   {
+    "q": "The data ___ that temperatures are rising.",
+    "options": [
+     "shown",
+     "shows",
+     "show",
+     "showing"
+    ],
+    "answer": 2,
+    "explain": "Dalam bahasa akademik data sering diperlakukan jamak sehingga memakai show. Perhatikan penanda di sekitarnya seperti a, many, much, atau kata kerja; penanda itu yang membedakan jawaban benar dari pengecoh."
+   },
+   {
+    "q": "Choose the correct possessive form: 'the ___ opinions' (the students).",
+    "options": [
+     "students'",
+     "students",
+     "student's",
+     "student"
+    ],
+    "answer": 0,
+    "explain": "Kepemilikan jamak students memakai apostrof sesudah s: students'. Bentuk jamak dan kepemilikan noun tidak selalu cukup ditambah -s, jadi periksa apakah noun ini termasuk yang berubah bentuk."
+   },
+   {
+    "q": "A ___ of the findings will be presented tomorrow.",
+    "options": [
+     "summarize",
+     "summarized",
+     "summarily",
+     "summary"
+    ],
+    "answer": 3,
+    "explain": "Sesudah A dibutuhkan noun summary. Dalam frasa panjang, kepala noun menentukan kata kerja; noun penjelas sesudah of tidak ikut menentukan."
+   },
+   {
+    "q": "Which sentence is correct?",
+    "options": [
+     "An equipment was expensive.",
+     "Equipments was expensive.",
+     "The equipments were expensive.",
+     "The equipment was expensive."
+    ],
+    "answer": 3,
+    "explain": "Equipment uncountable dan tunggal. Akhiran seperti -tion, -ness, dan -ment menandai noun abstrak, berbeda dari adjective berakhiran -ive atau -ous."
+   },
+   {
+    "q": "The plural of 'analysis' is ___.",
+    "options": [
+     "analyses",
+     "analysi",
+     "analysis",
+     "analysises"
+    ],
+    "answer": 0,
+    "explain": "Analysis berubah menjadi analyses dalam bentuk jamak. Bandingkan dengan pengecoh terdekatnya: bentuk lain melanggar aturan countable/uncountable atau posisi noun dalam kalimat ini."
+   },
+   {
+    "q": "In 'Knowledge is power', 'knowledge' is ___.",
+    "options": [
+     "an uncountable abstract noun",
+     "a proper noun",
+     "a collective noun",
+     "a countable noun"
+    ],
+    "answer": 0,
+    "explain": "Knowledge adalah gagasan yang tidak dihitung, jadi uncountable abstract noun. Perhatikan penanda di sekitarnya seperti a, many, much, atau kata kerja; penanda itu yang membedakan jawaban benar dari pengecoh."
+   },
+   {
+    "q": "The professor asked for ___ evidence before accepting the claim.",
+    "options": [
+     "few",
+     "several",
+     "many",
+     "more"
+    ],
+    "answer": 3,
+    "explain": "Evidence uncountable sehingga more tepat; many, few, several untuk countable. Bentuk jamak dan kepemilikan noun tidak selalu cukup ditambah -s, jadi periksa apakah noun ini termasuk yang berubah bentuk."
+   },
+   {
+    "q": "Which phrase is correct?",
+    "options": [
+     "a five-years plan",
+     "a five-year plan",
+     "a five years plan",
+     "five-year plans plan"
+    ],
+    "answer": 1,
+    "explain": "Dalam noun majemuk penjelas, five-year tetap tunggal dan memakai tanda hubung. Dalam frasa panjang, kepala noun menentukan kata kerja; noun penjelas sesudah of tidak ikut menentukan."
+   },
+   {
+    "q": "The ___ between the two theories is difficult to prove.",
+    "options": [
+     "difference",
+     "different",
+     "differently",
+     "differ"
+    ],
+    "answer": 0,
+    "explain": "Subjek kalimat membutuhkan noun difference. Akhiran seperti -tion, -ness, dan -ment menandai noun abstrak, berbeda dari adjective berakhiran -ive atau -ous."
+   },
+   {
+    "q": "Choose the correct plural: 'one man, two ___'.",
+    "options": [
+     "men",
+     "manes",
+     "mens",
+     "mans"
+    ],
+    "answer": 0,
+    "explain": "Man adalah kata benda tidak beraturan, jamaknya men. Mans dan mens bukan bentuk baku dalam bahasa Inggris standar."
+   },
+   {
+    "q": "The plural of 'woman' is ___.",
+    "options": [
+     "womanes",
+     "womanses",
+     "womans",
+     "women"
+    ],
+    "answer": 3,
+    "explain": "Woman berubah menjadi women pada bentuk jamak, perubahan vokalnya sama seperti man menjadi men. Womans adalah bentuk salah yang sering dibuat pembelajar."
+   },
+   {
+    "q": "Choose the correct plural: 'one tooth, two ___'.",
+    "options": [
+     "toothes",
+     "toothies",
+     "teeth",
+     "tooths"
+    ],
+    "answer": 2,
+    "explain": "Tooth jamaknya teeth, perubahan vokal tidak beraturan. Tooths tidak pernah dipakai dalam bahasa baku."
+   },
+   {
+    "q": "The plural of 'foot' is ___.",
+    "options": [
+     "footes",
+     "foots",
+     "feets",
+     "feet"
+    ],
+    "answer": 3,
+    "explain": "Foot menjadi feet, bukan foots. Feets juga salah karena feet sendiri sudah jamak."
+   },
+   {
+    "q": "Choose the correct plural: 'one mouse, two ___' (animal).",
+    "options": [
+     "mices",
+     "mousees",
+     "mice",
+     "mouses"
+    ],
+    "answer": 2,
+    "explain": "Mouse untuk hewan jamaknya mice. Mouses kadang dipakai untuk tetikus komputer, tetapi untuk hewan bentuk bakunya mice."
+   },
+   {
+    "q": "The plural of 'person' is usually ___.",
+    "options": [
+     "people",
+     "peoples",
+     "persones",
+     "persons only"
+    ],
+    "answer": 0,
+    "explain": "People adalah jamak umum dari person. Persons hanya dipakai dalam bahasa hukum yang sangat formal, dan peoples berarti bangsa-bangsa."
+   },
+   {
+    "q": "Choose the correct plural: 'one leaf, two ___'.",
+    "options": [
+     "leafes",
+     "leafs",
+     "leafies",
+     "leaves"
+    ],
+    "answer": 3,
+    "explain": "Leaf berakhiran f yang berubah menjadi ves: leaves. Leafs adalah ejaan yang salah untuk daun."
+   },
+   {
+    "q": "The plural of 'knife' is ___.",
+    "options": [
+     "knives",
+     "knifes",
+     "knifees",
+     "knivies"
+    ],
+    "answer": 0,
+    "explain": "Knife menjadi knives, huruf f berubah menjadi v lalu ditambah es. Knifes bukan bentuk baku."
+   },
+   {
+    "q": "Choose the correct plural: 'one potato, two ___'.",
+    "options": [
+     "potatoes",
+     "potato",
+     "potatoies",
+     "potatos"
+    ],
+    "answer": 0,
+    "explain": "Potato berakhiran o yang ditambah es menjadi potatoes. Potatos adalah ejaan yang salah."
+   },
+   {
+    "q": "The plural of 'photo' is ___.",
+    "options": [
+     "photo",
+     "photos",
+     "photoes",
+     "photoies"
+    ],
+    "answer": 1,
+    "explain": "Photo adalah singkatan photograph, jamaknya cukup photos tanpa e. Berbeda dengan potato yang memakai es."
+   },
+   {
+    "q": "Choose the correct plural: 'one city, two ___'.",
+    "options": [
+     "citiez",
+     "cityes",
+     "cities",
+     "citys"
+    ],
+    "answer": 2,
+    "explain": "City berakhiran konsonan + y, y berubah menjadi i lalu ditambah es: cities. Citys salah eja."
+   },
+   {
+    "q": "The plural of 'day' is ___.",
+    "options": [
+     "dayz",
+     "daies",
+     "days",
+     "dayes"
+    ],
+    "answer": 2,
+    "explain": "Day berakhiran vokal + y, jadi cukup ditambah s: days. Berbeda dengan city yang y-nya berubah menjadi i."
+   },
+   {
+    "q": "Choose the correct plural: 'one box, two ___'.",
+    "options": [
+     "box",
+     "boxies",
+     "boxes",
+     "boxs"
+    ],
+    "answer": 2,
+    "explain": "Kata berakhiran x ditambah es: boxes. Boxs tidak bisa diucapkan dengan benar dan bukan bentuk baku."
+   },
+   {
+    "q": "The plural of 'sheep' is ___.",
+    "options": [
+     "sheep",
+     "sheepes",
+     "sheepies",
+     "sheeps"
+    ],
+    "answer": 0,
+    "explain": "Sheep bentuk tunggal dan jamaknya sama. Sheeps adalah kesalahan umum pembelajar."
+   },
+   {
+    "q": "Choose the correct form: 'Two ___ are grazing in the field.'",
+    "options": [
+     "deer",
+     "deerz",
+     "deers",
+     "deeres"
+    ],
+    "answer": 0,
+    "explain": "Deer sama untuk tunggal dan jamak, seperti sheep. Deers bukan bentuk baku."
+   },
+   {
+    "q": "Which noun is uncountable?",
+    "options": [
+     "table",
+     "lamp",
+     "furniture",
+     "chair"
+    ],
+    "answer": 2,
+    "explain": "Furniture tidak dapat dihitung dan tidak punya bentuk jamak. Chair, table, dan lamp semuanya dapat dihitung satu per satu."
+   },
+   {
+    "q": "Which noun is countable?",
+    "options": [
+     "knowledge",
+     "advice",
+     "information",
+     "suggestion"
+    ],
+    "answer": 3,
+    "explain": "Suggestion dapat dihitung: one suggestion, two suggestions. Advice, information, dan knowledge tidak dapat dihitung."
+   },
+   {
+    "q": "She bought ___ bread at the market.",
+    "options": [
+     "some",
+     "many",
+     "a",
+     "an"
+    ],
+    "answer": 0,
+    "explain": "Bread tidak dapat dihitung sehingga memakai some, bukan a atau many. Untuk satu satuan dipakai a loaf of bread."
+   },
+   {
+    "q": "How ___ money do you need?",
+    "options": [
+     "many",
+     "much",
+     "several",
+     "few"
+    ],
+    "answer": 1,
+    "explain": "Money tidak dapat dihitung sehingga memakai much. Many, few, dan several hanya untuk benda yang dapat dihitung."
+   },
+   {
+    "q": "How ___ students are in the class?",
+    "options": [
+     "much",
+     "a little",
+     "little",
+     "many"
+    ],
+    "answer": 3,
+    "explain": "Students dapat dihitung sehingga memakai many. Much dan little hanya untuk benda tidak dapat dihitung."
+   },
+   {
+    "q": "There is ___ water in the bottle.",
+    "options": [
+     "few",
+     "several",
+     "many",
+     "a little"
+    ],
+    "answer": 3,
+    "explain": "Water tidak dapat dihitung, a little berarti sedikit tetapi ada. Few dan several untuk benda yang dapat dihitung."
+   },
+   {
+    "q": "There are ___ books on the shelf, almost none.",
+    "options": [
+     "a few",
+     "a little",
+     "few",
+     "much"
+    ],
+    "answer": 2,
+    "explain": "Few berarti sangat sedikit, hampir tidak ada, untuk benda dapat dihitung. A few berarti beberapa, nadanya lebih positif."
+   },
+   {
+    "q": "He has ___ friends here, so he feels lonely.",
+    "options": [
+     "much",
+     "few",
+     "a little",
+     "a few"
+    ],
+    "answer": 1,
+    "explain": "Few friends menekankan sedikitnya teman sampai terasa kesepian. A few friends berarti punya beberapa teman, tidak senegatif itu."
+   },
+   {
+    "q": "The ___ decision was announced by the principal. (the teachers)",
+    "options": [
+     "teachers",
+     "teacher",
+     "teacher's",
+     "teachers'"
+    ],
+    "answer": 3,
+    "explain": "Teachers jamak dan berakhiran s, kepemilikannya cukup ditambah apostrof: teachers'. Teacher's berarti milik satu guru."
+   },
+   {
+    "q": "This is ___ bag. (Maria)",
+    "options": [
+     "Maria",
+     "Marias'",
+     "Marias",
+     "Maria's"
+    ],
+    "answer": 3,
+    "explain": "Nama tunggal Maria ditambah 's untuk menunjukkan kepemilikan: Maria's bag. Marias' dipakai bila pemiliknya jamak berakhiran s."
+   },
+   {
+    "q": "The ___ roof was damaged by the storm. (the house)",
+    "options": [
+     "houses'",
+     "houses",
+     "house's",
+     "house is"
+    ],
+    "answer": 2,
+    "explain": "Satu rumah memakai house's roof dalam percakapan, walau untuk benda sering lebih alami the roof of the house. Houses' berarti milik beberapa rumah."
+   },
+   {
+    "q": "Which phrase is correct?",
+    "options": [
+     "two-hours meeting",
+     "a two-hour meeting",
+     "a two-hours meeting",
+     "a two hour meetings"
+    ],
+    "answer": 1,
+    "explain": "Kata benda pengukur dalam kata sifat majemuk tetap tunggal dan memakai tanda hubung: a two-hour meeting. Hours tidak boleh jamak di posisi itu."
+   },
+   {
+    "q": "Which phrase is correct?",
+    "options": [
+     "ten-year-olds boy",
+     "a ten-year-old boy",
+     "a ten-years-old boy",
+     "a ten years old boys"
+    ],
+    "answer": 1,
+    "explain": "Umur sebagai kata sifat majemuk memakai year tunggal: a ten-year-old boy. Years hanya dipakai sesudah kata kerja, misalnya he is ten years old."
+   },
+   {
+    "q": "In 'a university student', the word 'university' functions as ___.",
+    "options": [
+     "a noun modifier",
+     "an adverb",
+     "a pronoun",
+     "a verb"
+    ],
+    "answer": 0,
+    "explain": "University adalah kata benda yang menerangkan kata benda lain student, disebut noun modifier. Ia tidak berubah bentuk walau student-nya jamak."
+   },
+   {
+    "q": "Choose the correct sentence.",
+    "options": [
+     "Two university are in this city.",
+     "Two universities are in this city.",
+     "Two universitys are in this city.",
+     "Two universities is in this city."
+    ],
+    "answer": 1,
+    "explain": "University menjadi universities dan subjek jamak memakai are. Universitys adalah ejaan salah."
+   },
+   {
+    "q": "The ___ of the story is about courage.",
+    "options": [
+     "theme",
+     "thematic",
+     "themely",
+     "themes is"
+    ],
+    "answer": 0,
+    "explain": "Theme adalah kata benda tema atau gagasan utama cerita. Thematic adalah kata sifat yang berarti bertema."
+   },
+   {
+    "q": "Her ___ to learn quickly impressed the teacher.",
+    "options": [
+     "enable",
+     "ably",
+     "able",
+     "ability"
+    ],
+    "answer": 3,
+    "explain": "Ability adalah kata benda kemampuan, cocok sesudah her. Able adalah kata sifat yang berarti mampu."
+   },
+   {
+    "q": "The ___ of the building took two years.",
+    "options": [
+     "construction",
+     "constructedly",
+     "constructive",
+     "construct"
+    ],
+    "answer": 0,
+    "explain": "Construction adalah kata benda pembangunan, menjadi subjek kalimat. Construct adalah kata kerja membangun."
+   },
+   {
+    "q": "His ___ was clear and polite.",
+    "options": [
+     "explanatory",
+     "explainedly",
+     "explanation",
+     "explain"
+    ],
+    "answer": 2,
+    "explain": "Explanation adalah kata benda penjelasan, cocok sesudah his. Explain adalah kata kerja menjelaskan."
+   },
+   {
+    "q": "The ___ of the test will be announced tomorrow.",
+    "options": [
+     "resulting",
+     "results is",
+     "resulted",
+     "result"
+    ],
+    "answer": 3,
+    "explain": "Result tunggal cocok dengan was dan berarti hasil tes. Results jamak membutuhkan were, bukan was."
+   },
+   {
+    "q": "Which word is a proper noun?",
+    "options": [
+     "city",
+     "Jakarta",
+     "school",
+     "river"
+    ],
+    "answer": 1,
+    "explain": "Jakarta adalah nama khusus kota sehingga proper noun dan diawali huruf besar. City, river, dan school adalah kata benda umum."
+   },
+   {
+    "q": "Which word is an abstract noun?",
+    "options": [
+     "garden",
+     "window",
+     "freedom",
+     "bridge"
+    ],
+    "answer": 2,
+    "explain": "Freedom adalah gagasan yang tidak bisa disentuh, jadi abstract noun. Bridge, garden, dan window adalah benda konkret."
+   },
+   {
+    "q": "Which word is a concrete noun?",
+    "options": [
+     "courage",
+     "mountain",
+     "beauty",
+     "happiness"
+    ],
+    "answer": 1,
+    "explain": "Mountain bisa dilihat dan disentuh, jadi concrete noun. Happiness, courage, dan beauty adalah gagasan abstrak."
+   },
+   {
+    "q": "A ___ of students gathered in the hall.",
+    "options": [
+     "group",
+     "grouping",
+     "grouped",
+     "groups is"
+    ],
+    "answer": 0,
+    "explain": "Group adalah collective noun untuk sekumpulan siswa, sesudah a dipakai bentuk tunggal. Groups is tidak cocok sesudah a."
+   },
+   {
+    "q": "The ___ of wolves hunted at night.",
+    "options": [
+     "packed",
+     "pack",
+     "packs is",
+     "packing"
+    ],
+    "answer": 1,
+    "explain": "Pack adalah kata benda kolektif khusus untuk serigala: a pack of wolves. Packing berarti pengepakan, bukan kelompok hewan."
+   },
+   {
+    "q": "She gave me a piece of ___.",
+    "options": [
+     "an advice",
+     "advice",
+     "many advice",
+     "advices"
+    ],
+    "answer": 1,
+    "explain": "Advice tidak dapat dihitung, satuannya a piece of advice. Advices dan an advice adalah bentuk yang salah."
+   },
+   {
+    "q": "He drank two ___ of coffee.",
+    "options": [
+     "cup",
+     "cupes",
+     "cupfuls is",
+     "cups"
+    ],
+    "answer": 3,
+    "explain": "Cup dapat dihitung sehingga sesudah two memakai cups. Cupfuls juga ada tetapi pilihan cups yang paling alami untuk dua cangkir kopi."
+   },
+   {
+    "q": "The news ___ surprising.",
+    "options": [
+     "are",
+     "have been",
+     "was",
+     "were"
+    ],
+    "answer": 2,
+    "explain": "News berakhiran s tetapi diperlakukan tunggal, jadi memakai was. Were dan are untuk subjek jamak."
+   },
+   {
+    "q": "Mathematics ___ my favorite subject.",
+    "options": [
+     "were",
+     "have",
+     "is",
+     "are"
+    ],
+    "answer": 2,
+    "explain": "Mathematics sebagai nama pelajaran diperlakukan tunggal sehingga memakai is. Bentuk s-nya tidak membuatnya jamak."
+   },
+   {
+    "q": "The police ___ investigating the case.",
+    "options": [
+     "are",
+     "has",
+     "was",
+     "is"
+    ],
+    "answer": 0,
+    "explain": "Police diperlakukan jamak sehingga memakai are. Police is adalah kesalahan umum karena mengira police tunggal."
+   },
+   {
+    "q": "My glasses ___ on the table.",
+    "options": [
+     "has",
+     "was",
+     "is",
+     "are"
+    ],
+    "answer": 3,
+    "explain": "Glasses untuk kacamata diperlakukan jamak, memakai are. Satu kacamata disebut a pair of glasses."
+   },
+   {
+    "q": "A pair of shoes ___ near the door.",
+    "options": [
+     "have",
+     "is",
+     "were",
+     "are"
+    ],
+    "answer": 1,
+    "explain": "Subjeknya a pair yang tunggal, jadi memakai is walau shoes jamak. Kata kerja mengikuti pair, bukan shoes."
+   },
+   {
+    "q": "The ___ of the mountain is covered with snow.",
+    "options": [
+     "topping",
+     "top",
+     "tops is",
+     "topped"
+    ],
+    "answer": 1,
+    "explain": "Top adalah kata benda puncak gunung, subjek tunggal cocok dengan is. Topping berarti taburan di atas makanan."
+   },
+   {
+    "q": "Choose the correct sentence.",
+    "options": [
+     "The childs are playing outside.",
+     "The children are playing outside.",
+     "The childrens are playing outside.",
+     "The children is playing outside."
+    ],
+    "answer": 1,
+    "explain": "Children sudah jamak dan memakai are. Childrens dan childs adalah bentuk salah, children is salah kata kerja."
+   },
+   {
+    "q": "The company's ___ increased last year.",
+    "options": [
+     "profit",
+     "profitable",
+     "profitably",
+     "profits is"
+    ],
+    "answer": 0,
+    "explain": "Profit adalah kata benda keuntungan, subjek tunggal cocok dengan increased. Profitable adalah kata sifat yang berarti menguntungkan."
+   },
+   {
+    "q": "Choose the correct plural: 'one goose, two ___'.",
+    "options": [
+     "gooses",
+     "goose",
+     "geese",
+     "geeses"
+    ],
+    "answer": 2,
+    "explain": "Goose berubah vokal menjadi geese pada bentuk jamak, seperti tooth menjadi teeth. Gooses adalah bentuk salah karena noun ini tidak cukup ditambah -s."
+   },
+   {
+    "q": "The plural of 'ox' is ___.",
+    "options": [
+     "oxen",
+     "oxes",
+     "oxs",
+     "oxens"
+    ],
+    "answer": 0,
+    "explain": "Ox termasuk noun kuno yang jamaknya oxen dengan akhiran -en. Oxes bukan bentuk baku dalam bahasa Inggris modern."
+   },
+   {
+    "q": "Choose the correct plural: 'one crisis, two ___'.",
+    "options": [
+     "crisises",
+     "crises",
+     "crisis",
+     "crise"
+    ],
+    "answer": 1,
+    "explain": "Crisis berakhiran -is berubah menjadi -es pada jamak: crises. Crisis sendiri adalah bentuk tunggal, jadi tidak cocok sesudah two."
+   },
+   {
+    "q": "The plural of 'thesis' is ___.",
+    "options": [
+     "theses",
+     "thesises",
+     "thesis",
+     "these"
+    ],
+    "answer": 0,
+    "explain": "Thesis mengikuti pola Yunani -is menjadi -es, sehingga jamaknya theses. These adalah kata tunjuk, bukan bentuk jamak thesis."
+   },
+   {
+    "q": "Choose the correct plural: 'one criterion, two ___'.",
+    "options": [
+     "criteria",
+     "criterias",
+     "criterions",
+     "criterion"
+    ],
+    "answer": 0,
+    "explain": "Criterion jamaknya criteria, pola Yunani -on menjadi -a. Criterias salah karena criteria sendiri sudah jamak."
+   },
+   {
+    "q": "The plural of 'bacterium' is ___.",
+    "options": [
+     "bacteriums",
+     "bacterium",
+     "bacterias",
+     "bacteria"
+    ],
+    "answer": 3,
+    "explain": "Bacterium berasal dari Latin dan jamaknya bacteria. Bacterias salah karena bacteria sudah berbentuk jamak."
+   },
+   {
+    "q": "Choose the correct plural: 'one curriculum, two ___'.",
+    "options": [
+     "curriculas",
+     "curriculum",
+     "curriculi",
+     "curricula"
+    ],
+    "answer": 3,
+    "explain": "Curriculum jamaknya curricula dalam bahasa akademik formal. Curriculas bukan bentuk yang diakui."
+   },
+   {
+    "q": "Television and radio are mass ___.",
+    "options": [
+     "mediums",
+     "medium",
+     "medias",
+     "media"
+    ],
+    "answer": 3,
+    "explain": "Untuk saluran komunikasi, medium jamaknya media. Mediums dipakai untuk arti lain seperti perantara arwah atau ukuran sedang, bukan media massa."
+   },
+   {
+    "q": "Many ___ returned to the university for the reunion. (male and female graduates)",
+    "options": [
+     "alumnuses",
+     "alumnus",
+     "alumni",
+     "alumnae"
+    ],
+    "answer": 2,
+    "explain": "Alumni adalah jamak campuran untuk para lulusan. Alumnae khusus lulusan perempuan dan alumnus hanya satu lulusan laki-laki."
+   },
+   {
+    "q": "Choose the correct plural: 'one cactus, two ___'.",
+    "options": [
+     "cactuss",
+     "cactus",
+     "cacti",
+     "cactae"
+    ],
+    "answer": 2,
+    "explain": "Cactus jamaknya cacti mengikuti pola Latin -us menjadi -i. Cactus sendiri tunggal sehingga tidak cocok sesudah two."
+   },
+   {
+    "q": "The plural of 'fungus' is ___.",
+    "options": [
+     "fungi",
+     "fungus",
+     "fungae",
+     "fungies"
+    ],
+    "answer": 0,
+    "explain": "Fungus jamaknya fungi dengan perubahan -us menjadi -i. Fungies adalah ejaan salah yang meniru pola city menjadi cities."
+   },
+   {
+    "q": "The book has three ___ at the end with extra tables.",
+    "options": [
+     "appendixs",
+     "appendix",
+     "appendicae",
+     "appendices"
+    ],
+    "answer": 3,
+    "explain": "Appendix pada buku jamaknya appendices. Appendix tunggal tidak cocok sesudah three, dan appendixs bukan ejaan baku."
+   },
+   {
+    "q": "We carried three ___ to the station.",
+    "options": [
+     "luggages",
+     "luggage",
+     "piece of luggages",
+     "pieces of luggage"
+    ],
+    "answer": 3,
+    "explain": "Luggage tidak dapat dihitung, jadi satuannya dihitung lewat pieces of luggage. Three luggage salah karena luggage tidak punya bentuk jamak."
+   },
+   {
+    "q": "The teacher assigned ___ homework tonight.",
+    "options": [
+     "many",
+     "a lot of",
+     "several",
+     "a few"
+    ],
+    "answer": 1,
+    "explain": "Homework adalah uncountable noun sehingga memakai a lot of. Many, several, dan a few hanya untuk noun yang dapat dihitung."
+   },
+   {
+    "q": "There was ___ traffic that we arrived late.",
+    "options": [
+     "so many",
+     "several",
+     "so much",
+     "a few"
+    ],
+    "answer": 2,
+    "explain": "Traffic tidak dapat dihitung sehingga memakai so much. So many dipakai untuk countable noun jamak seperti so many cars."
+   },
+   {
+    "q": "Choose the correct sentence about the view from the hill.",
+    "options": [
+     "The sceneries were beautiful.",
+     "The scenery was beautiful.",
+     "A scenery was beautiful.",
+     "The sceneries was beautiful."
+    ],
+    "answer": 1,
+    "explain": "Scenery adalah uncountable noun dan memakai kata kerja tunggal was. Sceneries dan a scenery selalu salah dalam bahasa baku."
+   },
+   {
+    "q": "She reads ___ every evening.",
+    "options": [
+     "many poetries",
+     "a poetry",
+     "a lot of poetry",
+     "several poetries"
+    ],
+    "answer": 2,
+    "explain": "Poetry adalah uncountable noun untuk puisi secara umum. Satu puisi disebut a poem, bukan a poetry."
+   },
+   {
+    "q": "The factory bought new ___ last year.",
+    "options": [
+     "machineries",
+     "a machinery",
+     "machinery",
+     "many machinery"
+    ],
+    "answer": 2,
+    "explain": "Machinery menamai mesin secara keseluruhan dan tidak dapat dihitung. Satu mesin disebut a machine, sedangkan machineries bukan bentuk baku."
+   },
+   {
+    "q": "We installed three ___ on the computer.",
+    "options": [
+     "softwares",
+     "software",
+     "pieces of softwares",
+     "software programs"
+    ],
+    "answer": 3,
+    "explain": "Software tidak dapat dihitung, jadi yang dihitung adalah programs yang countable. Three software salah karena software tidak berbentuk jamak."
+   },
+   {
+    "q": "She wore ___ at the ceremony.",
+    "options": [
+     "a jewelry",
+     "a piece of jewelry",
+     "many jewelries",
+     "jewelries"
+    ],
+    "answer": 1,
+    "explain": "Jewelry adalah uncountable noun, satuannya a piece of jewelry. A jewelry dan jewelries adalah bentuk yang salah."
+   },
+   {
+    "q": "___ research is needed before we can publish the results.",
+    "options": [
+     "Many",
+     "More",
+     "Several",
+     "Few"
+    ],
+    "answer": 1,
+    "explain": "Research tidak dapat dihitung sehingga memakai more untuk tambahan jumlah. Many, several, dan few hanya mendahului countable noun jamak."
+   },
+   {
+    "q": "He learned fifty new ___ this week.",
+    "options": [
+     "vocabulary",
+     "vocabularies",
+     "words",
+     "vocabularieses"
+    ],
+    "answer": 2,
+    "explain": "Vocabulary adalah keseluruhan kosakata dan tidak dihitung per satuan, jadi yang dihitung adalah words. Fifty vocabulary salah karena vocabulary tidak jamak dengan cara itu."
+   },
+   {
+    "q": "There is ___ in my soup.",
+    "options": [
+     "a hairs",
+     "many hair",
+     "a hair",
+     "hairs is"
+    ],
+    "answer": 2,
+    "explain": "A hair berarti sehelai rambut dan dapat dihitung sebagai satuan. Hair tanpa a menamai rambut secara keseluruhan sebagai massa."
+   },
+   {
+    "q": "She is looking for ___ as a translator.",
+    "options": [
+     "work",
+     "a work",
+     "works",
+     "many work"
+    ],
+    "answer": 0,
+    "explain": "Work sebagai kegiatan atau pekerjaan secara umum adalah uncountable noun. Posisi pekerjaan yang dapat dihitung disebut a job, bukan a work."
+   },
+   {
+    "q": "The ___ toys are in the box. (the children)",
+    "options": [
+     "childrens'",
+     "childrens",
+     "children's",
+     "children"
+    ],
+    "answer": 2,
+    "explain": "Children sudah jamak tetapi tidak berakhiran s, jadi kepemilikannya ditambah 's menjadi children's. Childrens' salah karena children tidak pernah ditambah s."
+   },
+   {
+    "q": "The ___ changing room is upstairs. (the men)",
+    "options": [
+     "mens'",
+     "men",
+     "mans'",
+     "men's"
+    ],
+    "answer": 3,
+    "explain": "Men adalah jamak tidak beraturan yang tidak berakhiran s, sehingga kepemilikannya men's. Mens' salah karena men bukan bentuk berakhiran s."
+   },
+   {
+    "q": "He saved two ___ salary for the trip.",
+    "options": [
+     "month's",
+     "months",
+     "month",
+     "months'"
+    ],
+    "answer": 3,
+    "explain": "Dua bulan adalah pemilik jamak berakhiran s, jadi apostrof diletakkan sesudah s: months'. Month's berarti gaji satu bulan saja."
+   },
+   {
+    "q": "___ newspaper is on the desk.",
+    "options": [
+     "Todays",
+     "Todays'",
+     "Today's",
+     "Today"
+    ],
+    "answer": 2,
+    "explain": "Waktu seperti today dapat memakai 's untuk kepemilikan: today's newspaper. Todays tanpa apostrof tidak menunjukkan kepemilikan."
+   },
+   {
+    "q": "My ___ car is red. (my brother-in-law)",
+    "options": [
+     "brother's-in-law",
+     "brother-in-law's",
+     "brothers-in-law's",
+     "brother-in-laws"
+    ],
+    "answer": 1,
+    "explain": "Pada noun majemuk, 's diletakkan di akhir seluruh frasa: brother-in-law's. Brothers-in-law's berarti milik beberapa ipar, bukan satu orang."
+   },
+   {
+    "q": "The ___ borders were redrawn after the war. (several countries)",
+    "options": [
+     "country's",
+     "countries",
+     "countrys'",
+     "countries'"
+    ],
+    "answer": 3,
+    "explain": "Countries adalah jamak berakhiran s, jadi kepemilikannya cukup apostrof di akhir: countries'. Country's berarti milik satu negara."
+   },
+   {
+    "q": "The ___ office is on the second floor. (the boss)",
+    "options": [
+     "bosses",
+     "boss's",
+     "boss",
+     "bosses'"
+    ],
+    "answer": 1,
+    "explain": "Boss adalah pemilik tunggal yang berakhiran s, dan bentuk bakunya ditambah 's menjadi boss's. Bosses' berarti milik beberapa bos."
+   },
+   {
+    "q": "The ___ tail wagged happily. (one dog)",
+    "options": [
+     "dog's",
+     "dogs'",
+     "dogs",
+     "dog"
+    ],
+    "answer": 0,
+    "explain": "Satu anjing sebagai pemilik memakai dog's dengan apostrof sebelum s. Dogs' berarti ekor milik beberapa anjing."
+   },
+   {
+    "q": "She is a friend of ___.",
+    "options": [
+     "me",
+     "mine",
+     "my",
+     "I"
+    ],
+    "answer": 1,
+    "explain": "Sesudah of dalam kepemilikan ganda dipakai kata ganti milik mine: a friend of mine. A friend of me dan a friend of my tidak baku."
+   },
+   {
+    "q": "We bought boots at a ___ store.",
+    "options": [
+     "shoes",
+     "shoe",
+     "shoe's",
+     "shoes'"
+    ],
+    "answer": 1,
+    "explain": "Noun penjelas sebelum noun lain biasanya tetap tunggal: shoe store. Shoes store salah walau toko itu menjual banyak sepatu."
+   },
+   {
+    "q": "He paid with a ___ bill.",
+    "options": [
+     "ten-dollars",
+     "ten-dollar's",
+     "ten-dollar",
+     "ten dollars"
+    ],
+    "answer": 2,
+    "explain": "Dalam penjelas majemuk, dollar tetap tunggal dan memakai tanda hubung: a ten-dollar bill. Ten-dollars salah karena penjelas tidak dijamakkan."
+   },
+   {
+    "q": "They took a ___ course in design.",
+    "options": [
+     "three-weeks",
+     "three-week",
+     "three-weeks'",
+     "three weeks"
+    ],
+    "answer": 1,
+    "explain": "Three-week adalah penjelas majemuk sebelum course, jadi week tetap tunggal. Three weeks hanya dipakai sebagai keterangan waktu, bukan penjelas."
+   },
+   {
+    "q": "A coffee cup is ___.",
+    "options": [
+     "a cup for coffee, possibly empty",
+     "always full of coffee",
+     "a cup made of coffee",
+     "coffee without a cup"
+    ],
+    "answer": 0,
+    "explain": "Coffee sebagai noun penjelas menunjukkan kegunaan cangkir, bukan isinya. Cangkir yang berisi kopi disebut a cup of coffee."
+   },
+   {
+    "q": "Which word is a compound noun?",
+    "options": [
+     "toothbrush",
+     "tooth",
+     "brush",
+     "toothy"
+    ],
+    "answer": 0,
+    "explain": "Toothbrush gabungan dua noun, tooth dan brush, yang membentuk satu noun baru. Tooth dan brush sendiri adalah noun tunggal biasa."
+   },
+   {
+    "q": "Both ___ attended the wedding.",
+    "options": [
+     "mother-in-laws",
+     "mothers-in-law's",
+     "mothers-in-law",
+     "mother-in-law"
+    ],
+    "answer": 2,
+    "explain": "Pada compound noun mother-in-law, yang dijamakkan adalah noun utamanya mother menjadi mothers. Mother-in-laws salah karena s diletakkan di akhir frasa."
+   },
+   {
+    "q": "Several ___ stopped to help the driver.",
+    "options": [
+     "passerbys",
+     "passerby",
+     "passersbys",
+     "passersby"
+    ],
+    "answer": 3,
+    "explain": "Passerby jamaknya passersby karena noun utamanya passer yang dijamakkan. Passerbys adalah bentuk salah yang sering dibuat."
+   },
+   {
+    "q": "The two ___ met yesterday to plan the magazine.",
+    "options": [
+     "editors-in-chief",
+     "editor-in-chiefs",
+     "editors-in-chiefs",
+     "editor-in-chief"
+    ],
+    "answer": 0,
+    "explain": "Editor adalah noun utama dalam editor-in-chief, jadi jamaknya editors-in-chief. Menambah s di akhir menjadi chiefs adalah kesalahan umum."
+   },
+   {
+    "q": "A greenhouse is a building ___.",
+    "options": [
+     "painted green only",
+     "for storing green paint",
+     "for growing plants",
+     "that is always green"
+    ],
+    "answer": 2,
+    "explain": "Greenhouse adalah compound noun dengan arti khusus rumah kaca untuk tanaman. Artinya tidak sama dengan gabungan harfiah green dan house."
+   },
+   {
+    "q": "In 'the bus stop near school', the head noun is ___.",
+    "options": [
+     "bus",
+     "stop",
+     "near",
+     "school"
+    ],
+    "answer": 1,
+    "explain": "Dalam frasa bus stop, noun terakhir stop adalah kepala dan bus hanya penjelas. School adalah objek preposisi near, bukan kepala frasa utama."
+   },
+   {
+    "q": "A ___ of birds flew over the lake.",
+    "options": [
+     "herd",
+     "flock",
+     "swarm",
+     "bunch"
+    ],
+    "answer": 1,
+    "explain": "Flock adalah collective noun khusus untuk kawanan burung. Herd untuk hewan berkaki empat seperti sapi, swarm untuk serangga."
+   },
+   {
+    "q": "A ___ of cattle was grazing in the field.",
+    "options": [
+     "flock",
+     "swarm",
+     "herd",
+     "bunch"
+    ],
+    "answer": 2,
+    "explain": "Herd dipakai untuk kawanan sapi atau hewan ternak besar. Flock lebih tepat untuk burung atau domba."
+   },
+   {
+    "q": "A ___ of bees surrounded the hive.",
+    "options": [
+     "swarm",
+     "flock",
+     "herd",
+     "bouquet"
+    ],
+    "answer": 0,
+    "explain": "Swarm menamai kerumunan serangga yang bergerak bersama, seperti lebah. Bouquet khusus untuk rangkaian bunga."
+   },
+   {
+    "q": "She bought a ___ of grapes at the market.",
+    "options": [
+     "bunch",
+     "flock",
+     "herd",
+     "fleet"
+    ],
+    "answer": 0,
+    "explain": "Bunch dipakai untuk buah yang berkelompok pada satu tangkai, seperti anggur. Fleet khusus untuk armada kapal."
+   },
+   {
+    "q": "He gave her a ___ of flowers.",
+    "options": [
+     "swarm",
+     "herd",
+     "pack",
+     "bouquet"
+    ],
+    "answer": 3,
+    "explain": "Bouquet adalah collective noun untuk rangkaian bunga. Pack dipakai untuk kelompok hewan seperti serigala, bukan bunga."
+   },
+   {
+    "q": "A ___ of ships left the harbor at dawn.",
+    "options": [
+     "bunch",
+     "fleet",
+     "swarm",
+     "bouquet"
+    ],
+    "answer": 1,
+    "explain": "Fleet menamai armada kapal yang berlayar bersama. Bunch dan bouquet tidak dipakai untuk kapal."
+   },
+   {
+    "q": "Which noun names a group of people watching a performance?",
+    "options": [
+     "actor",
+     "stage",
+     "ticket",
+     "audience"
+    ],
+    "answer": 3,
+    "explain": "Audience adalah collective noun untuk para penonton sebagai satu kelompok. Actor hanya satu pemain dan stage adalah tempat pertunjukan."
+   },
+   {
+    "q": "Which collective noun means all the workers in an organization?",
+    "options": [
+     "office",
+     "salary",
+     "manager",
+     "staff"
+    ],
+    "answer": 3,
+    "explain": "Staff menamai seluruh karyawan sebagai satu kesatuan. Manager hanya satu orang dan office adalah tempat atau jabatan."
+   },
+   {
+    "q": "The ___ of regular practice is clear.",
+    "options": [
+     "important",
+     "importance",
+     "importantly",
+     "import"
+    ],
+    "answer": 1,
+    "explain": "Sesudah The dan sebelum of dibutuhkan noun importance. Important adalah adjective dan importantly adalah adverb."
+   },
+   {
+    "q": "Measure the ___ of the rope before cutting it.",
+    "options": [
+     "long",
+     "length",
+     "lengthen",
+     "longly"
+    ],
+    "answer": 1,
+    "explain": "Length adalah noun yang berarti panjang sebagai ukuran. Long adalah adjective, sedangkan lengthen adalah kata kerja memanjangkan."
+   },
+   {
+    "q": "His ___ helped him lift the heavy box.",
+    "options": [
+     "strong",
+     "strongly",
+     "strength",
+     "strengthen"
+    ],
+    "answer": 2,
+    "explain": "Sesudah his dibutuhkan noun strength yang berarti kekuatan. Strong adalah adjective yang menerangkan noun, bukan berdiri sebagai subjek."
+   },
+   {
+    "q": "She finally told the ___.",
+    "options": [
+     "true",
+     "truly",
+     "truth",
+     "truthfully"
+    ],
+    "answer": 2,
+    "explain": "Truth adalah noun yang menjadi objek told. True adalah adjective dan truly serta truthfully adalah adverb."
+   },
+   {
+    "q": "Our ___ was delayed by heavy rain.",
+    "options": [
+     "arrive",
+     "arrived",
+     "arrival",
+     "arrives"
+    ],
+    "answer": 2,
+    "explain": "Arrival adalah noun kedatangan yang menjadi subjek kalimat. Arrive dan arrived adalah bentuk kata kerja, tidak bisa sesudah our."
+   },
+   {
+    "q": "His ___ to sign the contract surprised everyone.",
+    "options": [
+     "refusal",
+     "refuse",
+     "refused",
+     "refusable"
+    ],
+    "answer": 0,
+    "explain": "Refusal adalah noun penolakan yang cocok sesudah his dan sebelum to sign. Refuse adalah kata kerja, jadi tidak bisa menjadi subjek dengan cara itu."
+   },
+   {
+    "q": "Children learn about the world through ___.",
+    "options": [
+     "curious",
+     "curiously",
+     "curiousness",
+     "curiosity"
+    ],
+    "answer": 3,
+    "explain": "Curiosity adalah noun abstrak rasa ingin tahu, cocok sesudah preposisi through. Curious adalah adjective dan curiousness bukan bentuk baku."
+   },
+   {
+    "q": "Which noun is abstract?",
+    "options": [
+     "kindness",
+     "pencil",
+     "village",
+     "basket"
+    ],
+    "answer": 0,
+    "explain": "Kindness adalah sifat atau gagasan yang tidak bisa disentuh, jadi abstract noun. Pencil, village, dan basket adalah benda konkret."
+   },
+   {
+    "q": "Which noun can be touched?",
+    "options": [
+     "bravery",
+     "silence",
+     "stone",
+     "justice"
+    ],
+    "answer": 2,
+    "explain": "Stone adalah benda konkret yang dapat dilihat dan disentuh. Bravery, silence, dan justice adalah gagasan abstrak."
+   },
+   {
+    "q": "___ every day improves your health.",
+    "options": [
+     "Swim",
+     "Swimming",
+     "Swims",
+     "Swam"
+    ],
+    "answer": 1,
+    "explain": "Swimming di awal kalimat adalah gerund yang berfungsi sebagai subjek noun. Swim adalah kata kerja dasar dan swam bentuk lampau, keduanya tidak bisa menjadi subjek."
+   },
+   {
+    "q": "His ___ impressed the judges.",
+    "options": [
+     "sing",
+     "sang",
+     "sings",
+     "singing"
+    ],
+    "answer": 3,
+    "explain": "Sesudah kata milik his dipakai gerund singing yang berfungsi seperti noun. Sing, sang, dan sings adalah bentuk kata kerja."
+   },
+   {
+    "q": "We scheduled ___ for Monday morning at nine.",
+    "options": [
+     "meeting",
+     "meet",
+     "a meet",
+     "a meeting"
+    ],
+    "answer": 3,
+    "explain": "Meeting sebagai acara adalah countable noun, jadi satu acara memakai a meeting. Meeting tanpa a tidak lengkap untuk satu acara tertentu."
+   },
+   {
+    "q": "The teacher assigned two ___ for homework.",
+    "options": [
+     "reading",
+     "read",
+     "reader",
+     "readings"
+    ],
+    "answer": 3,
+    "explain": "Reading dapat berarti teks bacaan yang countable, jadi dua teks adalah two readings. Reading sebagai kegiatan membaca bersifat uncountable dan tidak cocok sesudah two."
+   },
+   {
+    "q": "Wait ___ hour, please.",
+    "options": [
+     "a",
+     "the",
+     "many",
+     "an"
+    ],
+    "answer": 3,
+    "explain": "Hour diawali bunyi vokal karena h tidak dibunyikan, jadi artikelnya an. A hour salah karena a hanya sebelum bunyi konsonan."
+   },
+   {
+    "q": "She studies at ___ university in London.",
+    "options": [
+     "a",
+     "an",
+     "many",
+     "several"
+    ],
+    "answer": 0,
+    "explain": "University diawali bunyi konsonan /j/ pada yu, jadi artikelnya a, bukan an. Many dan several harus diikuti noun jamak universities."
+   },
+   {
+    "q": "___ are loyal animals.",
+    "options": [
+     "A dogs",
+     "Dog",
+     "Dogs",
+     "An dogs"
+    ],
+    "answer": 2,
+    "explain": "Pernyataan umum tentang seluruh jenis hewan memakai plural noun tanpa artikel: Dogs. A dogs salah karena a hanya untuk noun tunggal."
+   },
+   {
+    "q": "___ is important in friendship.",
+    "options": [
+     "Honesty",
+     "A honesty",
+     "Honesties",
+     "The honesties"
+    ],
+    "answer": 0,
+    "explain": "Honesty adalah abstract noun yang dibicarakan secara umum, jadi tanpa artikel. A honesty salah karena honesty tidak dapat dihitung."
+   },
+   {
+    "q": "A number of students ___ (choose the best form) absent today.",
+    "options": [
+     "are",
+     "is",
+     "was",
+     "has"
+    ],
+    "answer": 0,
+    "explain": "A number of berarti banyak dan diikuti kata kerja jamak are. Berbeda dengan the number of yang subjeknya number tunggal."
+   },
+   {
+    "q": "The number of students ___ increasing every year.",
+    "options": [
+     "is",
+     "are",
+     "were",
+     "have"
+    ],
+    "answer": 0,
+    "explain": "Kepala subjeknya adalah number yang tunggal, jadi kata kerjanya is. Students sesudah of tidak menentukan kata kerja."
+   },
+   {
+    "q": "Each student ___ a locker.",
+    "options": [
+     "have",
+     "has",
+     "are",
+     "were"
+    ],
+    "answer": 1,
+    "explain": "Each diikuti noun tunggal dan kata kerja tunggal has. Have dipakai untuk subjek jamak atau I dan you."
+   },
+   {
+    "q": "We spent a large amount of ___ on the project.",
+    "options": [
+     "times",
+     "time",
+     "hours",
+     "days"
+    ],
+    "answer": 1,
+    "explain": "Amount dipakai dengan uncountable noun seperti time. Hours dan days dapat dihitung sehingga memakai a large number of hours."
+   },
+   {
+    "q": "Neither answer ___ correct.",
+    "options": [
+     "are",
+     "is",
+     "were",
+     "have"
+    ],
+    "answer": 1,
+    "explain": "Neither diikuti noun tunggal answer dan kata kerja tunggal is. Are dan were hanya untuk subjek jamak."
+   },
+   {
+    "q": "___ she said surprised us.",
+    "options": [
+     "What",
+     "That",
+     "Which",
+     "Who"
+    ],
+    "answer": 0,
+    "explain": "What she said adalah noun clause yang menjadi subjek dan berarti hal yang dia katakan. That she said tidak lengkap karena said membutuhkan objek."
+   },
+   {
+    "q": "___ the earth moves around the sun is a fact.",
+    "options": [
+     "That",
+     "What",
+     "Which",
+     "Who"
+    ],
+    "answer": 0,
+    "explain": "That the earth moves around the sun adalah noun clause subjek dengan kata kerja tunggal is. What tidak cocok karena klausa sesudahnya sudah lengkap."
+   }
+  ]
+ }
+}

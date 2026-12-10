@@ -1,0 +1,899 @@
+{
+  "id": "dasar-adverb-clause",
+  "section": "Clauses & Sentences",
+  "title": "Adverb Clause",
+  "subtitle": "Keterangan sebab, pertentangan, waktu, syarat, tujuan, hasil",
+  "minutes": 15,
+  "lesson": {
+    "intro": "Adverb clause menjadi keterangan klausa utama. Penghubungnya menentukan hubungan makna kedua klausa.",
+    "points": [
+      {
+        "h": "Sebab",
+        "body": "Because tegas; since/as ringan. Jangan because + so.",
+        "example": "Because it rained, the match was cancelled. (Karena hujan, pertandingan dibatalkan.)"
+      },
+      {
+        "h": "Pertentangan",
+        "body": "Although/though/even though hasil berlawanan dugaan. Jangan although + but.",
+        "example": "Although he was tired, he kept working. (Meskipun lelah, dia terus bekerja.)"
+      },
+      {
+        "h": "Waktu",
+        "body": "When/while/before/after/until/as soon as; masa depan memakai present, bukan will.",
+        "example": "Call me as soon as you arrive. (Telepon saya segera sesudah tiba.)"
+      },
+      {
+        "h": "Syarat",
+        "body": "If syarat umum; unless = if not.",
+        "example": "Unless you hurry, you will be late. (Kalau tidak buru-buru, terlambat.)"
+      },
+      {
+        "h": "Tujuan/hasil",
+        "body": "So that + modal tujuan; so/such ... that hasil ekstrem.",
+        "example": "She spoke slowly so that everyone could understand. (Dia bicara pelan agar semua paham.)"
+      }
+    ],
+    "tips": [
+      "Because sebab, although pertentangan.",
+      "Klausa waktu/syarat present, bukan will.",
+      "Unless = if not."
+    ],
+    "comparisons": [
+      {
+        "title": "Because vs although",
+        "left": "Because it rained, we stayed. (sebab)",
+        "right": "Although it rained, we went out. (pertentangan)",
+        "note": "Because alasan sejalan; although hasil berlawanan dugaan. Tertukar membalik logika."
+      },
+      {
+        "title": "If vs unless",
+        "left": "If you hurry, you will catch it.",
+        "right": "Unless you hurry, you will miss it. (= if not)",
+        "note": "Unless berarti if not, syaratnya terbalik dari if."
+      },
+      {
+        "title": "Because vs because of",
+        "left": "because he was tired (klausa)",
+        "right": "because of his tiredness (frasa benda)",
+        "note": "Because + klausa; because of + kata benda/gerund."
+      },
+      {
+        "title": "Klausa waktu present vs will",
+        "left": "When he arrives, we will start.",
+        "right": "When he will arrive (salah)",
+        "note": "Klausa waktu/syarat present untuk masa depan; will di utama."
+      }
+    ]
+  },
+  "test": {
+    "kind": "mcq",
+    "instructions": "Langsung soal: pilih jawaban paling tepat, bertingkat mudah ke sulit. Kunci dan penjelasan perbedaan tampil sesudah menjawab.",
+    "questions": [
+      {
+        "q": "'___ it was raining, we stayed at home.'",
+        "options": [
+          "Although",
+          "Because",
+          "Unless",
+          "While"
+        ],
+        "answer": 1,
+        "explain": "Sebab: because. Although pertentangan."
+      },
+      {
+        "q": "'___ she was sick, she went to work.'",
+        "options": [
+          "Because",
+          "If",
+          "Although",
+          "Until"
+        ],
+        "answer": 2,
+        "explain": "Sakit tetap bekerja: although. Because membalik logika."
+      },
+      {
+        "q": "'Call me ___ you arrive.'",
+        "options": [
+          "as soon as",
+          "although",
+          "because of",
+          "unless"
+        ],
+        "answer": 0,
+        "explain": "Segera sesudah: as soon as. Because of butuh benda."
+      },
+      {
+        "q": "'___ you study hard, you will pass.'",
+        "options": [
+          "Unless",
+          "Although",
+          "While",
+          "If"
+        ],
+        "answer": 3,
+        "explain": "Syarat positif: if. Unless membalik makna."
+      },
+      {
+        "q": "'___ you hurry, you will miss the train.'",
+        "options": [
+          "If",
+          "Because",
+          "Unless",
+          "Although"
+        ],
+        "answer": 2,
+        "explain": "Kalau tidak buru-buru: unless. If hurry justru selamat."
+      },
+      {
+        "q": "Choose the correct sentence (case 7):",
+        "options": [
+          "Because he was tired, so he slept.",
+          "Because he was tired, he slept.",
+          "Although he was tired, but he slept.",
+          "He slept because of he was tired."
+        ],
+        "answer": 1,
+        "explain": "Because tanpa so. Because of butuh frasa benda."
+      },
+      {
+        "q": "'She spoke loudly ___ everyone could hear her.'",
+        "options": [
+          "because",
+          "although",
+          "unless",
+          "so that"
+        ],
+        "answer": 3,
+        "explain": "Tujuan: so that. Because sebab."
+      },
+      {
+        "q": "'Wait here ___ I come back.'",
+        "options": [
+          "until",
+          "although",
+          "because",
+          "if not"
+        ],
+        "answer": 0,
+        "explain": "Sampai kembali: until. Although pertentangan."
+      },
+      {
+        "q": "'When he ___ , we will start.'",
+        "options": [
+          "will arrive",
+          "arrived yesterday",
+          "arriving",
+          "arrives"
+        ],
+        "answer": 3,
+        "explain": "Klausa waktu present: arrives. Will di utama."
+      },
+      {
+        "q": "'___ the traffic was heavy, we arrived on time.'",
+        "options": [
+          "Because",
+          "Although",
+          "If",
+          "Since"
+        ],
+        "answer": 1,
+        "explain": "Macet tepat waktu: although. Since sebab."
+      },
+      {
+        "q": "'He failed the test ___ he did not study.'",
+        "options": [
+          "because",
+          "although",
+          "unless",
+          "while"
+        ],
+        "answer": 0,
+        "explain": "Sebab gagal: because. Although membalik."
+      },
+      {
+        "q": "'___ I was cooking, the phone rang.'",
+        "options": [
+          "Unless",
+          "Because of",
+          "While",
+          "Although"
+        ],
+        "answer": 2,
+        "explain": "Bersamaan: while. Because of bukan klausa."
+      },
+      {
+        "q": "Choose the correct sentence (case 8):",
+        "options": [
+          "Although it was cold, but we went out.",
+          "Although it was cold, we went out.",
+          "Because it was cold, but we went out.",
+          "It was cold although we went out yesterday so."
+        ],
+        "answer": 1,
+        "explain": "Although tanpa but. Satu penanda cukup."
+      },
+      {
+        "q": "'If it ___ tomorrow, we will cancel the picnic.'",
+        "options": [
+          "will rain",
+          "rained",
+          "raining",
+          "rains"
+        ],
+        "answer": 3,
+        "explain": "If masa depan present: rains. Will di utama."
+      },
+      {
+        "q": "'She saved money ___ she could buy a laptop.'",
+        "options": [
+          "so that",
+          "although",
+          "unless",
+          "while"
+        ],
+        "answer": 0,
+        "explain": "Tujuan: so that. Although pertentangan."
+      },
+      {
+        "q": "'___ he is rich, he is not happy.'",
+        "options": [
+          "Because",
+          "If",
+          "Although",
+          "Until"
+        ],
+        "answer": 2,
+        "explain": "Kaya tidak bahagia: although. Because tidak logis."
+      },
+      {
+        "q": "'Finish your work ___ you go home.'",
+        "options": [
+          "although",
+          "because of",
+          "unless",
+          "before"
+        ],
+        "answer": 3,
+        "explain": "Sebelum pulang: before. Because of benda."
+      },
+      {
+        "q": "'Unless it rains, we will play outside.' means ___.",
+        "options": [
+          "If it rains, we will play.",
+          "If it does not rain, we will play.",
+          "Because it rains, we will play.",
+          "Although it rains, we will play."
+        ],
+        "answer": 1,
+        "explain": "Unless = if not. Bermain bila tidak hujan."
+      },
+      {
+        "q": "'The box was so heavy ___ I could not lift it.'",
+        "options": [
+          "because",
+          "although",
+          "that",
+          "unless"
+        ],
+        "answer": 2,
+        "explain": "So ... that hasil ekstrem. Because sebab biasa."
+      },
+      {
+        "q": "'___ she finished her homework, she watched TV.'",
+        "options": [
+          "After",
+          "Although",
+          "Unless",
+          "Because of"
+        ],
+        "answer": 0,
+        "explain": "Sesudah selesai: after. Because of benda."
+      },
+      {
+        "q": "'He behaves ___ he were the boss.'",
+        "options": [
+          "because",
+          "as if",
+          "unless",
+          "until"
+        ],
+        "answer": 1,
+        "explain": "Seolah: as if + were khayalan. Because sebab nyata."
+      },
+      {
+        "q": "'I will wait until she ___ .'",
+        "options": [
+          "will come",
+          "came yesterday",
+          "coming",
+          "comes"
+        ],
+        "answer": 3,
+        "explain": "Until present: comes. Will tidak di klausa waktu."
+      },
+      {
+        "q": "'___ you apologize, she will not forgive you.'",
+        "options": [
+          "If",
+          "Because",
+          "Unless",
+          "While"
+        ],
+        "answer": 2,
+        "explain": "Kalau tidak minta maaf: unless. If berlawanan."
+      },
+      {
+        "q": "'Since you are here, let us begin.' Since means ___.",
+        "options": [
+          "because",
+          "from the time",
+          "although",
+          "until"
+        ],
+        "answer": 0,
+        "explain": "Since = karena di sini. Since waktu diikuti titik lampau."
+      },
+      {
+        "q": "'Even though the task was difficult, they completed it.' shows ___.",
+        "options": [
+          "cause",
+          "contrast",
+          "condition",
+          "purpose"
+        ],
+        "answer": 1,
+        "explain": "Even though pertentangan kuat. Bukan sebab."
+      },
+      {
+        "q": "___ the library closes, we must return these books.",
+        "options": [
+          "Before",
+          "Although",
+          "Because of",
+          "Unless"
+        ],
+        "answer": 0,
+        "explain": "Before memperkenalkan klausa waktu yang menunjukkan batas sebelum perpustakaan tutup. Although menyatakan pertentangan dan because of harus diikuti frasa benda."
+      },
+      {
+        "q": "___ she had finished her homework, she called her friend.",
+        "options": [
+          "Although",
+          "After",
+          "Unless",
+          "Because of"
+        ],
+        "answer": 1,
+        "explain": "After menunjukkan urutan waktu sesudah pekerjaan rumah selesai. Unless menyatakan syarat negatif dan although menyatakan pertentangan."
+      },
+      {
+        "q": "We waited ___ the rain stopped.",
+        "options": [
+          "although",
+          "because of",
+          "until",
+          "so that"
+        ],
+        "answer": 2,
+        "explain": "Until menunjukkan titik akhir waktu menunggu. Although menyatakan pertentangan, sedangkan so that menyatakan tujuan."
+      },
+      {
+        "q": "___ you arrive at the station, text me immediately.",
+        "options": [
+          "Although",
+          "Because of",
+          "Unless",
+          "As soon as"
+        ],
+        "answer": 3,
+        "explain": "As soon as berarti segera setelah dan memperkenalkan klausa waktu. Unless berarti jika tidak, jadi maknanya berbeda."
+      },
+      {
+        "q": "___ he was practicing the piano, his sister was reading.",
+        "options": [
+          "Because of",
+          "While",
+          "Unless",
+          "So that"
+        ],
+        "answer": 1,
+        "explain": "While menunjukkan dua kegiatan berlangsung bersamaan. So that menyatakan tujuan dan unless menyatakan syarat."
+      },
+      {
+        "q": "___ the sun rises, the birds begin to sing.",
+        "options": [
+          "When",
+          "Although",
+          "Because of",
+          "Unless"
+        ],
+        "answer": 0,
+        "explain": "When memperkenalkan klausa waktu. Although menyatakan pertentangan dan because of harus diikuti frasa benda."
+      },
+      {
+        "q": "She stayed at home ___ she had a fever.",
+        "options": [
+          "although",
+          "unless",
+          "because",
+          "whereas"
+        ],
+        "answer": 2,
+        "explain": "Because memberi alasan ia tinggal di rumah. Although dan whereas menyatakan pertentangan, sedangkan unless menyatakan syarat."
+      },
+      {
+        "q": "___ you are already here, you can help us prepare.",
+        "options": [
+          "Although",
+          "Unless",
+          "Until",
+          "Since"
+        ],
+        "answer": 3,
+        "explain": "Since di sini berarti karena dan memberi alasan. Until menunjukkan batas waktu, sedangkan although menyatakan pertentangan."
+      },
+      {
+        "q": "___ the road was icy, the driver reduced speed.",
+        "options": [
+          "Although",
+          "Unless",
+          "Whereas",
+          "As"
+        ],
+        "answer": 3,
+        "explain": "As dapat berarti karena dan memperkenalkan klausa sebab. Although dan whereas menyatakan pertentangan, sedangkan unless menyatakan syarat."
+      },
+      {
+        "q": "___ the tickets were expensive, many people bought them.",
+        "options": [
+          "Because",
+          "If",
+          "Although",
+          "Until"
+        ],
+        "answer": 2,
+        "explain": "Although menunjukkan pertentangan antara harga mahal dan banyak pembeli. Because akan memberi sebab yang tidak logis dalam konteks ini."
+      },
+      {
+        "q": "___ he studied regularly, he still found the exam difficult.",
+        "options": [
+          "Even though",
+          "Because",
+          "So that",
+          "Unless"
+        ],
+        "answer": 0,
+        "explain": "Even though menekankan pertentangan antara belajar teratur dan ujian yang tetap sulit. So that menyatakan tujuan, bukan pertentangan."
+      },
+      {
+        "q": "___ she is young, she has a lot of experience.",
+        "options": [
+          "Because",
+          "Though",
+          "Until",
+          "So that"
+        ],
+        "answer": 1,
+        "explain": "Though berarti meskipun dan memperkenalkan klausa konsesi. Because memberi sebab, sedangkan until memberi batas waktu."
+      },
+      {
+        "q": "___ it snows tomorrow, the school will remain open.",
+        "options": [
+          "Even if",
+          "Even though",
+          "Because",
+          "Since"
+        ],
+        "answer": 0,
+        "explain": "Even if membicarakan kemungkinan besok, jadi cocok untuk syarat hipotetis. Even though digunakan untuk fakta yang sudah diketahui benar."
+      },
+      {
+        "q": "___ the instructions were long, we read them carefully.",
+        "options": [
+          "Because of",
+          "Unless",
+          "Although",
+          "Until"
+        ],
+        "answer": 2,
+        "explain": "Although memperkenalkan pertentangan antara instruksi panjang dan tindakan membaca dengan teliti. Because of harus diikuti frasa benda, bukan klausa lengkap."
+      },
+      {
+        "q": "___ you bring your identification card, you cannot enter the hall.",
+        "options": [
+          "Although",
+          "Because",
+          "While",
+          "Unless"
+        ],
+        "answer": 3,
+        "explain": "Unless berarti jika tidak, jadi kartu identitas adalah syarat masuk. Although menyatakan pertentangan dan because menyatakan sebab."
+      },
+      {
+        "q": "___ the weather improves, we will have the ceremony outdoors.",
+        "options": [
+          "Although",
+          "If",
+          "Because of",
+          "Until"
+        ],
+        "answer": 1,
+        "explain": "If memperkenalkan syarat cuaca membaik. Although menyatakan pertentangan dan until menyatakan batas waktu."
+      },
+      {
+        "q": "Take an umbrella ___ it rains later.",
+        "options": [
+          "although",
+          "because of",
+          "in case",
+          "whereas"
+        ],
+        "answer": 2,
+        "explain": "In case menunjukkan persiapan menghadapi kemungkinan hujan. Although dan whereas menyatakan pertentangan."
+      },
+      {
+        "q": "You may borrow the book ___ you return it on Friday.",
+        "options": [
+          "provided that",
+          "although",
+          "because of",
+          "whereas"
+        ],
+        "answer": 0,
+        "explain": "Provided that berarti dengan syarat dan memperkenalkan klausa syarat. Although dan whereas menyatakan pertentangan."
+      },
+      {
+        "q": "___ you apologize sincerely, she may forgive you.",
+        "options": [
+          "Although",
+          "If",
+          "Until",
+          "Because of"
+        ],
+        "answer": 1,
+        "explain": "If memperkenalkan syarat permintaan maaf yang tulus. Until menunjukkan waktu dan although menunjukkan pertentangan."
+      },
+      {
+        "q": "He whispered ___ the baby would not wake up.",
+        "options": [
+          "although",
+          "because of",
+          "unless",
+          "so that"
+        ],
+        "answer": 3,
+        "explain": "So that memperkenalkan tujuan berbisik, yaitu agar bayi tidak bangun. Although menyatakan pertentangan dan unless menyatakan syarat."
+      },
+      {
+        "q": "She wrote the address down ___ she would not forget it.",
+        "options": [
+          "although",
+          "unless",
+          "whereas",
+          "so that"
+        ],
+        "answer": 3,
+        "explain": "So that menunjukkan tujuan mencatat alamat. Whereas dan although menyatakan pertentangan, sedangkan unless menyatakan syarat."
+      },
+      {
+        "q": "Bring a jacket ___ you get cold.",
+        "options": [
+          "although",
+          "in case",
+          "because of",
+          "whereas"
+        ],
+        "answer": 1,
+        "explain": "In case menunjukkan persiapan jika nanti merasa dingin. Although dan whereas tidak menyatakan persiapan menghadapi kemungkinan."
+      },
+      {
+        "q": "The soup was so hot ___ we waited before eating it.",
+        "options": [
+          "although",
+          "unless",
+          "that",
+          "because of"
+        ],
+        "answer": 2,
+        "explain": "Pola so + adjective + that menyatakan hasil. Although menyatakan pertentangan dan unless menyatakan syarat."
+      },
+      {
+        "q": "It was such a difficult question ___ nobody could answer it.",
+        "options": [
+          "that",
+          "although",
+          "unless",
+          "because of"
+        ],
+        "answer": 0,
+        "explain": "Pola such a + noun phrase + that menyatakan hasil. Although dan unless tidak membentuk pola hasil ini."
+      },
+      {
+        "q": "He acted ___ he owned the company.",
+        "options": [
+          "although",
+          "as if",
+          "unless",
+          "until"
+        ],
+        "answer": 1,
+        "explain": "As if menunjukkan cara berperilaku seolah-olah ia pemilik perusahaan. Although menyatakan pertentangan dan until menyatakan waktu."
+      },
+      {
+        "q": "She sings ___ a professional singer does.",
+        "options": [
+          "although",
+          "unless",
+          "because of",
+          "as"
+        ],
+        "answer": 3,
+        "explain": "As memperkenalkan klausa perbandingan cara. Although menyatakan pertentangan dan because of harus diikuti frasa benda."
+      },
+      {
+        "q": "This bag is heavier ___ that one is.",
+        "options": [
+          "than",
+          "although",
+          "unless",
+          "because"
+        ],
+        "answer": 0,
+        "explain": "Than digunakan sesudah comparative heavier untuk membandingkan dua tas. Although dan unless tidak membentuk perbandingan."
+      },
+      {
+        "q": "She is as tall ___ her older brother is.",
+        "options": [
+          "than",
+          "although",
+          "as",
+          "unless"
+        ],
+        "answer": 2,
+        "explain": "Pola as + adjective + as menyatakan kesetaraan. Than digunakan dengan comparative seperti taller than, bukan as tall."
+      },
+      {
+        "q": "You can sit ___ you like.",
+        "options": [
+          "wherever",
+          "although",
+          "unless",
+          "because of"
+        ],
+        "answer": 0,
+        "explain": "Wherever berarti di mana pun dan memperkenalkan klausa tempat. Although menyatakan pertentangan dan unless menyatakan syarat."
+      },
+      {
+        "q": "Call me ___ you need help.",
+        "options": [
+          "although",
+          "whenever",
+          "because of",
+          "whereas"
+        ],
+        "answer": 1,
+        "explain": "Whenever berarti kapan pun dan memperkenalkan klausa waktu. Whereas menyatakan pertentangan dan because of harus diikuti frasa benda."
+      },
+      {
+        "q": "___ hard he tries, he cannot open the jar.",
+        "options": [
+          "Because",
+          "Unless",
+          "Until",
+          "However"
+        ],
+        "answer": 3,
+        "explain": "However + adverb hard berarti sekeras apa pun ia berusaha dan menyatakan konsesi. Because memberi sebab dan until memberi batas waktu."
+      },
+      {
+        "q": "___ the plan sounds, it may not work in practice.",
+        "options": [
+          "Because good",
+          "Unless good",
+          "However good",
+          "Until good"
+        ],
+        "answer": 2,
+        "explain": "However good berarti sebaik apa pun rencana itu terdengar dan memperkenalkan konsesi. Bentuk lain tidak membentuk pola konsesi yang benar."
+      },
+      {
+        "q": "___ you decide, I will support you.",
+        "options": [
+          "Although",
+          "Because of",
+          "Whatever",
+          "Until"
+        ],
+        "answer": 2,
+        "explain": "Whatever berarti apa pun yang kamu putuskan dan memperkenalkan klausa konsesi. Although membutuhkan klausa pertentangan yang berbeda strukturnya."
+      },
+      {
+        "q": "___ wins the match, both teams deserve praise.",
+        "options": [
+          "Although",
+          "Because of",
+          "Unless",
+          "Whoever"
+        ],
+        "answer": 3,
+        "explain": "Whoever berarti siapa pun yang menang dan memperkenalkan klausa konsesi. Although dan unless tidak dapat menjadi subjek wins dalam pola ini."
+      },
+      {
+        "q": "When she ___ home, she will call us.",
+        "options": [
+          "will get",
+          "gets",
+          "got yesterday",
+          "getting"
+        ],
+        "answer": 1,
+        "explain": "Sesudah when untuk masa depan, gunakan present simple gets, bukan will get. Klausa utama will call menunjukkan masa depan."
+      },
+      {
+        "q": "If he ___ earlier, he will catch the train.",
+        "options": [
+          "leaves",
+          "will leave",
+          "left yesterday",
+          "leaving"
+        ],
+        "answer": 0,
+        "explain": "Dalam conditional type 1, klausa if memakai present simple leaves. Will digunakan pada klausa utama will catch."
+      },
+      {
+        "q": "Before the movie ___, we bought popcorn.",
+        "options": [
+          "starts tomorrow",
+          "started",
+          "will start",
+          "starting"
+        ],
+        "answer": 1,
+        "explain": "Kejadian membeli popcorn terjadi di masa lalu sebelum film mulai, jadi started sesuai. Will start menunjukkan masa depan dan tidak cocok dengan bought."
+      },
+      {
+        "q": "She will wait until the doctor ___ her name.",
+        "options": [
+          "will call",
+          "called yesterday",
+          "calls",
+          "calling"
+        ],
+        "answer": 2,
+        "explain": "Sesudah until untuk masa depan, gunakan present simple calls. Will tetap berada pada klausa utama will wait."
+      },
+      {
+        "q": "Choose the correct sentence.",
+        "options": [
+          "Although he was nervous, but he gave a clear presentation.",
+          "Because he was nervous, but he gave a clear presentation.",
+          "He gave a clear presentation although but he was nervous.",
+          "Although he was nervous, he gave a clear presentation."
+        ],
+        "answer": 3,
+        "explain": "Although dan but tidak digunakan bersamaan untuk satu pertentangan dalam kalimat baku. Although memperkenalkan klausa terikat dan klausa utama tidak memerlukan but."
+      },
+      {
+        "q": "Choose the correct sentence.",
+        "options": [
+          "Because the bridge was closed, we used another road.",
+          "Because the bridge was closed, so we used another road.",
+          "Although the bridge was closed, so we used another road.",
+          "We used another road because of the bridge was closed."
+        ],
+        "answer": 0,
+        "explain": "Because dan so tidak digunakan bersamaan untuk hubungan sebab-hasil yang sama. Because of harus diikuti frasa benda, bukan klausa lengkap."
+      },
+      {
+        "q": "Choose the correct sentence.",
+        "options": [
+          "He studied hard so that he could pass the exam.",
+          "He studied hard so that he can passed the exam.",
+          "He studied hard so that to pass the exam.",
+          "He studied hard so that because he passed the exam."
+        ],
+        "answer": 0,
+        "explain": "So that harus diikuti klausa lengkap dengan subjek dan kata kerja, di sini he could pass. Bentuk to pass adalah infinitive phrase dan tidak mengikuti so that dalam pola ini."
+      },
+      {
+        "q": "Choose the correct sentence.",
+        "options": [
+          "Unless you will practice, you will not improve quickly.",
+          "Unless you practiced yesterday, you will not improve quickly.",
+          "Unless practicing, you will not improve quickly.",
+          "Unless you practice, you will not improve quickly."
+        ],
+        "answer": 3,
+        "explain": "Klausa unless untuk syarat masa depan memakai present simple practice. Will digunakan pada klausa utama, bukan sesudah unless."
+      },
+      {
+        "q": "In 'Since she moved to Bandung, she has visited us twice', since shows ___.",
+        "options": [
+          "cause",
+          "contrast",
+          "time",
+          "purpose"
+        ],
+        "answer": 2,
+        "explain": "Since dengan present perfect has visited menunjukkan titik awal waktu sejak ia pindah. Berbeda dari since yang berarti karena, konteks ini menandai waktu."
+      },
+      {
+        "q": "In 'Since the shop is closed, we will return tomorrow', since shows ___.",
+        "options": [
+          "time",
+          "cause",
+          "contrast",
+          "purpose"
+        ],
+        "answer": 1,
+        "explain": "Since di sini berarti karena toko tutup, jadi memberi alasan. Tidak ada rentang waktu present perfect yang menandai since sebagai waktu."
+      },
+      {
+        "q": "In 'While I understand your concern, I disagree with the plan', while shows ___.",
+        "options": [
+          "time",
+          "contrast",
+          "purpose",
+          "result"
+        ],
+        "answer": 1,
+        "explain": "While di sini berarti meskipun atau sedangkan untuk pertentangan pendapat. Berbeda dari while waktu, tidak ada dua kegiatan bersamaan yang ditekankan."
+      },
+      {
+        "q": "In 'While the soup was cooking, she prepared the salad', while shows ___.",
+        "options": [
+          "contrast",
+          "purpose",
+          "time",
+          "condition"
+        ],
+        "answer": 2,
+        "explain": "While menunjukkan sup dimasak dan salad disiapkan pada waktu yang sama. Konteks kegiatan bersamaan membedakannya dari while pertentangan."
+      },
+      {
+        "q": "___ the concert ended, the audience went home.",
+        "options": [
+          "Although",
+          "Unless",
+          "Because of",
+          "After"
+        ],
+        "answer": 3,
+        "explain": "After menunjukkan urutan waktu sesudah konser berakhir. Although menyatakan pertentangan dan unless menyatakan syarat."
+      },
+      {
+        "q": "___ he had saved enough money, he bought a bicycle.",
+        "options": [
+          "After",
+          "Although",
+          "Unless",
+          "Because of"
+        ],
+        "answer": 0,
+        "explain": "After menunjukkan pembelian terjadi sesudah ia menabung cukup uang. Although dan unless tidak menunjukkan urutan waktu tersebut."
+      },
+      {
+        "q": "She kept working ___ she was exhausted.",
+        "options": [
+          "even though",
+          "because of",
+          "unless",
+          "until"
+        ],
+        "answer": 0,
+        "explain": "Even though menunjukkan pertentangan antara kelelahan dan tetap bekerja. Because of harus diikuti frasa benda, bukan klausa lengkap."
+      },
+      {
+        "q": "___ the examination begins, please turn off your phones.",
+        "options": [
+          "Although",
+          "Before",
+          "Because of",
+          "Unless"
+        ],
+        "answer": 1,
+        "explain": "Before menunjukkan tindakan dilakukan sebelum ujian dimulai. Although menyatakan pertentangan dan unless menyatakan syarat."
+      }
+    ]
+  }
+}

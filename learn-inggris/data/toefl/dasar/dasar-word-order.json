@@ -1,0 +1,1724 @@
+{
+ "id": "dasar-word-order",
+ "section": "Grammar Dasar",
+ "title": "Word Order",
+ "subtitle": "Urutan kata yang benar",
+ "minutes": 20,
+ "lesson": {
+  "intro": "Urutan kata bahasa Inggris kaku: subjek, kata kerja, objek, lalu keterangan. Kata sifat dan keterangan punya posisi tetap.",
+  "points": [
+   {
+    "h": "Pola inti",
+    "body": "Subjek + kata kerja + objek + keterangan tempat + waktu.",
+    "example": "He studied in the library yesterday."
+   },
+   {
+    "h": "Frekuensi",
+    "body": "Always dan kawan-kawan sebelum kata kerja utama, sesudah be.",
+    "example": "She always studies. She is always late."
+   },
+   {
+    "h": "Urutan kata sifat",
+    "body": "Opini, ukuran, umur, bentuk, warna, asal, bahan.",
+    "example": "a beautiful old wooden house"
+   },
+   {
+    "h": "Enough dan still/already",
+    "body": "Enough sesudah kata sifat, sebelum kata benda; already di tengah perfect.",
+    "example": "old enough, enough money, has already finished"
+   },
+   {
+    "h": "Objek dan phrasal verb",
+    "body": "Objek tidak langsung sebelum objek langsung; partikel phrasal verb tetap dekat kata kerja.",
+    "example": "I gave her the book. Turn off the light."
+   }
+  ],
+  "tips": [
+   "Cari subjek dan kata kerja intinya.",
+   "Frekuensi sebelum kata kerja, sesudah be.",
+   "Tempat sebelum waktu di akhir."
+  ],
+  "comparisons": [
+   {
+    "title": "Kata keterangan frekuensi",
+    "left": "She always studies at night.",
+    "right": "She studies always at night (salah posisi)",
+    "note": "Always, often, usually sebelum kata kerja utama, tetapi sesudah be: She is always late."
+   },
+   {
+    "title": "Urutan kata sifat",
+    "left": "a beautiful old wooden house",
+    "right": "a wooden old beautiful house (salah urutan)",
+    "note": "Urutan sifat: opini, ukuran, umur, bentuk, warna, asal, bahan. Tertukar terdengar tidak alami."
+   },
+   {
+    "title": "Tempat dan waktu",
+    "left": "He studied in the library yesterday.",
+    "right": "He studied yesterday in the library (kurang baku)",
+    "note": "Keterangan tempat umumnya sebelum waktu di akhir kalimat."
+   },
+   {
+    "title": "enough",
+    "left": "old enough to drive = cukup umur",
+    "right": "enough old (salah)",
+    "note": "Enough sesudah kata sifat, tetapi sebelum kata benda: enough money."
+   }
+  ]
+ },
+ "test": {
+  "kind": "mcq",
+  "instructions": "Pilih jawaban yang paling tepat. Soal tersusun dalam paket 10 soal bertingkat dari mudah ke sulit; kunci dan penjelasan tampil sesudah menjawab.",
+  "questions": [
+   {
+    "q": "She ___ studies before class.",
+    "options": [
+     "studies always",
+     "always",
+     "is always",
+     "always is"
+    ],
+    "answer": 1,
+    "explain": "Kata keterangan frekuensi always ditaruh sebelum kata kerja utama studies, bukan sesudahnya. Bedanya, urutan yang benar mengikuti pola tetap bahasa Inggris, sedangkan pengecoh terdekat memindahkan kata keterangan atau sifat ke posisi yang mengubah makna atau terdengar salah."
+   },
+   {
+    "q": "She ___ reads before class.",
+    "options": [
+     "reads often",
+     "is often",
+     "often",
+     "often is"
+    ],
+    "answer": 2,
+    "explain": "Kata keterangan frekuensi often ditaruh sebelum kata kerja utama reads, bukan sesudahnya. Bedanya, urutan yang benar mengikuti pola tetap bahasa Inggris, sedangkan pengecoh terdekat memindahkan kata keterangan atau sifat ke posisi yang mengubah makna atau terdengar salah."
+   },
+   {
+    "q": "She ___ arrives before class.",
+    "options": [
+     "usually",
+     "arrives usually",
+     "is usually",
+     "usually is"
+    ],
+    "answer": 0,
+    "explain": "Kata keterangan frekuensi usually ditaruh sebelum kata kerja utama arrives, bukan sesudahnya. Bedanya, urutan yang benar mengikuti pola tetap bahasa Inggris, sedangkan pengecoh terdekat memindahkan kata keterangan atau sifat ke posisi yang mengubah makna atau terdengar salah."
+   },
+   {
+    "q": "She ___ helps before class.",
+    "options": [
+     "helps sometimes",
+     "is sometimes",
+     "sometimes is",
+     "sometimes"
+    ],
+    "answer": 3,
+    "explain": "Kata keterangan frekuensi sometimes ditaruh sebelum kata kerja utama helps, bukan sesudahnya. Bedanya, urutan yang benar mengikuti pola tetap bahasa Inggris, sedangkan pengecoh terdekat memindahkan kata keterangan atau sifat ke posisi yang mengubah makna atau terdengar salah."
+   },
+   {
+    "q": "She ___ smokes before class.",
+    "options": [
+     "smokes never",
+     "is never",
+     "never",
+     "never is"
+    ],
+    "answer": 2,
+    "explain": "Kata keterangan frekuensi never ditaruh sebelum kata kerja utama smokes, bukan sesudahnya. Bedanya, urutan yang benar mengikuti pola tetap bahasa Inggris, sedangkan pengecoh terdekat memindahkan kata keterangan atau sifat ke posisi yang mengubah makna atau terdengar salah."
+   },
+   {
+    "q": "She ___ complains before class.",
+    "options": [
+     "complains rarely",
+     "rarely",
+     "is rarely",
+     "rarely is"
+    ],
+    "answer": 1,
+    "explain": "Kata keterangan frekuensi rarely ditaruh sebelum kata kerja utama complains, bukan sesudahnya. Bedanya, urutan yang benar mengikuti pola tetap bahasa Inggris, sedangkan pengecoh terdekat memindahkan kata keterangan atau sifat ke posisi yang mengubah makna atau terdengar salah."
+   },
+   {
+    "q": "She ___ practices before class.",
+    "options": [
+     "practices frequently",
+     "is frequently",
+     "frequently is",
+     "frequently"
+    ],
+    "answer": 3,
+    "explain": "Kata keterangan frekuensi frequently ditaruh sebelum kata kerja utama practices, bukan sesudahnya. Bedanya, urutan yang benar mengikuti pola tetap bahasa Inggris, sedangkan pengecoh terdekat memindahkan kata keterangan atau sifat ke posisi yang mengubah makna atau terdengar salah."
+   },
+   {
+    "q": "She ___ works before class.",
+    "options": [
+     "generally",
+     "works generally",
+     "is generally",
+     "generally is"
+    ],
+    "answer": 0,
+    "explain": "Kata keterangan frekuensi generally ditaruh sebelum kata kerja utama works, bukan sesudahnya. Bedanya, urutan yang benar mengikuti pola tetap bahasa Inggris, sedangkan pengecoh terdekat memindahkan kata keterangan atau sifat ke posisi yang mengubah makna atau terdengar salah."
+   },
+   {
+    "q": "She ___ visits before class.",
+    "options": [
+     "visits occasionally",
+     "is occasionally",
+     "occasionally is",
+     "occasionally"
+    ],
+    "answer": 3,
+    "explain": "Kata keterangan frekuensi occasionally ditaruh sebelum kata kerja utama visits, bukan sesudahnya. Bedanya, urutan yang benar mengikuti pola tetap bahasa Inggris, sedangkan pengecoh terdekat memindahkan kata keterangan atau sifat ke posisi yang mengubah makna atau terdengar salah."
+   },
+   {
+    "q": "She ___ forgets before class.",
+    "options": [
+     "forgets seldom",
+     "seldom",
+     "is seldom",
+     "seldom is"
+    ],
+    "answer": 1,
+    "explain": "Kata keterangan frekuensi seldom ditaruh sebelum kata kerja utama forgets, bukan sesudahnya. Bedanya, urutan yang benar mengikuti pola tetap bahasa Inggris, sedangkan pengecoh terdekat memindahkan kata keterangan atau sifat ke posisi yang mengubah makna atau terdengar salah."
+   },
+   {
+    "q": "She is ___ late for class.",
+    "options": [
+     "late always",
+     "always",
+     "always is",
+     "is late always"
+    ],
+    "answer": 1,
+    "explain": "Sesudah be, frekuensi always ditaruh sesudah is. Bedanya, urutan yang benar mengikuti pola tetap bahasa Inggris, sedangkan pengecoh terdekat memindahkan kata keterangan atau sifat ke posisi yang mengubah makna atau terdengar salah."
+   },
+   {
+    "q": "They are ___ ready to help.",
+    "options": [
+     "ready usually",
+     "usually are",
+     "usually",
+     "are ready usually"
+    ],
+    "answer": 2,
+    "explain": "Usually sesudah are. Bedanya, urutan yang benar mengikuti pola tetap bahasa Inggris, sedangkan pengecoh terdekat memindahkan kata keterangan atau sifat ke posisi yang mengubah makna atau terdengar salah."
+   },
+   {
+    "q": "He has ___ finished his work.",
+    "options": [
+     "already",
+     "finished already his",
+     "already has",
+     "has finished already his"
+    ],
+    "answer": 0,
+    "explain": "Already di antara has dan finished. Bedanya, urutan yang benar mengikuti pola tetap bahasa Inggris, sedangkan pengecoh terdekat memindahkan kata keterangan atau sifat ke posisi yang mengubah makna atau terdengar salah."
+   },
+   {
+    "q": "I have not finished ___.",
+    "options": [
+     "already",
+     "still yet",
+     "yet finished",
+     "yet"
+    ],
+    "answer": 3,
+    "explain": "Yet di akhir kalimat negatif. Bedanya, urutan yang benar mengikuti pola tetap bahasa Inggris, sedangkan pengecoh terdekat memindahkan kata keterangan atau sifat ke posisi yang mengubah makna atau terdengar salah."
+   },
+   {
+    "q": "She ___ studying when I called.",
+    "options": [
+     "still was",
+     "was studying still",
+     "was still",
+     "still studying was"
+    ],
+    "answer": 2,
+    "explain": "Still sesudah was untuk menekankan masih berlangsung. Bedanya, urutan yang benar mengikuti pola tetap bahasa Inggris, sedangkan pengecoh terdekat memindahkan kata keterangan atau sifat ke posisi yang mengubah makna atau terdengar salah."
+   },
+   {
+    "q": "He is old ___ to drive.",
+    "options": [
+     "enough old",
+     "enough",
+     "too enough",
+     "enough to old"
+    ],
+    "answer": 1,
+    "explain": "Enough sesudah kata sifat old. Bedanya, urutan yang benar mengikuti pola tetap bahasa Inggris, sedangkan pengecoh terdekat memindahkan kata keterangan atau sifat ke posisi yang mengubah makna atau terdengar salah."
+   },
+   {
+    "q": "We have ___ money for the trip.",
+    "options": [
+     "money enough",
+     "enough of money",
+     "enough moneys",
+     "enough"
+    ],
+    "answer": 3,
+    "explain": "Enough sebelum kata benda money. Bedanya, urutan yang benar mengikuti pola tetap bahasa Inggris, sedangkan pengecoh terdekat memindahkan kata keterangan atau sifat ke posisi yang mengubah makna atau terdengar salah."
+   },
+   {
+    "q": "She speaks English ___.",
+    "options": [
+     "very well",
+     "well very",
+     "very good",
+     "good very"
+    ],
+    "answer": 0,
+    "explain": "Kata keterangan well sesudah objek English. Bedanya, urutan yang benar mengikuti pola tetap bahasa Inggris, sedangkan pengecoh terdekat memindahkan kata keterangan atau sifat ke posisi yang mengubah makna atau terdengar salah."
+   },
+   {
+    "q": "He studied ___ last night.",
+    "options": [
+     "hardly",
+     "hard study",
+     "study hard last",
+     "hard"
+    ],
+    "answer": 3,
+    "explain": "Hard kata keterangan sesudah studied. Bedanya, urutan yang benar mengikuti pola tetap bahasa Inggris, sedangkan pengecoh terdekat memindahkan kata keterangan atau sifat ke posisi yang mengubah makna atau terdengar salah."
+   },
+   {
+    "q": "Please speak ___.",
+    "options": [
+     "slow",
+     "slowly",
+     "slowness",
+     "slow speak"
+    ],
+    "answer": 1,
+    "explain": "Slowly kata keterangan cara sesudah speak. Bedanya, urutan yang benar mengikuti pola tetap bahasa Inggris, sedangkan pengecoh terdekat memindahkan kata keterangan atau sifat ke posisi yang mengubah makna atau terdengar salah."
+   },
+   {
+    "q": "She bought a ___ house.",
+    "options": [
+     "wooden old beautiful",
+     "beautiful old wooden",
+     "old wooden beautiful",
+     "beautiful wooden old"
+    ],
+    "answer": 1,
+    "explain": "Urutan sifat: opini, umur, bahan. Bedanya, urutan yang benar mengikuti pola tetap bahasa Inggris, sedangkan pengecoh terdekat memindahkan kata keterangan atau sifat ke posisi yang mengubah makna atau terdengar salah."
+   },
+   {
+    "q": "He has a ___ car.",
+    "options": [
+     "red small Japanese",
+     "Japanese red small",
+     "small red Japanese",
+     "small Japanese red"
+    ],
+    "answer": 2,
+    "explain": "Ukuran, warna, asal. Bedanya, urutan yang benar mengikuti pola tetap bahasa Inggris, sedangkan pengecoh terdekat memindahkan kata keterangan atau sifat ke posisi yang mengubah makna atau terdengar salah."
+   },
+   {
+    "q": "It is a ___ bag.",
+    "options": [
+     "big black leather",
+     "black big leather",
+     "leather black big",
+     "big leather black"
+    ],
+    "answer": 0,
+    "explain": "Ukuran, warna, bahan. Bedanya, urutan yang benar mengikuti pola tetap bahasa Inggris, sedangkan pengecoh terdekat memindahkan kata keterangan atau sifat ke posisi yang mengubah makna atau terdengar salah."
+   },
+   {
+    "q": "She wore a ___ dress.",
+    "options": [
+     "blue long lovely",
+     "long blue lovely",
+     "lovely blue long",
+     "lovely long blue"
+    ],
+    "answer": 3,
+    "explain": "Opini, ukuran/panjang, warna. Bedanya, urutan yang benar mengikuti pola tetap bahasa Inggris, sedangkan pengecoh terdekat memindahkan kata keterangan atau sifat ke posisi yang mengubah makna atau terdengar salah."
+   },
+   {
+    "q": "They live in a ___ village.",
+    "options": [
+     "mountain small quiet",
+     "small mountain quiet",
+     "quiet small mountain",
+     "quiet mountain small"
+    ],
+    "answer": 2,
+    "explain": "Opini, ukuran, jenis/asal. Bedanya, urutan yang benar mengikuti pola tetap bahasa Inggris, sedangkan pengecoh terdekat memindahkan kata keterangan atau sifat ke posisi yang mengubah makna atau terdengar salah."
+   },
+   {
+    "q": "He gave me a ___ book.",
+    "options": [
+     "English new useful",
+     "useful new English",
+     "new English useful",
+     "useful English new"
+    ],
+    "answer": 1,
+    "explain": "Opini, umur, asal/bahasa. Bedanya, urutan yang benar mengikuti pola tetap bahasa Inggris, sedangkan pengecoh terdekat memindahkan kata keterangan atau sifat ke posisi yang mengubah makna atau terdengar salah."
+   },
+   {
+    "q": "She has ___ hair.",
+    "options": [
+     "black straight long",
+     "straight black long",
+     "long black straight",
+     "long straight black"
+    ],
+    "answer": 3,
+    "explain": "Panjang, bentuk, warna. Bedanya, urutan yang benar mengikuti pola tetap bahasa Inggris, sedangkan pengecoh terdekat memindahkan kata keterangan atau sifat ke posisi yang mengubah makna atau terdengar salah."
+   },
+   {
+    "q": "It was a ___ day.",
+    "options": [
+     "cold rainy winter",
+     "winter rainy cold",
+     "rainy winter cold",
+     "cold winter rainy"
+    ],
+    "answer": 0,
+    "explain": "Suhu/opini, cuaca, musim. Bedanya, urutan yang benar mengikuti pola tetap bahasa Inggris, sedangkan pengecoh terdekat memindahkan kata keterangan atau sifat ke posisi yang mengubah makna atau terdengar salah."
+   },
+   {
+    "q": "He bought ___ shoes.",
+    "options": [
+     "leather brown comfortable",
+     "brown leather comfortable",
+     "comfortable leather brown",
+     "comfortable brown leather"
+    ],
+    "answer": 3,
+    "explain": "Opini, warna, bahan. Bedanya, urutan yang benar mengikuti pola tetap bahasa Inggris, sedangkan pengecoh terdekat memindahkan kata keterangan atau sifat ke posisi yang mengubah makna atau terdengar salah."
+   },
+   {
+    "q": "She is a ___ teacher.",
+    "options": [
+     "Indonesian young kind",
+     "kind young Indonesian",
+     "young Indonesian kind",
+     "kind Indonesian young"
+    ],
+    "answer": 1,
+    "explain": "Opini, umur, asal. Bedanya, urutan yang benar mengikuti pola tetap bahasa Inggris, sedangkan pengecoh terdekat memindahkan kata keterangan atau sifat ke posisi yang mengubah makna atau terdengar salah."
+   },
+   {
+    "q": "He studied in the library ___.",
+    "options": [
+     "yesterday in the library",
+     "yesterday",
+     "in yesterday the library",
+     "library yesterday in"
+    ],
+    "answer": 1,
+    "explain": "Tempat sebelum waktu di akhir kalimat. Bedanya, urutan yang benar mengikuti pola tetap bahasa Inggris, sedangkan pengecoh terdekat memindahkan kata keterangan atau sifat ke posisi yang mengubah makna atau terdengar salah."
+   },
+   {
+    "q": "She will travel to Surabaya ___.",
+    "options": [
+     "tomorrow to Surabaya",
+     "to tomorrow Surabaya",
+     "tomorrow",
+     "Surabaya tomorrow to"
+    ],
+    "answer": 2,
+    "explain": "Tujuan/tempat sebelum waktu. Bedanya, urutan yang benar mengikuti pola tetap bahasa Inggris, sedangkan pengecoh terdekat memindahkan kata keterangan atau sifat ke posisi yang mengubah makna atau terdengar salah."
+   },
+   {
+    "q": "They met at school ___.",
+    "options": [
+     "last week",
+     "last week at school",
+     "at last week school",
+     "school last week at"
+    ],
+    "answer": 0,
+    "explain": "Tempat at school sebelum waktu last week. Bedanya, urutan yang benar mengikuti pola tetap bahasa Inggris, sedangkan pengecoh terdekat memindahkan kata keterangan atau sifat ke posisi yang mengubah makna atau terdengar salah."
+   },
+   {
+    "q": "I gave ___ the book.",
+    "options": [
+     "to her",
+     "the book her",
+     "her to",
+     "her"
+    ],
+    "answer": 3,
+    "explain": "Objek tidak langsung her sebelum objek langsung the book. Bedanya, urutan yang benar mengikuti pola tetap bahasa Inggris, sedangkan pengecoh terdekat memindahkan kata keterangan atau sifat ke posisi yang mengubah makna atau terdengar salah."
+   },
+   {
+    "q": "She sent ___ a letter.",
+    "options": [
+     "to him",
+     "a letter him",
+     "him",
+     "him to"
+    ],
+    "answer": 2,
+    "explain": "Him sebelum a letter. Bedanya, urutan yang benar mengikuti pola tetap bahasa Inggris, sedangkan pengecoh terdekat memindahkan kata keterangan atau sifat ke posisi yang mengubah makna atau terdengar salah."
+   },
+   {
+    "q": "Please turn ___ the light.",
+    "options": [
+     "the light off please",
+     "off",
+     "off to",
+     "to off"
+    ],
+    "answer": 1,
+    "explain": "Phrasal verb turn off, objek sesudah partikel. Bedanya, urutan yang benar mengikuti pola tetap bahasa Inggris, sedangkan pengecoh terdekat memindahkan kata keterangan atau sifat ke posisi yang mengubah makna atau terdengar salah."
+   },
+   {
+    "q": "He picked ___ the bag.",
+    "options": [
+     "the bag up he",
+     "up to",
+     "to up",
+     "up"
+    ],
+    "answer": 3,
+    "explain": "Pick up adalah phrasal verb. Bedanya, urutan yang benar mengikuti pola tetap bahasa Inggris, sedangkan pengecoh terdekat memindahkan kata keterangan atau sifat ke posisi yang mengubah makna atau terdengar salah."
+   },
+   {
+    "q": "She looked ___ the word in a dictionary.",
+    "options": [
+     "up",
+     "the word up she",
+     "up to",
+     "to up"
+    ],
+    "answer": 0,
+    "explain": "Look up berarti mencari arti. Bedanya, urutan yang benar mengikuti pola tetap bahasa Inggris, sedangkan pengecoh terdekat memindahkan kata keterangan atau sifat ke posisi yang mengubah makna atau terdengar salah."
+   },
+   {
+    "q": "Only ___ students passed the test.",
+    "options": [
+     "students five",
+     "five only students",
+     "passed only five",
+     "five"
+    ],
+    "answer": 3,
+    "explain": "Only sebelum kata yang dibatasi, five students. Bedanya, urutan yang benar mengikuti pola tetap bahasa Inggris, sedangkan pengecoh terdekat memindahkan kata keterangan atau sifat ke posisi yang mengubah makna atau terdengar salah."
+   },
+   {
+    "q": "Even ___ understood the lesson.",
+    "options": [
+     "understood even",
+     "the children",
+     "the children even understood",
+     "even understood children"
+    ],
+    "answer": 1,
+    "explain": "Even sebelum subjek yang ditekankan. Bedanya, urutan yang benar mengikuti pola tetap bahasa Inggris, sedangkan pengecoh terdekat memindahkan kata keterangan atau sifat ke posisi yang mengubah makna atau terdengar salah."
+   },
+   {
+    "q": "___ he was tired, he finished the work.",
+    "options": [
+     "Despite he",
+     "Although",
+     "Because tired",
+     "But although"
+    ],
+    "answer": 1,
+    "explain": "Although di awal klausa konsesi. Bedanya, urutan yang benar mengikuti pola tetap bahasa Inggris, sedangkan pengecoh terdekat memindahkan kata keterangan atau sifat ke posisi yang mengubah makna atau terdengar salah."
+   },
+   {
+    "q": "She studied hard ___ pass the exam.",
+    "options": [
+     "for pass",
+     "so pass",
+     "to",
+     "pass to"
+    ],
+    "answer": 2,
+    "explain": "To infinitive menyatakan tujuan. Bedanya, urutan yang benar mengikuti pola tetap bahasa Inggris, sedangkan pengecoh terdekat memindahkan kata keterangan atau sifat ke posisi yang mengubah makna atau terdengar salah."
+   },
+   {
+    "q": "He left early ___ he was sick.",
+    "options": [
+     "because",
+     "because of he",
+     "so because",
+     "despite he"
+    ],
+    "answer": 0,
+    "explain": "Because diikuti klausa sebab. Bedanya, urutan yang benar mengikuti pola tetap bahasa Inggris, sedangkan pengecoh terdekat memindahkan kata keterangan atau sifat ke posisi yang mengubah makna atau terdengar salah."
+   },
+   {
+    "q": "The book ___ I bought is new.",
+    "options": [
+     "what",
+     "who book",
+     "which book I",
+     "that"
+    ],
+    "answer": 3,
+    "explain": "That menghubungkan klausa relatif objek. Bedanya, urutan yang benar mengikuti pola tetap bahasa Inggris, sedangkan pengecoh terdekat memindahkan kata keterangan atau sifat ke posisi yang mengubah makna atau terdengar salah."
+   },
+   {
+    "q": "Students ___ study regularly succeed.",
+    "options": [
+     "which students",
+     "whom study",
+     "who",
+     "what"
+    ],
+    "answer": 2,
+    "explain": "Who untuk orang sebagai subjek klausa relatif. Bedanya, urutan yang benar mengikuti pola tetap bahasa Inggris, sedangkan pengecoh terdekat memindahkan kata keterangan atau sifat ke posisi yang mengubah makna atau terdengar salah."
+   },
+   {
+    "q": "I know ___ she lives.",
+    "options": [
+     "where does",
+     "where",
+     "where is she live",
+     "which place does"
+    ],
+    "answer": 1,
+    "explain": "Where untuk tempat dalam klausa benda. Bedanya, urutan yang benar mengikuti pola tetap bahasa Inggris, sedangkan pengecoh terdekat memindahkan kata keterangan atau sifat ke posisi yang mengubah makna atau terdengar salah."
+   },
+   {
+    "q": "She asked ___ I was ready.",
+    "options": [
+     "whether was I",
+     "if was I",
+     "what ready",
+     "whether"
+    ],
+    "answer": 3,
+    "explain": "Whether untuk pertanyaan ya/tidak tidak langsung. Bedanya, urutan yang benar mengikuti pola tetap bahasa Inggris, sedangkan pengecoh terdekat memindahkan kata keterangan atau sifat ke posisi yang mengubah makna atau terdengar salah."
+   },
+   {
+    "q": "He works hard ___ his family.",
+    "options": [
+     "for",
+     "to his family work",
+     "for to",
+     "his family for"
+    ],
+    "answer": 0,
+    "explain": "For menyatakan penerima manfaat. Bedanya, urutan yang benar mengikuti pola tetap bahasa Inggris, sedangkan pengecoh terdekat memindahkan kata keterangan atau sifat ke posisi yang mengubah makna atau terdengar salah."
+   },
+   {
+    "q": "The results were ___ than expected.",
+    "options": [
+     "more better",
+     "best than",
+     "good than",
+     "better"
+    ],
+    "answer": 3,
+    "explain": "Better than pola comparative. Bedanya, urutan yang benar mengikuti pola tetap bahasa Inggris, sedangkan pengecoh terdekat memindahkan kata keterangan atau sifat ke posisi yang mengubah makna atau terdengar salah."
+   },
+   {
+    "q": "She is interested ___ science.",
+    "options": [
+     "on science",
+     "in",
+     "at science",
+     "science in"
+    ],
+    "answer": 1,
+    "explain": "Interested in pasangan tetap. Bedanya, urutan yang benar mengikuti pola tetap bahasa Inggris, sedangkan pengecoh terdekat memindahkan kata keterangan atau sifat ke posisi yang mengubah makna atau terdengar salah."
+   },
+   {
+    "q": "She ___ speaks politely to guests.",
+    "options": [
+     "speaks always",
+     "always",
+     "is always speaks",
+     "always is speaks"
+    ],
+    "answer": 1,
+    "explain": "Always ditaruh sebelum kata kerja utama speaks. Bedanya, speaks always salah posisi, sedangkan always speaks pola frekuensi yang baku."
+   },
+   {
+    "q": "They are ___ on time for meetings.",
+    "options": [
+     "usually are",
+     "are on usually time",
+     "usually on are",
+     "usually"
+    ],
+    "answer": 3,
+    "explain": "Sesudah be, usually ditaruh sesudah are. Bedanya, usually are membalik urutan, sedangkan are usually on time menaruh frekuensi sesudah be."
+   },
+   {
+    "q": "He has ___ completed the assignment.",
+    "options": [
+     "completed already has",
+     "already",
+     "already has completed",
+     "has completed already it"
+    ],
+    "answer": 1,
+    "explain": "Already ditaruh di antara has dan completed. Bedanya, already has completed salah urutan bantu, sedangkan has already completed pola present perfect baku."
+   },
+   {
+    "q": "I have not received the email ___.",
+    "options": [
+     "already",
+     "still",
+     "ever",
+     "yet"
+    ],
+    "answer": 3,
+    "explain": "Yet dipakai di akhir kalimat negatif present perfect. Bedanya, already untuk kalimat positif, sedangkan yet menunjukkan belum sampai sekarang."
+   },
+   {
+    "q": "She is ___ working on the report.",
+    "options": [
+     "yet",
+     "still",
+     "already finished",
+     "still is"
+    ],
+    "answer": 1,
+    "explain": "Still ditaruh sesudah is sebelum working. Bedanya, yet biasanya di akhir negatif atau tanya, sedangkan still menekankan kegiatan berlanjut."
+   },
+   {
+    "q": "The box is too heavy ___ carry alone.",
+    "options": [
+     "for carry",
+     "enough",
+     "to",
+     "so"
+    ],
+    "answer": 2,
+    "explain": "Too + kata sifat + to + kata kerja dasar. Bedanya, enough ditaruh sesudah kata sifat, sedangkan too heavy to carry berarti terlalu berat untuk dibawa."
+   },
+   {
+    "q": "He is strong ___ to lift the table.",
+    "options": [
+     "enough",
+     "too",
+     "very enough",
+     "so"
+    ],
+    "answer": 0,
+    "explain": "Enough ditaruh sesudah kata sifat strong. Bedanya, too strong to lift berarti terlalu kuat sehingga tidak bisa, sedangkan strong enough berarti cukup kuat."
+   },
+   {
+    "q": "We have ___ chairs for everyone.",
+    "options": [
+     "enough of",
+     "too many enough",
+     "chairs enough",
+     "enough"
+    ],
+    "answer": 3,
+    "explain": "Enough sebelum kata benda chairs. Bedanya, chairs enough salah posisi untuk makna cukup, sedangkan enough chairs pola yang benar."
+   },
+   {
+    "q": "She bought a ___ umbrella.",
+    "options": [
+     "red large beautiful",
+     "large red beautiful",
+     "beautiful red large",
+     "beautiful large red"
+    ],
+    "answer": 3,
+    "explain": "Urutan sifat: pendapat, ukuran, warna. Bedanya, red large beautiful membalik urutan, sedangkan beautiful large red mengikuti pendapat-ukuran-warna."
+   },
+   {
+    "q": "He lives in a ___ house.",
+    "options": [
+     "brick old small",
+     "old brick small",
+     "small brick old",
+     "small old brick"
+    ],
+    "answer": 3,
+    "explain": "Urutan sifat: ukuran, usia, bahan. Bedanya, brick harus dekat kata benda, sedangkan small old brick menaruh bahan paling dekat house."
+   },
+   {
+    "q": "It was a ___ performance.",
+    "options": [
+     "musical long wonderful",
+     "long wonderful musical",
+     "wonderful long musical",
+     "wonderful musical long"
+    ],
+    "answer": 2,
+    "explain": "Urutan sifat: pendapat, panjang, jenis. Bedanya, musical dekat performance, sedangkan wonderful long musical mengikuti urutan baku."
+   },
+   {
+    "q": "She gave ___ a helpful suggestion.",
+    "options": [
+     "me",
+     "to me it",
+     "me to",
+     "suggestion me"
+    ],
+    "answer": 0,
+    "explain": "Pola give + penerima + benda: gave me a suggestion. Bedanya, gave to me a suggestion salah, sedangkan penerima langsung sesudah kata kerja."
+   },
+   {
+    "q": "He sent the package ___ his sister.",
+    "options": [
+     "his sister it",
+     "to",
+     "for to",
+     "sister to"
+    ],
+    "answer": 1,
+    "explain": "Bila benda disebut dulu, penerima memakai to: sent the package to his sister. Bedanya, sent his sister the package juga benar, tetapi urutan benda dulu wajib memakai to."
+   },
+   {
+    "q": "Please turn ___ off before leaving.",
+    "options": [
+     "off it",
+     "it",
+     "it off it",
+     "them off it"
+    ],
+    "answer": 1,
+    "explain": "Kata ganti objek it ditaruh di antara turn dan off. Bedanya, turn off it salah, sedangkan phrasal verb memisah bila objeknya kata ganti."
+   },
+   {
+    "q": "She picked ___ up from the floor.",
+    "options": [
+     "up them",
+     "them up them",
+     "it up them",
+     "them"
+    ],
+    "answer": 3,
+    "explain": "Them sebagai kata ganti ditaruh sebelum up. Bedanya, picked up them salah, sedangkan picked them up pola phrasal verb dengan kata ganti."
+   },
+   {
+    "q": "Only ___ passed the final exam.",
+    "options": [
+     "students three",
+     "three student",
+     "passed three",
+     "three students"
+    ],
+    "answer": 3,
+    "explain": "Only menekankan jumlah three students sebelum kata kerja. Bedanya, students three membalik jumlah, sedangkan only three students membatasi yang lulus."
+   },
+   {
+    "q": "Even ___ can solve this problem.",
+    "options": [
+     "a child",
+     "child a",
+     "can a child",
+     "a child can solve it"
+    ],
+    "answer": 0,
+    "explain": "Even menekankan a child sebelum kata kerja. Bedanya, even can a child membalik subjek, sedangkan even a child menunjukkan siapa pun bisa."
+   },
+   {
+    "q": "He speaks English ___ at work.",
+    "options": [
+     "fluently",
+     "fluent",
+     "fluently speaks",
+     "speaks fluently English"
+    ],
+    "answer": 0,
+    "explain": "Kata keterangan cara fluently sesudah objek English. Bedanya, fluent kata sifat, sedangkan fluently menjelaskan cara berbicara."
+   },
+   {
+    "q": "She drove ___ to the airport.",
+    "options": [
+     "careful",
+     "carefully drove",
+     "carefully",
+     "drove carefully car"
+    ],
+    "answer": 2,
+    "explain": "Carefully sesudah kata kerja drove sebelum tujuan. Bedanya, careful kata sifat, sedangkan carefully menjelaskan cara mengemudi."
+   },
+   {
+    "q": "They arrived ___ yesterday.",
+    "options": [
+     "yesterday at the station early",
+     "at yesterday the station",
+     "at the station",
+     "the station at"
+    ],
+    "answer": 2,
+    "explain": "Urutan keterangan: tempat sebelum waktu, at the station yesterday. Bedanya, yesterday at the station kurang baku dalam urutan netral, sedangkan tempat mendahului waktu."
+   },
+   {
+    "q": "He walked ___ last night.",
+    "options": [
+     "home quietly",
+     "quietly home",
+     "home quiet",
+     "quiet home"
+    ],
+    "answer": 0,
+    "explain": "Urutan cara dan tempat dapat home quietly dalam pola ini, tetapi pilihan baku adalah walked home quietly. Bedanya, quietly home membalik tujuan, sedangkan home adalah tujuan sebelum cara."
+   },
+   {
+    "q": "She put the book ___ the table.",
+    "options": [
+     "on",
+     "on to table",
+     "table on",
+     "onto table it"
+    ],
+    "answer": 0,
+    "explain": "Put + benda + on + tempat. Bedanya, put the book table on salah, sedangkan on the table menunjukkan posisi akhir."
+   },
+   {
+    "q": "Both ___ attended the workshop.",
+    "options": [
+     "teachers",
+     "teacher",
+     "of teachers",
+     "teachers both"
+    ],
+    "answer": 0,
+    "explain": "Both sebelum kata benda jamak teachers. Bedanya, both teacher tunggal salah, sedangkan both teachers berarti kedua guru."
+   },
+   {
+    "q": "Neither answer ___ correct.",
+    "options": [
+     "are",
+     "were",
+     "is",
+     "be"
+    ],
+    "answer": 2,
+    "explain": "Neither answer tunggal memakai is. Bedanya, are untuk jamak, sedangkan neither membuat subjek tunggal."
+   },
+   {
+    "q": "Either the manager or the assistants ___ responsible.",
+    "options": [
+     "is",
+     "was yesterday",
+     "are",
+     "be"
+    ],
+    "answer": 2,
+    "explain": "Subjek terdekat assistants jamak sehingga are. Bedanya, is cocok bila subjek terdekat tunggal, sedangkan either-or mengikuti subjek terdekat."
+   },
+   {
+    "q": "Not only ___ she sing, but she also dances.",
+    "options": [
+     "she can",
+     "does can",
+     "can",
+     "can she sing it"
+    ],
+    "answer": 2,
+    "explain": "Not only di awal memicu inversi can she. Bedanya, she can urutan biasa, sedangkan not only menuntut kata bantu sebelum subjek."
+   },
+   {
+    "q": "Rarely ___ he arrive late.",
+    "options": [
+     "he does",
+     "is",
+     "did yesterday",
+     "does"
+    ],
+    "answer": 3,
+    "explain": "Rarely di awal memicu inversi does he arrive. Bedanya, he does urutan pernyataan, sedangkan rarely negatif memicu pembalikan."
+   },
+   {
+    "q": "So tired ___ that she went to bed early.",
+    "options": [
+     "was she",
+     "she was",
+     "she is tired",
+     "was tired she"
+    ],
+    "answer": 0,
+    "explain": "So tired di awal memicu was she. Bedanya, she was urutan biasa, sedangkan pola so ... that dengan penekanan awal dibalik."
+   },
+   {
+    "q": "Such a difficult question ___ that nobody answered.",
+    "options": [
+     "it was",
+     "was question it",
+     "was it",
+     "it difficult was"
+    ],
+    "answer": 2,
+    "explain": "Such ... that dengan penekanan memicu was it. Bedanya, it was urutan biasa, sedangkan such di awal membalik be dan subjek."
+   },
+   {
+    "q": "She asked me ___ I needed help.",
+    "options": [
+     "whether",
+     "that whether",
+     "if or not I",
+     "whether or"
+    ],
+    "answer": 0,
+    "explain": "Whether memperkenalkan pertanyaan tidak langsung ya-tidak. Bedanya, that untuk pernyataan, sedangkan whether menunjukkan pilihan ya atau tidak."
+   },
+   {
+    "q": "I know the reason ___ he resigned.",
+    "options": [
+     "because why",
+     "which reason",
+     "why",
+     "what"
+    ],
+    "answer": 2,
+    "explain": "Reason why adalah pasangan tetap. Bedanya, reason because salah, sedangkan why menjelaskan alasan sesudah reason."
+   },
+   {
+    "q": "The man ___ called you is my uncle.",
+    "options": [
+     "who",
+     "which man",
+     "whom called",
+     "what"
+    ],
+    "answer": 0,
+    "explain": "Who sebagai subjek klausa relatif untuk orang. Bedanya, whom sebagai objek, sedangkan who called menunjukkan pelaku."
+   },
+   {
+    "q": "This is the place ___ we first met.",
+    "options": [
+     "which place",
+     "when place",
+     "what",
+     "where"
+    ],
+    "answer": 3,
+    "explain": "Where untuk tempat dalam klausa relatif. Bedanya, when untuk waktu, sedangkan place menuntut where."
+   },
+   {
+    "q": "He studied hard ___ he could pass.",
+    "options": [
+     "so that",
+     "to that",
+     "in order",
+     "because of"
+    ],
+    "answer": 0,
+    "explain": "So that diikuti klausa tujuan he could pass. Bedanya, in order to diikuti kata kerja dasar, sedangkan so that diikuti subjek dan modal."
+   },
+   {
+    "q": "She left early ___ avoid traffic.",
+    "options": [
+     "so that",
+     "to",
+     "for avoid",
+     "in order that"
+    ],
+    "answer": 1,
+    "explain": "To + kata kerja dasar menyatakan tujuan. Bedanya, so that butuh klausa lengkap, sedangkan to avoid ringkas dan tepat."
+   },
+   {
+    "q": "Despite ___ tired, he finished the work.",
+    "options": [
+     "he was",
+     "being",
+     "of being",
+     "be"
+    ],
+    "answer": 1,
+    "explain": "Despite diikuti gerund being tired. Bedanya, although diikuti klausa he was tired, sedangkan despite tidak diikuti klausa subjek-kata kerja."
+   },
+   {
+    "q": "Although ___ tired, he finished the work.",
+    "options": [
+     "being",
+     "he was",
+     "despite",
+     "of"
+    ],
+    "answer": 1,
+    "explain": "Although diikuti klausa he was tired. Bedanya, despite being tired juga benar, tetapi although menuntut subjek dan kata kerja."
+   },
+   {
+    "q": "The results were better ___ we expected.",
+    "options": [
+     "then",
+     "than",
+     "from",
+     "as"
+    ],
+    "answer": 1,
+    "explain": "Comparative better diikuti than. Bedanya, then berarti kemudian, sedangkan than membandingkan dua hal."
+   },
+   {
+    "q": "She is as tall ___ her brother.",
+    "options": [
+     "than",
+     "like as",
+     "as",
+     "from"
+    ],
+    "answer": 2,
+    "explain": "Pola as + sifat + as. Bedanya, than untuk comparative taller, sedangkan as tall as menunjukkan kesamaan."
+   },
+   {
+    "q": "He is interested ___ learning photography.",
+    "options": [
+     "on",
+     "at learning",
+     "for",
+     "in"
+    ],
+    "answer": 3,
+    "explain": "Interested in adalah pasangan tetap. Bedanya, interested on salah, sedangkan in diikuti gerund learning."
+   },
+   {
+    "q": "She is good ___ solving problems.",
+    "options": [
+     "in solving at",
+     "at",
+     "with at",
+     "for at"
+    ],
+    "answer": 1,
+    "explain": "Good at berarti pandai dalam. Bedanya, good in kurang tepat untuk keterampilan, sedangkan at diikuti gerund."
+   },
+   {
+    "q": "They arrived ___ the airport at noon.",
+    "options": [
+     "in airport at",
+     "at",
+     "to airport",
+     "on"
+    ],
+    "answer": 1,
+    "explain": "Arrive at untuk tempat titik seperti airport. Bedanya, arrive in untuk kota atau negara, sedangkan at untuk lokasi spesifik."
+   },
+   {
+    "q": "He has lived here ___ 2020.",
+    "options": [
+     "for",
+     "from since",
+     "since",
+     "until since"
+    ],
+    "answer": 2,
+    "explain": "Since diikuti titik waktu 2020. Bedanya, for diikuti durasi seperti five years, sedangkan since menandai awal."
+   },
+   {
+    "q": "She has worked here ___ five years.",
+    "options": [
+     "since",
+     "during for",
+     "for",
+     "from"
+    ],
+    "answer": 2,
+    "explain": "For diikuti durasi five years. Bedanya, since diikuti titik awal, sedangkan for mengukur lama."
+   },
+   {
+    "q": "The teacher made the students ___ quietly.",
+    "options": [
+     "sit",
+     "to sit",
+     "sitting",
+     "sat"
+    ],
+    "answer": 0,
+    "explain": "Make + objek + kata kerja dasar sit. Bedanya, make to sit salah, sedangkan causative make tanpa to."
+   },
+   {
+    "q": "She let her son ___ with his friends.",
+    "options": [
+     "to play",
+     "playing",
+     "play",
+     "played"
+    ],
+    "answer": 2,
+    "explain": "Let + objek + kata kerja dasar play. Bedanya, allow memakai to play, sedangkan let tanpa to."
+   },
+   {
+    "q": "He helped me ___ the heavy box.",
+    "options": [
+     "carrying it carry",
+     "carried",
+     "to carrying",
+     "carry"
+    ],
+    "answer": 3,
+    "explain": "Help + objek + kata kerja dasar carry. Bedanya, helped me carrying salah pola, sedangkan help me carry baku."
+   },
+   {
+    "q": "I saw him ___ the street.",
+    "options": [
+     "to cross",
+     "cross",
+     "crossed",
+     "crossing it cross"
+    ],
+    "answer": 1,
+    "explain": "See + objek + kata kerja dasar untuk kejadian utuh. Bedanya, saw him crossing menekankan proses, sedangkan cross menunjukkan seluruh tindakan terlihat."
+   },
+   {
+    "q": "She wants ___ a doctor.",
+    "options": [
+     "become",
+     "becoming",
+     "becomes",
+     "to become"
+    ],
+    "answer": 3,
+    "explain": "Want diikuti to + kata kerja dasar. Bedanya, want become salah, sedangkan to become menyatakan keinginan masa depan."
+   },
+   {
+    "q": "They decided ___ the meeting.",
+    "options": [
+     "postpone",
+     "to postpone",
+     "postponing",
+     "postponed"
+    ],
+    "answer": 1,
+    "explain": "Decide diikuti to infinitive. Bedanya, decide postponing salah, sedangkan to postpone menunjukkan keputusan tindakan."
+   },
+   {
+    "q": "She ___ arrives on time for the morning class.",
+    "options": [
+     "always",
+     "is always arrives",
+     "always is",
+     "arrives always"
+    ],
+    "answer": 0,
+    "explain": "Always diletakkan sebelum kata kerja utama arrives. Is always hanya benar bila sesudahnya kata sifat, bukan kata kerja."
+   },
+   {
+    "q": "They ___ take the bus to campus on weekdays.",
+    "options": [
+     "usually",
+     "take usually",
+     "are usually take",
+     "usually are"
+    ],
+    "answer": 0,
+    "explain": "Usually sebelum kata kerja utama take. Are usually take salah karena are tidak diikuti kata kerja dasar begitu."
+   },
+   {
+    "q": "He ___ forgets to lock the door at night.",
+    "options": [
+     "seldom",
+     "is seldom forgets",
+     "seldom is",
+     "forgets seldom"
+    ],
+    "answer": 0,
+    "explain": "Seldom adalah kata keterangan frekuensi dan diletakkan sebelum forgets. Is seldom forgets mencampur be dan kata kerja utama."
+   },
+   {
+    "q": "We have ___ submitted the application online.",
+    "options": [
+     "already",
+     "submitted already it",
+     "already have",
+     "have already submitted it online already"
+    ],
+    "answer": 0,
+    "explain": "Already diletakkan di antara have dan participle submitted. Urutan have already submitted adalah pola present perfect yang baku."
+   },
+   {
+    "q": "She has not replied to my message ___.",
+    "options": [
+     "yet",
+     "still replied",
+     "ever yet",
+     "already"
+    ],
+    "answer": 0,
+    "explain": "Yet dipakai di akhir kalimat negatif present perfect. Already umumnya untuk kalimat positif atau pertanyaan penawaran."
+   },
+   {
+    "q": "The soup is ___ hot to eat right now.",
+    "options": [
+     "too",
+     "very enough",
+     "so hot enough",
+     "enough"
+    ],
+    "answer": 0,
+    "explain": "Pola too hot to eat berarti terlalu panas untuk dimakan. Enough diletakkan sesudah kata sifat, misalnya hot enough."
+   },
+   {
+    "q": "He is tall ___ to reach the top shelf.",
+    "options": [
+     "enough",
+     "very",
+     "so tall enough",
+     "too"
+    ],
+    "answer": 0,
+    "explain": "Enough sesudah kata sifat tall membentuk tall enough to reach. Too tall to reach berarti terlalu tinggi sehingga tidak bisa, berlawanan makna."
+   },
+   {
+    "q": "We do not have ___ time to finish today.",
+    "options": [
+     "enough",
+     "too time",
+     "enough of",
+     "time enough"
+    ],
+    "answer": 0,
+    "explain": "Enough sebelum kata benda time berarti cukup waktu. Time enough adalah urutan yang tidak baku dalam pola ini."
+   },
+   {
+    "q": "She bought a ___ scarf at the market.",
+    "options": [
+     "beautiful red silk",
+     "red beautiful silk",
+     "beautiful silk red",
+     "silk red beautiful"
+    ],
+    "answer": 0,
+    "explain": "Urutan kata sifatnya pendapat, warna, lalu bahan: beautiful red silk. Bahan silk paling dekat dengan kata benda scarf."
+   },
+   {
+    "q": "He drives a ___ car to work every day.",
+    "options": [
+     "new silver German",
+     "silver new German",
+     "new German silver",
+     "German silver new"
+    ],
+    "answer": 0,
+    "explain": "Urutannya umur, warna, asal: new silver German. Asal German paling dekat dengan car."
+   },
+   {
+    "q": "It was a ___ morning in the mountains.",
+    "options": [
+     "beautiful clear cold",
+     "clear cold beautiful",
+     "beautiful cold clear",
+     "cold clear beautiful"
+    ],
+    "answer": 0,
+    "explain": "Pendapat beautiful mendahului keadaan clear dan suhu cold. Urutan ini terdengar paling alami dalam bahasa Inggris."
+   },
+   {
+    "q": "She wore a ___ jacket to the ceremony.",
+    "options": [
+     "elegant formal black",
+     "formal black elegant",
+     "elegant black formal",
+     "black formal elegant"
+    ],
+    "answer": 0,
+    "explain": "Pendapat elegant, lalu jenis formal, lalu warna black. Warna biasanya lebih dekat ke kata benda daripada pendapat."
+   },
+   {
+    "q": "Please give ___ the documents before noon.",
+    "options": [
+     "me",
+     "them me",
+     "me to",
+     "to me them"
+    ],
+    "answer": 0,
+    "explain": "Pola give me the documents memakai objek tidak langsung me sebelum objek langsung. Give them me membalik urutan itu."
+   },
+   {
+    "q": "He sent the letter ___ his parents yesterday.",
+    "options": [
+     "his parents it",
+     "to",
+     "for to",
+     "parents to"
+    ],
+    "answer": 1,
+    "explain": "Bila objek langsung disebut dulu, penerima memakai to: sent the letter to his parents. Tanpa to urutannya harus sent his parents the letter."
+   },
+   {
+    "q": "Turn ___ off when you leave the room.",
+    "options": [
+     "off it",
+     "it",
+     "it off it",
+     "off them it"
+    ],
+    "answer": 1,
+    "explain": "Kata ganti objek pada phrasal verb diletakkan di tengah: turn it off. Turn off it tidak baku untuk kata ganti."
+   },
+   {
+    "q": "She put ___ on the shelf carefully.",
+    "options": [
+     "on them",
+     "them",
+     "them on them",
+     "on it them"
+    ],
+    "answer": 1,
+    "explain": "Them adalah objek put dan diletakkan sebelum frasa tempat on the shelf. Urutan put on them mengubah makna menjadi memakai pakaian."
+   },
+   {
+    "q": "Only ___ students attended the extra session.",
+    "options": [
+     "six only students",
+     "six",
+     "attended six only",
+     "students six"
+    ],
+    "answer": 1,
+    "explain": "Only menekankan jumlah six sebelum students. Six only students menempatkan only di posisi yang salah."
+   },
+   {
+    "q": "Even ___ finished the exercise quickly.",
+    "options": [
+     "the beginners even",
+     "the beginners",
+     "beginners even",
+     "even beginners finished it"
+    ],
+    "answer": 1,
+    "explain": "Even diletakkan sebelum subjek yang ditekankan, yaitu the beginners. Even sesudah subjek mengubah fokus kalimat."
+   },
+   {
+    "q": "He explained the problem ___ to the class.",
+    "options": [
+     "clear",
+     "clearly",
+     "clearly explained it",
+     "explained clearly it"
+    ],
+    "answer": 1,
+    "explain": "Clearly adalah kata keterangan yang menerangkan explained. Clear adalah kata sifat dan tidak menerangkan kata kerja."
+   },
+   {
+    "q": "She sang ___ during the school concert.",
+    "options": [
+     "beautiful",
+     "beautifully",
+     "beauty",
+     "beautifully sang it"
+    ],
+    "answer": 1,
+    "explain": "Beautifully menerangkan cara bernyanyi. Beautiful menerangkan kata benda, bukan kata kerja sang."
+   },
+   {
+    "q": "They waited ___ at the station yesterday.",
+    "options": [
+     "patient",
+     "patiently",
+     "patience",
+     "patiently waited it"
+    ],
+    "answer": 1,
+    "explain": "Patiently adalah kata keterangan cara untuk waited. Patient adalah kata sifat untuk orang atau benda."
+   },
+   {
+    "q": "He walked ___ after the long meeting.",
+    "options": [
+     "slow home",
+     "home slowly",
+     "slowly home",
+     "home slow"
+    ],
+    "answer": 1,
+    "explain": "Arah home mendahului cara slowly dalam urutan keterangan. Slowly home terdengar tidak alami."
+   },
+   {
+    "q": "She put the keys ___ the drawer.",
+    "options": [
+     "into drawer it",
+     "in",
+     "in to drawer",
+     "drawer in"
+    ],
+    "answer": 1,
+    "explain": "In menunjukkan posisi di dalam drawer. Into menekankan gerakan masuk dan tetap butuh the, tetapi opsi lain tidak lengkap."
+   },
+   {
+    "q": "Both ___ passed the entrance test.",
+    "options": [
+     "student",
+     "students",
+     "of student",
+     "students both"
+    ],
+    "answer": 1,
+    "explain": "Both diikuti kata benda jamak students. Both of harus diikuti the students, bukan student tunggal."
+   },
+   {
+    "q": "Neither of the two explanations ___ fully correct.",
+    "options": [
+     "were",
+     "is",
+     "be",
+     "are"
+    ],
+    "answer": 1,
+    "explain": "Neither of diperlakukan tunggal dalam bahasa baku, jadi is correct. Are dipakai untuk subjek jamak."
+   },
+   {
+    "q": "Either the teacher or the students ___ in the hall.",
+    "options": [
+     "is",
+     "was",
+     "are",
+     "be"
+    ],
+    "answer": 2,
+    "explain": "Pada either or kata kerja mengikuti subjek terdekat, yaitu students yang jamak, jadi are. Is akan cocok bila subjek terdekat tunggal."
+   },
+   {
+    "q": "Not only ___ he speak French, but he also writes it.",
+    "options": [
+     "do",
+     "is speak",
+     "does",
+     "he does"
+    ],
+    "answer": 2,
+    "explain": "Not only di awal kalimat memicu inversi does he speak. Urutan he does tanpa inversi salah sesudah not only."
+   },
+   {
+    "q": "Rarely ___ she make mistakes in her reports.",
+    "options": [
+     "is make",
+     "she does",
+     "does",
+     "did yesterday"
+    ],
+    "answer": 2,
+    "explain": "Rarely di awal memicu inversi does she make. Polanya sama seperti pertanyaan, tetapi maknanya pernyataan."
+   },
+   {
+    "q": "So difficult ___ the exam that many students failed.",
+    "options": [
+     "was difficult exam",
+     "the exam was",
+     "was the exam",
+     "exam was it"
+    ],
+    "answer": 2,
+    "explain": "So difficult di awal memicu inversi was the exam. Urutan biasa the exam was tidak dipakai sesudah so di awal."
+   },
+   {
+    "q": "Such a long journey ___ that we slept all day.",
+    "options": [
+     "was journey it",
+     "it was",
+     "was it",
+     "journey was it"
+    ],
+    "answer": 2,
+    "explain": "Such a long journey di awal diikuti inversi was it. Ini pola such ... that untuk akibat."
+   },
+   {
+    "q": "She asked me ___ I wanted tea or coffee.",
+    "options": [
+     "if or not I",
+     "whether or",
+     "whether",
+     "that whether"
+    ],
+    "answer": 2,
+    "explain": "Whether cocok untuk pilihan tea or coffee dalam pertanyaan tidak langsung. If or not harus diletakkan di akhir klausa bila dipakai."
+   },
+   {
+    "q": "I know the city ___ she was born.",
+    "options": [
+     "which city",
+     "when",
+     "where",
+     "what"
+    ],
+    "answer": 2,
+    "explain": "Where merujuk tempat city dan menjadi keterangan dalam klausa relatif. Which city akan mengulang kata benda secara tidak perlu."
+   },
+   {
+    "q": "The student ___ won the scholarship is my cousin.",
+    "options": [
+     "which student",
+     "what",
+     "who",
+     "whom won"
+    ],
+    "answer": 2,
+    "explain": "Who untuk orang sebagai subjek won. Whom dipakai sebagai objek, bukan subjek."
+   },
+   {
+    "q": "This is the reason ___ I called you.",
+    "options": [
+     "what",
+     "because why",
+     "why",
+     "which reason"
+    ],
+    "answer": 2,
+    "explain": "Why sesudah reason membentuk klausa alasan. Because why menggandakan penanda sebab."
+   },
+   {
+    "q": "He saved money ___ buy a new laptop.",
+    "options": [
+     "in order that",
+     "so that",
+     "to",
+     "for buy"
+    ],
+    "answer": 2,
+    "explain": "To buy menyatakan tujuan dengan subjek yang sama. So that harus diikuti klausa lengkap dengan subjek dan kata kerja."
+   },
+   {
+    "q": "She studied hard ___ she could pass the test.",
+    "options": [
+     "in order",
+     "to",
+     "so that",
+     "for pass"
+    ],
+    "answer": 2,
+    "explain": "So that diikuti klausa she could pass untuk menyatakan tujuan. To saja harus diikuti kata kerja dasar."
+   },
+   {
+    "q": "Despite ___ ill, she attended the seminar.",
+    "options": [
+     "be",
+     "she was",
+     "being",
+     "of being"
+    ],
+    "answer": 2,
+    "explain": "Despite diikuti frasa benda atau ing, jadi being ill. Despite she was salah karena despite bukan kata penghubung klausa."
+   },
+   {
+    "q": "Although ___ ill, she attended the seminar.",
+    "options": [
+     "despite",
+     "of",
+     "being",
+     "she was"
+    ],
+    "answer": 3,
+    "explain": "Although diikuti klausa lengkap she was ill. Being saja tidak cukup sesudah although dalam pola ini."
+   },
+   {
+    "q": "The new route is faster ___ the old one.",
+    "options": [
+     "from",
+     "as",
+     "then",
+     "than"
+    ],
+    "answer": 3,
+    "explain": "Comparative faster selalu diikuti than untuk perbandingan. Then berarti kemudian, bukan pembanding."
+   },
+   {
+    "q": "She runs as fast ___ her brother.",
+    "options": [
+     "like as",
+     "from",
+     "than",
+     "as"
+    ],
+    "answer": 3,
+    "explain": "Pola as fast as menyatakan kesamaan. Than dipakai sesudah comparative, bukan sesudah as."
+   },
+   {
+    "q": "He is afraid ___ making mistakes in public.",
+    "options": [
+     "from making of",
+     "for",
+     "at afraid",
+     "of"
+    ],
+    "answer": 3,
+    "explain": "Afraid of adalah pasangan tetap sebelum gerund making. Afraid from tidak baku."
+   },
+   {
+    "q": "She is proud ___ her students' progress.",
+    "options": [
+     "with proud",
+     "at",
+     "for",
+     "of"
+    ],
+    "answer": 3,
+    "explain": "Proud of adalah kolokasi tetap untuk rasa bangga terhadap sesuatu. Proud for tidak dipakai dalam makna ini."
+   },
+   {
+    "q": "They arrived ___ the village before dark.",
+    "options": [
+     "at village to",
+     "on",
+     "to village",
+     "in"
+    ],
+    "answer": 3,
+    "explain": "In dipakai untuk wilayah seperti village atau city. At lebih untuk titik tertentu seperti station atau airport."
+   },
+   {
+    "q": "He has known her ___ childhood.",
+    "options": [
+     "from since",
+     "during since",
+     "for",
+     "since"
+    ],
+    "answer": 3,
+    "explain": "Since diikuti titik awal waktu childhood. For diikuti lama waktu, misalnya for ten years."
+   },
+   {
+    "q": "She has taught here ___ ten years.",
+    "options": [
+     "from",
+     "during for",
+     "since",
+     "for"
+    ],
+    "answer": 3,
+    "explain": "For diikuti durasi ten years. Since harus diikuti titik mulai, misalnya since 2016."
+   },
+   {
+    "q": "The coach made the players ___ extra laps.",
+    "options": [
+     "to run",
+     "running",
+     "ran",
+     "run"
+    ],
+    "answer": 3,
+    "explain": "Make dalam kalimat aktif diikuti objek dan kata kerja dasar run tanpa to. To run dipakai sesudah made dalam kalimat pasif."
+   },
+   {
+    "q": "Parents should let children ___ their own choices.",
+    "options": [
+     "making",
+     "made",
+     "to make",
+     "make"
+    ],
+    "answer": 3,
+    "explain": "Let diikuti objek dan kata kerja dasar make. To make tidak mengikuti let."
+   },
+   {
+    "q": "He helped us ___ the furniture upstairs.",
+    "options": [
+     "moved",
+     "to moving",
+     "moving it move",
+     "move"
+    ],
+    "answer": 3,
+    "explain": "Help bisa diikuti kata kerja dasar move. Moved adalah bentuk lampau dan tidak mengikuti helped us dalam pola ini."
+   },
+   {
+    "q": "I heard her ___ in the next room.",
+    "options": [
+     "to sing yesterday",
+     "sang",
+     "sings",
+     "sing"
+    ],
+    "answer": 3,
+    "explain": "Hear diikuti objek dan kata kerja dasar sing untuk kejadian utuh. Sang adalah bentuk lampau yang tidak cocok di posisi ini."
+   },
+   {
+    "q": "They want ___ the report by Friday.",
+    "options": [
+     "finishing",
+     "finished",
+     "finish",
+     "to finish"
+    ],
+    "answer": 3,
+    "explain": "Want diikuti to infinitive to finish untuk keinginan yang belum terjadi. Finishing tidak mengikuti want dalam pola ini."
+   }
+  ]
+ }
+}

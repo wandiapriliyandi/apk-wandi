@@ -1,0 +1,163 @@
+{
+  "id": "structure-wordforms",
+  "section": "Structure & Grammar",
+  "title": "Word Forms",
+  "subtitle": "Memilih bentuk kata benda, kerja, sifat, dan keterangan yang tepat",
+  "minutes": 15,
+  "lesson": {
+    "intro": "Satu akar kata bisa menjadi kata benda, kata kerja, kata sifat, atau kata keterangan. Soal word forms menuntut kamu melihat posisi kata dalam kalimat: sesudah kata sifat perlu kata benda, sebelum kata benda perlu kata sifat, dan untuk menjelaskan kata kerja perlu kata keterangan.",
+    "points": [
+      {
+        "h": "Sesudah kata sifat dan artikel: kata benda",
+        "body": "Pola a/an/the + kata sifat + kata benda sangat umum. Bila posisi kosong berada sesudah kata sifat, isinya hampir pasti kata benda.",
+        "example": "a significant improvement, the final decision."
+      },
+      {
+        "h": "Sebelum kata benda: kata sifat",
+        "body": "Kata yang menjelaskan kata benda adalah kata sifat. Akhiran -al, -ive, -ous, dan -ful sering menandai kata sifat, misalnya educational dan effective.",
+        "example": "an effective method, a careful analysis."
+      },
+      {
+        "h": "Menjelaskan kata kerja: kata keterangan",
+        "body": "Kata keterangan menjelaskan cara suatu tindakan dilakukan dan sering berakhiran -ly. Ia juga menjelaskan kata sifat, misalnya highly effective.",
+        "example": "She explained the topic clearly. The method is highly effective."
+      },
+      {
+        "h": "Sesudah kata kerja penghubung: kata sifat",
+        "body": "Setelah be, become, seem, dan feel, pelengkapnya adalah kata sifat, bukan kata keterangan. Ini pengecoh klasik dalam soal Structure.",
+        "example": "The result seems promising. He feels confident."
+      },
+      {
+        "h": "Akhiran penanda kelas kata",
+        "body": "Kata benda sering berakhiran -tion, -ness, -ity, dan -ment. Kata kerja sering berakhiran -ize, -ify, dan -en. Mengenali akhiran mempercepat pemilihan jawaban.",
+        "example": "decision, happiness, activity, development; organize, simplify, strengthen."
+      },
+      {
+        "h": "Kata sifat -ed dan -ing",
+        "body": "Kata sifat -ed menggambarkan perasaan orang, sedangkan -ing menggambarkan sifat benda atau situasi penyebab perasaan. Tertukar keduanya mengubah makna kalimat.",
+        "example": "The students were interested in the interesting lecture."
+      }
+    ],
+    "tips": [
+      "Lihat kata sebelum dan sesudah posisi kosong untuk menentukan kelas kata.",
+      "Sesudah seem, become, dan feel pakai kata sifat.",
+      "Perasaan orang memakai -ed, penyebab perasaan memakai -ing."
+    ]
+  },
+  "test": {
+    "kind": "mcq",
+    "instructions": "Pilih kata atau frasa yang melengkapi kalimat dengan benar.",
+    "questions": [
+      {
+        "q": "The committee made a ____ decision after a long discussion.",
+        "options": [
+          "finalize",
+          "finally",
+          "finality",
+          "final"
+        ],
+        "answer": 3,
+        "explain": "Sebelum kata benda decision perlu kata sifat final."
+      },
+      {
+        "q": "Her ____ to the project was greatly appreciated.",
+        "options": [
+          "contribute",
+          "contribution",
+          "contributive",
+          "contributor"
+        ],
+        "answer": 1,
+        "explain": "Sesudah her dan sebelum to perlu kata benda contribution."
+      },
+      {
+        "q": "The speaker explained the theory very ____.",
+        "options": [
+          "clear",
+          "clearness",
+          "clearly",
+          "clarity"
+        ],
+        "answer": 2,
+        "explain": "Menjelaskan kata kerja explained perlu kata keterangan clearly."
+      },
+      {
+        "q": "The new policy seems ____ for small businesses.",
+        "options": [
+          "beneficiary",
+          "beneficial",
+          "beneficially",
+          "benefit"
+        ],
+        "answer": 1,
+        "explain": "Sesudah seems pelengkapnya kata sifat beneficial."
+      },
+      {
+        "q": "Regular exercise can ____ your memory and concentration.",
+        "options": [
+          "strengthen",
+          "strength",
+          "strongly",
+          "strong"
+        ],
+        "answer": 0,
+        "explain": "Sesudah can perlu kata kerja dasar strengthen."
+      },
+      {
+        "q": "The students were ____ by the surprising results.",
+        "options": [
+          "surprisingly",
+          "surprise",
+          "surprised",
+          "surprising"
+        ],
+        "answer": 2,
+        "explain": "Perasaan orang memakai bentuk -ed: surprised."
+      },
+      {
+        "q": "It was an ____ lecture that kept everyone awake.",
+        "options": [
+          "interesting",
+          "interestedly",
+          "interested",
+          "interest"
+        ],
+        "answer": 0,
+        "explain": "Sifat benda penyebab perasaan memakai -ing: interesting."
+      },
+      {
+        "q": "The ____ of the new system took three months.",
+        "options": [
+          "developed",
+          "development",
+          "developing",
+          "develop"
+        ],
+        "answer": 1,
+        "explain": "Sesudah the dan sebelum of perlu kata benda development."
+      },
+      {
+        "q": "She gave a ____ answer to every question.",
+        "options": [
+          "confidently",
+          "confidence",
+          "confide",
+          "confident"
+        ],
+        "answer": 3,
+        "explain": "Sebelum kata benda answer perlu kata sifat confident."
+      },
+      {
+        "q": "The data were analyzed ____ to avoid errors.",
+        "options": [
+          "care",
+          "careful",
+          "carefully",
+          "carefulness"
+        ],
+        "answer": 2,
+        "explain": "Menjelaskan cara menganalisis perlu kata keterangan carefully."
+      }
+    ]
+  }
+}

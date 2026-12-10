@@ -1,0 +1,1724 @@
+{
+  "id": "dasar-passive",
+  "section": "Grammar Dasar",
+  "title": "Passive Voice",
+  "subtitle": "Kalimat pasif di berbagai tense",
+  "minutes": 25,
+  "lesson": {
+    "intro": "Passive voice menekankan penerima tindakan, bukan pelakunya. Polanya be + kata kerja bentuk ketiga, dan tense ditunjukkan oleh be.",
+    "points": [
+      {
+        "h": "Present passive",
+        "body": "Am/is/are + bentuk ketiga untuk kebiasaan dan fakta.",
+        "example": "Rice is grown in Java. (Padi ditanam di Jawa.)"
+      },
+      {
+        "h": "Past passive",
+        "body": "Was/were + bentuk ketiga untuk kejadian lampau.",
+        "example": "The bridge was built in 1990. (Jembatan dibangun pada 1990.)"
+      },
+      {
+        "h": "Future dan modal passive",
+        "body": "Will be atau modal + be + bentuk ketiga.",
+        "example": "The work will be finished tomorrow. (Pekerjaan akan diselesaikan besok.)"
+      },
+      {
+        "h": "Perfect passive",
+        "body": "Have/has/had been + bentuk ketiga.",
+        "example": "The room has been cleaned. (Ruangan sudah dibersihkan.)"
+      },
+      {
+        "h": "By + pelaku",
+        "body": "Pelaku disebut dengan by hanya bila penting atau mengejutkan.",
+        "example": "The novel was written by a young author. (Novel ditulis penulis muda.)"
+      }
+    ],
+    "tips": [
+      "Tense ada pada be, kata kerja utama selalu bentuk ketiga.",
+      "Objek kalimat aktif menjadi subjek kalimat pasif.",
+      "Jangan memakai be + bentuk kedua."
+    ],
+    "comparisons": [
+      {
+        "title": "Active vs passive",
+        "left": "Active: The cat chased the mouse. (pelaku ditekankan)",
+        "right": "Passive: The mouse was chased by the cat. (penerima ditekankan)",
+        "note": "Makna dasar sama, fokus berbeda. Pasif dipilih bila pelaku tidak penting atau tidak diketahui."
+      },
+      {
+        "title": "Is done vs was done",
+        "left": "The work is done every day. (kebiasaan sekarang)",
+        "right": "The work was done yesterday. (selesai lampau)",
+        "note": "Be menentukan waktu; done tidak berubah."
+      },
+      {
+        "title": "Has been done vs is being done",
+        "left": "It has been done. (sudah selesai)",
+        "right": "It is being done now. (sedang dikerjakan)",
+        "note": "Been menandai selesai; being menandai proses berlangsung."
+      },
+      {
+        "title": "Passive vs kata sifat",
+        "left": "The door was closed by the guard. (tindakan)",
+        "right": "The door was closed all day. (keadaan)",
+        "note": "Keduanya mirip; by + pelaku menegaskan tindakan pasif."
+      }
+    ]
+  },
+  "test": {
+    "kind": "mcq",
+    "instructions": "Pilih jawaban yang paling tepat. Soal bertingkat dari dasar ke lebih sulit.",
+    "questions": [
+      {
+        "q": "Rice ___ in many parts of Indonesia.",
+        "options": [
+          "is grown",
+          "grows by",
+          "is grow",
+          "grown"
+        ],
+        "answer": 0,
+        "explain": "Present passive: is grown. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "The letter ___ yesterday.",
+        "options": [
+          "is send",
+          "sent by",
+          "was sent",
+          "was send"
+        ],
+        "answer": 2,
+        "explain": "Past passive: was sent. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "English ___ in many countries.",
+        "options": [
+          "speaks",
+          "is spoken",
+          "is speak",
+          "spoken by"
+        ],
+        "answer": 1,
+        "explain": "Present passive: is spoken. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "The house ___ in 1980.",
+        "options": [
+          "was built",
+          "is build",
+          "was build",
+          "built by"
+        ],
+        "answer": 0,
+        "explain": "Past passive: was built. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "The work will ___ tomorrow.",
+        "options": [
+          "finished by",
+          "be finished",
+          "be finish",
+          "finishes"
+        ],
+        "answer": 1,
+        "explain": "Future passive: will be finished. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "The room has ___ cleaned.",
+        "options": [
+          "being yesterday",
+          "was",
+          "been",
+          "be"
+        ],
+        "answer": 2,
+        "explain": "Present perfect passive: has been cleaned. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "The car is ___ repaired now.",
+        "options": [
+          "been yesterday",
+          "being",
+          "be",
+          "was"
+        ],
+        "answer": 1,
+        "explain": "Sedang dikerjakan: is being repaired. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "The documents must ___ signed today.",
+        "options": [
+          "been",
+          "be",
+          "being",
+          "was"
+        ],
+        "answer": 1,
+        "explain": "Modal passive: must be signed. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "This song ___ by a famous singer.",
+        "options": [
+          "was written",
+          "was write",
+          "wrote",
+          "writes"
+        ],
+        "answer": 0,
+        "explain": "Past passive: was written. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "The windows ___ every week.",
+        "options": [
+          "are cleaned",
+          "was clean",
+          "is clean",
+          "clean by"
+        ],
+        "answer": 0,
+        "explain": "Windows jamak: are cleaned. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "The thief ___ by the police last night.",
+        "options": [
+          "caught",
+          "catches",
+          "was caught",
+          "was catch"
+        ],
+        "answer": 2,
+        "explain": "Past passive: was caught. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "Dinner ___ at seven every evening.",
+        "options": [
+          "served by",
+          "is serve",
+          "is served",
+          "serves"
+        ],
+        "answer": 2,
+        "explain": "Present passive: is served. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "The problem ___ already solved.",
+        "options": [
+          "have be",
+          "is solve",
+          "was solve",
+          "has been"
+        ],
+        "answer": 3,
+        "explain": "Sudah selesai: has been solved. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "The new school ___ next year.",
+        "options": [
+          "opened",
+          "opens yesterday",
+          "will be opened",
+          "will open by"
+        ],
+        "answer": 2,
+        "explain": "Future passive: will be opened. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "The cake ___ by my mother.",
+        "options": [
+          "makes",
+          "was made",
+          "made by herself yesterday",
+          "was make"
+        ],
+        "answer": 1,
+        "explain": "Past passive: was made. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "Mistakes ___ in the report.",
+        "options": [
+          "found by",
+          "was find",
+          "is find",
+          "were found"
+        ],
+        "answer": 3,
+        "explain": "Mistakes jamak lampau: were found. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "The road ___ repaired at the moment.",
+        "options": [
+          "is being",
+          "was be",
+          "be",
+          "has been yesterday"
+        ],
+        "answer": 0,
+        "explain": "Proses sekarang: is being repaired. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "The message can ___ sent by email.",
+        "options": [
+          "was",
+          "be",
+          "being",
+          "been"
+        ],
+        "answer": 1,
+        "explain": "Can be sent adalah modal passive. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "The old building ___ demolished last month.",
+        "options": [
+          "was",
+          "be",
+          "been",
+          "is"
+        ],
+        "answer": 0,
+        "explain": "Was demolished untuk lampau tunggal. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "These books ___ in the library.",
+        "options": [
+          "is keep",
+          "are kept",
+          "was keep",
+          "keeps"
+        ],
+        "answer": 1,
+        "explain": "Books jamak: are kept. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "The decision ___ announced tomorrow.",
+        "options": [
+          "is announce",
+          "was announce",
+          "announced by",
+          "will be"
+        ],
+        "answer": 3,
+        "explain": "Future passive: will be announced. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "The patient ___ to hospital yesterday.",
+        "options": [
+          "was taken",
+          "takes",
+          "took",
+          "was take"
+        ],
+        "answer": 0,
+        "explain": "Past passive: was taken. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "The homework must ___ done tonight.",
+        "options": [
+          "was",
+          "be",
+          "being",
+          "been"
+        ],
+        "answer": 1,
+        "explain": "Must be done. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "The bridge had ___ built before 2000.",
+        "options": [
+          "been",
+          "was",
+          "being",
+          "be"
+        ],
+        "answer": 0,
+        "explain": "Past perfect passive: had been built. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "The story ___ told many times.",
+        "options": [
+          "has been",
+          "was tell",
+          "have be",
+          "is tell"
+        ],
+        "answer": 0,
+        "explain": "Has been told. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "The goods ___ delivered every morning.",
+        "options": [
+          "are",
+          "was",
+          "be",
+          "is"
+        ],
+        "answer": 0,
+        "explain": "Goods jamak sekarang: are delivered. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "The meeting ___ cancelled because of rain.",
+        "options": [
+          "be",
+          "is cancel",
+          "was",
+          "been"
+        ],
+        "answer": 2,
+        "explain": "Was cancelled. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "The room should ___ cleaned before guests arrive.",
+        "options": [
+          "be",
+          "was",
+          "been",
+          "being"
+        ],
+        "answer": 0,
+        "explain": "Should be cleaned. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "The email ___ sent an hour ago.",
+        "options": [
+          "been",
+          "is send",
+          "was",
+          "be"
+        ],
+        "answer": 2,
+        "explain": "Was sent. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "The children ___ taken care of by their grandmother.",
+        "options": [
+          "are",
+          "be",
+          "is",
+          "was yesterday only"
+        ],
+        "answer": 0,
+        "explain": "Children jamak: are taken care of. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "The law ___ passed in 2020.",
+        "options": [
+          "been",
+          "was",
+          "is pass",
+          "be"
+        ],
+        "answer": 1,
+        "explain": "Was passed. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "The results ___ announced next week.",
+        "options": [
+          "was announce",
+          "will be",
+          "is announce",
+          "announced by"
+        ],
+        "answer": 1,
+        "explain": "Will be announced. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "The floor ___ mopped every day.",
+        "options": [
+          "is",
+          "are",
+          "were",
+          "be"
+        ],
+        "answer": 0,
+        "explain": "Floor tunggal: is mopped. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "The prisoners ___ released yesterday.",
+        "options": [
+          "is",
+          "was",
+          "be",
+          "were"
+        ],
+        "answer": 3,
+        "explain": "Prisoners jamak lampau: were released. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "The work is ___ done by the team now.",
+        "options": [
+          "was",
+          "being",
+          "been",
+          "be"
+        ],
+        "answer": 1,
+        "explain": "Is being done. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "The report has ___ written.",
+        "options": [
+          "being",
+          "was",
+          "be",
+          "been"
+        ],
+        "answer": 3,
+        "explain": "Has been written. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "The invitation ___ sent to all parents.",
+        "options": [
+          "was",
+          "be",
+          "are",
+          "were"
+        ],
+        "answer": 0,
+        "explain": "Invitation tunggal lampau: was sent. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "The rules must ___ obeyed.",
+        "options": [
+          "being",
+          "was",
+          "been",
+          "be"
+        ],
+        "answer": 3,
+        "explain": "Must be obeyed. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "The picture ___ painted by a child.",
+        "options": [
+          "are",
+          "be",
+          "was",
+          "were"
+        ],
+        "answer": 2,
+        "explain": "Picture tunggal: was painted. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "The streets ___ cleaned every night.",
+        "options": [
+          "was",
+          "are",
+          "be",
+          "is"
+        ],
+        "answer": 1,
+        "explain": "Streets jamak: are cleaned. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "The machine ___ repaired yesterday.",
+        "options": [
+          "are",
+          "was",
+          "were",
+          "be"
+        ],
+        "answer": 1,
+        "explain": "Machine tunggal lampau: was repaired. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "The secret should not ___ told.",
+        "options": [
+          "be",
+          "being",
+          "been",
+          "was"
+        ],
+        "answer": 0,
+        "explain": "Should not be told. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "The tickets ___ sold out quickly.",
+        "options": [
+          "was",
+          "were",
+          "is",
+          "be"
+        ],
+        "answer": 1,
+        "explain": "Tickets jamak lampau: were sold. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "The problem is ___ discussed now.",
+        "options": [
+          "be",
+          "was",
+          "been",
+          "being"
+        ],
+        "answer": 3,
+        "explain": "Is being discussed. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "The house had ___ sold before we came.",
+        "options": [
+          "was",
+          "been",
+          "be",
+          "being"
+        ],
+        "answer": 1,
+        "explain": "Had been sold. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "The song ___ sung at the ceremony.",
+        "options": [
+          "was",
+          "are",
+          "be",
+          "were"
+        ],
+        "answer": 0,
+        "explain": "Song tunggal: was sung. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "The answers ___ checked by the teacher.",
+        "options": [
+          "are",
+          "was yesterday only",
+          "be",
+          "is"
+        ],
+        "answer": 0,
+        "explain": "Answers jamak: are checked. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "The project will ___ completed on time.",
+        "options": [
+          "be",
+          "was",
+          "being",
+          "been"
+        ],
+        "answer": 0,
+        "explain": "Will be completed. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "The letter has ___ received.",
+        "options": [
+          "being",
+          "been",
+          "be",
+          "was"
+        ],
+        "answer": 1,
+        "explain": "Has been received. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "The window ___ broken by the ball.",
+        "options": [
+          "be",
+          "were",
+          "are",
+          "was"
+        ],
+        "answer": 3,
+        "explain": "Window tunggal: was broken. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+      },
+      {
+        "q": "The new library ___ by the mayor next Monday.",
+        "options": [
+          "will be opened",
+          "is opening",
+          "opens",
+          "will open"
+        ],
+        "answer": 0,
+        "explain": "Subjek library menerima tindakan dibuka, jadi perlu pasif. Next Monday menunjukkan masa depan sehingga polanya will be + past participle, bukan will open yang aktif."
+      },
+      {
+        "q": "All the tickets ___ before the concert started.",
+        "options": [
+          "have sold",
+          "had been sold",
+          "had sold",
+          "were selling"
+        ],
+        "answer": 1,
+        "explain": "Tiket terjual sebelum peristiwa lampau lain, jadi past perfect passive: had been + past participle. Had sold adalah aktif dan menuntut subjek yang menjual."
+      },
+      {
+        "q": "The report ___ by two editors at the moment.",
+        "options": [
+          "has checked",
+          "checks",
+          "is being checked",
+          "is checking"
+        ],
+        "answer": 2,
+        "explain": "At the moment menandai proses yang sedang berlangsung dan report menerima tindakan. Karena itu dipakai is being + past participle, bukan is checking yang aktif."
+      },
+      {
+        "q": "She had her hair ___ at a salon yesterday.",
+        "options": [
+          "to cut",
+          "cutting",
+          "cuts",
+          "cut"
+        ],
+        "answer": 3,
+        "explain": "Pola causative have something done memakai past participle setelah objek. Cut di sini bentuk ketiga, sedangkan cutting akan berarti rambut itu sendiri yang memotong."
+      },
+      {
+        "q": "The students were made ___ in the hall.",
+        "options": [
+          "to wait",
+          "wait",
+          "waited",
+          "waiting"
+        ],
+        "answer": 0,
+        "explain": "Make dalam kalimat aktif diikuti bare infinitive, tetapi dalam pasif berubah menjadi to infinitive. Karena itu were made to wait benar, bukan were made wait."
+      },
+      {
+        "q": "It is said that the singer ___ in a small village.",
+        "options": [
+          "has born",
+          "was born",
+          "born",
+          "is bear"
+        ],
+        "answer": 1,
+        "explain": "Born selalu dipakai dalam bentuk pasif was/were born untuk kelahiran. Born saja tanpa be tidak lengkap, dan has born bukan bentuk yang benar."
+      },
+      {
+        "q": "The medicine must ___ in a cool place.",
+        "options": [
+          "kept",
+          "be keeping",
+          "be kept",
+          "keep"
+        ],
+        "answer": 2,
+        "explain": "Setelah modal must, pasif memakai be + past participle. Must keep berarti obat yang menyimpan sesuatu, padahal obatlah yang disimpan."
+      },
+      {
+        "q": "He got ___ for driving too fast.",
+        "options": [
+          "fine",
+          "fining",
+          "to fine",
+          "fined"
+        ],
+        "answer": 3,
+        "explain": "Get + past participle adalah pasif informal yang berarti dikenai tindakan. He got fined berarti ia didenda, sedangkan got fine tidak membentuk pola itu."
+      },
+      {
+        "q": "The thief is believed ___ the country.",
+        "options": [
+          "to have left",
+          "to leave yesterday",
+          "left",
+          "leaving"
+        ],
+        "answer": 0,
+        "explain": "Pola reporting passive: be believed + to have + past participle untuk kejadian yang sudah lewat. To leave tanpa have akan terdengar seperti kejadian sekarang atau mendatang."
+      },
+      {
+        "q": "A new bridge ___ across the river since January.",
+        "options": [
+          "has built",
+          "has been being built",
+          "is build",
+          "builds"
+        ],
+        "answer": 1,
+        "explain": "Since January dan proses yang masih berjalan menuntut present perfect continuous passive: has been being built. Bentuk ini jarang tetapi tepat untuk menekankan proses yang belum selesai."
+      },
+      {
+        "q": "The package ___ to the wrong address last week.",
+        "options": [
+          "has deliver",
+          "delivered",
+          "was delivered",
+          "is deliver"
+        ],
+        "answer": 2,
+        "explain": "Last week adalah waktu lampau dan package menerima tindakan, jadi was + past participle. Delivered saja aktif dan membutuhkan subjek pengirim."
+      },
+      {
+        "q": "She was given a prize for her essay. The prize ___ to her by the principal.",
+        "options": [
+          "gave",
+          "was gave",
+          "gives",
+          "was given"
+        ],
+        "answer": 3,
+        "explain": "Prize adalah penerima tindakan dalam kalimat kedua, jadi pasif lampau was given. Was gave salah karena setelah was harus past participle, bukan past tense."
+      },
+      {
+        "q": "The problem needs ___.",
+        "options": [
+          "solving",
+          "solved by",
+          "to solve it",
+          "solve"
+        ],
+        "answer": 0,
+        "explain": "Need + gerund dapat bermakna pasif: needs solving sama artinya dengan needs to be solved. Needs solve tidak gramatikal dalam pola ini."
+      },
+      {
+        "q": "English ___ as a second language in many schools.",
+        "options": [
+          "is teach",
+          "is taught",
+          "teaches",
+          "taught by"
+        ],
+        "answer": 1,
+        "explain": "English menerima tindakan diajarkan dan ini fakta umum, jadi present simple passive is taught. Teaches aktif dan akan berarti bahasa Inggris mengajar seseorang."
+      },
+      {
+        "q": "The injured man ___ to hospital by ambulance.",
+        "options": [
+          "rushes",
+          "rushed himself",
+          "was rushed",
+          "is rush"
+        ],
+        "answer": 2,
+        "explain": "Pria yang terluka dibawa dengan tergesa, jadi ia penerima tindakan dalam waktu lampau. Was rushed tepat, sedangkan rushed himself mengubah makna menjadi ia bergegas sendiri."
+      },
+      {
+        "q": "The law ___ by everyone, without exception.",
+        "options": [
+          "must obey",
+          "must be obey",
+          "obeys",
+          "must be obeyed"
+        ],
+        "answer": 3,
+        "explain": "Hukum ditaati orang, bukan menaati, jadi setelah must perlu be obeyed. Must obey akan menuntut objek sesudahnya dan membalik peran subjek."
+      },
+      {
+        "q": "By 2030, the old airport ___ completely.",
+        "options": [
+          "will have been replaced",
+          "has replace",
+          "replaces",
+          "will replace"
+        ],
+        "answer": 0,
+        "explain": "By 2030 menandai selesai sebelum titik masa depan, jadi future perfect passive: will have been + past participle. Will replace aktif dan tidak cocok dengan subjek bandara."
+      },
+      {
+        "q": "The windows ___ when the storm hit.",
+        "options": [
+          "are clean",
+          "were being cleaned",
+          "cleaned themselves",
+          "were cleaning"
+        ],
+        "answer": 1,
+        "explain": "Proses sedang berlangsung pada momen lampau ketika badai datang, jadi past continuous passive were being cleaned. Were cleaning berarti jendela yang membersihkan."
+      },
+      {
+        "q": "He wants the car ___ before Friday.",
+        "options": [
+          "repairs",
+          "to repair it",
+          "repaired",
+          "repairing"
+        ],
+        "answer": 2,
+        "explain": "Want + objek + past participle berarti menginginkan sesuatu dikerjakan. Repaired menunjukkan mobil menerima perbaikan, bukan ia memperbaikinya sendiri."
+      },
+      {
+        "q": "The suspect ___ at the airport this morning.",
+        "options": [
+          "arrested",
+          "is arrest",
+          "has arrest",
+          "was arrested"
+        ],
+        "answer": 3,
+        "explain": "This morning dalam konteks berita yang sudah terjadi memakai past simple passive was arrested. Arrested saja aktif dan membutuhkan objek."
+      },
+      {
+        "q": "These shoes ___ in Italy.",
+        "options": [
+          "were made",
+          "make",
+          "made",
+          "are make"
+        ],
+        "answer": 0,
+        "explain": "Sepatu dibuat di suatu tempat, jadi pasif. Were made dipakai untuk asal pembuatan yang sudah selesai, sedangkan made saja aktif."
+      },
+      {
+        "q": "The meeting ___ until next week.",
+        "options": [
+          "postpones",
+          "has been postponed",
+          "has postponed",
+          "is postpone"
+        ],
+        "answer": 1,
+        "explain": "Rapat ditunda dan hasilnya masih berlaku sekarang, jadi present perfect passive has been postponed. Has postponed aktif dan membutuhkan objek."
+      },
+      {
+        "q": "She ___ to lead the team last year.",
+        "options": [
+          "chose",
+          "is choose",
+          "was chosen",
+          "has choose"
+        ],
+        "answer": 2,
+        "explain": "Ia dipilih orang lain pada tahun lalu, jadi was chosen. Chose berarti ia yang memilih, berlawanan dengan makna kalimat."
+      },
+      {
+        "q": "The children ___ not to touch the wires.",
+        "options": [
+          "were tell",
+          "tell",
+          "told",
+          "were told"
+        ],
+        "answer": 3,
+        "explain": "Anak-anak diberi tahu, jadi pasif lampau were told diikuti to infinitive. Told saja aktif dan subjeknya harus pemberi tahu."
+      },
+      {
+        "q": "A lot of money ___ on the project so far.",
+        "options": [
+          "has been spent",
+          "has spent",
+          "spends",
+          "is spend"
+        ],
+        "answer": 0,
+        "explain": "So far menandai present perfect dan uang yang dibelanjakan, jadi has been spent. Has spent aktif dan menuntut subjek pelaku."
+      },
+      {
+        "q": "The building ___ by fire in 2019.",
+        "options": [
+          "is destroy",
+          "was destroyed",
+          "destroys",
+          "destroyed"
+        ],
+        "answer": 1,
+        "explain": "Gedung hancur karena kebakaran pada tahun tertentu di masa lalu, jadi was destroyed. Destroyed saja akan berarti gedung menghancurkan sesuatu."
+      },
+      {
+        "q": "You ___ to submit the form by Friday.",
+        "options": [
+          "requiring",
+          "are require",
+          "are required",
+          "require"
+        ],
+        "answer": 2,
+        "explain": "Be required to berarti diwajibkan, bentuk pasif dari require. Require tanpa be berarti kamu yang mewajibkan orang lain."
+      },
+      {
+        "q": "The song ___ millions of times online.",
+        "options": [
+          "is play",
+          "plays",
+          "has played",
+          "has been played"
+        ],
+        "answer": 3,
+        "explain": "Lagu diputar berkali-kali sampai sekarang, jadi present perfect passive has been played. Has played aktif dan subjeknya harus pemutar lagu."
+      },
+      {
+        "q": "The suspect was seen ___ the building at midnight.",
+        "options": [
+          "leaving",
+          "leave",
+          "to leave yesterday",
+          "left"
+        ],
+        "answer": 0,
+        "explain": "Setelah be seen, gerund leaving menunjukkan tindakan yang terlihat sedang terjadi. Left adalah past participle dan tidak mengikuti pola persepsi ini."
+      },
+      {
+        "q": "Dinner ___ by the time we arrived home.",
+        "options": [
+          "cooked itself",
+          "had been cooked",
+          "has cook",
+          "had cooked"
+        ],
+        "answer": 1,
+        "explain": "Makan malam sudah selesai dimasak sebelum kami tiba, jadi past perfect passive had been cooked. Had cooked aktif dan membutuhkan pelaku."
+      },
+      {
+        "q": "The new rules ___ from next month.",
+        "options": [
+          "applying",
+          "will apply themselves",
+          "will be applied",
+          "applies"
+        ],
+        "answer": 2,
+        "explain": "Aturan diterapkan mulai bulan depan, jadi future passive will be applied. Applies aktif dan subjeknya tunggal, tidak cocok dengan rules."
+      },
+      {
+        "q": "He was accused ___ the money.",
+        "options": [
+          "steal",
+          "for steal",
+          "to steal",
+          "of stealing"
+        ],
+        "answer": 3,
+        "explain": "Accuse selalu diikuti of + gerund, juga dalam pasif: was accused of stealing. To steal bukan pasangan preposisi yang benar untuk accuse."
+      },
+      {
+        "q": "The village ___ by mountains on all sides.",
+        "options": [
+          "is surrounded",
+          "surrounding",
+          "is surround",
+          "surrounds"
+        ],
+        "answer": 0,
+        "explain": "Desa dikelilingi gunung, jadi keadaan pasif is surrounded. Surrounds berarti desa yang mengelilingi sesuatu."
+      },
+      {
+        "q": "She had her bag ___ on the train.",
+        "options": [
+          "steal",
+          "stolen",
+          "to steal",
+          "stealing"
+        ],
+        "answer": 1,
+        "explain": "Have something done di sini bermakna mengalami kejadian buruk: tasnya dicuri. Past participle stolen tepat, sedangkan stealing akan berarti tas yang mencuri."
+      },
+      {
+        "q": "The results ___ to all students by email.",
+        "options": [
+          "sends",
+          "sent",
+          "were sent",
+          "are send"
+        ],
+        "answer": 2,
+        "explain": "Hasil dikirim kepada siswa, jadi pasif lampau were sent. Sent saja aktif dan membutuhkan pengirim sebagai subjek."
+      },
+      {
+        "q": "The old house ___ into a museum recently.",
+        "options": [
+          "has turned itself",
+          "turns",
+          "is turn",
+          "has been turned"
+        ],
+        "answer": 3,
+        "explain": "Recently dan perubahan yang hasilnya terlihat sekarang memakai present perfect passive has been turned. Turn into di sini berarti diubah menjadi."
+      },
+      {
+        "q": "Students ___ to bring their ID cards tomorrow.",
+        "options": [
+          "are asked",
+          "are ask",
+          "asking",
+          "ask"
+        ],
+        "answer": 0,
+        "explain": "Siswa diminta membawa kartu, jadi be asked to. Ask tanpa be berarti siswa yang meminta kepada orang lain."
+      },
+      {
+        "q": "The painting is thought ___ over 300 years old.",
+        "options": [
+          "being",
+          "to be",
+          "be",
+          "is"
+        ],
+        "answer": 1,
+        "explain": "Reporting passive memakai be thought + to infinitive: is thought to be. Is di akhir akan membuat dua kata kerja utama bertabrakan."
+      },
+      {
+        "q": "The road ___ for repairs all week.",
+        "options": [
+          "has closed itself",
+          "is close",
+          "has been closed",
+          "closes"
+        ],
+        "answer": 2,
+        "explain": "All week sampai sekarang dan jalan ditutup pihak lain, jadi has been closed. Is close salah karena close di sini harus past participle closed."
+      },
+      {
+        "q": "He ___ a scholarship because of his grades.",
+        "options": [
+          "awarded",
+          "awards",
+          "is award",
+          "was awarded"
+        ],
+        "answer": 3,
+        "explain": "Ia menerima beasiswa yang diberikan pihak lain, jadi was awarded. Awarded saja aktif dan membutuhkan pemberi sebagai subjek."
+      },
+      {
+        "q": "The documents ___ before the deadline.",
+        "options": [
+          "should have been submitted",
+          "should have submit",
+          "submit",
+          "should submit"
+        ],
+        "answer": 0,
+        "explain": "Should have been + past participle menyatakan sesuatu yang seharusnya sudah dikerjakan tetapi tidak terjadi. Dokumen menerima tindakan, jadi perlu been submitted."
+      },
+      {
+        "q": "Tea ___ with milk in this country.",
+        "options": [
+          "usually drinks",
+          "is usually drunk",
+          "is drink",
+          "drank by"
+        ],
+        "answer": 1,
+        "explain": "Kebiasaan umum dan teh yang diminum, jadi present simple passive is drunk. Drunk adalah past participle dari drink, berbeda dari drank yang past tense."
+      },
+      {
+        "q": "The man ___ for the crime he did not commit.",
+        "options": [
+          "is punish",
+          "punishes",
+          "was punished",
+          "punished"
+        ],
+        "answer": 2,
+        "explain": "Pria itu dihukum, jadi penerima tindakan dalam waktu lampau: was punished. Punished saja berarti ia yang menghukum orang lain."
+      },
+      {
+        "q": "A decision ___ after a long discussion.",
+        "options": [
+          "is make",
+          "makes",
+          "finally made itself",
+          "was finally made"
+        ],
+        "answer": 3,
+        "explain": "Keputusan dibuat setelah diskusi, jadi was made. Make a decision adalah kolokasi tetap, dan bentuk pasifnya was made."
+      },
+      {
+        "q": "The baby ___ by her mother every night.",
+        "options": [
+          "is sung to",
+          "sang",
+          "is sing",
+          "sings"
+        ],
+        "answer": 0,
+        "explain": "Bayi dinyanyikan lagu oleh ibunya, jadi pasif is sung to. Sung adalah past participle, sedangkan sang adalah past tense aktif."
+      },
+      {
+        "q": "The factory ___ down because of losses.",
+        "options": [
+          "closed itself",
+          "was closed",
+          "is close",
+          "close"
+        ],
+        "answer": 1,
+        "explain": "Pabrik ditutup karena kerugian, jadi was closed. Closed down adalah phrasal verb, dan subjek pabrik menerima penutupan itu."
+      },
+      {
+        "q": "She ___ the job because she lacked experience.",
+        "options": [
+          "did not offer",
+          "was not offer",
+          "was not offered",
+          "not offered"
+        ],
+        "answer": 2,
+        "explain": "Ia tidak ditawari pekerjaan, jadi pasif negatif was not offered. Did not offer berarti ia yang tidak menawarkan sesuatu kepada orang lain."
+      },
+      {
+        "q": "The email ___ as soon as possible.",
+        "options": [
+          "needs answering it",
+          "answer",
+          "needs answer",
+          "needs to be answered"
+        ],
+        "answer": 3,
+        "explain": "Email perlu dijawab, jadi needs to be answered. Pola need + to be + past participle menegaskan email sebagai penerima tindakan."
+      },
+      {
+        "q": "The castle ___ on a hill overlooking the sea.",
+        "options": [
+          "was built",
+          "is build",
+          "built",
+          "builds"
+        ],
+        "answer": 0,
+        "explain": "Istana dibangun di atas bukit, kejadian lampau yang hasilnya masih ada, jadi was built. Built saja aktif dan membutuhkan pembangun."
+      },
+      {
+        "q": "He is expected ___ the meeting tomorrow.",
+        "options": [
+          "attend",
+          "to attend",
+          "attended",
+          "attending"
+        ],
+        "answer": 1,
+        "explain": "Be expected + to infinitive adalah reporting passive untuk harapan masa depan. Attend tanpa to tidak mengikuti pola expect dalam pasif ini."
+      },
+      {
+        "q": "The report ___ by the manager before it is published.",
+        "options": [
+          "is reviewed",
+          "review",
+          "reviewing",
+          "reviews"
+        ],
+        "answer": 0,
+        "explain": "Rutinitas memakai present passive is reviewed karena laporan menerima tindakan meninjau. Reviews adalah aktif dan menuntut laporan sebagai pelaku, yang tidak masuk akal."
+      },
+      {
+        "q": "A new vaccine ___ in several hospitals this year.",
+        "options": [
+          "testing",
+          "is being tested",
+          "tests",
+          "is test"
+        ],
+        "answer": 1,
+        "explain": "This year dan proses yang sedang berlangsung memakai present continuous passive is being tested. Is test salah karena sesudah be harus bentuk ketiga tested."
+      },
+      {
+        "q": "The stolen painting ___ in an old warehouse last night.",
+        "options": [
+          "finds",
+          "found",
+          "was found",
+          "is find"
+        ],
+        "answer": 2,
+        "explain": "Last night menandai past passive was found untuk lukisan yang ditemukan. Found tanpa was adalah aktif lampau dan membutuhkan pelaku sebagai subjek."
+      },
+      {
+        "q": "All applications ___ online by Friday.",
+        "options": [
+          "must submitting",
+          "must submitted",
+          "must submit",
+          "must be submitted"
+        ],
+        "answer": 3,
+        "explain": "Sesudah modal must, pasif memakai be + bentuk ketiga, jadi must be submitted. Must submit berarti aplikasi yang menyerahkan sesuatu, bukan diserahkan."
+      },
+      {
+        "q": "The bridge ___ for two years when it finally opened.",
+        "options": [
+          "had been being built",
+          "has build",
+          "builds",
+          "is build"
+        ],
+        "answer": 0,
+        "explain": "Proses yang berlangsung sebelum titik lampau lain memakai past perfect continuous passive had been being built. Bentuk ini menekankan lamanya pembangunan sebelum jembatan dibuka."
+      },
+      {
+        "q": "She had her passport ___ at the embassy.",
+        "options": [
+          "renewing",
+          "renewed",
+          "to renewing",
+          "renew"
+        ],
+        "answer": 1,
+        "explain": "Causative have + benda + bentuk ketiga berarti paspor diperbarui oleh pihak lain, jadi renewed. Renewing akan berarti paspor sedang memperbarui sesuatu."
+      },
+      {
+        "q": "He got his bicycle ___ after the accident.",
+        "options": [
+          "to repairing",
+          "repair",
+          "repaired",
+          "repairing"
+        ],
+        "answer": 2,
+        "explain": "Get something done berarti sesuatu dikerjakan untuk kita, sehingga repaired adalah bentuk yang tepat. Repair tanpa akhiran tidak cocok sesudah benda dalam pola causative ini."
+      },
+      {
+        "q": "The suspect is thought ___ the building before midnight.",
+        "options": [
+          "leave",
+          "left yesterday only",
+          "leaving now",
+          "to have left"
+        ],
+        "answer": 3,
+        "explain": "Reporting passive is thought + to have left menunjukkan dugaan tentang tindakan yang sudah terjadi. To leave saja akan mengarah ke masa depan atau kebiasaan."
+      },
+      {
+        "q": "This machine needs ___ before it is used again.",
+        "options": [
+          "repairing",
+          "repaired by",
+          "to repair it",
+          "repair"
+        ],
+        "answer": 0,
+        "explain": "Need + gerund mempunyai makna pasif, needs repairing sama artinya dengan needs to be repaired. Repair saja tidak dapat mengikuti needs dalam pola ini."
+      },
+      {
+        "q": "The room ___ with fresh flowers for the ceremony.",
+        "options": [
+          "decorates",
+          "was decorated",
+          "is decorate",
+          "decorate"
+        ],
+        "answer": 1,
+        "explain": "Ruangan menerima tindakan menghias pada peristiwa lampau, jadi was decorated. Decorates adalah aktif dan akan berarti ruangan menghias sesuatu."
+      },
+      {
+        "q": "Students ___ their phones during the exam.",
+        "options": [
+          "are not allow",
+          "not allowed use",
+          "are not allowed to use",
+          "do not allow"
+        ],
+        "answer": 2,
+        "explain": "Be allowed to adalah pasif dari allow, dan negasinya are not allowed to use. Do not allow berarti siswa yang melarang orang lain."
+      },
+      {
+        "q": "The old letters ___ in a wooden box for decades.",
+        "options": [
+          "keeps",
+          "is keep",
+          "have kept",
+          "have been kept"
+        ],
+        "answer": 3,
+        "explain": "For decades sampai sekarang memakai present perfect passive have been kept. Have kept aktif dan membutuhkan subjek yang menyimpan surat-surat itu."
+      },
+      {
+        "q": "A prize ___ to the best student every year.",
+        "options": [
+          "is given",
+          "giving",
+          "gives",
+          "is give"
+        ],
+        "answer": 0,
+        "explain": "Every year menunjukkan kebiasaan, dan hadiah menerima tindakan memberi, jadi is given. Is give salah karena give harus berubah menjadi given sesudah be."
+      },
+      {
+        "q": "The best student ___ a prize every year.",
+        "options": [
+          "give",
+          "is given",
+          "gives by",
+          "is give"
+        ],
+        "answer": 1,
+        "explain": "Penerima tidak langsung juga dapat menjadi subjek pasif, sehingga the best student is given a prize benar. Pola ini berbeda dari hadiah sebagai subjek, tetapi keduanya pasif."
+      },
+      {
+        "q": "The door ___ with a special key.",
+        "options": [
+          "opened itself",
+          "opens by",
+          "is opened",
+          "is open by"
+        ],
+        "answer": 2,
+        "explain": "Is opened menunjukkan tindakan membuka pintu dengan kunci khusus. Is open adalah kata sifat keadaan, bukan tindakan, dan tidak diikuti with a key dalam makna ini."
+      },
+      {
+        "q": "The cake was cut ___ a sharp knife.",
+        "options": [
+          "of",
+          "by",
+          "from",
+          "with"
+        ],
+        "answer": 3,
+        "explain": "Alat yang digunakan ditandai with, sedangkan by menandai pelaku. Karena pisau adalah alat, bukan pelaku, pilihan yang tepat adalah with."
+      },
+      {
+        "q": "The novel was written ___ a young author.",
+        "options": [
+          "by",
+          "from",
+          "at",
+          "with"
+        ],
+        "answer": 0,
+        "explain": "Pelaku dalam kalimat pasif ditandai by, jadi by a young author. With dipakai untuk alat, bukan orang yang menulis novel."
+      },
+      {
+        "q": "He was laughed ___ by the whole class.",
+        "options": [
+          "for",
+          "at",
+          "on",
+          "with"
+        ],
+        "answer": 1,
+        "explain": "Frasa laugh at tetap mempertahankan at dalam pasif, menjadi was laughed at. Menghilangkan at akan merusak pasangan kata kerja dan preposisinya."
+      },
+      {
+        "q": "The children were looked ___ by their aunt.",
+        "options": [
+          "up",
+          "for",
+          "after",
+          "at"
+        ],
+        "answer": 2,
+        "explain": "Look after berarti merawat, dan preposisi after tetap ada dalam pasif were looked after. Look for berarti mencari, maknanya berbeda."
+      },
+      {
+        "q": "Such behavior will not ___ in this school.",
+        "options": [
+          "tolerating",
+          "tolerated by",
+          "tolerate",
+          "be tolerated"
+        ],
+        "answer": 3,
+        "explain": "Sesudah will not, pasif memakai be + bentuk ketiga, jadi will not be tolerated. Tolerate saja akan membuat perilaku itu seolah menjadi pelaku."
+      },
+      {
+        "q": "The documents ___ to the head office yesterday.",
+        "options": [
+          "were sent",
+          "send",
+          "are send",
+          "sent"
+        ],
+        "answer": 0,
+        "explain": "Yesterday dan subjek jamak documents menuntut were sent. Sent tanpa were adalah aktif lampau dan membutuhkan pengirim sebagai subjek."
+      },
+      {
+        "q": "By next June, the course ___ by hundreds of students.",
+        "options": [
+          "has complete",
+          "will have been completed",
+          "will complete",
+          "completes"
+        ],
+        "answer": 1,
+        "explain": "By next June menunjukkan selesai sebelum batas masa depan, jadi future perfect passive will have been completed. Will complete adalah aktif dan subjeknya harus peserta kursus."
+      },
+      {
+        "q": "The windows ___ twice a month.",
+        "options": [
+          "cleaning",
+          "clean",
+          "are cleaned",
+          "is cleaned"
+        ],
+        "answer": 2,
+        "explain": "Twice a month adalah rutinitas dan windows jamak, sehingga are cleaned tepat. Is cleaned salah karena subjeknya jamak."
+      },
+      {
+        "q": "The injured driver ___ to the nearest hospital.",
+        "options": [
+          "takes",
+          "is take",
+          "took",
+          "was taken"
+        ],
+        "answer": 3,
+        "explain": "Pengemudi yang terluka dibawa, bukan membawa, sehingga was taken benar. Took adalah aktif dan mengubah pengemudi menjadi pelaku."
+      },
+      {
+        "q": "She wants her essay ___ before the deadline.",
+        "options": [
+          "checked",
+          "check",
+          "checking",
+          "to checking"
+        ],
+        "answer": 0,
+        "explain": "Want + benda + bentuk ketiga berarti esai ingin diperiksa oleh orang lain, jadi checked. Checking akan berarti esai sedang memeriksa sesuatu."
+      },
+      {
+        "q": "The new rules ___ to all employees last Monday.",
+        "options": [
+          "explained",
+          "were explained",
+          "explain",
+          "are explain"
+        ],
+        "answer": 1,
+        "explain": "Aturan dijelaskan kepada karyawan pada waktu lampau, jadi were explained. Explained tanpa were membutuhkan orang yang menjelaskan sebagai subjek."
+      },
+      {
+        "q": "The museum ___ by thousands of tourists every year.",
+        "options": [
+          "visiting",
+          "visits",
+          "is visited",
+          "is visit"
+        ],
+        "answer": 2,
+        "explain": "Museum dikunjungi wisatawan secara rutin, jadi present passive is visited. Visits akan berarti museum yang mengunjungi sesuatu."
+      },
+      {
+        "q": "The homework ___ yet, so the teacher is waiting.",
+        "options": [
+          "has not handed in",
+          "does not hand",
+          "is not hand",
+          "has not been handed in"
+        ],
+        "answer": 3,
+        "explain": "Yet dengan hasil sampai sekarang memakai present perfect passive has not been handed in. Has not handed in aktif dan subjeknya harus siswa."
+      },
+      {
+        "q": "He was seen ___ the office at nine.",
+        "options": [
+          "leaving",
+          "left",
+          "leave",
+          "to leave"
+        ],
+        "answer": 0,
+        "explain": "See someone doing berubah menjadi was seen leaving untuk tindakan yang sedang terlihat. Bentuk leaving menekankan proses saat ia terlihat keluar."
+      },
+      {
+        "q": "She was heard ___ in the next room.",
+        "options": [
+          "sang",
+          "singing",
+          "sing",
+          "to sing"
+        ],
+        "answer": 1,
+        "explain": "Hear someone doing menjadi was heard singing dalam pasif. Singing menunjukkan nyanyian yang terdengar sedang berlangsung."
+      },
+      {
+        "q": "The man was made ___ the fine.",
+        "options": [
+          "paying",
+          "pay",
+          "to pay",
+          "paid"
+        ],
+        "answer": 2,
+        "explain": "Make someone do dalam pasif berubah menjadi be made to do, jadi was made to pay. To yang hilang dalam aktif muncul kembali dalam pasif."
+      },
+      {
+        "q": "The baby was let ___ in the garden.",
+        "options": [
+          "to play",
+          "played",
+          "playing",
+          "play"
+        ],
+        "answer": 3,
+        "explain": "Let adalah pengecualian karena pasifnya tetap was let play tanpa to. Ini berbeda dari made yang menuntut to dalam pasif."
+      },
+      {
+        "q": "It is believed that the treasure ___ under the castle.",
+        "options": [
+          "is buried",
+          "is bury",
+          "burying",
+          "buries"
+        ],
+        "answer": 0,
+        "explain": "Harta karun terkubur, jadi is buried sesudah that. Is bury salah karena bury harus menjadi buried sesudah be."
+      },
+      {
+        "q": "The treasure is believed ___ under the castle.",
+        "options": [
+          "burying",
+          "to be buried",
+          "bury",
+          "buried by yesterday"
+        ],
+        "answer": 1,
+        "explain": "Reporting passive pola kedua memakai is believed + to be buried. Maknanya sama dengan it is believed that the treasure is buried."
+      },
+      {
+        "q": "The test ___ in a quiet room.",
+        "options": [
+          "should took",
+          "should take",
+          "should be taken",
+          "should taking"
+        ],
+        "answer": 2,
+        "explain": "Tes dikerjakan oleh peserta, jadi should be taken. Should take berarti tes yang mengerjakan sesuatu."
+      },
+      {
+        "q": "The road ___ because of the flood.",
+        "options": [
+          "closes itself",
+          "is close",
+          "has closed",
+          "has been closed"
+        ],
+        "answer": 3,
+        "explain": "Jalan ditutup akibat banjir dan hasilnya masih terasa, jadi has been closed. Has closed dapat berarti jalan menutup sendiri dan kurang tepat di sini."
+      },
+      {
+        "q": "These chairs ___ of wood.",
+        "options": [
+          "are made",
+          "make",
+          "are make",
+          "making"
+        ],
+        "answer": 0,
+        "explain": "Be made of dipakai untuk bahan yang masih terlihat, seperti kayu pada kursi. Are make salah karena made adalah bentuk ketiga yang dibutuhkan."
+      },
+      {
+        "q": "Paper ___ from wood.",
+        "options": [
+          "made by yesterday",
+          "is made",
+          "makes",
+          "is make"
+        ],
+        "answer": 1,
+        "explain": "Be made from dipakai bila bahan berubah bentuk menjadi produk baru, seperti kayu menjadi kertas. Ini berbeda dari made of untuk bahan yang masih tampak."
+      },
+      {
+        "q": "The song was sung ___ a choir.",
+        "options": [
+          "of",
+          "with",
+          "by",
+          "from"
+        ],
+        "answer": 2,
+        "explain": "Paduan suara adalah pelaku yang menyanyikan lagu, sehingga by tepat. With akan menunjukkan alat, bukan kelompok penyanyi."
+      },
+      {
+        "q": "He got ___ in the rain without an umbrella.",
+        "options": [
+          "catching",
+          "to catch",
+          "catch",
+          "caught"
+        ],
+        "answer": 3,
+        "explain": "Get + bentuk ketiga dapat bermakna pasif untuk kejadian yang menimpa seseorang, seperti got caught in the rain. Catch saja tidak membentuk pola itu."
+      },
+      {
+        "q": "The window got ___ during the storm.",
+        "options": [
+          "broken",
+          "breaking",
+          "to break",
+          "break"
+        ],
+        "answer": 0,
+        "explain": "Get broken menekankan kejadian yang menimpa jendela saat badai. Was broken juga pasif, tetapi get memberi nuansa kejadian tak terduga."
+      },
+      {
+        "q": "She had her wallet ___ at the market.",
+        "options": [
+          "steal",
+          "stolen",
+          "stealing",
+          "to stealing"
+        ],
+        "answer": 1,
+        "explain": "Had her wallet stolen berarti dompetnya dicuri, suatu pengalaman buruk dalam pola causative. Stealing akan berarti dompet sedang mencuri."
+      },
+      {
+        "q": "The report is expected ___ next week.",
+        "options": [
+          "publishing",
+          "publish",
+          "to be published",
+          "published yesterday"
+        ],
+        "answer": 2,
+        "explain": "Be expected + to be published menunjukkan laporan diharapkan diterbitkan. To publish akan berarti laporan yang menerbitkan sesuatu."
+      },
+      {
+        "q": "The house ___ painted before we moved in.",
+        "options": [
+          "has paint",
+          "is paint",
+          "paints",
+          "had been"
+        ],
+        "answer": 3,
+        "explain": "Pengecatan selesai sebelum peristiwa lampau lain, jadi had been painted. Has been akan menghubungkannya dengan sekarang, bukan sebelum kami pindah."
+      },
+      {
+        "q": "Dinner ___ when the guests arrived.",
+        "options": [
+          "was being served",
+          "serves",
+          "is serve",
+          "serve"
+        ],
+        "answer": 0,
+        "explain": "Proses penyajian sedang berlangsung saat tamu tiba, jadi past continuous passive was being served. Was served saja hanya menyatakan kejadian selesai atau terjadi."
+      },
+      {
+        "q": "The tickets ___ sold by the time we reached the counter.",
+        "options": [
+          "be",
+          "had been",
+          "has",
+          "is"
+        ],
+        "answer": 1,
+        "explain": "Tiket sudah habis terjual sebelum kami tiba, jadi had been sold. Urutan dua peristiwa lampau ini menuntut past perfect passive."
+      },
+      {
+        "q": "English ___ here since 1990.",
+        "options": [
+          "is teach",
+          "has teach",
+          "has been taught",
+          "teaches"
+        ],
+        "answer": 2,
+        "explain": "Since 1990 sampai sekarang memakai present perfect passive has been taught. Teaches aktif dan membutuhkan pengajar sebagai subjek."
+      },
+      {
+        "q": "The new bridge ___ next month.",
+        "options": [
+          "completes",
+          "is complete by",
+          "will complete by",
+          "will be completed"
+        ],
+        "answer": 3,
+        "explain": "Jembatan akan diselesaikan bulan depan, jadi future passive will be completed. Will complete berarti jembatan yang menyelesaikan sesuatu."
+      },
+      {
+        "q": "The rules ___ by all visitors.",
+        "options": [
+          "must be followed",
+          "must following",
+          "must followed",
+          "must follow"
+        ],
+        "answer": 0,
+        "explain": "Aturan harus diikuti pengunjung, sehingga must be followed benar. Must follow akan menuntut aturan sebagai pelaku yang mengikuti sesuatu."
+      },
+      {
+        "q": "The old photographs ___ carefully in an album.",
+        "options": [
+          "keep",
+          "are kept",
+          "is keep",
+          "keeping"
+        ],
+        "answer": 1,
+        "explain": "Foto-foto jamak disimpan secara rutin, jadi are kept. Is keep salah dari segi jumlah dan bentuk kata kerjanya."
+      }
+    ]
+  }
+}

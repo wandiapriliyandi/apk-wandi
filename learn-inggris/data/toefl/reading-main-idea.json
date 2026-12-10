@@ -1,0 +1,178 @@
+{
+ "id": "reading-main-idea",
+ "lesson": {
+  "intro": "Soal main idea menanyakan gagasan yang mencakup seluruh bacaan atau satu paragraf, bukan satu detail kecil. Jawaban yang benar biasanya cukup umum untuk menaungi semua detail, tetapi tidak terlalu luas sampai keluar dari topik.",
+  "points": [
+   {
+    "body": "Penulis akademik sering meletakkan gagasan utama di awal paragraf, lalu menutupnya dengan kesimpulan. Detail di tengah paragraf berfungsi mendukung dua kalimat itu. Jika kalimat pertama berupa contoh, gagasan utama mungkin muncul sesudahnya.",
+    "example": "\"Mangroves protect coasts in several ways.\" (Mangrove melindungi pantai dengan beberapa cara.) Kalimat ini menjanjikan penjelasan beberapa cara, jadi detail sesudahnya harus tercakup olehnya.",
+    "h": "Baca kalimat pertama dan terakhir paragraf"
+   },
+   {
+    "body": "Tanyakan apakah pilihan itu mencakup semua paragraf atau hanya satu bagian. Pilihan yang hanya menyebut satu contoh biasanya terlalu sempit. Pilihan yang menyebut topik besar yang tidak dibahas biasanya terlalu luas.",
+    "example": "Bacaan tentang pohon kota yang menyejukkan udara dan menyerap air hujan: \"Trees benefit cities in more than one way\" lebih tepat daripada \"Trees provide shade for pedestrians.\"",
+    "h": "Uji cakupan pilihan jawaban"
+   },
+   {
+    "body": "Kata seperti however, in contrast, therefore, dan as a result menunjukkan belokan atau kesimpulan penulis. Gagasan utama sering berada sesudah kata penanda belokan karena di situlah posisi penulis ditegaskan.",
+    "example": "\"Early maps were inaccurate. However, they reveal how people understood the world.\" Gagasan utamanya adalah nilai peta lama sebagai bukti cara berpikir, bukan ketidakakuratannya.",
+    "h": "Perhatikan kata penanda arah"
+   },
+   {
+    "body": "Topik hanya menyebut subjek, misalnya \"tidur dan ingatan\". Gagasan utama menyatakan sesuatu tentang subjek itu, misalnya tidur membantu otak menyimpan ingatan. Pilihan yang hanya berupa frasa benda tanpa klaim biasanya bukan gagasan utama.",
+    "example": "Topik: \"urban trees\". Gagasan utama: \"Urban trees improve city life by cooling streets and managing rainwater.\"",
+    "h": "Bedakan topik dan gagasan utama"
+   },
+   {
+    "body": "Judul yang baik mencerminkan gagasan utama. Bayangkan pilihan jawaban menjadi judul bacaan: bila judul itu membuat pembaca mengira isi bacaan berbeda, pilihan itu salah. Judul juga tidak boleh hanya cocok untuk satu paragraf.",
+    "example": "Untuk bacaan tentang banyak manfaat mangrove, judul \"The Many Services of Mangrove Forests\" lebih cocok daripada \"How Fish Hide Among Roots.\"",
+    "h": "Gunakan judul sebagai alat uji"
+   }
+  ],
+  "tips": [
+   "Jawab soal main idea sesudah membaca seluruh bacaan, bukan hanya paragraf pertama.",
+   "Coret pilihan yang benar secara fakta tetapi hanya mencakup satu detail.",
+   "Cari kata yang berulang atau sinonimnya; pengulangan menandai pusat perhatian penulis."
+  ]
+ },
+ "minutes": 15,
+ "section": "Reading",
+ "subtitle": "Menemukan gagasan utama bacaan dan paragraf",
+ "test": {
+  "instructions": "Baca dua bacaan berikut. Untuk setiap soal, pilih gagasan utama yang paling tepat mencakup bacaan atau paragraf yang ditanyakan.",
+  "kind": "reading",
+  "passages": [
+   {
+    "text": "Mangrove forests grow where land meets salty coastal water, and their tangled roots rise above the mud at low tide. Although these trees live in a harsh environment of salt, waves, and shifting sediment, they provide services that extend far beyond the shoreline. Their roots slow down moving water, trapping soil that would otherwise wash into the sea. During storms, this dense barrier reduces the force of waves before they reach villages and farms behind the coast.\n\nThe roots also create a sheltered nursery for young fish, crabs, and shrimp. Many species that adults catch in open water spend their early life among mangrove roots, where predators have difficulty following them. Fallen leaves decay in the mud and feed tiny organisms, which in turn support larger animals. In this way, a narrow strip of trees helps sustain fisheries across a much wider area.\n\nMangroves store large amounts of carbon in their wood and in the waterlogged soil beneath them. Because the soil contains little oxygen, dead plant material breaks down very slowly, so carbon can remain buried for centuries. Protecting mangroves therefore helps coastal communities, marine life, and the global climate at the same time. When the trees are cleared for ponds or construction, all of these benefits weaken together.",
+    "title": "Mangrove Forests at the Edge of the Sea"
+   },
+   {
+    "text": "Students often treat sleep as time taken away from studying, but research on memory suggests the opposite. During sleep, the brain does not simply rest. It replays patterns of activity that were formed while a person was learning, strengthening some connections and weakening others. This process, called consolidation, helps turn fragile new memories into more stable ones.\n\nExperiments show that people who sleep after learning a list of words or a physical skill usually remember more the next day than people who stay awake for the same period. The benefit is not only a matter of feeling less tired. Even a short nap after practice can improve later performance, especially when the task requires recognizing patterns. Sleep before learning matters too, because a tired brain pays less attention and records new information poorly.\n\nScientists still debate exactly how different stages of sleep contribute to memory. Deep sleep seems important for facts and events, while dream-rich sleep may help people combine ideas in new ways. Despite these open questions, the practical message is clear. Sleep is part of learning itself, and cutting it short can undo some of the value of the hours spent studying.",
+    "title": "Why Sleep Helps Memory"
+   }
+  ],
+  "questions": [
+   {
+    "answer": 1,
+    "explain": "Bacaan membahas perlindungan pantai, habitat ikan, dan penyimpanan karbon, jadi gagasan utamanya adalah beragam manfaat mangrove.",
+    "options": [
+     "How mangrove roots trap soil during storms",
+     "The several benefits that mangrove forests provide",
+     "Why young fish avoid open water",
+     "How carbon is buried in coastal soil"
+    ],
+    "passage": 0,
+    "q": "What is the passage about mangrove forests mainly about?"
+   },
+   {
+    "answer": 2,
+    "explain": "Judul ini mencakup semua manfaat yang dibahas, sedangkan pilihan lain hanya menyentuh satu bagian.",
+    "options": [
+     "The Difficult Life of Trees in Salt Water",
+     "Fisheries of the Open Sea",
+     "Mangroves: Small Forests with Wide Benefits",
+     "How Storms Damage Coastal Villages"
+    ],
+    "passage": 0,
+    "q": "Which title best expresses the main idea of the mangrove passage?"
+   },
+   {
+    "answer": 0,
+    "explain": "Paragraf kedua berpusat pada peran akar mangrove sebagai tempat berlindung dan sumber makanan bagi kehidupan laut.",
+    "options": [
+     "Mangrove roots support young marine animals and food webs.",
+     "Crabs and shrimp are easier to catch near the coast.",
+     "Fallen leaves make coastal mud dirty.",
+     "Predators cannot enter shallow water at all."
+    ],
+    "passage": 0,
+    "q": "What is the main idea of the second paragraph?"
+   },
+   {
+    "answer": 3,
+    "explain": "Penulis memaparkan manfaat mangrove dan menutup dengan akibat bila pohon ditebang, sehingga tujuannya menunjukkan pentingnya perlindungan.",
+    "options": [
+     "To explain how to plant mangroves for ponds",
+     "To argue that storms are becoming stronger",
+     "To compare mangroves with other coastal trees",
+     "To show why mangrove forests deserve protection"
+    ],
+    "passage": 0,
+    "q": "What is the author's primary purpose in the mangrove passage?"
+   },
+   {
+    "answer": 1,
+    "explain": "Ringkasan yang benar menggabungkan tiga manfaat utama dan kesimpulan penulis.",
+    "options": [
+     "Mangroves survive in salt water because their roots rise above the mud.",
+     "Mangroves protect coasts, nurture marine life, and store carbon, so clearing them causes several losses.",
+     "Fisheries depend mainly on crabs and shrimp that live in mud.",
+     "Carbon remains in mangrove soil because the soil lacks oxygen."
+    ],
+    "passage": 0,
+    "q": "Which statement best summarizes the mangrove passage?"
+   },
+   {
+    "answer": 2,
+    "explain": "Seluruh bacaan menjelaskan bagaimana tidur membantu konsolidasi ingatan.",
+    "options": [
+     "Why students dislike studying at night",
+     "How dreams create new ideas",
+     "The role of sleep in strengthening memory",
+     "Why tired people pay less attention"
+    ],
+    "passage": 1,
+    "q": "What is the passage about sleep and memory mainly about?"
+   },
+   {
+    "answer": 0,
+    "explain": "Paragraf pertama memperkenalkan konsolidasi, yaitu proses aktif otak selama tidur.",
+    "options": [
+     "Sleep is an active process that helps stabilize new memories.",
+     "The brain stops working during sleep.",
+     "Students should study less and sleep more.",
+     "Weak connections in the brain are always harmful."
+    ],
+    "passage": 1,
+    "q": "What is the main idea of the first paragraph?"
+   },
+   {
+    "answer": 1,
+    "explain": "Judul ini menangkap klaim utama penulis bahwa tidur adalah bagian dari belajar.",
+    "options": [
+     "The Mystery of Dreams",
+     "Sleep: Part of Learning, Not a Break from It",
+     "How to Memorize a List of Words",
+     "The Stages of Deep Sleep"
+    ],
+    "passage": 1,
+    "q": "Which title best expresses the main idea of the sleep passage?"
+   },
+   {
+    "answer": 2,
+    "explain": "Bukti eksperimen dan pesan praktis di akhir menunjukkan tujuan meyakinkan pembaca tentang peran tidur.",
+    "options": [
+     "To describe an experiment with word lists",
+     "To explain why scientists disagree about sleep stages",
+     "To persuade readers that sleep supports learning",
+     "To compare naps with a full night of sleep"
+    ],
+    "passage": 1,
+    "q": "What is the author's primary purpose in the sleep passage?"
+   },
+   {
+    "answer": 3,
+    "explain": "Pilihan ini merangkum mekanisme, bukti, dan kesimpulan praktis bacaan.",
+    "options": [
+     "People remember word lists better after a nap than after deep sleep.",
+     "Sleep before learning is more important than sleep after learning.",
+     "Scientists have fully explained how every sleep stage affects memory.",
+     "Sleep helps the brain consolidate memories, so losing sleep can reduce the value of studying."
+    ],
+    "passage": 1,
+    "q": "Which statement best summarizes the sleep passage?"
+   }
+  ]
+ },
+ "title": "Main Idea"
+}

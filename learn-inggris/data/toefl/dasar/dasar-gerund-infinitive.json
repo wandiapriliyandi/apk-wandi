@@ -1,0 +1,1724 @@
+{
+ "id": "dasar-gerund-infinitive",
+ "section": "Grammar Dasar",
+ "title": "Gerund & Infinitive",
+ "subtitle": "Kata kerja -ing dan to + kata kerja dasar",
+ "minutes": 25,
+ "lesson": {
+  "intro": "Gerund adalah kata kerja -ing yang berfungsi seperti kata benda, sedangkan infinitive adalah to + kata kerja dasar. Kata kerja sebelumnya menentukan bentuk yang benar.",
+  "points": [
+   {
+    "h": "Gerund sebagai subjek",
+    "body": "Gerund dapat menjadi subjek kalimat dan diperlakukan tunggal.",
+    "example": "Reading improves vocabulary. (Membaca memperkaya kosakata.)"
+   },
+   {
+    "h": "Sesudah preposisi",
+    "body": "Sesudah preposisi seperti in, of, about, without, gunakan gerund.",
+    "example": "Thank you for helping me. (Terima kasih sudah membantuku.)"
+   },
+   {
+    "h": "Kata kerja + gerund",
+    "body": "Enjoy, avoid, finish, mind, suggest, keep diikuti gerund.",
+    "example": "She avoids eating late. (Dia menghindari makan larut.)"
+   },
+   {
+    "h": "Kata kerja + infinitive",
+    "body": "Want, decide, hope, plan, promise, learn diikuti to + kata kerja dasar.",
+    "example": "We decided to leave early. (Kami memutuskan pergi lebih awal.)"
+   },
+   {
+    "h": "Beda arti",
+    "body": "Remember, stop, try, forget berubah arti tergantung gerund atau infinitive.",
+    "example": "I stopped to rest. (Saya berhenti untuk beristirahat.)"
+   }
+  ],
+  "tips": [
+   "Sesudah preposisi hampir selalu -ing.",
+   "Hafalkan kelompok kata kerja + gerund dan + infinitive.",
+   "Perhatikan stop/remember/try karena artinya berubah."
+  ],
+  "comparisons": [
+   {
+    "title": "Remember doing vs remember to do",
+    "left": "I remember locking the door. (ingat sudah mengunci)",
+    "right": "Remember to lock the door. (ingat untuk mengunci nanti)",
+    "note": "Gerund menoleh ke kejadian lampau; infinitive menunjuk kewajiban yang belum dilakukan."
+   },
+   {
+    "title": "Stop doing vs stop to do",
+    "left": "He stopped smoking. (berhenti merokok)",
+    "right": "He stopped to smoke. (berhenti sejenak untuk merokok)",
+    "note": "Stop + gerund menghentikan kegiatan itu; stop + infinitive berhenti dari kegiatan lain demi tujuan."
+   },
+   {
+    "title": "Try doing vs try to do",
+    "left": "Try restarting the phone. (coba cara ini)",
+    "right": "Try to be quiet. (berusaha keras)",
+    "note": "Try + gerund adalah mencoba metode; try to adalah berusaha mencapai sesuatu yang sulit."
+   },
+   {
+    "title": "Gerund vs infinitive sesudah kata sifat",
+    "left": "Good at solving problems. (sesudah preposisi at)",
+    "right": "Easy to solve. (sesudah kata sifat easy)",
+    "note": "Preposisi memaksa gerund; banyak kata sifat diikuti infinitive."
+   }
+  ]
+ },
+ "test": {
+  "kind": "mcq",
+  "instructions": "Pilih jawaban yang paling tepat. Soal bertingkat dari dasar ke lebih sulit.",
+  "questions": [
+   {
+    "q": "___ is good for your health.",
+    "options": [
+     "To swimming",
+     "Swim",
+     "Swims",
+     "Swimming"
+    ],
+    "answer": 3,
+    "explain": "Gerund sebagai subjek: Swimming. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "She enjoys ___ novels.",
+    "options": [
+     "reads",
+     "read",
+     "to read",
+     "reading"
+    ],
+    "answer": 3,
+    "explain": "Enjoy diikuti gerund: reading. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "We decided ___ early.",
+    "options": [
+     "leaving",
+     "left",
+     "to leave",
+     "leave"
+    ],
+    "answer": 2,
+    "explain": "Decide diikuti infinitive: to leave. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "Thank you for ___ me.",
+    "options": [
+     "helps",
+     "helping",
+     "to help",
+     "help"
+    ],
+    "answer": 1,
+    "explain": "Sesudah preposisi for memakai gerund. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "He wants ___ a doctor.",
+    "options": [
+     "become",
+     "becoming",
+     "to become",
+     "becomes"
+    ],
+    "answer": 2,
+    "explain": "Want diikuti infinitive. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "Avoid ___ mistakes in the exam.",
+    "options": [
+     "makes",
+     "making",
+     "make",
+     "to make"
+    ],
+    "answer": 1,
+    "explain": "Avoid diikuti gerund. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "I hope ___ you again soon.",
+    "options": [
+     "seeing",
+     "to see",
+     "saw",
+     "see"
+    ],
+    "answer": 1,
+    "explain": "Hope diikuti infinitive. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "She finished ___ the report at noon.",
+    "options": [
+     "to write",
+     "write",
+     "writing",
+     "wrote"
+    ],
+    "answer": 2,
+    "explain": "Finish diikuti gerund. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "They plan ___ a new house.",
+    "options": [
+     "to buy",
+     "buying yesterday",
+     "buy",
+     "bought"
+    ],
+    "answer": 0,
+    "explain": "Plan diikuti infinitive. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "He is interested in ___ history.",
+    "options": [
+     "studying",
+     "to study",
+     "study",
+     "studies"
+    ],
+    "answer": 0,
+    "explain": "Sesudah preposisi in memakai gerund. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "Please remember ___ the door when you leave.",
+    "options": [
+     "locking yesterday",
+     "locked",
+     "to lock",
+     "lock"
+    ],
+    "answer": 2,
+    "explain": "Kewajiban belum dilakukan: remember to lock. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "I remember ___ him at the conference last year.",
+    "options": [
+     "meet",
+     "meets",
+     "meeting",
+     "to meet tomorrow"
+    ],
+    "answer": 2,
+    "explain": "Ingat kejadian lampau: remember meeting. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "He stopped ___ because it was unhealthy.",
+    "options": [
+     "smokes",
+     "smoke",
+     "smoking",
+     "to smoke"
+    ],
+    "answer": 2,
+    "explain": "Berhenti dari kebiasaan: stopped smoking. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "On the way home, we stopped ___ some bread.",
+    "options": [
+     "bought",
+     "buy",
+     "to buy",
+     "buying habit"
+    ],
+    "answer": 2,
+    "explain": "Berhenti demi tujuan: stopped to buy. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "Try ___ the window if the room is hot.",
+    "options": [
+     "open",
+     "opened",
+     "opens",
+     "opening"
+    ],
+    "answer": 3,
+    "explain": "Mencoba cara: try opening. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "Please try ___ on time tomorrow.",
+    "options": [
+     "being yesterday",
+     "to be",
+     "been",
+     "be"
+    ],
+    "answer": 1,
+    "explain": "Berusaha: try to be. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "She is good at ___ problems.",
+    "options": [
+     "solve",
+     "solving",
+     "to solve",
+     "solves"
+    ],
+    "answer": 1,
+    "explain": "Sesudah at memakai gerund. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "This exercise is easy ___.",
+    "options": [
+     "solved",
+     "to solve",
+     "solving after at",
+     "solve"
+    ],
+    "answer": 1,
+    "explain": "Sesudah kata sifat easy memakai infinitive. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "He left without ___ goodbye.",
+    "options": [
+     "say",
+     "to say",
+     "said",
+     "saying"
+    ],
+    "answer": 3,
+    "explain": "Sesudah without memakai gerund. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "I look forward to ___ from you.",
+    "options": [
+     "hear",
+     "heard",
+     "hearing",
+     "hears"
+    ],
+    "answer": 2,
+    "explain": "Look forward to diikuti gerund, bukan infinitive. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "She suggested ___ by train.",
+    "options": [
+     "go",
+     "to go",
+     "went",
+     "going"
+    ],
+    "answer": 3,
+    "explain": "Suggest diikuti gerund. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "They promised ___ us tomorrow.",
+    "options": [
+     "helping yesterday",
+     "to help",
+     "helped",
+     "help"
+    ],
+    "answer": 1,
+    "explain": "Promise diikuti infinitive. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "Mind ___ the door, please.",
+    "options": [
+     "closes",
+     "closing",
+     "close",
+     "to close"
+    ],
+    "answer": 1,
+    "explain": "Mind diikuti gerund. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "He learned ___ the piano as a child.",
+    "options": [
+     "play",
+     "playing after of",
+     "to play",
+     "plays"
+    ],
+    "answer": 2,
+    "explain": "Learn diikuti infinitive. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "Keep ___ until you reach the bridge.",
+    "options": [
+     "walking",
+     "walked",
+     "walk",
+     "to walk"
+    ],
+    "answer": 0,
+    "explain": "Keep diikuti gerund untuk kegiatan berlanjut. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "We cannot afford ___ a car now.",
+    "options": [
+     "buy",
+     "bought",
+     "buying after in",
+     "to buy"
+    ],
+    "answer": 3,
+    "explain": "Afford diikuti infinitive. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "She admitted ___ the money.",
+    "options": [
+     "to take tomorrow",
+     "take",
+     "takes",
+     "taking"
+    ],
+    "answer": 3,
+    "explain": "Admit diikuti gerund untuk perbuatan yang diakui. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "He refused ___ the question.",
+    "options": [
+     "answer",
+     "to answer",
+     "answering after at",
+     "answered"
+    ],
+    "answer": 1,
+    "explain": "Refuse diikuti infinitive. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "I do not mind ___ for you.",
+    "options": [
+     "waiting",
+     "wait",
+     "waits",
+     "to wait"
+    ],
+    "answer": 0,
+    "explain": "Mind diikuti gerund. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "She agreed ___ the meeting.",
+    "options": [
+     "to attend",
+     "attending after of",
+     "attended",
+     "attend"
+    ],
+    "answer": 0,
+    "explain": "Agree diikuti infinitive. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "He denied ___ the window.",
+    "options": [
+     "breaks",
+     "breaking",
+     "to break tomorrow",
+     "break"
+    ],
+    "answer": 1,
+    "explain": "Deny diikuti gerund. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "They offered ___ us home.",
+    "options": [
+     "driving after in",
+     "drive",
+     "to drive",
+     "drove"
+    ],
+    "answer": 2,
+    "explain": "Offer diikuti infinitive. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "She keeps ___ the same mistake.",
+    "options": [
+     "makes",
+     "to make",
+     "make",
+     "making"
+    ],
+    "answer": 3,
+    "explain": "Keep diikuti gerund. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "I need ___ more sleep.",
+    "options": [
+     "get",
+     "getting after of",
+     "got",
+     "to get"
+    ],
+    "answer": 3,
+    "explain": "Need diikuti infinitive bila subjek melakukan tindakan. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "The car needs ___.",
+    "options": [
+     "repairs",
+     "repair",
+     "to repair by itself",
+     "repairing"
+    ],
+    "answer": 3,
+    "explain": "Benda yang perlu diperbaiki memakai needs repairing. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "He went to the shop ___ some milk.",
+    "options": [
+     "buying after in",
+     "bought",
+     "buy",
+     "to buy"
+    ],
+    "answer": 3,
+    "explain": "Infinitive tujuan: to buy. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "She studies hard ___ the scholarship.",
+    "options": [
+     "won",
+     "winning after at",
+     "to win",
+     "win"
+    ],
+    "answer": 2,
+    "explain": "Tujuan memakai to win. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "I am tired of ___.",
+    "options": [
+     "waits",
+     "wait",
+     "waiting",
+     "to wait"
+    ],
+    "answer": 2,
+    "explain": "Sesudah of memakai gerund. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "He apologized for ___ late.",
+    "options": [
+     "was",
+     "being",
+     "be",
+     "to be"
+    ],
+    "answer": 1,
+    "explain": "Sesudah for memakai being. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "She is afraid of ___ mistakes.",
+    "options": [
+     "to make",
+     "makes",
+     "making",
+     "make"
+    ],
+    "answer": 2,
+    "explain": "Sesudah of memakai gerund. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "It is important ___ honest.",
+    "options": [
+     "been",
+     "being after at",
+     "be",
+     "to be"
+    ],
+    "answer": 3,
+    "explain": "It is important to be adalah pola baku. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "He is too young ___ alone.",
+    "options": [
+     "traveling after in",
+     "travelled",
+     "travel",
+     "to travel"
+    ],
+    "answer": 3,
+    "explain": "Too + kata sifat + infinitive. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "She is old enough ___ herself.",
+    "options": [
+     "dress",
+     "dressing after of",
+     "dressed",
+     "to dress"
+    ],
+    "answer": 3,
+    "explain": "Enough + infinitive. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "I forgot ___ the letter, so it is still here.",
+    "options": [
+     "to post",
+     "post",
+     "posted",
+     "posting yesterday"
+    ],
+    "answer": 0,
+    "explain": "Lupa melakukan kewajiban: forgot to post. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "I will never forget ___ the ocean for the first time.",
+    "options": [
+     "sees",
+     "to see tomorrow",
+     "see",
+     "seeing"
+    ],
+    "answer": 3,
+    "explain": "Ingat pengalaman lampau: forget seeing. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "He regrets ___ his job last year.",
+    "options": [
+     "leaving",
+     "leave",
+     "leaves",
+     "to leave tomorrow"
+    ],
+    "answer": 0,
+    "explain": "Menyesali perbuatan lampau: regrets leaving. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "We regret ___ you that the flight is cancelled.",
+    "options": [
+     "told",
+     "tell",
+     "to tell",
+     "telling yesterday"
+    ],
+    "answer": 2,
+    "explain": "Pengumuman formal: regret to tell. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "She went on ___ after a short break.",
+    "options": [
+     "work",
+     "works",
+     "working",
+     "worked"
+    ],
+    "answer": 2,
+    "explain": "Go on + gerund berarti melanjutkan kegiatan sama. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "After the introduction, he went on ___ the main point.",
+    "options": [
+     "explaining same thing",
+     "explain",
+     "explained",
+     "to explain"
+    ],
+    "answer": 3,
+    "explain": "Go on to berarti beralih ke hal berikutnya. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "___ a language takes practice.",
+    "options": [
+     "To learning",
+     "Learns",
+     "Learn",
+     "Learning"
+    ],
+    "answer": 3,
+    "explain": "Gerund sebagai subjek: Learning. Bedakan dengan pengecoh terdekatnya: bentuk lain tidak mengikuti pola kata kerja atau preposisi dalam kalimat ini."
+   },
+   {
+    "q": "We are considering ___ to a smaller house.",
+    "options": [
+     "move",
+     "moved",
+     "moving",
+     "to move"
+    ],
+    "answer": 2,
+    "explain": "Consider diikuti gerund, jadi moving. To move terdengar seperti pola decide, tetapi consider tidak memakai infinitive."
+   },
+   {
+    "q": "Imagine ___ in a village without electricity.",
+    "options": [
+     "living",
+     "lived",
+     "to live",
+     "live"
+    ],
+    "answer": 0,
+    "explain": "Imagine diikuti gerund karena membayangkan suatu kegiatan: living. To live dipakai sesudah kata seperti hope atau plan, bukan imagine."
+   },
+   {
+    "q": "You should practice ___ English every day.",
+    "options": [
+     "speak",
+     "speaking",
+     "to speak",
+     "spoke"
+    ],
+    "answer": 1,
+    "explain": "Practice diikuti gerund: speaking. Bedanya dengan try to speak, practice menekankan kegiatan yang diulang, jadi bentuk -ing."
+   },
+   {
+    "q": "Do not risk ___ all your money on one business.",
+    "options": [
+     "lost",
+     "lose",
+     "to lose",
+     "losing"
+    ],
+    "answer": 3,
+    "explain": "Risk diikuti gerund: losing. To lose salah karena risk termasuk kata kerja yang mengunci gerund, seperti avoid dan enjoy."
+   },
+   {
+    "q": "I miss ___ my grandparents on weekends.",
+    "options": [
+     "see",
+     "to see",
+     "seeing",
+     "seen"
+    ],
+    "answer": 2,
+    "explain": "Miss dalam arti rindu diikuti gerund: seeing. To see akan berarti tujuan, padahal di sini kegiatannya yang dirindukan."
+   },
+   {
+    "q": "Please do not delay ___ your homework.",
+    "options": [
+     "to do",
+     "done",
+     "do",
+     "doing"
+    ],
+    "answer": 3,
+    "explain": "Delay diikuti gerund: doing. Bandingkan dengan decide to do; delay menunda kegiatan, jadi kegiatannya berbentuk -ing."
+   },
+   {
+    "q": "They postponed ___ a decision until Friday.",
+    "options": [
+     "to make",
+     "make",
+     "made",
+     "making"
+    ],
+    "answer": 3,
+    "explain": "Postpone diikuti gerund: making. To make salah karena postpone sekelompok dengan delay dan put off yang memakai gerund."
+   },
+   {
+    "q": "He quit ___ last year and feels healthier now.",
+    "options": [
+     "smoked",
+     "smoke",
+     "smoking",
+     "to smoke"
+    ],
+    "answer": 2,
+    "explain": "Quit diikuti gerund: smoking. To smoke berarti tujuan merokok, berlawanan dengan makna berhenti."
+   },
+   {
+    "q": "She mentioned ___ the manager yesterday.",
+    "options": [
+     "meeting",
+     "meet",
+     "met",
+     "to meet"
+    ],
+    "answer": 0,
+    "explain": "Mention diikuti gerund: meeting. To meet dipakai sesudah want atau hope, bukan sesudah mention."
+   },
+   {
+    "q": "This job involves ___ with many different people.",
+    "options": [
+     "to work",
+     "worked",
+     "work",
+     "working"
+    ],
+    "answer": 3,
+    "explain": "Involve diikuti gerund: working. Bentuk to work tidak cocok karena involve menyatakan isi kegiatan, bukan tujuan."
+   },
+   {
+    "q": "We expect ___ the results tomorrow.",
+    "options": [
+     "receiving",
+     "receive",
+     "to receive",
+     "received"
+    ],
+    "answer": 2,
+    "explain": "Expect diikuti infinitive: to receive. Receiving salah karena expect mengarah ke kejadian yang ditunggu, bukan kegiatan yang dinikmati."
+   },
+   {
+    "q": "The prisoner managed ___ through a small window.",
+    "options": [
+     "escaping",
+     "to escape",
+     "escaped",
+     "escape"
+    ],
+    "answer": 1,
+    "explain": "Manage diikuti infinitive: to escape. Bedanya dengan succeed in escaping, manage tidak memakai preposisi dan langsung to infinitive."
+   },
+   {
+    "q": "He failed ___ on time, so he missed the interview.",
+    "options": [
+     "to arrive",
+     "arrived",
+     "arriving",
+     "arrive"
+    ],
+    "answer": 0,
+    "explain": "Fail diikuti infinitive: to arrive. Arriving salah karena fail menyatakan tidak berhasil melakukan tindakan yang dituju."
+   },
+   {
+    "q": "The child pretended ___ asleep when his mother entered.",
+    "options": [
+     "be",
+     "to be",
+     "been",
+     "being"
+    ],
+    "answer": 1,
+    "explain": "Pretend diikuti infinitive: to be. Being salah karena pretend sekelompok dengan seem dan appear yang memakai to infinitive."
+   },
+   {
+    "q": "She seems ___ the answer already.",
+    "options": [
+     "knew",
+     "know",
+     "knowing",
+     "to know"
+    ],
+    "answer": 3,
+    "explain": "Seem diikuti infinitive: to know. Knowing tidak dipakai sesudah seem, berbeda dengan enjoy knowing yang memang gerund."
+   },
+   {
+    "q": "He tends ___ things when he is busy.",
+    "options": [
+     "forgetting",
+     "forget",
+     "to forget",
+     "forgot"
+    ],
+    "answer": 2,
+    "explain": "Tend diikuti infinitive: to forget. Forgetting salah karena tend menyatakan kecenderungan menuju suatu tindakan."
+   },
+   {
+    "q": "The workers threatened ___ if wages were not paid.",
+    "options": [
+     "leave",
+     "leaving",
+     "left",
+     "to leave"
+    ],
+    "answer": 3,
+    "explain": "Threaten diikuti infinitive: to leave. Leaving salah karena ancaman berisi tindakan yang akan dilakukan, bukan kegiatan yang sedang dinikmati."
+   },
+   {
+    "q": "She deserves ___ a prize for her hard work.",
+    "options": [
+     "to win",
+     "won",
+     "win",
+     "winning"
+    ],
+    "answer": 0,
+    "explain": "Deserve diikuti infinitive: to win. Winning salah karena deserve mengarah pada hasil yang layak diterima."
+   },
+   {
+    "q": "We arranged ___ at the station at seven.",
+    "options": [
+     "meet",
+     "met",
+     "meeting",
+     "to meet"
+    ],
+    "answer": 3,
+    "explain": "Arrange diikuti infinitive: to meet. Meeting salah karena arrange menyatakan rencana tindakan, seperti plan to meet."
+   },
+   {
+    "q": "The doctor advised me ___ more rest.",
+    "options": [
+     "took",
+     "to take",
+     "taking",
+     "take"
+    ],
+    "answer": 1,
+    "explain": "Advise diikuti objek lalu infinitive: advised me to take. Taking salah karena pola advise someone to do something selalu memakai to."
+   },
+   {
+    "q": "The guard allowed us ___ the building.",
+    "options": [
+     "entering",
+     "to enter",
+     "entered",
+     "enter"
+    ],
+    "answer": 1,
+    "explain": "Allow diikuti objek lalu infinitive: allowed us to enter. Entering salah, berbeda dengan enjoy entering yang tanpa objek."
+   },
+   {
+    "q": "Her teacher encouraged her ___ for the scholarship.",
+    "options": [
+     "to apply",
+     "applying",
+     "applied",
+     "apply"
+    ],
+    "answer": 0,
+    "explain": "Encourage diikuti objek lalu infinitive: encouraged her to apply. Applying salah karena polanya encourage someone to do something."
+   },
+   {
+    "q": "They forced him ___ in front of everyone.",
+    "options": [
+     "to apologize",
+     "apologizing",
+     "apologized",
+     "apologize"
+    ],
+    "answer": 0,
+    "explain": "Force diikuti objek lalu infinitive: forced him to apologize. Apologizing salah karena force someone to do adalah pola tetap."
+   },
+   {
+    "q": "She invited them ___ us for dinner.",
+    "options": [
+     "join",
+     "joined",
+     "to join",
+     "joining"
+    ],
+    "answer": 2,
+    "explain": "Invite diikuti objek lalu infinitive: invited them to join. Joining salah karena invite someone to do something memakai to."
+   },
+   {
+    "q": "Please remind me ___ the tickets tonight.",
+    "options": [
+     "buying",
+     "to buy",
+     "bought",
+     "buy"
+    ],
+    "answer": 1,
+    "explain": "Remind diikuti objek lalu infinitive: remind me to buy. Buying salah; remind someone to do berarti mengingatkan agar melakukan."
+   },
+   {
+    "q": "He warned us not ___ the wet paint.",
+    "options": [
+     "to touch",
+     "touched",
+     "touch",
+     "touching"
+    ],
+    "answer": 0,
+    "explain": "Warn diikuti objek lalu infinitive negatif: warned us not to touch. Touching salah karena pola warn someone not to do something."
+   },
+   {
+    "q": "I persuaded him ___ a little longer.",
+    "options": [
+     "to stay",
+     "staying",
+     "stay",
+     "stayed"
+    ],
+    "answer": 0,
+    "explain": "Persuade diikuti objek lalu infinitive: persuaded him to stay. Staying salah karena persuade someone to do adalah pola tetap."
+   },
+   {
+    "q": "She taught the children ___ safely.",
+    "options": [
+     "swim",
+     "swam",
+     "swimming",
+     "to swim"
+    ],
+    "answer": 3,
+    "explain": "Teach diikuti objek lalu infinitive: taught the children to swim. Swimming salah dalam pola ini, meski teach swimming bisa tanpa objek."
+   },
+   {
+    "q": "He asked me ___ for him outside.",
+    "options": [
+     "to wait",
+     "waited",
+     "waiting",
+     "wait"
+    ],
+    "answer": 0,
+    "explain": "Ask diikuti objek lalu infinitive: asked me to wait. Waiting salah karena ask someone to do berarti meminta seseorang melakukan sesuatu."
+   },
+   {
+    "q": "She is proud of ___ the first prize.",
+    "options": [
+     "won",
+     "win",
+     "winning",
+     "to win"
+    ],
+    "answer": 2,
+    "explain": "Sesudah preposisi of wajib gerund: winning. To win salah karena kata kerja sesudah preposisi selalu berbentuk -ing."
+   },
+   {
+    "q": "He is capable of ___ difficult problems.",
+    "options": [
+     "solving",
+     "solved",
+     "to solve",
+     "solve"
+    ],
+    "answer": 0,
+    "explain": "Capable of diikuti gerund: solving. To solve salah karena of adalah preposisi, dan sesudah preposisi dipakai gerund."
+   },
+   {
+    "q": "I am used to ___ up early now.",
+    "options": [
+     "get",
+     "getting",
+     "to get",
+     "got"
+    ],
+    "answer": 1,
+    "explain": "Be used to berarti terbiasa, dan to di sini preposisi, jadi getting. Bedakan dengan used to get yang berarti dulu biasa tetapi sekarang tidak."
+   },
+   {
+    "q": "I used to ___ up early when I was a student.",
+    "options": [
+     "getting",
+     "got",
+     "get",
+     "to get"
+    ],
+    "answer": 2,
+    "explain": "Used to diikuti kata kerja dasar: used to get, artinya dulu biasa. Getting salah; itu pola be used to getting yang berarti sudah terbiasa."
+   },
+   {
+    "q": "This book is worth ___.",
+    "options": [
+     "reads",
+     "reading",
+     "to read",
+     "read"
+    ],
+    "answer": 1,
+    "explain": "Worth diikuti gerund: worth reading. To read salah karena worth termasuk ungkapan yang mengunci bentuk -ing."
+   },
+   {
+    "q": "She was busy ___ for the party.",
+    "options": [
+     "to prepare",
+     "preparing",
+     "prepare",
+     "prepared"
+    ],
+    "answer": 1,
+    "explain": "Busy diikuti gerund: busy preparing. To prepare salah karena busy menyatakan sedang sibuk melakukan kegiatan."
+   },
+   {
+    "q": "He had difficulty ___ the instructions.",
+    "options": [
+     "to understand",
+     "understood",
+     "understand",
+     "understanding"
+    ],
+    "answer": 3,
+    "explain": "Have difficulty diikuti gerund: difficulty understanding. To understand salah karena ungkapan ini memakai -ing, seperti have trouble understanding."
+   },
+   {
+    "q": "We spent the evening ___ for the test.",
+    "options": [
+     "revised",
+     "to revise",
+     "revising",
+     "revise"
+    ],
+    "answer": 2,
+    "explain": "Spend time diikuti gerund: spent the evening revising. To revise salah karena spend menyatakan waktu dipakai untuk kegiatan -ing."
+   },
+   {
+    "q": "There is no point ___ about the past.",
+    "options": [
+     "worried",
+     "worry",
+     "worrying",
+     "to worry"
+    ],
+    "answer": 2,
+    "explain": "No point diikuti gerund: no point worrying. To worry salah karena ungkapan no point dan no use memakai bentuk -ing."
+   },
+   {
+    "q": "I cannot help ___ when I hear that joke.",
+    "options": [
+     "laugh",
+     "to laugh",
+     "laughing",
+     "laughed"
+    ],
+    "answer": 2,
+    "explain": "Cannot help diikuti gerund: cannot help laughing, artinya tidak bisa menahan tawa. To laugh salah dalam ungkapan tetap ini."
+   },
+   {
+    "q": "I feel like ___ something spicy tonight.",
+    "options": [
+     "eat",
+     "ate",
+     "to eat",
+     "eating"
+    ],
+    "answer": 3,
+    "explain": "Feel like diikuti gerund: feel like eating. To eat salah karena like di sini preposisi, bukan kata kerja suka."
+   },
+   {
+    "q": "He objects to ___ on Sundays.",
+    "options": [
+     "to work",
+     "worked",
+     "working",
+     "work"
+    ],
+    "answer": 2,
+    "explain": "Object to diikuti gerund karena to adalah preposisi: object to working. To work salah, sama seperti look forward to working."
+   },
+   {
+    "q": "She insisted on ___ for the meal.",
+    "options": [
+     "to pay",
+     "paying",
+     "paid",
+     "pay"
+    ],
+    "answer": 1,
+    "explain": "Insist on diikuti gerund: insisted on paying. To pay salah karena sesudah preposisi on wajib bentuk -ing."
+   },
+   {
+    "q": "He succeeded in ___ the exam.",
+    "options": [
+     "to pass",
+     "pass",
+     "passed",
+     "passing"
+    ],
+    "answer": 3,
+    "explain": "Succeed in diikuti gerund: succeeded in passing. Bedakan dengan manage to pass; succeed memakai preposisi in plus -ing."
+   },
+   {
+    "q": "Instead of ___, try to find a solution.",
+    "options": [
+     "complaining",
+     "complained",
+     "to complain",
+     "complain"
+    ],
+    "answer": 0,
+    "explain": "Instead of diikuti gerund: instead of complaining. To complain salah karena of adalah preposisi."
+   },
+   {
+    "q": "You can improve your English by ___ every day.",
+    "options": [
+     "practice",
+     "practicing",
+     "practiced",
+     "to practice"
+    ],
+    "answer": 1,
+    "explain": "By diikuti gerund untuk menyatakan cara: by practicing. To practice salah karena by adalah preposisi."
+   },
+   {
+    "q": "She enjoys ___ by her teacher.",
+    "options": [
+     "being praised",
+     "praised",
+     "to praise",
+     "praise"
+    ],
+    "answer": 0,
+    "explain": "Enjoy diikuti gerund, dan maknanya pasif dipuji, jadi being praised. Praised saja salah karena gerund pasif memakai being plus kata kerja bentuk ketiga."
+   },
+   {
+    "q": "He hopes ___ for the national team.",
+    "options": [
+     "selecting",
+     "to be selected",
+     "select",
+     "selected"
+    ],
+    "answer": 1,
+    "explain": "Hope diikuti infinitive, dan maknanya pasif dipilih, jadi to be selected. Selecting salah karena dia yang dipilih, bukan memilih."
+   },
+   {
+    "q": "___ the work, she went home.",
+    "options": [
+     "Finished",
+     "Having finished",
+     "Finish",
+     "To finish"
+    ],
+    "answer": 1,
+    "explain": "Having finished menunjukkan pekerjaan selesai lebih dulu sebelum pulang. Finished saja salah karena bentuk itu tidak bisa membuka kalimat seperti ini."
+   },
+   {
+    "q": "I would rather ___ at home than go out.",
+    "options": [
+     "staying",
+     "to stay",
+     "stayed",
+     "stay"
+    ],
+    "answer": 3,
+    "explain": "Would rather diikuti kata kerja dasar tanpa to: would rather stay. To stay salah; bandingkan dengan would like to stay yang memang memakai to."
+   },
+   {
+    "q": "The teacher made me ___ the sentence again.",
+    "options": [
+     "repeat",
+     "repeated",
+     "to repeat",
+     "repeating"
+    ],
+    "answer": 0,
+    "explain": "Make diikuti objek lalu kata kerja dasar: made me repeat. To repeat salah; berbeda dengan force me to repeat yang memakai to."
+   },
+   {
+    "q": "I cannot stand ___ in long queues.",
+    "options": [
+     "waiting",
+     "to wait",
+     "wait",
+     "waited"
+    ],
+    "answer": 0,
+    "explain": "Cannot stand diikuti gerund untuk kegiatan yang tidak disukai atau tidak tahan dilakukan. To wait terdengar kurang tepat dalam pola tetap cannot stand doing something."
+   },
+   {
+    "q": "She admitted to ___ the document without permission.",
+    "options": [
+     "copy",
+     "copying",
+     "to copy",
+     "copied"
+    ],
+    "answer": 1,
+    "explain": "Admit to di sini to adalah preposisi, jadi sesudahnya wajib gerund copying. Beda dengan admit yang langsung diikuti gerund juga, bukan to infinitive."
+   },
+   {
+    "q": "Do you mind my ___ the window?",
+    "options": [
+     "open",
+     "to open",
+     "opening",
+     "opened"
+    ],
+    "answer": 2,
+    "explain": "Sesudah possessive my, kata kerja berbentuk gerund opening karena yang dibicarakan adalah tindakannya. Mind my opening adalah pola sopan meminta izin."
+   },
+   {
+    "q": "I appreciate your ___ us at such short notice.",
+    "options": [
+     "help",
+     "to help",
+     "helped",
+     "helping"
+    ],
+    "answer": 3,
+    "explain": "Appreciate diikuti gerund, dan your menunjukkan pelaku tindakannya. Your helping berarti bantuan yang kamu berikan, bukan perintah untuk membantu."
+   },
+   {
+    "q": "There is no ___ that prices have risen sharply.",
+    "options": [
+     "denying",
+     "deny",
+     "to deny",
+     "denied"
+    ],
+    "answer": 0,
+    "explain": "Pola there is no denying berarti tidak dapat disangkal. Gerund sesudah no dalam ungkapan ini adalah bentuk tetap, bukan to infinitive."
+   },
+   {
+    "q": "No ___ in front of the gate.",
+    "options": [
+     "park",
+     "parking",
+     "to park",
+     "parked"
+    ],
+    "answer": 1,
+    "explain": "Pada rambu larangan, no diikuti gerund: No parking. Bentuk ini berbeda dari perintah Do not park yang memakai kata kerja dasar."
+   },
+   {
+    "q": "He is accustomed to ___ in a noisy office.",
+    "options": [
+     "work",
+     "to work",
+     "working",
+     "worked"
+    ],
+    "answer": 2,
+    "explain": "Be accustomed to berarti terbiasa, dan to di sini preposisi sehingga diikuti gerund. Beda dengan used to plus kata kerja dasar untuk kebiasaan masa lalu."
+   },
+   {
+    "q": "The committee is committed to ___ pollution.",
+    "options": [
+     "reduce",
+     "to reduce",
+     "reduced",
+     "reducing"
+    ],
+    "answer": 3,
+    "explain": "Be committed to berarti berkomitmen pada, to adalah preposisi. Karena itu reducing benar, sedangkan to reduce akan berarti tujuan sesudah kata kerja biasa."
+   },
+   {
+    "q": "She is opposed to ___ the old building.",
+    "options": [
+     "demolishing",
+     "demolish",
+     "to demolish",
+     "demolished"
+    ],
+    "answer": 0,
+    "explain": "Be opposed to berarti menentang, dan to berfungsi sebagai preposisi. Gerund demolishing menjadi objek preposisi itu."
+   },
+   {
+    "q": "They resorted to ___ money from friends.",
+    "options": [
+     "borrow",
+     "borrowing",
+     "to borrow",
+     "borrowed"
+    ],
+    "answer": 1,
+    "explain": "Resort to berarti terpaksa memakai cara tertentu, to adalah preposisi. Jadi borrowing benar, bukan to borrow."
+   },
+   {
+    "q": "Upon ___ the news, she called her mother.",
+    "options": [
+     "hear",
+     "to hear",
+     "hearing",
+     "heard"
+    ],
+    "answer": 2,
+    "explain": "Upon atau on diikuti gerund untuk berarti segera setelah melakukan sesuatu. Upon hearing berarti begitu mendengar, bukan tujuan."
+   },
+   {
+    "q": "Apart from ___ English, she also teaches music.",
+    "options": [
+     "teach",
+     "to teach",
+     "taught",
+     "teaching"
+    ],
+    "answer": 3,
+    "explain": "Apart from adalah frasa preposisi, jadi sesudahnya gerund. Teaching berfungsi seperti kata benda sesudah from."
+   },
+   {
+    "q": "In addition to ___ the report, he prepared the slides.",
+    "options": [
+     "writing",
+     "write",
+     "to write",
+     "wrote"
+    ],
+    "answer": 0,
+    "explain": "In addition to berarti selain, dan to di dalamnya adalah preposisi. Karena itu writing benar, berbeda dari in order to yang diikuti infinitive."
+   },
+   {
+    "q": "He left early with a view to ___ the traffic.",
+    "options": [
+     "avoid",
+     "avoiding",
+     "to avoid",
+     "avoided"
+    ],
+    "answer": 1,
+    "explain": "With a view to berarti dengan maksud, tetapi to tetap preposisi dalam ungkapan tetap ini. Jadi avoiding yang benar, bukan to avoid."
+   },
+   {
+    "q": "I do not know what ___ next.",
+    "options": [
+     "do",
+     "doing",
+     "to do",
+     "done"
+    ],
+    "answer": 2,
+    "explain": "Sesudah kata tanya what, pola what to do berarti apa yang harus dilakukan. Gerund doing tidak cocok sesudah what dalam makna ini."
+   },
+   {
+    "q": "She asked me how ___ the machine.",
+    "options": [
+     "use",
+     "using",
+     "used",
+     "to use"
+    ],
+    "answer": 3,
+    "explain": "How to use berarti cara menggunakan, pola kata tanya plus to infinitive. How using tidak membentuk frasa yang benar."
+   },
+   {
+    "q": "We are not sure whether ___ the offer.",
+    "options": [
+     "to accept",
+     "accept",
+     "accepting",
+     "accepted"
+    ],
+    "answer": 0,
+    "explain": "Whether to accept berarti apakah akan menerima, menunjukkan pilihan yang belum diputuskan. Whether accepting tidak dipakai dalam pola ini."
+   },
+   {
+    "q": "It is time for us ___ a decision.",
+    "options": [
+     "make",
+     "to make",
+     "making",
+     "made"
+    ],
+    "answer": 1,
+    "explain": "Pola for us to make berarti waktunya bagi kami untuk membuat keputusan. Objek us memerlukan to infinitive sesudahnya."
+   },
+   {
+    "q": "The instructions are difficult for beginners ___.",
+    "options": [
+     "follow",
+     "following",
+     "to follow",
+     "followed"
+    ],
+    "answer": 2,
+    "explain": "Sesudah adjective difficult, for beginners to follow menjelaskan bagi siapa hal itu sulit. Gerund following tidak melengkapi pola adjective ini."
+   },
+   {
+    "q": "She was reluctant ___ in public.",
+    "options": [
+     "speak",
+     "speaking",
+     "spoke",
+     "to speak"
+    ],
+    "answer": 3,
+    "explain": "Reluctant berarti enggan dan diikuti to infinitive. Reluctant speaking bukan pola baku, berbeda dari afraid of speaking."
+   },
+   {
+    "q": "He is eager ___ his new job.",
+    "options": [
+     "to start",
+     "start",
+     "starting",
+     "started"
+    ],
+    "answer": 0,
+    "explain": "Eager berarti sangat ingin dan diikuti to infinitive. Eager to start menunjukkan keinginan terhadap tindakan yang akan datang."
+   },
+   {
+    "q": "I am sorry ___ that you are ill.",
+    "options": [
+     "hear",
+     "to hear",
+     "hearing",
+     "heard"
+    ],
+    "answer": 1,
+    "explain": "Sorry to hear berarti menyesal mendengar kabar itu sekarang. Sorry for hearing akan terdengar seperti meminta maaf karena telah mendengar."
+   },
+   {
+    "q": "She apologized for ___ the meeting.",
+    "options": [
+     "miss",
+     "to miss",
+     "missing",
+     "missed"
+    ],
+    "answer": 2,
+    "explain": "Sorry atau apologize for diikuti gerund untuk perbuatan yang disesali. For missing berarti karena melewatkan rapat."
+   },
+   {
+    "q": "He is afraid ___ the dog because it might bite.",
+    "options": [
+     "touch",
+     "touching",
+     "touched",
+     "to touch"
+    ],
+    "answer": 3,
+    "explain": "Afraid to touch berarti takut melakukan tindakan itu karena akibatnya. Afraid of touching lebih menekankan rasa takut terhadap kegiatannya secara umum."
+   },
+   {
+    "q": "Some people are afraid of ___ in public.",
+    "options": [
+     "speaking",
+     "speak",
+     "to speak",
+     "spoke"
+    ],
+    "answer": 0,
+    "explain": "Afraid of diikuti gerund untuk ketakutan umum terhadap suatu kegiatan. Afraid to speak lebih khusus pada keberanian melakukan tindakan tertentu."
+   },
+   {
+    "q": "I saw her ___ the street and enter the bank.",
+    "options": [
+     "crossing",
+     "cross",
+     "to cross",
+     "crossed"
+    ],
+    "answer": 1,
+    "explain": "See somebody do something menekankan seluruh kejadian terlihat dari awal sampai selesai. See somebody doing menekankan kejadian sedang berlangsung saat dilihat."
+   },
+   {
+    "q": "When I looked out, I saw children ___ in the garden.",
+    "options": [
+     "play",
+     "to play",
+     "playing",
+     "played"
+    ],
+    "answer": 2,
+    "explain": "See somebody doing menunjukkan tindakan sedang berlangsung pada saat pengamatan. Bentuk dasar play akan menekankan keseluruhan peristiwa, kurang cocok dengan when I looked out."
+   },
+   {
+    "q": "Please let me ___ the bill this time.",
+    "options": [
+     "paying",
+     "to pay",
+     "paid",
+     "pay"
+    ],
+    "answer": 3,
+    "explain": "Let somebody do something memakai kata kerja dasar tanpa to. Berbeda dari allow somebody to do yang wajib memakai to."
+   },
+   {
+    "q": "They had the technician ___ the computer.",
+    "options": [
+     "repair",
+     "repairing",
+     "to repair",
+     "repaired"
+    ],
+    "answer": 0,
+    "explain": "Have somebody do something berarti menyuruh seseorang melakukan sesuatu, memakai bare infinitive. Get somebody to do adalah pola lain yang memakai to."
+   },
+   {
+    "q": "She got her brother ___ her move the sofa.",
+    "options": [
+     "help",
+     "to help",
+     "helping",
+     "helped"
+    ],
+    "answer": 1,
+    "explain": "Get somebody to do berarti membujuk atau membuat seseorang melakukan sesuatu. Berbeda dari have somebody do yang tanpa to."
+   },
+   {
+    "q": "The school does not allow ___ in the corridors.",
+    "options": [
+     "run",
+     "to run",
+     "running",
+     "ran"
+    ],
+    "answer": 2,
+    "explain": "Allow tanpa objek orang dapat diikuti gerund untuk kegiatan yang dilarang. Allow students to run memakai objek plus to infinitive."
+   },
+   {
+    "q": "The school does not allow students ___ in the corridors.",
+    "options": [
+     "run",
+     "running",
+     "ran",
+     "to run"
+    ],
+    "answer": 3,
+    "explain": "Allow somebody to do something adalah pola dengan objek orang. Jadi students to run benar, bukan students running dalam makna izin."
+   },
+   {
+    "q": "I recommend ___ the museum early in the morning.",
+    "options": [
+     "visiting",
+     "visit",
+     "to visit",
+     "visited"
+    ],
+    "answer": 0,
+    "explain": "Recommend diikuti gerund bila tidak ada objek orang yang disarankan. Recommend visiting berarti menyarankan kegiatan itu."
+   },
+   {
+    "q": "I recommend you ___ the museum early.",
+    "options": [
+     "visiting",
+     "visit",
+     "to visit",
+     "visited"
+    ],
+    "answer": 1,
+    "explain": "Recommend that you visit atau recommend you visit memakai kata kerja dasar dalam klausa saran. Bentuk visiting tidak cocok sesudah subjek you di sini."
+   },
+   {
+    "q": "The report needs ___ before Friday.",
+    "options": [
+     "finish",
+     "to finish by itself",
+     "finishing",
+     "finished"
+    ],
+    "answer": 2,
+    "explain": "Need plus gerund berarti perlu dikerjakan, makna pasif walaupun bentuknya aktif. The report needs finishing sama artinya dengan needs to be finished."
+   },
+   {
+    "q": "The report needs ___ by the manager before Friday.",
+    "options": [
+     "sign",
+     "signing",
+     "signed",
+     "to be signed"
+    ],
+    "answer": 3,
+    "explain": "Need to be signed menekankan laporan harus ditandatangani oleh manajer. Needs signing juga bisa, tetapi pilihan itu tidak tersedia dan to be signed paling tepat."
+   },
+   {
+    "q": "He appears ___ the truth.",
+    "options": [
+     "to know",
+     "know",
+     "knowing",
+     "knew"
+    ],
+    "answer": 0,
+    "explain": "Appear to know berarti tampaknya mengetahui. Appear adalah kata kerja yang diikuti to infinitive, bukan gerund."
+   },
+   {
+    "q": "She seems ___ a lot of weight recently.",
+    "options": [
+     "lose",
+     "to have lost",
+     "losing",
+     "lost"
+    ],
+    "answer": 1,
+    "explain": "Seem to have lost menunjukkan penurunan berat badan terjadi sebelum sekarang. To lose saja akan terdengar seperti kejadian sekarang atau umum."
+   },
+   {
+    "q": "He is said ___ very wealthy.",
+    "options": [
+     "be",
+     "being",
+     "to be",
+     "been"
+    ],
+    "answer": 2,
+    "explain": "Pola be said to be berarti dikatakan bahwa dia kaya. Ini bentuk pasif pelaporan dengan to infinitive."
+   },
+   {
+    "q": "The bridge is believed ___ in the nineteenth century.",
+    "options": [
+     "build",
+     "building",
+     "built",
+     "to have been built"
+    ],
+    "answer": 3,
+    "explain": "Be believed to have been built menunjukkan pembangunan terjadi di masa lalu dan pasif. To build akan salah waktu dan suara."
+   },
+   {
+    "q": "She denied ___ the email.",
+    "options": [
+     "sending",
+     "send",
+     "to send",
+     "sent"
+    ],
+    "answer": 0,
+    "explain": "Deny diikuti gerund untuk menyangkal perbuatan yang dituduhkan. Deny to send bukan pola baku."
+   },
+   {
+    "q": "He denied ___ the email before the meeting.",
+    "options": [
+     "send",
+     "having sent",
+     "to send",
+     "sent"
+    ],
+    "answer": 1,
+    "explain": "Deny having sent menekankan penyangkalan atas perbuatan yang sudah terjadi sebelumnya. Gerund sempurna having sent menunjukkan urutan waktu."
+   },
+   {
+    "q": "I regret ___ him about the plan; now everyone knows.",
+    "options": [
+     "tell",
+     "to tell",
+     "telling",
+     "told"
+    ],
+    "answer": 2,
+    "explain": "Regret telling berarti menyesali perbuatan yang sudah dilakukan. Regret to tell dipakai untuk menyampaikan kabar buruk secara formal."
+   },
+   {
+    "q": "We regret ___ that the course is full.",
+    "options": [
+     "inform",
+     "informing",
+     "informed",
+     "to inform"
+    ],
+    "answer": 3,
+    "explain": "Regret to inform adalah ungkapan formal untuk menyampaikan kabar yang tidak menyenangkan. Regret informing akan berarti menyesal karena sudah memberi tahu."
+   },
+   {
+    "q": "Going abroad meant ___ his family for two years.",
+    "options": [
+     "leaving",
+     "leave",
+     "to leave",
+     "left"
+    ],
+    "answer": 0,
+    "explain": "Mean plus gerund berarti berarti atau melibatkan akibat tertentu. Mean to leave berarti berniat pergi, makna yang berbeda."
+   },
+   {
+    "q": "I meant ___ you yesterday, but I forgot.",
+    "options": [
+     "call",
+     "to call",
+     "calling",
+     "called"
+    ],
+    "answer": 1,
+    "explain": "Mean to call berarti berniat menelepon. Mean calling akan berarti tindakan itu melibatkan menelepon, tidak cocok dengan but I forgot."
+   },
+   {
+    "q": "I like ___ the kitchen after dinner; it is my routine.",
+    "options": [
+     "clean",
+     "to clean",
+     "cleaning",
+     "cleaned"
+    ],
+    "answer": 2,
+    "explain": "Like plus gerund menekankan menikmati kegiatannya. Like to clean lebih menekankan kebiasaan atau pilihan yang dianggap baik."
+   },
+   {
+    "q": "I like ___ the kitchen before guests arrive because it looks tidy.",
+    "options": [
+     "clean",
+     "cleaning",
+     "cleaned",
+     "to clean"
+    ],
+    "answer": 3,
+    "explain": "Like to clean di sini menekankan pilihan atau kebiasaan yang disengaja. Like cleaning akan lebih menekankan kesenangan melakukan kegiatan itu."
+   },
+   {
+    "q": "The soup needs ___ a little more salt, I think.",
+    "options": [
+     "adding",
+     "add",
+     "to add",
+     "added"
+    ],
+    "answer": 0,
+    "explain": "Need adding berarti sup itu perlu ditambahi, makna pasif dengan gerund. Need to add memerlukan pelaku manusia sebagai subjek yang menambahkan."
+   },
+   {
+    "q": "He stopped the car ___ the map.",
+    "options": [
+     "check",
+     "to check",
+     "checking",
+     "checked"
+    ],
+    "answer": 1,
+    "explain": "Stop to check berarti berhenti dengan tujuan memeriksa peta. Stop checking berarti berhenti melakukan kegiatan memeriksa."
+   }
+  ]
+ }
+}

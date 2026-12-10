@@ -1,0 +1,899 @@
+{
+  "id": "dasar-relative-clause",
+  "section": "Clauses & Sentences",
+  "title": "Relative Clause",
+  "subtitle": "Who, which, that, whose, whom, where, when menerangkan kata benda",
+  "minutes": 15,
+  "lesson": {
+    "intro": "Relative clause menerangkan kata benda sebelumnya. Kata penghubungnya tergantung jenis benda dan fungsinya dalam klausa.",
+    "points": [
+      {
+        "h": "Who orang",
+        "body": "Who untuk orang subjek; that bisa dalam pembatas, who lebih baku.",
+        "example": "The teacher who helped me is kind. (Guru yang membantu saya baik.)"
+      },
+      {
+        "h": "Which benda",
+        "body": "Which benda/hewan/gagasan. Pembatas boleh that; non-pembatas koma hanya which.",
+        "example": "The book which I bought is new. (Buku yang saya beli baru.)"
+      },
+      {
+        "h": "Whose milik",
+        "body": "Whose + kata benda milik. Beda who's = who is.",
+        "example": "The student whose bag was lost cried. (Siswa yang tasnya hilang menangis.)"
+      },
+      {
+        "h": "Whom objek",
+        "body": "Whom objek formal orang, terutama sesudah preposisi.",
+        "example": "The man to whom I spoke was polite. (Pria yang saya ajak bicara sopan.)"
+      },
+      {
+        "h": "Where/when",
+        "body": "Where tempat, when waktu; menggantikan preposisi + which.",
+        "example": "This is the place where we met. (Ini tempat kami bertemu.)"
+      }
+    ],
+    "tips": [
+      "Orang who, benda which, milik whose.",
+      "Koma non-pembatas: which/who, bukan that.",
+      "Where tempat, when waktu."
+    ],
+    "comparisons": [
+      {
+        "title": "Who vs which",
+        "left": "the teacher who helped (orang)",
+        "right": "the book which I bought (benda)",
+        "note": "Who orang, which benda/hewan/gagasan."
+      },
+      {
+        "title": "Whose vs who",
+        "left": "the student whose bag was lost (milik)",
+        "right": "the student who lost her bag (pelaku)",
+        "note": "Whose + kata benda milik; who + kata kerja."
+      },
+      {
+        "title": "That vs which ber-koma",
+        "left": "the book that I bought (pembatas)",
+        "right": "the book, which is new, ... (non-pembatas)",
+        "note": "That hanya pembatas tanpa koma. Ber-koma wajib which/who."
+      },
+      {
+        "title": "Where vs which",
+        "left": "the city where I live (= in which)",
+        "right": "the city which I visited (objek)",
+        "note": "Where mengandung preposisi tempat. Which saja butuh preposisi untuk makna di."
+      }
+    ]
+  },
+  "test": {
+    "kind": "mcq",
+    "instructions": "Langsung soal: pilih jawaban paling tepat, bertingkat mudah ke sulit. Kunci dan penjelasan perbedaan tampil sesudah menjawab.",
+    "questions": [
+      {
+        "q": "'The woman ___ lives next door is a doctor.'",
+        "options": [
+          "which",
+          "who",
+          "whose",
+          "where"
+        ],
+        "answer": 1,
+        "explain": "Orang subjek: who. Which benda, whose milik."
+      },
+      {
+        "q": "'The book ___ I borrowed was interesting.'",
+        "options": [
+          "who",
+          "whose",
+          "which",
+          "whom"
+        ],
+        "answer": 2,
+        "explain": "Benda objek: which. Who orang."
+      },
+      {
+        "q": "'The student ___ phone rang apologized.'",
+        "options": [
+          "whose",
+          "who",
+          "which",
+          "whom"
+        ],
+        "answer": 0,
+        "explain": "Phone milik student: whose. Who tidak menunjukkan milik."
+      },
+      {
+        "q": "'This is the city ___ I was born.'",
+        "options": [
+          "which",
+          "who",
+          "whose",
+          "where"
+        ],
+        "answer": 3,
+        "explain": "Tempat: where. Which saja kehilangan makna di."
+      },
+      {
+        "q": "'The man ___ I met yesterday was friendly.'",
+        "options": [
+          "which",
+          "whose",
+          "who",
+          "where"
+        ],
+        "answer": 2,
+        "explain": "Orang objek: who/whom. Which benda."
+      },
+      {
+        "q": "'I remember the day ___ we first met.'",
+        "options": [
+          "where",
+          "when",
+          "which",
+          "who"
+        ],
+        "answer": 1,
+        "explain": "Waktu: when. Where tempat."
+      },
+      {
+        "q": "Choose the correct sentence (case 4):",
+        "options": [
+          "My car, that is red, is new.",
+          "My car, who is red, is new.",
+          "My car, whose is red, is new.",
+          "My car, which is red, is new."
+        ],
+        "answer": 3,
+        "explain": "Non-pembatas koma: which, bukan that. Who orang."
+      },
+      {
+        "q": "'The teacher ___ students passed the exam was proud.'",
+        "options": [
+          "whose",
+          "who",
+          "which",
+          "whom"
+        ],
+        "answer": 0,
+        "explain": "Students milik teacher: whose. Who diikuti kata kerja."
+      },
+      {
+        "q": "'The house ___ stands on the hill is old.'",
+        "options": [
+          "who",
+          "whose",
+          "whom",
+          "which"
+        ],
+        "answer": 3,
+        "explain": "Benda subjek: which. Who orang."
+      },
+      {
+        "q": "'She is the person ___ I trust most.'",
+        "options": [
+          "which",
+          "who",
+          "whose",
+          "where"
+        ],
+        "answer": 1,
+        "explain": "Orang objek: who/whom. Which benda."
+      },
+      {
+        "q": "'The reason ___ he left is unclear.'",
+        "options": [
+          "why",
+          "where",
+          "who",
+          "whose"
+        ],
+        "answer": 0,
+        "explain": "Reason diterangkan why. Where tempat."
+      },
+      {
+        "q": "Choose the correct sentence (case 5):",
+        "options": [
+          "The dog who barked was loud.",
+          "The dog whose barked was loud.",
+          "The dog which barked was loud.",
+          "The dog whom barked was loud."
+        ],
+        "answer": 2,
+        "explain": "Hewan: which/that. Who umumnya orang."
+      },
+      {
+        "q": "'The company ___ I work is large.'",
+        "options": [
+          "which",
+          "where",
+          "who",
+          "whose"
+        ],
+        "answer": 1,
+        "explain": "Bekerja di sana: where. Which kehilangan in."
+      },
+      {
+        "q": "'Students ___ study hard usually succeed.'",
+        "options": [
+          "which",
+          "whose",
+          "where",
+          "who"
+        ],
+        "answer": 3,
+        "explain": "Orang subjek: who. Which benda."
+      },
+      {
+        "q": "'The idea ___ he proposed was accepted.'",
+        "options": [
+          "which",
+          "who",
+          "whose",
+          "where"
+        ],
+        "answer": 0,
+        "explain": "Gagasan: which. Who orang."
+      },
+      {
+        "q": "Choose the correct formal sentence.",
+        "options": [
+          "The officer to who I reported was busy.",
+          "The officer to which I reported was busy.",
+          "The officer to whom I reported was busy.",
+          "The officer to whose I reported was busy."
+        ],
+        "answer": 2,
+        "explain": "Sesudah to, objek formal whom. Who di situ tidak baku."
+      },
+      {
+        "q": "'This is the restaurant ___ we ate last night.'",
+        "options": [
+          "which",
+          "who",
+          "whose",
+          "where"
+        ],
+        "answer": 3,
+        "explain": "Tempat makan: where. Which butuh at/in."
+      },
+      {
+        "q": "'The girl ___ bag is red is my sister.'",
+        "options": [
+          "who",
+          "whose",
+          "which",
+          "whom"
+        ],
+        "answer": 1,
+        "explain": "Bag milik girl: whose. Who bukan milik."
+      },
+      {
+        "q": "Which can replace which in a defining clause?",
+        "options": [
+          "whose",
+          "where",
+          "that",
+          "whom"
+        ],
+        "answer": 2,
+        "explain": "That menggantikan which/who pembatas. Ber-koma tidak boleh that."
+      },
+      {
+        "q": "'The movie ___ we watched was exciting.'",
+        "options": [
+          "which",
+          "who",
+          "whose",
+          "where"
+        ],
+        "answer": 0,
+        "explain": "Benda objek: which. Who orang."
+      },
+      {
+        "q": "'He is a writer ___ books are famous.'",
+        "options": [
+          "who",
+          "whose",
+          "which",
+          "whom"
+        ],
+        "answer": 1,
+        "explain": "Books milik writer: whose. Who diikuti kata kerja."
+      },
+      {
+        "q": "Choose the correct sentence (case 6):",
+        "options": [
+          "The park which children play is clean.",
+          "The park who children play is clean.",
+          "The park whose children play is clean.",
+          "The park where children play is clean."
+        ],
+        "answer": 3,
+        "explain": "Tempat bermain: where. Which kehilangan in."
+      },
+      {
+        "q": "'The time ___ the train leaves is 7 a.m.'",
+        "options": [
+          "where",
+          "who",
+          "when",
+          "whose"
+        ],
+        "answer": 2,
+        "explain": "Waktu: when. Where tempat."
+      },
+      {
+        "q": "'Anyone ___ wants to join must register.'",
+        "options": [
+          "who",
+          "which",
+          "whose",
+          "where"
+        ],
+        "answer": 0,
+        "explain": "Anyone orang: who. Which benda."
+      },
+      {
+        "q": "'The results, ___ were published yesterday, surprised everyone.'",
+        "options": [
+          "that",
+          "which",
+          "who",
+          "whose"
+        ],
+        "answer": 1,
+        "explain": "Non-pembatas koma benda: which, bukan that. Pengecoh terdekat salah karena kata penghubungnya tidak cocok dengan jenis kata benda atau fungsinya (pelaku, objek, milik, tempat, waktu)."
+      },
+      {
+        "q": "The athlete ___ won the race received a medal.",
+        "options": [
+          "who",
+          "which",
+          "whose",
+          "where"
+        ],
+        "answer": 0,
+        "explain": "Who menjadi subjek relative clause dan merujuk pada orang athlete. Which untuk benda, whose menunjukkan kepemilikan, dan where untuk tempat."
+      },
+      {
+        "q": "The letter ___ arrived this morning contained good news.",
+        "options": [
+          "who",
+          "whose",
+          "which",
+          "whom"
+        ],
+        "answer": 2,
+        "explain": "Which merujuk pada benda letter dan menjadi subjek arrived. Who dan whom untuk orang, sedangkan whose harus diikuti kata benda milik."
+      },
+      {
+        "q": "The author ___ novel became famous lives in Yogyakarta.",
+        "options": [
+          "who",
+          "whose",
+          "which",
+          "whom"
+        ],
+        "answer": 1,
+        "explain": "Whose novel menunjukkan kepemilikan dan harus langsung diikuti kata benda novel. Who tidak dapat menunjukkan milik sebelum kata benda seperti itu."
+      },
+      {
+        "q": "The village ___ my parents grew up is near the coast.",
+        "options": [
+          "which",
+          "who",
+          "whose",
+          "where"
+        ],
+        "answer": 3,
+        "explain": "Where menggantikan in which dan merujuk pada tempat village. Which saja tidak cukup karena klausa berikutnya sudah mempunyai subjek dan objek lengkap."
+      },
+      {
+        "q": "The month ___ the festival is held is August.",
+        "options": [
+          "where",
+          "who",
+          "whose",
+          "when"
+        ],
+        "answer": 3,
+        "explain": "When merujuk pada waktu month dan menggantikan in which. Where untuk tempat, sedangkan who dan whose untuk orang atau kepemilikan."
+      },
+      {
+        "q": "The reason ___ she resigned was personal.",
+        "options": [
+          "where",
+          "why",
+          "who",
+          "whom"
+        ],
+        "answer": 1,
+        "explain": "Why digunakan sesudah reason untuk menjelaskan alasan. Where untuk tempat dan who atau whom untuk orang."
+      },
+      {
+        "q": "The colleague with ___ I discussed the plan was helpful.",
+        "options": [
+          "who",
+          "which",
+          "whom",
+          "whose"
+        ],
+        "answer": 2,
+        "explain": "Sesudah preposisi with, bentuk formal untuk orang sebagai objek adalah whom. Who digunakan sebagai subjek atau objek informal tanpa preposisi di depan, sedangkan which untuk benda."
+      },
+      {
+        "q": "The topic about ___ we argued was education.",
+        "options": [
+          "which",
+          "who",
+          "whom",
+          "whose"
+        ],
+        "answer": 0,
+        "explain": "About which merujuk pada benda topic sesudah preposisi. Who dan whom merujuk pada orang, sedangkan whose menunjukkan kepemilikan."
+      },
+      {
+        "q": "The house ___ roof was damaged needs repair.",
+        "options": [
+          "who",
+          "whose",
+          "which",
+          "where"
+        ],
+        "answer": 1,
+        "explain": "Whose roof menunjukkan atap milik rumah; whose juga dapat untuk benda, bukan hanya orang. Which roof tidak menyatakan kepemilikan."
+      },
+      {
+        "q": "Everyone ___ attended the workshop received a certificate.",
+        "options": [
+          "which",
+          "whose",
+          "where",
+          "who"
+        ],
+        "answer": 3,
+        "explain": "Everyone merujuk pada orang dan who menjadi subjek attended. Which untuk benda, whose untuk milik, dan where untuk tempat."
+      },
+      {
+        "q": "The information ___ you gave me was accurate.",
+        "options": [
+          "who",
+          "whose",
+          "that",
+          "where"
+        ],
+        "answer": 2,
+        "explain": "That dapat merujuk pada benda information dalam defining relative clause dan menjadi objek gave. Who untuk orang, whose untuk milik, dan where untuk tempat."
+      },
+      {
+        "q": "Choose the sentence in which the relative pronoun can be omitted.",
+        "options": [
+          "The song we heard yesterday was beautiful.",
+          "The song that was played yesterday was beautiful.",
+          "The singer who performed yesterday was talented.",
+          "The hall where we sat was crowded."
+        ],
+        "answer": 0,
+        "explain": "Relative pronoun objek dalam the song we heard dapat dihilangkan karena we adalah subjek klausa relatif. Pronoun subjek seperti that was played dan who performed tidak dapat dihilangkan."
+      },
+      {
+        "q": "Choose the correctly punctuated sentence.",
+        "options": [
+          "My brother, who lives in Surabaya, is visiting us.",
+          "My brother who lives in Surabaya, is visiting us.",
+          "My brother, who lives in Surabaya is visiting us.",
+          "My brother, that lives in Surabaya, is visiting us."
+        ],
+        "answer": 0,
+        "explain": "Relative clause nondefining memberi informasi tambahan tentang brother yang sudah tertentu dan harus diapit koma. That tidak digunakan dalam nondefining relative clause formal."
+      },
+      {
+        "q": "Choose the correctly punctuated sentence.",
+        "options": [
+          "The students, who passed the test, received awards.",
+          "The students who passed the test, received awards.",
+          "The students who passed the test received awards.",
+          "The students, who passed the test received awards."
+        ],
+        "answer": 2,
+        "explain": "Who passed the test membatasi siswa mana yang menerima penghargaan, jadi defining dan tanpa koma. Koma akan mengubah maknanya menjadi informasi tambahan tentang semua siswa."
+      },
+      {
+        "q": "The only thing ___ matters is your health.",
+        "options": [
+          "who",
+          "whose",
+          "where",
+          "that"
+        ],
+        "answer": 3,
+        "explain": "Sesudah superlative atau ungkapan the only thing, that lazim digunakan dalam defining clause. Who untuk orang dan whose untuk kepemilikan tidak sesuai."
+      },
+      {
+        "q": "Everything ___ he said was true.",
+        "options": [
+          "who",
+          "that",
+          "whose",
+          "where"
+        ],
+        "answer": 1,
+        "explain": "Sesudah everything, relative pronoun yang lazim adalah that, dan pronoun objek ini juga dapat dihilangkan. Who tidak merujuk pada everything sebagai benda atau gagasan."
+      },
+      {
+        "q": "The person to ___ the letter was addressed has moved.",
+        "options": [
+          "who",
+          "whom",
+          "which",
+          "whose"
+        ],
+        "answer": 1,
+        "explain": "To whom adalah bentuk formal karena whom menjadi objek preposisi to dan merujuk pada person. Who tidak tepat langsung sesudah preposisi dalam gaya formal."
+      },
+      {
+        "q": "The bridge under ___ the river flows is very old.",
+        "options": [
+          "who",
+          "whom",
+          "whose",
+          "which"
+        ],
+        "answer": 3,
+        "explain": "Under which merujuk pada benda bridge sesudah preposisi. Who dan whom untuk orang, sedangkan whose menunjukkan milik."
+      },
+      {
+        "q": "The student ___ essay won first prize was delighted.",
+        "options": [
+          "whose",
+          "who",
+          "which",
+          "whom"
+        ],
+        "answer": 0,
+        "explain": "Whose essay menunjukkan esai milik student dan harus diikuti kata benda. Who essay dan which essay tidak menyatakan kepemilikan."
+      },
+      {
+        "q": "The café ___ we met our friends serves excellent coffee.",
+        "options": [
+          "which",
+          "who",
+          "where",
+          "whose"
+        ],
+        "answer": 2,
+        "explain": "Where berarti at which dan merujuk pada tempat café. Which saja memerlukan preposisi, misalnya at which we met."
+      },
+      {
+        "q": "The day ___ the results were announced was Friday.",
+        "options": [
+          "where",
+          "who",
+          "when",
+          "whose"
+        ],
+        "answer": 2,
+        "explain": "When merujuk pada waktu day dan menggantikan on which. Where untuk tempat, sedangkan who dan whose tidak merujuk pada waktu."
+      },
+      {
+        "q": "The scientist ___ discovered the vaccine received an award.",
+        "options": [
+          "who",
+          "which",
+          "whose",
+          "whom"
+        ],
+        "answer": 0,
+        "explain": "Who menjadi subjek discovered dan merujuk pada scientist. Whom adalah bentuk objek sehingga tidak dapat menjadi subjek kata kerja itu."
+      },
+      {
+        "q": "The machine ___ produces these bottles is new.",
+        "options": [
+          "who",
+          "which",
+          "whose",
+          "whom"
+        ],
+        "answer": 1,
+        "explain": "Which menjadi subjek produces dan merujuk pada benda machine. Who dan whom untuk orang, sedangkan whose harus diikuti kata benda milik."
+      },
+      {
+        "q": "The neighbor ___ dog barked all night apologized.",
+        "options": [
+          "who",
+          "which",
+          "where",
+          "whose"
+        ],
+        "answer": 3,
+        "explain": "Whose dog menunjukkan anjing milik neighbor. Who dog dan which dog tidak menyatakan hubungan kepemilikan."
+      },
+      {
+        "q": "Choose the correct sentence.",
+        "options": [
+          "The city which I studied is famous for its university.",
+          "The city who I studied is famous for its university.",
+          "The city whose I studied is famous for its university.",
+          "The city where I studied is famous for its university."
+        ],
+        "answer": 3,
+        "explain": "Where menggantikan in which karena studied terjadi di kota itu. Which memerlukan preposisi, misalnya in which I studied."
+      },
+      {
+        "q": "Choose the correct sentence.",
+        "options": [
+          "The city where I visited last year is famous for its university.",
+          "The city which I visited last year is famous for its university.",
+          "The city who I visited last year is famous for its university.",
+          "The city whose I visited last year is famous for its university."
+        ],
+        "answer": 1,
+        "explain": "Which menjadi objek visited karena I visited the city. Where tidak tepat karena klausa relatif masih membutuhkan objek untuk visited."
+      },
+      {
+        "q": "The teacher ___ I asked for help explained the problem.",
+        "options": [
+          "which",
+          "whose",
+          "whom",
+          "where"
+        ],
+        "answer": 2,
+        "explain": "Whom menjadi objek asked dan merujuk pada teacher dalam gaya formal; who juga dapat dipakai informal, tetapi whom adalah pilihan formal yang tersedia. Which untuk benda dan whose untuk milik."
+      },
+      {
+        "q": "The report, ___ was submitted late, contained several errors.",
+        "options": [
+          "which",
+          "that",
+          "who",
+          "whose"
+        ],
+        "answer": 0,
+        "explain": "Dalam nondefining relative clause tentang benda report, gunakan which dan koma. That tidak dipakai sesudah koma dalam klausa nondefining."
+      },
+      {
+        "q": "My mother, ___ cooking is famous in our family, taught me this recipe.",
+        "options": [
+          "whose",
+          "who",
+          "which",
+          "whom"
+        ],
+        "answer": 0,
+        "explain": "Whose cooking menunjukkan masakan milik mother dalam klausa nondefining. Who cooking tidak menyatakan kepemilikan."
+      },
+      {
+        "q": "The hotel ___ we stayed had a swimming pool.",
+        "options": [
+          "which",
+          "who",
+          "where",
+          "whose"
+        ],
+        "answer": 2,
+        "explain": "Where berarti at which dan merujuk pada tempat hotel. Which saja tidak lengkap karena stayed membutuhkan keterangan tempat atau preposisi."
+      },
+      {
+        "q": "The year ___ the school was founded is written on the wall.",
+        "options": [
+          "where",
+          "when",
+          "who",
+          "whose"
+        ],
+        "answer": 1,
+        "explain": "When merujuk pada waktu year dan menggantikan in which. Where untuk tempat, sedangkan who dan whose tidak sesuai untuk tahun."
+      },
+      {
+        "q": "Anyone ___ breaks the rules will be warned.",
+        "options": [
+          "which",
+          "whose",
+          "where",
+          "who"
+        ],
+        "answer": 3,
+        "explain": "Anyone merujuk pada orang dan who menjadi subjek breaks. Which untuk benda, whose untuk milik, dan where untuk tempat."
+      },
+      {
+        "q": "The ideas ___ were presented at the seminar were practical.",
+        "options": [
+          "who",
+          "which",
+          "whose",
+          "whom"
+        ],
+        "answer": 1,
+        "explain": "Which menjadi subjek were presented dan merujuk pada ideas. Who dan whom untuk orang, sedangkan whose harus diikuti kata benda."
+      },
+      {
+        "q": "The woman ___ children study abroad lives alone.",
+        "options": [
+          "who",
+          "which",
+          "where",
+          "whose"
+        ],
+        "answer": 3,
+        "explain": "Whose children menunjukkan anak-anak milik woman. Who children tidak menyatakan kepemilikan."
+      },
+      {
+        "q": "Choose the correct formal sentence.",
+        "options": [
+          "The manager for who I work is fair.",
+          "The manager for which I work is fair.",
+          "The manager for whom I work is fair.",
+          "The manager for whose I work is fair."
+        ],
+        "answer": 2,
+        "explain": "For whom adalah bentuk formal untuk orang sesudah preposisi for. Which untuk benda dan whose untuk kepemilikan."
+      },
+      {
+        "q": "Choose the correct sentence.",
+        "options": [
+          "The subject in which she is interested is history.",
+          "The subject in who she is interested is history.",
+          "The subject in whom she is interested is history.",
+          "The subject in whose she is interested is history."
+        ],
+        "answer": 0,
+        "explain": "In which merujuk pada benda subject sesudah preposisi in. Who dan whom merujuk pada orang, sedangkan whose menunjukkan milik."
+      },
+      {
+        "q": "The restaurant ___ menu offers vegetarian dishes is popular.",
+        "options": [
+          "who",
+          "which",
+          "whose",
+          "where"
+        ],
+        "answer": 2,
+        "explain": "Whose menu menunjukkan menu milik restaurant; whose dapat digunakan untuk benda atau organisasi. Which menu tidak menyatakan kepemilikan."
+      },
+      {
+        "q": "The park ___ children can play safely is near my house.",
+        "options": [
+          "which",
+          "where",
+          "who",
+          "whose"
+        ],
+        "answer": 1,
+        "explain": "Where merujuk pada tempat park dan berarti in which. Which saja memerlukan preposisi karena klausa berikutnya sudah lengkap."
+      },
+      {
+        "q": "The moment ___ I saw her, I recognized her.",
+        "options": [
+          "where",
+          "who",
+          "whose",
+          "when"
+        ],
+        "answer": 3,
+        "explain": "When merujuk pada waktu moment. Where untuk tempat dan who atau whose untuk orang atau kepemilikan."
+      },
+      {
+        "q": "The friend ___ helped me move was very kind.",
+        "options": [
+          "who",
+          "which",
+          "whose",
+          "where"
+        ],
+        "answer": 0,
+        "explain": "Who menjadi subjek helped dan merujuk pada friend. Which untuk benda, whose untuk milik, dan where untuk tempat."
+      },
+      {
+        "q": "The computer ___ I bought yesterday has a large screen.",
+        "options": [
+          "who",
+          "whose",
+          "where",
+          "that"
+        ],
+        "answer": 3,
+        "explain": "That merujuk pada benda computer dalam defining clause dan menjadi objek bought. Who untuk orang dan where untuk tempat."
+      },
+      {
+        "q": "The writer ___ I admire most is from Indonesia.",
+        "options": [
+          "which",
+          "whose",
+          "whom",
+          "where"
+        ],
+        "answer": 2,
+        "explain": "Whom menjadi objek admire dan merujuk pada writer dalam gaya formal. Which untuk benda, whose untuk milik, dan where untuk tempat."
+      },
+      {
+        "q": "Choose the sentence with a nondefining relative clause.",
+        "options": [
+          "Jakarta, which is the capital of Indonesia, is very busy.",
+          "The city that is the capital of Indonesia is very busy.",
+          "Students who live in Jakarta travel by train.",
+          "The office where she works is in Jakarta."
+        ],
+        "answer": 0,
+        "explain": "Which is the capital memberi informasi tambahan tentang Jakarta yang sudah tertentu dan diapit koma. Pilihan lain adalah defining clause tanpa koma."
+      },
+      {
+        "q": "Choose the sentence with a defining relative clause.",
+        "options": [
+          "The students, who arrived late, missed the quiz.",
+          "The students who arrived late missed the quiz.",
+          "Our teacher, who arrived late, apologized.",
+          "The quiz, which was difficult, ended at noon."
+        ],
+        "answer": 1,
+        "explain": "Who arrived late membatasi kelompok siswa yang dimaksud, jadi defining dan tanpa koma. Koma pada pilihan lain menandai informasi tambahan nondefining."
+      },
+      {
+        "q": "The car ___ engine failed was towed away.",
+        "options": [
+          "who",
+          "whose",
+          "which",
+          "where"
+        ],
+        "answer": 1,
+        "explain": "Whose engine menunjukkan mesin milik car. Which engine tidak menyatakan kepemilikan, dan where untuk tempat."
+      },
+      {
+        "q": "The office ___ she works is on the fifth floor.",
+        "options": [
+          "which",
+          "who",
+          "whose",
+          "where"
+        ],
+        "answer": 3,
+        "explain": "Where berarti in which dan merujuk pada tempat office. Which saja memerlukan preposisi, misalnya in which she works."
+      },
+      {
+        "q": "The season ___ farmers plant rice depends on rainfall.",
+        "options": [
+          "where",
+          "who",
+          "when",
+          "whose"
+        ],
+        "answer": 2,
+        "explain": "When merujuk pada waktu season. Where untuk tempat, sedangkan who dan whose tidak merujuk pada musim."
+      },
+      {
+        "q": "The doctor ___ treated my father was patient.",
+        "options": [
+          "who",
+          "which",
+          "whose",
+          "whom"
+        ],
+        "answer": 0,
+        "explain": "Who menjadi subjek treated dan merujuk pada doctor. Whom adalah objek sehingga tidak dapat menjadi subjek treated."
+      },
+      {
+        "q": "The proposal ___ the committee approved will start next month.",
+        "options": [
+          "which",
+          "who",
+          "whose",
+          "where"
+        ],
+        "answer": 0,
+        "explain": "Which menjadi objek approved dan merujuk pada proposal. Who untuk orang, whose untuk milik, dan where untuk tempat."
+      },
+      {
+        "q": "He arrived late, ___ annoyed his manager.",
+        "options": [
+          "who",
+          "whose",
+          "which",
+          "where"
+        ],
+        "answer": 2,
+        "explain": "Which dapat merujuk pada seluruh kejadian sebelumnya, yaitu keterlambatannya. Who merujuk pada orang dan tidak tepat untuk merujuk pada seluruh klausa dalam pola ini."
+      }
+    ]
+  }
+}

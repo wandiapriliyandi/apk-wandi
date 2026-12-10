@@ -1,0 +1,1724 @@
+{
+  "id": "dasar-adverb",
+  "section": "Parts of Speech",
+  "title": "Adverb (Kata Keterangan)",
+  "subtitle": "Cara, waktu, tempat, frekuensi, dan derajat",
+  "minutes": 15,
+  "lesson": {
+    "intro": "Adverb menjelaskan verb, adjective, atau adverb lain: bagaimana, kapan, di mana, seberapa sering, dan seberapa kuat.",
+    "points": [
+      {
+        "h": "Adverb of manner",
+        "body": "Menjawab how dan sering berakhiran -ly: quickly, carefully, seriously. Letaknya sesudah verb atau objek.",
+        "example": "She answered carefully. (Dia menjawab dengan hati-hati.)"
+      },
+      {
+        "h": "Adverb of frequency",
+        "body": "Always, usually, often, sometimes, rarely, never diletakkan sebelum verb utama, tetapi sesudah be.",
+        "example": "He is always punctual. (Dia selalu tepat waktu.)"
+      },
+      {
+        "h": "Adverb of time and place",
+        "body": "Yesterday, tomorrow, here, there, abroad menunjukkan waktu dan tempat, umumnya di akhir kalimat.",
+        "example": "They moved abroad last year. (Mereka pindah ke luar negeri tahun lalu.)"
+      },
+      {
+        "h": "Adverb of degree",
+        "body": "Very, quite, too, enough, almost menguatkan adjective atau adverb. Too berarti berlebihan, enough berarti cukup dan diletakkan sesudah adjective.",
+        "example": "The room is too small. (Ruangan itu terlalu kecil.)"
+      },
+      {
+        "h": "Adverb yang bentuknya sama dengan adjective",
+        "body": "Fast, hard, late, early dapat menjadi adjective dan adverb tanpa -ly. Hardly berarti hampir tidak, sangat berbeda dari hard.",
+        "example": "He works hard. (Dia bekerja keras.)"
+      }
+    ],
+    "tips": [
+      "Tanya: kata ini menjelaskan noun atau verb? Jika verb, pakai adverb.",
+      "Always dan never sebelum verb utama, sesudah be.",
+      "Hati-hati: hardly bukan bentuk adverb dari hard."
+    ],
+    "comparisons": [
+      {
+        "title": "Adjective vs Adverb",
+        "left": "Adjective: She is careful. (menjelaskan she)",
+        "right": "Adverb: She drives carefully. (menjelaskan drives)",
+        "note": "Adjective menjelaskan noun/pronoun dan mengikuti linking verb. Adverb menjelaskan verb; memakai careful untuk menjelaskan drives salah karena careful tidak menerangkan aksi."
+      },
+      {
+        "title": "Hard vs Hardly",
+        "left": "Hard: He studies hard. (dengan giat)",
+        "right": "Hardly: He hardly studies. (hampir tidak belajar)",
+        "note": "Hard sebagai adverb berarti dengan keras/giat. Hardly berarti hampir tidak, jadi maknanya berlawanan arah; tertukar mengubah arti total."
+      },
+      {
+        "title": "Late vs Lately",
+        "left": "Late: The train arrived late. (terlambat)",
+        "right": "Lately: I have been busy lately. (akhir-akhir ini)",
+        "note": "Late menunjuk keterlambatan satu kejadian. Lately menunjuk periode baru-baru ini dan sering dengan present perfect."
+      },
+      {
+        "title": "Too vs Enough",
+        "left": "Too small: terlalu kecil (berlebihan, negatif)",
+        "right": "Small enough: cukup kecil (memenuhi kebutuhan)",
+        "note": "Too diletakkan sebelum adjective dan bermakna berlebihan. Enough diletakkan sesudah adjective dan bermakna cukup."
+      }
+    ]
+  },
+  "test": {
+    "kind": "mcq",
+    "instructions": "Pilih jawaban yang paling tepat. Soal bertingkat dari dasar ke lebih sulit; kunci dan penjelasan tampil sesudah menjawab.",
+    "questions": [
+      {
+        "q": "Which word is an adverb in 'She sang beautifully last night'?",
+        "options": [
+          "sang",
+          "beautifully",
+          "night",
+          "she"
+        ],
+        "answer": 1,
+        "explain": "Beautifully menjelaskan cara sang, jadi adverb of manner. Beautiful adalah adjective untuk noun, sedangkan beautifully menerangkan verb."
+      },
+      {
+        "q": "He drives ___.",
+        "options": [
+          "caring",
+          "careful",
+          "carefully",
+          "care"
+        ],
+        "answer": 2,
+        "explain": "Drives adalah verb sehingga diterangkan adverb carefully. Careful hanya tepat menjelaskan noun atau sesudah linking verb, misalnya He is careful."
+      },
+      {
+        "q": "She ___ arrives on time.",
+        "options": [
+          "is always",
+          "always is",
+          "be always",
+          "always"
+        ],
+        "answer": 3,
+        "explain": "Always diletakkan sebelum verb utama arrives: She always arrives on time. Is always salah karena kalimat ini tidak memakai be; bandingkan They are always late, di mana always sesudah are."
+      },
+      {
+        "q": "They ___ late for class.",
+        "options": [
+          "are always",
+          "always be",
+          "be always",
+          "always are"
+        ],
+        "answer": 0,
+        "explain": "Adverb frekuensi diletakkan sesudah be: are always late. Always are salah urutan karena always mengikuti be, berbeda dari sebelum verb utama."
+      },
+      {
+        "q": "The soup is ___ hot to eat.",
+        "options": [
+          "enough",
+          "very much",
+          "so much",
+          "too"
+        ],
+        "answer": 3,
+        "explain": "Too hot to eat berarti terlalu panas untuk dimakan. Enough diletakkan sesudah adjective, misalnya hot enough, dan maknanya cukup, bukan berlebihan."
+      },
+      {
+        "q": "The room is big ___ for twenty people.",
+        "options": [
+          "too",
+          "enough",
+          "very",
+          "quite"
+        ],
+        "answer": 1,
+        "explain": "Enough mengikuti adjective big: big enough. Too sebelum adjective bermakna berlebihan, misalnya too big."
+      },
+      {
+        "q": "He runs very ___.",
+        "options": [
+          "fastly",
+          "fastness",
+          "fasterly",
+          "fast"
+        ],
+        "answer": 3,
+        "explain": "Fast adalah adverb tanpa -ly. Fastly bukan bentuk baku, berbeda dari quickly yang memang memakai -ly."
+      },
+      {
+        "q": "She worked ___ all day and finished the report.",
+        "options": [
+          "hard",
+          "hardly",
+          "hardness",
+          "hardly ever"
+        ],
+        "answer": 0,
+        "explain": "Hard berarti dengan giat dan cocok dengan finished. Hardly berarti hampir tidak, sehingga bertentangan dengan menyelesaikan laporan."
+      },
+      {
+        "q": "I have not seen him ___.",
+        "options": [
+          "latest",
+          "late",
+          "lately",
+          "later"
+        ],
+        "answer": 2,
+        "explain": "Lately berarti akhir-akhir ini dan cocok dengan present perfect have not seen. Late berarti terlambat, bukan periode waktu."
+      },
+      {
+        "q": "The train arrived ___, so we missed the meeting.",
+        "options": [
+          "later than",
+          "latest",
+          "late",
+          "lately"
+        ],
+        "answer": 2,
+        "explain": "Late menjelaskan keterlambatan kedatangan kereta. Lately berarti akhir-akhir ini dan tidak menerangkan satu kedatangan."
+      },
+      {
+        "q": "She speaks English ___.",
+        "options": [
+          "fluent",
+          "fluently",
+          "fluency",
+          "fluentness"
+        ],
+        "answer": 1,
+        "explain": "Speaks diterangkan adverb fluently. Fluent adalah adjective, misalnya fluent English atau She is fluent."
+      },
+      {
+        "q": "He ___ goes to the gym on Sundays.",
+        "options": [
+          "usual",
+          "usually",
+          "use",
+          "using"
+        ],
+        "answer": 1,
+        "explain": "Usually adverb frekuensi sebelum verb utama goes. Usual adjective, misalnya his usual schedule."
+      },
+      {
+        "q": "The students listened ___ to the explanation.",
+        "options": [
+          "attend",
+          "attentive",
+          "attentively",
+          "attention"
+        ],
+        "answer": 2,
+        "explain": "Listened diterangkan attentively. Attentive menjelaskan noun, misalnya attentive students."
+      },
+      {
+        "q": "It rained ___ during the night.",
+        "options": [
+          "heavily",
+          "heaviness",
+          "heavier",
+          "heavy"
+        ],
+        "answer": 0,
+        "explain": "Rained diterangkan heavily. Heavy adjective untuk noun seperti heavy rain, bukan untuk verb rained."
+      },
+      {
+        "q": "She is ___ tired to continue working.",
+        "options": [
+          "enough",
+          "very much",
+          "so",
+          "too"
+        ],
+        "answer": 3,
+        "explain": "Pola too + adjective + to infinitive berarti terlalu lelah untuk melanjutkan. Enough sesudah adjective bermakna cukup, bukan penghalang."
+      },
+      {
+        "q": "He almost ___ the bus this morning.",
+        "options": [
+          "miss",
+          "missed",
+          "missing",
+          "misses"
+        ],
+        "answer": 1,
+        "explain": "Almost adverb derajat sebelum verb lampau missed. Miss bentuk dasar tidak cocok dengan kejadian lampau this morning dalam cerita ini."
+      },
+      {
+        "q": "Which sentence is correct about singing?",
+        "options": [
+          "She sings good.",
+          "She sings well.",
+          "She sings goodly.",
+          "She is sings well."
+        ],
+        "answer": 1,
+        "explain": "Well adalah adverb untuk sings. Good adjective, misalnya a good singer atau She is good."
+      },
+      {
+        "q": "The teacher explained the lesson ___.",
+        "options": [
+          "clearer",
+          "clear",
+          "clearly",
+          "clarity"
+        ],
+        "answer": 2,
+        "explain": "Explained diterangkan clearly. Clear adjective, misalnya a clear explanation."
+      },
+      {
+        "q": "We ___ visit our grandparents.",
+        "options": [
+          "rarely",
+          "rareness",
+          "raring",
+          "rare"
+        ],
+        "answer": 0,
+        "explain": "Rarely adverb frekuensi sebelum visit. Rare adjective, misalnya a rare book."
+      },
+      {
+        "q": "The child slept ___ all night.",
+        "options": [
+          "soundly",
+          "soundness",
+          "sounding",
+          "sound"
+        ],
+        "answer": 0,
+        "explain": "Slept diterangkan soundly yang berarti nyenyak. Sound sebagai adjective berarti sehat, misalnya sound advice."
+      },
+      {
+        "q": "She answered the question ___.",
+        "options": [
+          "correctness",
+          "correction",
+          "correct",
+          "correctly"
+        ],
+        "answer": 3,
+        "explain": "Answered diterangkan correctly. Correct adjective untuk noun answer: a correct answer."
+      },
+      {
+        "q": "He is ___ interested in science.",
+        "options": [
+          "deeply",
+          "depth",
+          "deepen",
+          "deep"
+        ],
+        "answer": 0,
+        "explain": "Deeply menguatkan adjective interested. Deep adjective untuk noun seperti deep water."
+      },
+      {
+        "q": "The team played ___ and won the match.",
+        "options": [
+          "badness",
+          "worse",
+          "bad",
+          "badly"
+        ],
+        "answer": 3,
+        "explain": "Played diterangkan badly. Bad adjective sesudah linking verb, misalnya The result was bad."
+      },
+      {
+        "q": "She ___ forgets her keys; it happens every week.",
+        "options": [
+          "often",
+          "offer",
+          "office",
+          "oftenly"
+        ],
+        "answer": 0,
+        "explain": "Often adverb frekuensi sebelum forgets dan cocok dengan every week. Oftenly bukan bentuk baku."
+      },
+      {
+        "q": "The report was written ___.",
+        "options": [
+          "caring",
+          "careful",
+          "carefully",
+          "care"
+        ],
+        "answer": 2,
+        "explain": "Written adalah verb pasif yang diterangkan carefully. Careful menjelaskan penulisnya, bukan cara menulis, misalnya a careful writer."
+      },
+      {
+        "q": "She writes ___ in her notebook.",
+        "options": [
+          "neaten",
+          "neatly",
+          "neat",
+          "neatness"
+        ],
+        "answer": 1,
+        "explain": "Neatly adalah adverb cara yang menjelaskan verb writes. Neat adalah adjective untuk noun, misalnya neat handwriting, jadi tidak menjelaskan verb."
+      },
+      {
+        "q": "Please check the form ___ before signing it.",
+        "options": [
+          "careful",
+          "care",
+          "caring",
+          "carefully"
+        ],
+        "answer": 3,
+        "explain": "Carefully menjelaskan cara memeriksa formulir, jadi adverb yang tepat. Careful adalah adjective, misalnya a careful check, bukan penjelas verb check."
+      },
+      {
+        "q": "They arrived ___ at the airport.",
+        "options": [
+          "early",
+          "earlily",
+          "earliness",
+          "earlier than"
+        ],
+        "answer": 0,
+        "explain": "Early berfungsi sama sebagai adjective dan adverb tanpa akhiran -ly. Bentuk earlily tidak ada, dan earlier than butuh pembanding sesudah than."
+      },
+      {
+        "q": "The meeting starts ___ at nine o'clock.",
+        "options": [
+          "exactness",
+          "exacting",
+          "exactly",
+          "exact"
+        ],
+        "answer": 2,
+        "explain": "Exactly adalah adverb yang menegaskan ketepatan waktu at nine. Exact adalah adjective, misalnya the exact time, jadi tidak menjelaskan starts."
+      },
+      {
+        "q": "My father ___ reads the newspaper after breakfast.",
+        "options": [
+          "used",
+          "usually",
+          "usual",
+          "use"
+        ],
+        "answer": 1,
+        "explain": "Adverb frekuensi usually diletakkan sebelum verb utama reads. Usual adalah adjective, misalnya the usual time, dan used to adalah pola kebiasaan masa lalu."
+      },
+      {
+        "q": "We are ___ ready to leave.",
+        "options": [
+          "almost of",
+          "most",
+          "almost to",
+          "almost"
+        ],
+        "answer": 3,
+        "explain": "Almost berarti hampir dan diletakkan sebelum adjective ready. Most berarti paling atau sebagian besar, maknanya berbeda dari hampir siap."
+      },
+      {
+        "q": "He has ___ finished his homework.",
+        "options": [
+          "already",
+          "yet",
+          "still",
+          "ago"
+        ],
+        "answer": 0,
+        "explain": "Already dipakai dalam kalimat positif untuk sesuatu yang sudah terjadi, diletakkan di antara has dan finished. Yet dipakai dalam kalimat tanya dan negatif."
+      },
+      {
+        "q": "Have you finished your homework ___?",
+        "options": [
+          "still",
+          "ago",
+          "yet",
+          "already"
+        ],
+        "answer": 2,
+        "explain": "Yet diletakkan di akhir kalimat tanya untuk menanyakan apakah sesuatu sudah terjadi. Already lebih umum dalam kalimat positif, bukan pertanyaan netral seperti ini."
+      },
+      {
+        "q": "She is ___ working on the report; she started at noon.",
+        "options": [
+          "ago",
+          "still",
+          "yet",
+          "already"
+        ],
+        "answer": 1,
+        "explain": "Still berarti masih berlangsung sampai sekarang, cocok dengan started at noon. Already berarti sudah selesai atau sudah terjadi, berlawanan dengan konteks masih bekerja."
+      },
+      {
+        "q": "I have ___ seen such a beautiful sunset.",
+        "options": [
+          "ever",
+          "yet",
+          "ago",
+          "never"
+        ],
+        "answer": 3,
+        "explain": "Never berarti tidak pernah dan dipakai dalam kalimat yang bentuknya positif tetapi maknanya negatif. Ever umumnya muncul dalam pertanyaan, misalnya have you ever seen."
+      },
+      {
+        "q": "He moved to Jakarta three years ___.",
+        "options": [
+          "ago",
+          "before",
+          "since",
+          "lately"
+        ],
+        "answer": 0,
+        "explain": "Ago diletakkan sesudah rentang waktu three years untuk menunjuk masa lalu dari sekarang. Since diikuti titik waktu, misalnya since 2020, bukan rentang tiga tahun."
+      },
+      {
+        "q": "She has lived here ___ 2020.",
+        "options": [
+          "from",
+          "ago",
+          "since",
+          "for"
+        ],
+        "answer": 2,
+        "explain": "Since diikuti titik awal waktu 2020, sedangkan for diikuti lama waktu, misalnya for five years. Keduanya sering tertukar, jadi lihat kata sesudahnya."
+      },
+      {
+        "q": "We waited ___ for the bus to arrive.",
+        "options": [
+          "patientness",
+          "patiently",
+          "patient",
+          "patience"
+        ],
+        "answer": 1,
+        "explain": "Patiently adalah adverb cara yang menjelaskan waited. Patient bisa berarti sabar sebagai adjective atau pasien sebagai noun, tetapi tidak menjelaskan verb."
+      },
+      {
+        "q": "The children played ___ in the garden.",
+        "options": [
+          "happy",
+          "happiness",
+          "happier than",
+          "happily"
+        ],
+        "answer": 3,
+        "explain": "Happy berubah menjadi happily karena y berubah menjadi i sebelum -ly. Happy sendiri adjective untuk noun atau sesudah linking verb, bukan penjelas played."
+      },
+      {
+        "q": "He opened the door ___.",
+        "options": [
+          "gently",
+          "gentle",
+          "gentleness",
+          "gentler"
+        ],
+        "answer": 0,
+        "explain": "Gentle menjadi gently dengan menghilangkan e terakhir sebelum -ly. Gentler adalah comparative adjective yang butuh than, bukan penjelas cara membuka pintu."
+      },
+      {
+        "q": "She ___ understood the instructions.",
+        "options": [
+          "fullness",
+          "fuller",
+          "fully",
+          "full"
+        ],
+        "answer": 2,
+        "explain": "Fully berarti sepenuhnya dan menjelaskan understood. Full adalah adjective, misalnya a full bottle, dan fuller adalah comparative yang tidak cocok di sini."
+      },
+      {
+        "q": "The plan was ___ announced yesterday.",
+        "options": [
+          "publication",
+          "publicly",
+          "public",
+          "publicness"
+        ],
+        "answer": 1,
+        "explain": "Publicly adalah adverb yang menjelaskan announced, dan ejaannya tanpa c ganda. Public adalah adjective, misalnya public transport."
+      },
+      {
+        "q": "___ , nobody was hurt in the accident.",
+        "options": [
+          "Fortunate",
+          "Fortune",
+          "Fortunateness",
+          "Fortunately"
+        ],
+        "answer": 3,
+        "explain": "Fortunately adalah adverb kalimat yang mengomentari seluruh kejadian, diletakkan di awal. Fortunate adalah adjective untuk orang atau keadaan, bukan komentar kalimat."
+      },
+      {
+        "q": "He speaks too ___; I cannot understand him.",
+        "options": [
+          "quickly",
+          "quick",
+          "quickness",
+          "quicker"
+        ],
+        "answer": 0,
+        "explain": "Sesudah too dipakai adverb quickly untuk menjelaskan speaks. Quick adalah adjective, dan quicker adalah comparative yang butuh than."
+      },
+      {
+        "q": "She is ___ clever to make such a mistake.",
+        "options": [
+          "very much",
+          "so much",
+          "too",
+          "enough"
+        ],
+        "answer": 2,
+        "explain": "Pola too + adjective + to infinitive berarti terlalu pintar untuk membuat kesalahan seperti itu. Enough diletakkan sesudah adjective, bukan sebelumnya."
+      },
+      {
+        "q": "The water is warm ___ to swim in.",
+        "options": [
+          "so",
+          "enough",
+          "too",
+          "very"
+        ],
+        "answer": 1,
+        "explain": "Enough diletakkan sesudah adjective warm, jadi warm enough to swim. Too diletakkan sebelum adjective dan maknanya berlebihan, misalnya too cold to swim."
+      },
+      {
+        "q": "He ran ___ enough to catch the train.",
+        "options": [
+          "fastly",
+          "faster",
+          "fasterly",
+          "fast"
+        ],
+        "answer": 3,
+        "explain": "Fast adalah adverb tanpa -ly dan enough mengikutinya, jadi fast enough. Bentuk fastly tidak ada, dan faster adalah comparative yang butuh than."
+      },
+      {
+        "q": "She sings ___ than her sister.",
+        "options": [
+          "better",
+          "good",
+          "well",
+          "best"
+        ],
+        "answer": 0,
+        "explain": "Better adalah comparative dari well untuk membandingkan dua penyanyi. Best adalah superlative untuk tiga atau lebih, dan good adalah adjective, bukan adverb."
+      },
+      {
+        "q": "Of all the students, he works ___.",
+        "options": [
+          "hardly",
+          "more hard",
+          "hardest",
+          "harder"
+        ],
+        "answer": 2,
+        "explain": "Hardest adalah superlative adverb untuk yang paling rajin di antara semua siswa. Hardly berarti hampir tidak, makna yang berlawanan, jadi jangan tertukar dengan hard."
+      },
+      {
+        "q": "Please drive ___ in the rain.",
+        "options": [
+          "carefullyer",
+          "more carefully",
+          "more careful",
+          "carefulest"
+        ],
+        "answer": 1,
+        "explain": "Adverb berakhiran -ly memakai more untuk comparative, jadi more carefully. Careful adalah adjective, sehingga more careful tidak menjelaskan verb drive."
+      },
+      {
+        "q": "He arrived ___ than expected.",
+        "options": [
+          "early",
+          "more early",
+          "earliest",
+          "earlier"
+        ],
+        "answer": 3,
+        "explain": "Earlier adalah comparative dari early dan berpasangan dengan than. Earliest adalah superlative, dan more early bukan bentuk baku."
+      },
+      {
+        "q": "The cat slept ___ on the sofa.",
+        "options": [
+          "peacefully",
+          "peaceful",
+          "peace",
+          "peacefulness"
+        ],
+        "answer": 0,
+        "explain": "Peacefully adalah adverb cara yang menjelaskan slept. Peaceful adalah adjective, misalnya a peaceful place, bukan penjelas verb."
+      },
+      {
+        "q": "She ___ missed the deadline; she submitted it one minute early.",
+        "options": [
+          "already",
+          "still",
+          "almost",
+          "hardly"
+        ],
+        "answer": 2,
+        "explain": "Almost missed berarti hampir terlambat tetapi akhirnya tidak, sesuai konteks satu menit lebih awal. Hardly berarti hampir tidak, yang akan mengubah makna kalimat."
+      },
+      {
+        "q": "He could ___ hear the speaker from the back row.",
+        "options": [
+          "harder",
+          "hardly",
+          "hard",
+          "hardness"
+        ],
+        "answer": 1,
+        "explain": "Hardly berarti hampir tidak bisa, cocok untuk baris belakang yang jauh. Hard berarti dengan giat atau keras, misalnya work hard, bukan hampir tidak."
+      },
+      {
+        "q": "The price is ___ high for most families.",
+        "options": [
+          "extreme",
+          "extremeness",
+          "extremist",
+          "extremely"
+        ],
+        "answer": 3,
+        "explain": "Extremely adalah adverb derajat yang menguatkan adjective high. Extreme adalah adjective, misalnya extreme weather, jadi tidak bisa menguatkan high."
+      },
+      {
+        "q": "The film was ___ boring that we left early.",
+        "options": [
+          "so",
+          "such",
+          "too",
+          "enough"
+        ],
+        "answer": 0,
+        "explain": "Pola so + adjective + that memakai so boring that. Such dipakai sebelum noun, misalnya such a boring film, jadi perhatikan kata sesudahnya."
+      },
+      {
+        "q": "It was ___ a difficult exam that many students failed.",
+        "options": [
+          "too",
+          "very",
+          "such",
+          "so"
+        ],
+        "answer": 2,
+        "explain": "Pola such a + adjective + noun memakai such a difficult exam. So dipakai langsung sebelum adjective tanpa noun, misalnya so difficult that."
+      },
+      {
+        "q": "We are ___ grateful for your help.",
+        "options": [
+          "deepen",
+          "deeply",
+          "deep",
+          "depth"
+        ],
+        "answer": 1,
+        "explain": "Deeply dipakai untuk perasaan yang dalam, misalnya deeply grateful. Deep dipakai untuk kedalaman fisik, misalnya dig deep, jadi maknanya berbeda."
+      },
+      {
+        "q": "She was ___ praised by her teacher.",
+        "options": [
+          "high",
+          "highness",
+          "higher",
+          "highly"
+        ],
+        "answer": 3,
+        "explain": "Highly berarti sangat untuk hal abstrak seperti dipuji. High dipakai untuk ketinggian fisik, misalnya the plane flew high."
+      },
+      {
+        "q": "The plane flew ___ above the clouds.",
+        "options": [
+          "high",
+          "highly",
+          "highness",
+          "higher than"
+        ],
+        "answer": 0,
+        "explain": "High adalah adverb ketinggian fisik untuk pesawat terbang. Highly berarti sangat dan tidak bisa menjelaskan posisi terbang di atas awan."
+      },
+      {
+        "q": "Come and sit ___ me.",
+        "options": [
+          "nearest",
+          "nearer than",
+          "near",
+          "nearly"
+        ],
+        "answer": 2,
+        "explain": "Near berarti dekat dan diikuti objek me. Nearly berarti hampir, misalnya nearly finished, jadi tidak bisa dipakai untuk posisi duduk."
+      },
+      {
+        "q": "We ___ missed the train; it left one minute after we arrived.",
+        "options": [
+          "nearness",
+          "nearly",
+          "near",
+          "nearest"
+        ],
+        "answer": 1,
+        "explain": "Nearly missed berarti hampir ketinggalan kereta. Near berarti dekat secara posisi, bukan hampir terjadi, jadi konteks waktunya menentukan pilihan."
+      },
+      {
+        "q": "The report will be ready ___.",
+        "options": [
+          "short",
+          "shortness",
+          "shorter",
+          "shortly"
+        ],
+        "answer": 3,
+        "explain": "Shortly berarti sebentar lagi soal waktu. Short berarti pendek soal ukuran atau berhenti sebelum tujuan, misalnya stop short."
+      },
+      {
+        "q": "He stopped ___ of the finish line.",
+        "options": [
+          "short",
+          "shortly",
+          "shortness",
+          "shorter"
+        ],
+        "answer": 0,
+        "explain": "Stop short of berarti berhenti sebelum mencapai garis finis. Shortly berarti sebentar lagi, jadi tidak cocok dengan of the finish line."
+      },
+      {
+        "q": "He spoke ___ to the manager about the problem.",
+        "options": [
+          "direction",
+          "directness",
+          "directly",
+          "direct"
+        ],
+        "answer": 2,
+        "explain": "Directly menjelaskan cara berbicara langsung kepada manajer. Direct adalah adjective, misalnya a direct flight, dan direction adalah noun arah."
+      },
+      {
+        "q": "Admission is ___ for children under five.",
+        "options": [
+          "freeing",
+          "free",
+          "freely",
+          "freedom"
+        ],
+        "answer": 1,
+        "explain": "Free di sini adjective sesudah is yang berarti gratis. Freely adalah adverb cara, misalnya speak freely, bukan penjelas admission."
+      },
+      {
+        "q": "You may speak ___ during the discussion.",
+        "options": [
+          "free",
+          "freedom",
+          "freeing",
+          "freely"
+        ],
+        "answer": 3,
+        "explain": "Freely adalah adverb yang menjelaskan speak, berarti dengan bebas. Free sesudah verb speak tidak baku untuk makna cara berbicara."
+      },
+      {
+        "q": "He ___ ever complains about his work.",
+        "options": [
+          "hardly",
+          "hard",
+          "hardness",
+          "harder"
+        ],
+        "answer": 0,
+        "explain": "Hardly ever berarti hampir tidak pernah, pasangan tetap untuk frekuensi sangat rendah. Hard ever bukan frasa yang baku."
+      },
+      {
+        "q": "She visits her parents ___ a month.",
+        "options": [
+          "twice times",
+          "second",
+          "twice",
+          "two"
+        ],
+        "answer": 2,
+        "explain": "Twice berarti dua kali dan langsung diikuti a month. Two adalah angka yang butuh noun, dan twice times adalah pengulangan yang tidak baku."
+      },
+      {
+        "q": "She called me ___ yesterday: in the morning and at night.",
+        "options": [
+          "twice times",
+          "twice",
+          "two",
+          "second"
+        ],
+        "answer": 1,
+        "explain": "Twice menyatakan frekuensi dua kali dalam sehari sesuai dua waktu yang disebut. Second berarti kedua sebagai urutan, bukan jumlah kejadian."
+      },
+      {
+        "q": "Which sentence is correct?",
+        "options": [
+          "I often have seen him at the library.",
+          "I have seen often him at the library.",
+          "Often I have him seen at the library.",
+          "I have often seen him at the library."
+        ],
+        "answer": 3,
+        "explain": "Adverb frekuensi often diletakkan sesudah kata kerja bantu pertama have dan sebelum verb utama seen. Posisi lain dalam pilihan memecah urutan kata kerja yang baku."
+      },
+      {
+        "q": "I like tea, and my sister likes it ___.",
+        "options": [
+          "too",
+          "also",
+          "either",
+          "neither"
+        ],
+        "answer": 0,
+        "explain": "Too diletakkan di akhir kalimat positif untuk berarti juga. Also diletakkan sebelum verb utama, misalnya she also likes it, dan either dipakai dalam kalimat negatif."
+      },
+      {
+        "q": "He does not like coffee, and I do not ___.",
+        "options": [
+          "also",
+          "as well",
+          "either",
+          "too"
+        ],
+        "answer": 2,
+        "explain": "Either dipakai di akhir kalimat negatif untuk berarti juga tidak. Too dan as well dipakai dalam kalimat positif, jadi tidak cocok sesudah do not."
+      },
+      {
+        "q": "___ , the team finally won the match.",
+        "options": [
+          "Finalize",
+          "Finally",
+          "Final",
+          "Finality"
+        ],
+        "answer": 1,
+        "explain": "Finally adalah adverb yang menandai kejadian penutup sesudah penantian. Final adalah adjective, misalnya the final match, dan finalize adalah verb."
+      },
+      {
+        "q": "The students answered the questions ___.",
+        "options": [
+          "confident",
+          "confidence",
+          "confidentness",
+          "confidently"
+        ],
+        "answer": 3,
+        "explain": "Confidently adalah adverb cara yang menjelaskan answered. Confident adalah adjective untuk orang, misalnya confident students, dan confidence adalah noun."
+      },
+      {
+        "q": "He is ___ sorry for the mistake.",
+        "options": [
+          "truly",
+          "truely",
+          "true",
+          "truth"
+        ],
+        "answer": 0,
+        "explain": "True berubah menjadi truly dengan menghilangkan e sebelum -ly, dan truly menguatkan adjective sorry. True adalah adjective untuk noun seperti a true story, jadi tidak menguatkan sorry."
+      },
+      {
+        "q": "The door locks ___ when it closes.",
+        "options": [
+          "automaticly",
+          "automatically",
+          "automatic",
+          "automation"
+        ],
+        "answer": 1,
+        "explain": "Adjective berakhiran -ic umumnya menjadi adverb dengan -ically, jadi automatically menjelaskan locks. Automatic adalah adjective untuk noun seperti an automatic door, bukan penjelas verb."
+      },
+      {
+        "q": "Put it ___, just say yes or no.",
+        "options": [
+          "simplely",
+          "simple",
+          "simply",
+          "simpleness"
+        ],
+        "answer": 2,
+        "explain": "Simple menjadi simply dengan e diganti -ly, dan simply menjelaskan cara menyampaikan. Simple adalah adjective, misalnya a simple answer, sehingga tidak menjelaskan put."
+      },
+      {
+        "q": "He will ___ come to the meeting, but I am not certain.",
+        "options": [
+          "possiblely",
+          "possible",
+          "possibility",
+          "possibly"
+        ],
+        "answer": 3,
+        "explain": "Possible menjadi possibly dengan e berubah menjadi y sebelum -ly, menunjukkan kemungkinan. Possible adalah adjective sesudah be, misalnya It is possible, bukan adverb sebelum come."
+      },
+      {
+        "q": "Prices rose ___ after the announcement.",
+        "options": [
+          "dramatically",
+          "dramaticly",
+          "dramatic",
+          "drama"
+        ],
+        "answer": 0,
+        "explain": "Dramatic menjadi dramatically dengan tambahan -ally untuk menjelaskan rose. Dramatic adalah adjective untuk noun seperti a dramatic change, jadi tidak menerangkan verb."
+      },
+      {
+        "q": "She solved the puzzle ___.",
+        "options": [
+          "easyly",
+          "easily",
+          "easy",
+          "easiness"
+        ],
+        "answer": 1,
+        "explain": "Easy menjadi easily karena y berubah menjadi i sebelum -ly, dan easily menjelaskan solved. Easy adalah adjective, misalnya an easy puzzle, bukan penjelas cara menyelesaikan."
+      },
+      {
+        "q": "Which sentence is correct about reading a letter?",
+        "options": [
+          "She read carefully the letter.",
+          "She carefully the letter read.",
+          "She read the letter carefully.",
+          "Carefully she the letter read."
+        ],
+        "answer": 2,
+        "explain": "Adverb cara biasanya diletakkan sesudah verb dan objeknya, jadi read the letter carefully. Menaruh carefully di antara read dan the letter memisahkan verb dari objeknya dan tidak baku."
+      },
+      {
+        "q": "Which sentence is correct about speaking French?",
+        "options": [
+          "He speaks well French.",
+          "He well speaks French.",
+          "He speaks French good.",
+          "He speaks French well."
+        ],
+        "answer": 3,
+        "explain": "Well adalah adverb cara dan diletakkan sesudah objek French. Good adalah adjective, misalnya good French, sehingga tidak bisa menjelaskan speaks."
+      },
+      {
+        "q": "Which sentence is correct about checking work?",
+        "options": [
+          "You should always check your work.",
+          "You always should check your work.",
+          "You should check always your work.",
+          "You check should always your work."
+        ],
+        "answer": 0,
+        "explain": "Adverb frekuensi diletakkan sesudah kata kerja bantu modal should dan sebelum verb utama check. Urutan always should membalik posisi modal dan adverb frekuensi yang baku."
+      },
+      {
+        "q": "Which sentence is correct about visiting Bali?",
+        "options": [
+          "She never has visited Bali.",
+          "She has never visited Bali.",
+          "She has visited never Bali.",
+          "She has Bali never visited."
+        ],
+        "answer": 1,
+        "explain": "Never diletakkan sesudah kata kerja bantu pertama has dan sebelum verb utama visited. Menaruh never sesudah visited memecah pola has visited yang baku."
+      },
+      {
+        "q": "He is ___ late for work; it almost never happens.",
+        "options": [
+          "seldomly",
+          "seldomness",
+          "seldom",
+          "seldomest"
+        ],
+        "answer": 2,
+        "explain": "Seldom adalah adverb frekuensi yang berarti jarang dan diletakkan sesudah be dalam is seldom late. Bentuk seldomly tidak baku karena seldom sendiri sudah adverb."
+      },
+      {
+        "q": "Which sentence is correct about eating out?",
+        "options": [
+          "They eat rarely out.",
+          "They rarely out eat.",
+          "Rarely they eat out always.",
+          "They rarely eat out."
+        ],
+        "answer": 3,
+        "explain": "Rarely sebagai adverb frekuensi diletakkan sebelum verb utama eat. Urutan eat rarely out memisahkan frasa verb eat out dan terdengar tidak baku."
+      },
+      {
+        "q": "___ we walk to school instead of taking the bus.",
+        "options": [
+          "Sometimes",
+          "Sometime",
+          "Some time",
+          "Sometimesly"
+        ],
+        "answer": 0,
+        "explain": "Sometimes berarti kadang-kadang dan menunjukkan frekuensi, cocok di awal kalimat. Sometime berarti suatu waktu yang belum tentu, jadi maknanya berbeda dari kebiasaan kadang-kadang."
+      },
+      {
+        "q": "Let's meet ___ next week.",
+        "options": [
+          "sometimes",
+          "sometime",
+          "some times",
+          "sometimesly"
+        ],
+        "answer": 1,
+        "explain": "Sometime berarti suatu waktu yang belum ditentukan, cocok dengan next week. Sometimes berarti kadang-kadang sebagai frekuensi, bukan satu waktu pertemuan."
+      },
+      {
+        "q": "She exercises ___.",
+        "options": [
+          "everyday",
+          "every days",
+          "every day",
+          "dayly"
+        ],
+        "answer": 2,
+        "explain": "Every day adalah frasa adverb waktu yang berarti setiap hari dan diletakkan di akhir kalimat. Everyday adalah adjective sebelum noun, misalnya everyday clothes, jadi tidak bisa berdiri sendiri di akhir."
+      },
+      {
+        "q": "___ he will come tomorrow.",
+        "options": [
+          "May be",
+          "May to be",
+          "Be may",
+          "Maybe"
+        ],
+        "answer": 3,
+        "explain": "Maybe adalah adverb yang berarti mungkin dan dapat membuka kalimat. May be adalah frasa verb yang butuh subjek, misalnya He may be late, jadi tidak bisa membuka kalimat seperti ini."
+      },
+      {
+        "q": "The plan failed ___.",
+        "options": [
+          "altogether",
+          "all together",
+          "together all",
+          "altogetherly"
+        ],
+        "answer": 0,
+        "explain": "Altogether berarti sepenuhnya atau sama sekali, cocok dengan failed. All together berarti bersama-sama untuk sekelompok orang, jadi maknanya berbeda."
+      },
+      {
+        "q": "Please stand ___ for the photo.",
+        "options": [
+          "altogether",
+          "all together",
+          "altogetherly",
+          "togetherly"
+        ],
+        "answer": 1,
+        "explain": "All together berarti bersama-sama sebagai satu kelompok, cocok untuk berfoto. Altogether berarti sepenuhnya, misalnya altogether different, bukan posisi berkelompok."
+      },
+      {
+        "q": "The soup tastes ___.",
+        "options": [
+          "deliciously",
+          "deliciousness",
+          "delicious",
+          "delicately"
+        ],
+        "answer": 2,
+        "explain": "Tastes di sini linking verb, jadi diikuti adjective delicious yang menjelaskan soup. Deliciously adalah adverb cara dan tidak dipakai sesudah linking verb taste."
+      },
+      {
+        "q": "The flowers smell ___.",
+        "options": [
+          "sweetly",
+          "sweetness",
+          "sweeten",
+          "sweet"
+        ],
+        "answer": 3,
+        "explain": "Smell sebagai linking verb diikuti adjective sweet yang menjelaskan flowers. Sweetly menjelaskan cara melakukan aksi, misalnya smile sweetly, bukan bau bunga."
+      },
+      {
+        "q": "I feel ___ about my mistake.",
+        "options": [
+          "bad",
+          "badly",
+          "badness",
+          "baddly"
+        ],
+        "answer": 0,
+        "explain": "Feel sebagai linking verb diikuti adjective bad untuk perasaan menyesal. Badly adalah adverb cara, misalnya play badly, dan feel badly berarti kemampuan meraba yang buruk."
+      },
+      {
+        "q": "She looked ___ at the painting for a long time.",
+        "options": [
+          "careful",
+          "carefully",
+          "care",
+          "carefulness"
+        ],
+        "answer": 1,
+        "explain": "Looked di sini aksi menatap, jadi diterangkan adverb carefully. Careful adalah adjective untuk orang, misalnya a careful viewer, bukan cara menatap."
+      },
+      {
+        "q": "She looks ___ after the long trip.",
+        "options": [
+          "tiredly",
+          "tiringly",
+          "tired",
+          "tiredness"
+        ],
+        "answer": 2,
+        "explain": "Looks sebagai linking verb diikuti adjective tired yang menjelaskan she. Tiredly bukan bentuk baku untuk keadaan sesudah looks."
+      },
+      {
+        "q": "After his illness, he feels ___ again.",
+        "options": [
+          "goodly",
+          "wellly",
+          "wellness",
+          "well"
+        ],
+        "answer": 3,
+        "explain": "Well sesudah feel berarti sehat kembali sebagai adjective keadaan. Goodly adalah kata kuno yang berarti cukup besar, bukan sehat."
+      },
+      {
+        "q": "In 'an extremely useful tool', what does 'extremely' modify?",
+        "options": [
+          "the adjective useful",
+          "the noun tool",
+          "the verb",
+          "the whole sentence"
+        ],
+        "answer": 0,
+        "explain": "Extremely adalah adverb derajat yang menguatkan adjective useful. Tool adalah noun yang dijelaskan oleh useful, bukan langsung oleh extremely."
+      },
+      {
+        "q": "In 'She runs very quickly', what does 'very' modify?",
+        "options": [
+          "the verb runs",
+          "the adverb quickly",
+          "the pronoun she",
+          "the whole sentence"
+        ],
+        "answer": 1,
+        "explain": "Very menguatkan adverb quickly, jadi adverb dapat menjelaskan adverb lain. Runs dijelaskan oleh quickly, sedangkan very menambah derajat quickly."
+      },
+      {
+        "q": "In 'Surprisingly, the shop was open', what does 'Surprisingly' do?",
+        "options": [
+          "It describes the shop.",
+          "It describes how the shop opened.",
+          "It comments on the whole sentence.",
+          "It shows frequency."
+        ],
+        "answer": 2,
+        "explain": "Surprisingly adalah adverb kalimat yang memberi komentar atas seluruh kejadian. Ia tidak menjelaskan cara membuka toko seperti adverb cara quickly."
+      },
+      {
+        "q": "He gave her a ___ smile.",
+        "options": [
+          "friendlily",
+          "friendliness",
+          "friend",
+          "friendly"
+        ],
+        "answer": 3,
+        "explain": "Friendly berakhiran -ly tetapi berfungsi sebagai adjective sebelum noun smile. Friendliness adalah noun perasaan, jadi tidak bisa menjelaskan smile."
+      },
+      {
+        "q": "What a ___ garden this is!",
+        "options": [
+          "lovely",
+          "lovelily",
+          "loveliness",
+          "lovingly"
+        ],
+        "answer": 0,
+        "explain": "Lovely berakhiran -ly tetapi adjective yang menjelaskan noun garden. Lovingly adalah adverb cara, misalnya look lovingly, bukan penjelas noun."
+      },
+      {
+        "q": "She felt ___ in the new city.",
+        "options": [
+          "lonelily",
+          "lonely",
+          "loneliness",
+          "loneness"
+        ],
+        "answer": 1,
+        "explain": "Lonely adalah adjective perasaan sesudah felt, walaupun berakhiran -ly. Loneliness adalah noun, jadi tidak bisa menjadi pelengkap sesudah felt."
+      },
+      {
+        "q": "It is ___ to rain this afternoon.",
+        "options": [
+          "likelily",
+          "likelihood",
+          "likely",
+          "like"
+        ],
+        "answer": 2,
+        "explain": "Likely adalah adjective dalam pola it is likely to rain. Likelihood adalah noun kemungkinan, misalnya the likelihood of rain, jadi tidak cocok sesudah is."
+      },
+      {
+        "q": "The newspaper is published ___.",
+        "options": [
+          "dayly",
+          "dailily",
+          "day",
+          "daily"
+        ],
+        "answer": 3,
+        "explain": "Daily dapat menjadi adverb frekuensi yang berarti setiap hari sesudah published. Bentuk dayly dan dailily tidak baku."
+      },
+      {
+        "q": "They meet ___ to discuss progress.",
+        "options": [
+          "weekly",
+          "weeklily",
+          "week",
+          "weekness"
+        ],
+        "answer": 0,
+        "explain": "Weekly dapat menjadi adverb yang berarti setiap minggu dan menjelaskan meet. Week adalah noun, misalnya this week, bukan penjelas frekuensi meet."
+      },
+      {
+        "q": "The film was ___ good, but not great.",
+        "options": [
+          "too",
+          "quite",
+          "enough",
+          "very much"
+        ],
+        "answer": 1,
+        "explain": "Quite good berarti cukup bagus pada tingkat sedang, sesuai but not great. Too good akan berarti berlebihan dan enough harus sesudah adjective, jadi keduanya tidak cocok."
+      },
+      {
+        "q": "I would ___ stay home than go out tonight.",
+        "options": [
+          "fairly",
+          "quite",
+          "rather",
+          "very"
+        ],
+        "answer": 2,
+        "explain": "Pola would rather berarti lebih memilih dan berpasangan dengan than untuk pilihan lain. Fairly dan quite adalah adverb derajat, tidak membentuk pola pilihan would rather."
+      },
+      {
+        "q": "The test was ___ easy, but a few questions were hard.",
+        "options": [
+          "extremely",
+          "too",
+          "enough",
+          "fairly"
+        ],
+        "answer": 3,
+        "explain": "Fairly easy berarti cukup mudah pada tingkat sedang, sesuai adanya soal sulit. Extremely easy berarti sangat mudah dan bertentangan dengan konteks soal yang sulit."
+      },
+      {
+        "q": "I am ___ sure the answer is correct.",
+        "options": [
+          "pretty",
+          "prettily",
+          "prettiness",
+          "beauty"
+        ],
+        "answer": 0,
+        "explain": "Pretty sebelum adjective sure adalah adverb derajat informal yang berarti cukup atau lumayan. Prettily berarti dengan cantik sebagai cara, jadi tidak menguatkan sure."
+      },
+      {
+        "q": "I am ___ tired after the long walk.",
+        "options": [
+          "bitly",
+          "a bit",
+          "a bits",
+          "bit"
+        ],
+        "answer": 1,
+        "explain": "A bit adalah frasa adverb derajat yang berarti sedikit dan menguatkan tired secara ringan. Bit sendiri adalah noun potongan kecil, jadi butuh a di depannya."
+      },
+      {
+        "q": "Prices are ___ higher than yesterday.",
+        "options": [
+          "slight",
+          "slightness",
+          "slightly",
+          "slightlier"
+        ],
+        "answer": 2,
+        "explain": "Slightly adalah adverb derajat yang berarti sedikit dan menguatkan comparative higher. Slight adalah adjective, misalnya a slight increase, bukan penjelas higher."
+      },
+      {
+        "q": "He feels ___ better today.",
+        "options": [
+          "very",
+          "more",
+          "many",
+          "much"
+        ],
+        "answer": 3,
+        "explain": "Much dipakai sebelum comparative better untuk menunjukkan perbedaan besar. Very tidak bisa menguatkan comparative, jadi very better salah."
+      },
+      {
+        "q": "This bag is ___ more expensive than that one.",
+        "options": [
+          "far",
+          "very",
+          "muchly",
+          "farly"
+        ],
+        "answer": 0,
+        "explain": "Far dipakai sebelum comparative more expensive untuk perbedaan yang besar. Very tidak menguatkan comparative, dan muchly bukan bentuk baku."
+      },
+      {
+        "q": "The weather became ___ worse in the evening.",
+        "options": [
+          "ever",
+          "even",
+          "evenly",
+          "evenness"
+        ],
+        "answer": 1,
+        "explain": "Even sebelum comparative worse menekankan keadaan yang lebih buruk dari sebelumnya. Evenly berarti secara merata sebagai cara, jadi tidak menguatkan worse."
+      },
+      {
+        "q": "Her work is ___ finished; nothing remains.",
+        "options": [
+          "very",
+          "fairly",
+          "completely",
+          "quite"
+        ],
+        "answer": 2,
+        "explain": "Completely dipakai dengan finished yang bersifat mutlak, berarti selesai sepenuhnya. Very tidak cocok dengan finished karena selesai tidak bertingkat seperti tired."
+      },
+      {
+        "q": "I ___ agree with your idea.",
+        "options": [
+          "total",
+          "totalness",
+          "totaly",
+          "totally"
+        ],
+        "answer": 3,
+        "explain": "Totally adalah adverb derajat yang menguatkan verb agree. Total adalah adjective atau noun jumlah, misalnya the total cost, bukan penjelas agree."
+      },
+      {
+        "q": "___ all students passed the exam.",
+        "options": [
+          "Almost",
+          "Most",
+          "Almostly",
+          "Most of"
+        ],
+        "answer": 0,
+        "explain": "Almost all berarti hampir semua dan almost menguatkan all. Most all tidak baku; most dipakai langsung sebelum noun, misalnya most students."
+      },
+      {
+        "q": "There were ___ fifty people at the meeting.",
+        "options": [
+          "near",
+          "nearly",
+          "nearest",
+          "nearly of"
+        ],
+        "answer": 1,
+        "explain": "Nearly berarti hampir dan dipakai sebelum angka fifty. Near berarti dekat secara posisi, jadi tidak menunjukkan jumlah yang hampir tercapai."
+      },
+      {
+        "q": "The train has ___ arrived.",
+        "options": [
+          "justly",
+          "justice",
+          "just",
+          "just now"
+        ],
+        "answer": 2,
+        "explain": "Just berarti baru saja dan diletakkan di antara has dan arrived. Justly berarti dengan adil, makna yang sama sekali berbeda."
+      },
+      {
+        "q": "Have you ___ tried sushi at any time in your life?",
+        "options": [
+          "yet",
+          "ago",
+          "already",
+          "ever"
+        ],
+        "answer": 3,
+        "explain": "Ever dipakai dalam pertanyaan untuk berarti pernah pada suatu waktu dalam hidup. Yet dipakai untuk menanyakan penyelesaian sampai sekarang, misalnya Have you finished yet."
+      },
+      {
+        "q": "Which sentence is correct about complaining?",
+        "options": [
+          "He never complains about his work.",
+          "He does not never complain about his work.",
+          "He never does not complain about his work.",
+          "He complains never about his work."
+        ],
+        "answer": 0,
+        "explain": "Never sudah bermakna negatif, jadi verb tetap positif dalam he never complains. Menambah does not menciptakan negatif ganda yang tidak baku."
+      },
+      {
+        "q": "Which sentence is correct about sitting down?",
+        "options": [
+          "Hardly she had sat down when the phone rang.",
+          "Hardly had she sat down when the phone rang.",
+          "Hardly had sat she down when the phone rang.",
+          "Hardly she sat had down when the phone rang."
+        ],
+        "answer": 1,
+        "explain": "Hardly di awal kalimat memicu inversi had she, seperti pola pertanyaan. Urutan hardly she had tanpa inversi salah dalam kalimat formal ini."
+      },
+      {
+        "q": "Which sentence is correct about a clear sky?",
+        "options": [
+          "Seldom we do see such a clear sky.",
+          "Seldom see we do such a clear sky.",
+          "Seldom do we see such a clear sky.",
+          "Seldom we see do such a clear sky."
+        ],
+        "answer": 2,
+        "explain": "Seldom di awal kalimat memicu inversi do we sebelum verb utama see. Tanpa inversi, seldom we do see tidak mengikuti pola adverb negatif di awal."
+      },
+      {
+        "q": "Which sentence is correct about a tall building?",
+        "options": [
+          "Never I have seen such a tall building.",
+          "Never seen have I such a tall building.",
+          "Never have seen I such a tall building.",
+          "Never have I seen such a tall building."
+        ],
+        "answer": 3,
+        "explain": "Never di awal kalimat memicu inversi have I sebelum seen. Urutan never I have seen tanpa inversi salah untuk pola penekanan ini."
+      },
+      {
+        "q": "Which sentence means she lent the book to nobody else?",
+        "options": [
+          "She lent the book only to me.",
+          "She only lent the book to me.",
+          "She lent only the book to me.",
+          "Only she lent the book to me."
+        ],
+        "answer": 0,
+        "explain": "Only diletakkan dekat bagian yang dibatasi, jadi only to me berarti hanya kepada saya. Only she berarti hanya dia yang meminjamkan, fokusnya berbeda."
+      },
+      {
+        "q": "___ the children understood the simple rule.",
+        "options": [
+          "Evenly",
+          "Even",
+          "Event",
+          "Evenness"
+        ],
+        "answer": 1,
+        "explain": "Even adalah adverb fokus yang menekankan hal tak terduga, yaitu anak-anak pun paham. Evenly berarti secara merata, jadi tidak bisa menekankan subjek children."
+      },
+      {
+        "q": "I do not like spicy food. ___",
+        "options": [
+          "Neither I do.",
+          "So do I.",
+          "Neither do I.",
+          "Either do I."
+        ],
+        "answer": 2,
+        "explain": "Neither do I berarti saya juga tidak dan memakai inversi do I sesudah neither. So do I dipakai untuk menyetujui kalimat positif, bukan negatif."
+      },
+      {
+        "q": "I am tired. ___",
+        "options": [
+          "So I am.",
+          "Neither am I.",
+          "Too am I.",
+          "So am I."
+        ],
+        "answer": 3,
+        "explain": "So am I berarti saya juga dan memakai inversi am I sesudah so. Neither am I berarti saya juga tidak, berlawanan dengan kalimat positif I am tired."
+      },
+      {
+        "q": "There is too ___ noise in this room.",
+        "options": [
+          "much",
+          "many",
+          "few",
+          "several"
+        ],
+        "answer": 0,
+        "explain": "Much dipakai dengan noun tak terhitung noise dalam pola too much. Many dipakai dengan noun terhitung jamak, misalnya too many chairs."
+      },
+      {
+        "q": "There are too ___ chairs in this small room.",
+        "options": [
+          "much",
+          "many",
+          "little",
+          "a little"
+        ],
+        "answer": 1,
+        "explain": "Many dipakai dengan noun terhitung jamak chairs dalam pola too many. Much dipakai dengan noun tak terhitung, misalnya too much noise."
+      },
+      {
+        "q": "We have ___ time to finish the work.",
+        "options": [
+          "too",
+          "very",
+          "enough",
+          "quite"
+        ],
+        "answer": 2,
+        "explain": "Enough diletakkan sebelum noun time dalam pola enough time. Too sebelum noun tidak membentuk pola ini; too dipakai sebelum adjective atau adverb."
+      },
+      {
+        "q": "She did not speak loudly ___ for the back row to hear.",
+        "options": [
+          "too",
+          "very",
+          "quite",
+          "enough"
+        ],
+        "answer": 3,
+        "explain": "Enough mengikuti adverb loudly, jadi loudly enough berarti cukup keras. Too diletakkan sebelum adverb dan berarti berlebihan, misalnya too loudly."
+      },
+      {
+        "q": "He spoke too ___ to be heard clearly.",
+        "options": [
+          "softly",
+          "soft",
+          "softness",
+          "softer"
+        ],
+        "answer": 0,
+        "explain": "Too diikuti adverb softly untuk menjelaskan spoke dalam pola too softly to be heard. Soft adalah adjective, misalnya a soft voice, bukan penjelas spoke."
+      },
+      {
+        "q": "She walked so ___ that she missed the bus.",
+        "options": [
+          "slow",
+          "slowly",
+          "slowness",
+          "slower"
+        ],
+        "answer": 1,
+        "explain": "Pola so adverb that memakai so slowly that untuk akibat ketinggalan bus. Slow adalah adjective, dan slower adalah comparative yang butuh than."
+      },
+      {
+        "q": "It was ___ bad weather that the match was cancelled.",
+        "options": [
+          "so",
+          "too",
+          "such",
+          "very"
+        ],
+        "answer": 2,
+        "explain": "Pola such adjective noun that memakai such bad weather that. So dipakai langsung sebelum adjective tanpa noun, misalnya so bad that."
+      },
+      {
+        "q": "'___ do you exercise?' 'Twice a week.'",
+        "options": [
+          "How long",
+          "How far",
+          "How old",
+          "How often"
+        ],
+        "answer": 3,
+        "explain": "How often menanyakan frekuensi dan dijawab twice a week. How long menanyakan durasi, jadi jawabannya berupa lama waktu."
+      },
+      {
+        "q": "'___ is the station from here?' 'Two kilometers.'",
+        "options": [
+          "How far",
+          "How long",
+          "How often",
+          "How soon"
+        ],
+        "answer": 0,
+        "explain": "How far menanyakan jarak dan dijawab two kilometers. How often menanyakan frekuensi, bukan jarak ke stasiun."
+      },
+      {
+        "q": "'___ did you wait?' 'For two hours.'",
+        "options": [
+          "How far",
+          "How long",
+          "How often",
+          "How soon"
+        ],
+        "answer": 1,
+        "explain": "How long menanyakan durasi dan dijawab for two hours. How far menanyakan jarak, jadi tidak cocok dengan jawaban lama menunggu."
+      },
+      {
+        "q": "He played ___ than yesterday.",
+        "options": [
+          "badder",
+          "badlyer",
+          "worse",
+          "worst"
+        ],
+        "answer": 2,
+        "explain": "Worse adalah comparative tidak beraturan dari badly untuk membandingkan dua hari. Worst adalah superlative untuk tiga atau lebih, dan badder bukan bentuk baku."
+      },
+      {
+        "q": "Of the three singers, she sings ___.",
+        "options": [
+          "better",
+          "wellest",
+          "most well",
+          "best"
+        ],
+        "answer": 3,
+        "explain": "Best adalah superlative tidak beraturan dari well untuk tiga penyanyi. Better adalah comparative untuk dua, jadi tidak cocok dengan of the three."
+      },
+      {
+        "q": "We walked ___ than yesterday.",
+        "options": [
+          "farther",
+          "farer",
+          "more far",
+          "farthest"
+        ],
+        "answer": 0,
+        "explain": "Farther adalah comparative far untuk jarak fisik dan berpasangan dengan than. Farthest adalah superlative, sedangkan farer bukan bentuk baku."
+      },
+      {
+        "q": "We need to discuss the matter ___.",
+        "options": [
+          "farther",
+          "further",
+          "farer",
+          "furthest"
+        ],
+        "answer": 1,
+        "explain": "Further berarti lebih lanjut untuk hal abstrak seperti membahas masalah. Farther dipakai untuk jarak fisik, misalnya walk farther."
+      },
+      {
+        "q": "He arrived ___ than usual today.",
+        "options": [
+          "lately",
+          "latest",
+          "later",
+          "more lately"
+        ],
+        "answer": 2,
+        "explain": "Later adalah comparative late dan berpasangan dengan than usual. Lately berarti akhir-akhir ini, bukan lebih terlambat."
+      },
+      {
+        "q": "She finished the work ___ than expected.",
+        "options": [
+          "soonest",
+          "more soon",
+          "soonly",
+          "sooner"
+        ],
+        "answer": 3,
+        "explain": "Sooner adalah comparative soon dan berpasangan dengan than expected. Soonest adalah superlative, dan soonly bukan bentuk baku."
+      },
+      {
+        "q": "I left my keys ___ in the house, but I do not know where.",
+        "options": [
+          "somewhere",
+          "anywhere",
+          "nowhere",
+          "everywhere"
+        ],
+        "answer": 0,
+        "explain": "Somewhere dipakai dalam kalimat positif untuk tempat yang tidak diketahui pasti. Nowhere berarti tidak di mana pun, bertentangan dengan kunci yang tertinggal di rumah."
+      },
+      {
+        "q": "I cannot find my keys ___.",
+        "options": [
+          "somewhere",
+          "anywhere",
+          "nowhere",
+          "everywhere"
+        ],
+        "answer": 1,
+        "explain": "Anywhere dipakai dalam kalimat negatif cannot find untuk berarti di mana pun. Somewhere lebih umum dalam kalimat positif, misalnya I left them somewhere."
+      },
+      {
+        "q": "Please put the book ___ on the table.",
+        "options": [
+          "hear",
+          "herely",
+          "here",
+          "hereing"
+        ],
+        "answer": 2,
+        "explain": "Here adalah adverb tempat yang menunjukkan posisi dekat pembicara di atas meja. Hear adalah verb mendengar, jadi bunyinya mirip tetapi fungsinya berbeda."
+      }
+    ]
+  }
+}

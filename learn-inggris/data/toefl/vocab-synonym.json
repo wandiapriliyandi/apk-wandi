@@ -1,0 +1,163 @@
+{
+  "id": "vocab-synonym",
+  "section": "Kosakata Akademik",
+  "title": "Sinonim Gaya TOEFL",
+  "subtitle": "Memilih sinonim terdekat sesuai konteks kalimat",
+  "minutes": 15,
+  "lesson": {
+    "intro": "Soal vocabulary in context meminta sinonim kata yang digarisbawahi sesuai makna dalam kalimat itu. Kata yang sama bisa berarti lain di konteks berbeda, jadi jawaban harus cocok dengan kalimatnya, bukan sekadar arti kamus pertama.",
+    "points": [
+      {
+        "h": "Baca kalimatnya, bukan katanya saja",
+        "body": "Ganti kata target dengan tiap pilihan dan baca ulang kalimatnya. Pilihan yang membuat kalimat tetap masuk akal dan bermakna sama adalah jawabannya.",
+        "example": "The task was tough. Tough diganti difficult tetap masuk akal."
+      },
+      {
+        "h": "Waspadai kata berartian ganda",
+        "body": "Kata seperti novel bisa berarti baru atau buku cerita, dan charge bisa berarti biaya atau menuduh. Konteks menentukan arti mana yang dipakai penulis.",
+        "example": "a novel approach berarti pendekatan baru, bukan buku cerita."
+      },
+      {
+        "h": "Petunjuk lawan kata dan contoh",
+        "body": "Kata but, however, dan unlike menandai lawan makna, sedangkan such as dan for example memberi contoh yang memperjelas arti. Gunakan petunjuk ini sebelum menebak.",
+        "example": "Unlike his shy brother, Dimas is outgoing. Outgoing lawan dari shy."
+      },
+      {
+        "h": "Sinonim akademik yang sering muncul",
+        "body": "Approximately berarti kira-kira, crucial berarti sangat penting, obtain berarti memperoleh, dan demonstrate berarti menunjukkan. Kelompok kata ini berulang di banyak bacaan.",
+        "example": "approximately 200 students, a crucial factor, obtain information."
+      },
+      {
+        "h": "Buang pilihan yang terlalu umum atau terlalu sempit",
+        "body": "Pilihan yang maknanya lebih luas atau lebih sempit dari kata target biasanya salah. Sinonim yang benar mempertahankan tingkat makna yang sama.",
+        "example": "Scarce berarti langka, bukan sekadar sedikit atau tidak ada sama sekali."
+      },
+      {
+        "h": "Perhatikan nada kalimat",
+        "body": "Kata bisa bernada positif, negatif, atau netral. Sinonim yang benar menjaga nada yang sama, misalnya frugal yang positif berbeda dari stingy yang negatif walau sama-sama hemat.",
+        "example": "He is frugal with money, pujian; stingy adalah celaan."
+      }
+    ],
+    "tips": [
+      "Ganti kata target dengan pilihan jawaban lalu baca ulang kalimatnya.",
+      "Cari petunjuk however, such as, dan unlike di sekitar kata target.",
+      "Jaga nada positif atau negatif yang sama dengan kata aslinya."
+    ]
+  },
+  "test": {
+    "kind": "mcq",
+    "instructions": "Pilih kata yang paling dekat artinya dengan kata yang ditulis huruf besar dalam kalimat.",
+    "questions": [
+      {
+        "q": "The instructions were AMBIGUOUS, so students asked many questions.",
+        "options": [
+          "written",
+          "clear",
+          "unclear",
+          "long"
+        ],
+        "answer": 2,
+        "explain": "Ambiguous berarti tidak jelas atau bermakna ganda."
+      },
+      {
+        "q": "Water is CRUCIAL for all living things.",
+        "options": [
+          "harmful",
+          "very important",
+          "heavy",
+          "rare"
+        ],
+        "answer": 1,
+        "explain": "Crucial berarti sangat penting."
+      },
+      {
+        "q": "The library will OBTAIN new computers next month.",
+        "options": [
+          "get",
+          "repair",
+          "lend",
+          "sell"
+        ],
+        "answer": 0,
+        "explain": "Obtain berarti memperoleh atau mendapatkan."
+      },
+      {
+        "q": "APPROXIMATELY fifty people attended the seminar.",
+        "options": [
+          "Less than",
+          "Exactly",
+          "More than",
+          "About"
+        ],
+        "answer": 3,
+        "explain": "Approximately berarti kira-kira atau sekitar."
+      },
+      {
+        "q": "The scientist DEMONSTRATED how the device works.",
+        "options": [
+          "bought",
+          "broke",
+          "showed",
+          "hid"
+        ],
+        "answer": 2,
+        "explain": "Demonstrate berarti menunjukkan atau memperagakan."
+      },
+      {
+        "q": "Clean water is SCARCE in the dry season.",
+        "options": [
+          "dirty",
+          "hard to find",
+          "cold",
+          "plentiful"
+        ],
+        "answer": 1,
+        "explain": "Scarce berarti langka atau sulit didapat."
+      },
+      {
+        "q": "His NOVEL idea surprised the whole team.",
+        "options": [
+          "simple",
+          "expensive",
+          "new",
+          "old"
+        ],
+        "answer": 2,
+        "explain": "Dalam konteks ini novel berarti baru dan belum pernah ada."
+      },
+      {
+        "q": "The two reports are IDENTICAL in every detail.",
+        "options": [
+          "different",
+          "exactly the same",
+          "short",
+          "confusing"
+        ],
+        "answer": 1,
+        "explain": "Identical berarti sama persis."
+      },
+      {
+        "q": "She was RELUCTANT to speak in front of the class.",
+        "options": [
+          "eager",
+          "proud",
+          "ready",
+          "unwilling"
+        ],
+        "answer": 3,
+        "explain": "Reluctant berarti enggan atau tidak mau."
+      },
+      {
+        "q": "The medicine can ALLEVIATE pain within an hour.",
+        "options": [
+          "reduce",
+          "increase",
+          "ignore",
+          "cause"
+        ],
+        "answer": 0,
+        "explain": "Alleviate berarti mengurangi atau meringankan."
+      }
+    ]
+  }
+}

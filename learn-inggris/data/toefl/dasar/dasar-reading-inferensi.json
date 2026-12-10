@@ -1,0 +1,716 @@
+{
+ "id": "dasar-reading-inferensi",
+ "lesson": {
+  "comparisons": [
+   {
+    "left": "Detail: The passage states that the museum opens at nine.",
+    "note": "Soal detail jawabannya tertulis persis di teks. Soal inferensi jawabannya tidak tertulis, tetapi dipaksa benar oleh bukti di teks.",
+    "right": "Inferensi: It can be inferred that visitors arrived before opening time.",
+    "title": "Inferensi vs detail tersurat"
+   },
+   {
+    "left": "Umum: The bank approved the loan. (bank = lembaga keuangan)",
+    "note": "Kata yang sama bisa berarti lain. Yang ditanyakan selalu makna dalam kalimat bacaan itu, jadi konteks yang menentukan.",
+    "right": "Konteks: They sat on the bank of the river. (bank = tepi sungai)",
+    "title": "Makna konteks vs makna kamus umum"
+   },
+   {
+    "left": "The method failed because it ignored local conditions. (it = the method)",
+    "note": "Jumlah kata ganti menyaring kandidat: it hanya bisa menunjuk benda tunggal, they menunjuk jamak atau kelompok.",
+    "right": "The farmers adapted because they knew the land. (they = the farmers)",
+    "title": "Rujukan tunggal vs jamak"
+   },
+   {
+    "left": "Ringkasan: Restoration works when ecology and livelihoods support each other.",
+    "note": "Detail bisa benar isinya tetapi terlalu sempit untuk ringkasan. Ringkasan harus mewakili gagasan utama seluruh bacaan.",
+    "right": "Detail: Residents earn income from honey and guided tours.",
+    "title": "Ringkasan vs detail pendukung"
+   }
+  ],
+  "intro": "Soal inferensi tidak menanyakan kalimat yang tertulis persis, melainkan kesimpulan yang paling masuk akal dari bukti di bacaan. Soal kosakata menanyakan makna kata sebagaimana dipakai dalam kalimatnya, bukan makna kamus yang paling umum. Soal rujukan menanyakan benda atau gagasan yang ditunjuk kata seperti it, they, atau this. Ketiganya dijawab dengan kembali ke teks, bukan dengan pengetahuan umum.",
+  "points": [
+   {
+    "body": "Inferensi yang benar selalu bisa ditunjuk buktinya di bacaan, biasanya gabungan dua kalimat atau lebih. Pilihan yang terlalu mutlak (always, never, all) atau menambahkan hal baru yang tidak disebut teks hampir selalu salah. Tanyakan pada diri sendiri: kalimat mana yang membuat pilihan ini harus benar?",
+    "example": "The library extended its hours after students complained. It can be inferred that the earlier schedule did not meet students' needs.",
+    "h": "Inferensi: kesimpulan yang didukung bukti"
+   },
+   {
+    "body": "Ganti kata yang ditanyakan dengan tiap pilihan, lalu baca ulang kalimatnya. Petunjuk konteks sering berupa lawan kata (however, although), contoh (such as), atau penjelasan sesudah koma. Makna yang benar adalah yang membuat kalimat tetap logis, bukan yang paling akrab.",
+    "example": "The soil was so arid that even drought-resistant shrubs struggled to survive. (arid = very dry)",
+    "h": "Kosakata dalam konteks: baca kalimat sekitarnya"
+   },
+   {
+    "body": "Kata seperti it, they, this, dan those biasanya menunjuk nomina atau gagasan yang disebut tepat sebelumnya. Cocokkan jumlahnya (tunggal atau jamak) dan perannya dalam kalimat. Bila dua kandidat sama-sama cocok secara tata bahasa, pilih yang membuat makna kalimat masuk akal.",
+    "example": "Researchers tagged the turtles before releasing them. They returned to the same beach a year later. (They = the turtles)",
+    "h": "Rujukan: kata ganti menunjuk ke belakang"
+   },
+   {
+    "body": "Penanda seperti first, however, in contrast, as a result, dan in other words menunjukkan hubungan antargagasan: urutan, pertentangan, sebab-akibat, atau penegasan ulang. Soal organisasi menanyakan bagaimana penulis menyusun bacaan, jadi jawab berdasarkan pola besarnya, bukan satu detail.",
+    "example": "First, the channels are reopened. Once water flows again, seeds settle on their own.",
+    "h": "Struktur organisasi: ikuti penanda urutan gagasan"
+   },
+   {
+    "body": "Ringkasan yang benar mencakup gagasan utama semua paragraf tanpa detail kecil dan tanpa gagasan baru. Pilihan yang hanya menyebut satu contoh, atau yang benar isinya tetapi terlalu sempit, adalah pengecoh klasik. Uji tiap pilihan: apakah ia mewakili seluruh bacaan?",
+    "example": "A good summary covers the problem, the method, and the result, not only one example.",
+    "h": "Ringkasan: gagasan utama tiap paragraf"
+   }
+  ],
+  "tips": [
+   "Untuk soal inferensi, coret pilihan yang memakai kata mutlak seperti always, never, atau completely kecuali teks memang menyatakannya.",
+   "Untuk soal kosakata, jangan memilih makna pertama yang kamu hafal; uji tiap pilihan dengan memasukkannya ke kalimat asli.",
+   "Untuk soal rujukan, baca satu kalimat sebelum kata ganti itu, karena jawabannya hampir selalu ada di sana."
+  ]
+ },
+ "minutes": 25,
+ "section": "Reading Dasar",
+ "subtitle": "Menarik kesimpulan dari bukti bacaan, menebak makna kata dari konteks, dan melacak rujukan kata ganti",
+ "test": {
+  "instructions": "Baca setiap bacaan dengan saksama, lalu jawab lima soal sesudahnya langsung berdasarkan isi bacaan. Untuk soal inferensi, pilih kesimpulan yang paling didukung bukti. Untuk soal kosakata, perhatikan kata yang diberi tanda kutip dan makna yang paling cocok dalam kalimatnya.",
+  "kind": "reading",
+  "passages": [
+   {
+    "text": "Along many tropical coasts, mangrove forests grow where rivers meet the sea. Their tangled roots rise above muddy water, slowing waves and trapping sediment carried by tides. For decades, however, these forests were often cleared for shrimp ponds, ports, and housing because the land appeared empty and unproductive. Scientists now warn that this view ignored services that are difficult to replace. A healthy mangrove belt can reduce storm surge, shelter young fish, and store large amounts of carbon in waterlogged soil where decay is slow.\n\nRestoration projects therefore try to bring back more than trees. Simply planting seedlings in straight rows often fails when water cannot flow naturally through the site. In successful projects, workers first reopen blocked tidal channels and lower artificial embankments. Once salt water returns at the right rhythm, seeds carried by currents settle on their own, and crabs, snails, and juvenile fish reappear. This approach, sometimes called assisted natural regeneration, is usually cheaper than mass planting and produces a forest with a more varied mix of species and ages.\n\nLocal communities are central to whether restored areas survive. When residents gain income from fisheries, honey, or tours, they have a reason to protect trees instead of cutting them for fuel. Restoration, in other words, succeeds when ecological repair and local livelihoods reinforce each other.",
+    "title": "Restoring Mangrove Forests"
+   },
+   {
+    "text": "Learning does not end when a study session stops. During sleep, the brain replays patterns of activity that were formed while a person was awake, and this replay appears to strengthen the connections that store new information. In experiments, volunteers who learned pairs of words in the evening remembered more of them the next morning than volunteers who learned the same material in the morning and stayed awake all day. The difference was not caused by extra study, since both groups spent the same amount of time practicing.\n\nNot all sleep contributes equally. Deep slow-wave sleep, which dominates the first half of the night, seems especially important for facts and vocabulary. Rapid eye movement sleep, more common toward morning, may help integrate new knowledge with older memories and support creative problem solving. When researchers woke participants repeatedly during one stage, performance on the matching type of task declined, even though total sleep time was kept nearly the same.\n\nThese findings have practical consequences. Students who sacrifice sleep before an examination may gain study hours but lose the process that makes those hours useful. A regular schedule that protects a full night of sleep is therefore not a luxury; it is part of learning itself.",
+    "title": "Sleep and the Consolidation of Memory"
+   },
+   {
+    "text": "On a summer afternoon, a city street can be several degrees hotter than a nearby park. Asphalt and concrete absorb sunlight during the day and release the stored heat slowly after sunset, a pattern known as the urban heat island effect. Buildings also block wind, so hot air lingers between them. For elderly residents and outdoor workers, the extra heat is more than uncomfortable; it raises the risk of dehydration and heatstroke, especially during prolonged heat waves.\n\nTrees counter this process in two ways. Their canopies shade pavements and walls, preventing surfaces from heating up in the first place. In addition, leaves release water vapor through tiny pores, and this evaporation cools the surrounding air much as sweating cools skin. Measurements in several cities show that streets with mature tree cover can be noticeably cooler than similar streets without it, even when traffic and building height are comparable.\n\nPlanting programs nevertheless fail when they treat trees as decoration. Young trees need water, space for roots, and protection from damage; without maintenance, many die within a few years. Cities that budget for care, choose species suited to local rainfall, and plant where heat exposure is greatest obtain the largest cooling benefit from each tree.",
+    "title": "Cooling Cities with Trees"
+   },
+   {
+    "text": "A honeybee leaving its hive may travel several kilometers in search of flowers, yet it usually returns to an entrance only a few centimeters wide. This precision is not the result of a single sense. Bees combine several sources of information, and when one source becomes unreliable, the others can compensate. Such redundancy makes navigation robust in changing weather and unfamiliar terrain.\n\nOne important cue is the position of the sun. Bees can detect the polarization pattern of sunlight even when the sun itself is hidden behind clouds, allowing them to estimate its direction. They also track the distance they have flown by monitoring how fast images move across their eyes, a process similar to counting steps. Landmarks such as trees, buildings, and the edge of a field provide additional checks, especially near the hive.\n\nBack inside, a successful forager performs a waggle dance that encodes the direction and distance of a rich food source. Nestmates watching the dance do not follow it blindly, however. Experienced bees may ignore the directions and revisit places they already know, while younger bees rely more heavily on the information provided by dancers.",
+    "title": "How Honeybees Find Their Way Home"
+   },
+   {
+    "text": "Paper letters from a century ago can still be read with nothing more than light and eyesight. A computer file from twenty years ago may be unreadable, not because the storage device failed, but because the program that created it no longer exists. Archivists call this problem format obsolescence, and it threatens everything from government records and scientific data to family photographs stored only on a phone.\n\nPreservation therefore requires active management rather than simple storage. Institutions copy files to new media before the old media decay, check mathematical fingerprints called checksums to detect silent corruption, and migrate documents into widely supported formats. Keeping several copies in different locations protects against fire or flood, while recording information about each file, known as metadata, helps future users understand what the file contains and which software can open it.\n\nThe task is never finished. Each migration must be verified, because converting a file can subtly alter its layout or drop embedded data. Digital preservation is thus less like placing a book on a shelf and more like maintaining a bridge: the structure survives only as long as someone continues to inspect and repair it.",
+    "title": "Preserving Digital Records"
+   },
+   {
+    "text": "Farmers living near volcanoes face an obvious danger, yet many of the world's most productive farmlands lie on volcanic slopes. The explanation lies in the ash itself. Fresh ash is not fertile; it can bury crops, contaminate water, and damage lungs. Over time, however, rain and temperature changes break ash particles down, releasing minerals such as potassium, calcium, and phosphorus that plants need in order to grow.\n\nThe speed of this transformation depends on climate. In warm, wet regions, ash weathers quickly and soils become rich within decades. In cold or dry regions, the same process may take centuries, and the resulting soil remains thin and poor. Slope also matters: gentle slopes retain the weathered material, while steep slopes lose it to erosion whenever heavy rain falls.\n\nThis long-term benefit helps explain why settlements repeatedly return to hazardous areas after eruptions. The risk is real but intermittent, whereas the reward of fertile land is present every harvest. Understanding this trade-off is essential for planners, because simply ordering people to leave ignores the economic logic that keeps them there.",
+    "title": "Volcanic Ash and Fertile Soil"
+   },
+   {
+    "text": "Of the roughly seven thousand languages spoken today, linguists estimate that nearly half may disappear within this century. A language vanishes not when its last grammar book is lost, but when children stop learning it at home. Economic pressure plays a major role: parents often choose a dominant language for their children because it promises better access to education and employment.\n\nDocumentation projects try to record what remains before fluent elders pass away. Researchers collect conversations, stories, and songs, and they write dictionaries and grammars based on these recordings. Modern tools have changed the work: a phone can capture high-quality audio, and community members themselves can be trained to record and transcribe material, rather than depending entirely on outside specialists.\n\nDocumentation alone, however, does not revive a language. Archives preserve knowledge, but a living language needs daily use in homes, schools, and media. The most successful programs therefore combine recording with teaching, training young speakers who can pass the language to the next generation. In such cases, documentation becomes a foundation for renewal rather than merely a record of loss.",
+    "title": "Documenting Endangered Languages"
+   },
+   {
+    "text": "Some of the richest fishing grounds in the world lie along coasts where deep, cold water rises to the surface. This process, called upwelling, occurs when winds push surface water away from the shore and deeper water moves up to replace it. The rising water carries nutrients that have accumulated on the ocean floor from dead organisms sinking over many years.\n\nWhen sunlight reaches these nutrients, microscopic plants called phytoplankton multiply rapidly. Small fish and crustaceans feed on the phytoplankton, and larger predators follow them. Because this food chain begins with such abundant plant growth, upwelling regions, although they cover a small fraction of the ocean surface, support a disproportionately large share of the world's fish catch.\n\nThe system is sensitive to changes in wind. In some years, shifting wind patterns weaken upwelling, nutrient supply falls, and fish populations decline sharply. Coastal communities that depend on a single species then face hardship, which is why fisheries managers monitor wind and water temperature as early warnings of a poor season for local fishing families in the months ahead.",
+    "title": "Upwelling and Coastal Fisheries"
+   },
+   {
+    "text": "The human digestive system cannot break down many of the fibers found in vegetables, beans, and whole grains. For a long time, this fact made fiber seem like useless filler. Research over the past two decades has overturned that view. The trillions of microbes living in the large intestine can ferment much of this fiber, producing compounds that the human body itself cannot make.\n\nAmong the most important products are short-chain fatty acids. These molecules nourish the cells lining the intestine, help regulate the immune system, and may influence appetite and blood sugar control. Diets rich in varied plant fibers tend to support a more diverse microbial community, whereas diets dominated by highly processed foods feed a narrower range of microbes and produce fewer of these beneficial compounds.\n\nScientists caution that the field is young. Most evidence comes from observational studies, which show associations rather than proof of cause and effect, and individual responses to the same diet vary considerably. Even so, the broad advice is consistent: eating a variety of fiber-rich plants supports the microbes that, in return, support human health.",
+    "title": "Fiber, Gut Microbes, and Health"
+   },
+   {
+    "text": "Extending a national electricity grid to a remote village can cost more than the village could ever repay through electricity bills. Poles and wires must cross mountains, forests, or water to reach a small number of households. For this reason, an estimated hundreds of millions of people still lack reliable electricity, relying instead on kerosene lamps and small diesel generators that are expensive and polluting.\n\nSolar microgrids offer an alternative. A modest array of panels, combined with batteries, can power lights, phone charging, refrigeration for medicine, and small machinery for an entire village. Because the system is local, it avoids long transmission lines, and it can be expanded module by module as demand grows. Costs have fallen sharply as panel prices declined, making such systems competitive with diesel even without subsidies in sunny regions.\n\nTechnology alone does not guarantee success. Batteries wear out, inverters fail, and someone must collect payments and arrange repairs. Projects that train local technicians and set tariffs high enough to fund maintenance tend to keep operating for years, while donated systems without such arrangements often fall silent within a few seasons.",
+    "title": "Solar Microgrids for Remote Villages"
+   }
+  ],
+  "questions": [
+   {
+    "answer": 0,
+    "explain": "Bacaan menyebut lahan itu tampak kosong dan tidak produktif, sehingga ditebang untuk tambak, pelabuhan, dan perumahan. Pengecoh terdekat soal badai terbalik: hutan justru meredam gelombang badai, bukan menariknya.",
+    "options": [
+     "believed it had little economic value",
+     "feared that the forests attracted storms",
+     "wanted to protect young fish",
+     "needed the carbon stored in the soil"
+    ],
+    "passage": 0,
+    "q": "It can be inferred from the passage that mangrove land was cleared mainly because people"
+   },
+   {
+    "answer": 1,
+    "explain": "Konteksnya pekerja menurunkan embankments buatan agar air pasang bisa mengalir lagi, jadi artinya tanggul atau pematang tanah yang ditinggikan. Pengecoh tepi sungai alami salah karena teks menegaskan buatan manusia dan harus direndahkan.",
+    "options": [
+     "natural river banks",
+     "raised barriers of earth",
+     "young trees in rows",
+     "channels dug by crabs"
+    ],
+    "passage": 0,
+    "q": "The word \"embankments\" in the passage is closest in meaning to"
+   },
+   {
+    "answer": 2,
+    "explain": "Kalimatnya berbunyi bila residents memperoleh penghasilan, they punya alasan melindungi pohon, jadi they menunjuk warga setempat. Pengecoh restored areas tidak masuk akal karena kawasan tidak bisa memperoleh penghasilan.",
+    "options": [
+     "fisheries and tours",
+     "restored areas",
+     "residents",
+     "trees"
+    ],
+    "passage": 0,
+    "q": "The word \"they\" in the last paragraph refers to"
+   },
+   {
+    "answer": 3,
+    "explain": "Bacaan menyatakan penanaman gagal bila air tidak bisa mengalir alami, dan proyek yang berhasil membuka dulu saluran pasang yang tersumbat. Pengecoh soal bibit tidak tahan air asin bertentangan dengan fakta bibit alami justru menetap setelah air asin kembali.",
+    "options": [
+     "seedlings cannot survive salt water",
+     "crabs eat all of the young trees",
+     "local people refuse to help plant",
+     "the natural flow of tidal water is still blocked"
+    ],
+    "passage": 0,
+    "q": "It can be inferred that planting seedlings in straight rows often fails because"
+   },
+   {
+    "answer": 1,
+    "explain": "Ringkasan ini mencakup tiga paragraf: nilai hutan, pemulihan aliran air, dan peran warga. Pengecoh soal kepiting memang benar isinya, tetapi hanya detail kecil dari paragraf kedua sehingga terlalu sempit.",
+    "options": [
+     "Mangroves store carbon better than any other forest.",
+     "Successful mangrove restoration restores water flow and involves local communities, not just planting trees.",
+     "Shrimp ponds are more profitable than mangrove forests.",
+     "Crabs and snails return quickly to restored mangrove areas."
+    ],
+    "passage": 0,
+    "q": "Which of the following best summarizes the passage about mangrove restoration?"
+   },
+   {
+    "answer": 3,
+    "explain": "Bacaan menyebut otak memutar ulang pola aktivitas saat tidur dan memperkuat koneksi penyimpan informasi baru. Pengecoh jam belajar tambahan disangkal langsung: kedua kelompok berlatih dalam waktu yang sama.",
+    "options": [
+     "replacing the need for practice",
+     "erasing unimportant information completely",
+     "giving students more hours to study",
+     "strengthening connections formed while awake"
+    ],
+    "passage": 1,
+    "q": "It can be inferred from the first paragraph that sleep improves memory by"
+   },
+   {
+    "answer": 0,
+    "explain": "Tidur gelombang lambat yang dalam dominates paruh pertama malam, artinya paling banyak terjadi pada fase itu, sejajar dengan tidur REM yang lebih umum menjelang pagi. Pengecoh mengendalikan dengan paksa adalah makna harfiah lain yang tidak cocok di konteks ini.",
+    "options": [
+     "is most common in",
+     "controls by force",
+     "is absent from",
+     "ends suddenly in"
+    ],
+    "passage": 1,
+    "q": "The word \"dominates\" in the passage is closest in meaning to"
+   },
+   {
+    "answer": 1,
+    "explain": "Kalimat sebelumnya menyebut jadwal teratur yang melindungi tidur semalam penuh bukan kemewahan, lalu it menegaskan jadwal itulah bagian dari belajar. Pengecoh kemewahan salah karena teks justru menolak anggapan itu.",
+    "options": [
+     "an examination",
+     "a regular schedule that protects sleep",
+     "a luxury",
+     "a study session"
+    ],
+    "passage": 1,
+    "q": "The word \"it\" in the last paragraph (\"it is part of learning itself\") refers to"
+   },
+   {
+    "answer": 2,
+    "explain": "Kinerja pada jenis tugas yang cocok dengan tahap yang diganggu menurun meski total tidur hampir sama, membuktikan tiap tahap punya fungsi berbeda. Pengecoh total waktu tidur justru dibantah oleh hasil percobaan itu.",
+    "options": [
+     "total sleep time is the only thing that matters",
+     "all sleep stages serve the same function",
+     "different stages support different kinds of learning",
+     "vocabulary is learned only in the morning"
+    ],
+    "passage": 1,
+    "q": "According to the passage, waking participants during one sleep stage showed that"
+   },
+   {
+    "answer": 3,
+    "explain": "Paragraf pertama menjelaskan proses konsolidasi, paragraf kedua membedakan tahap tidur, dan paragraf ketiga menarik kesimpulan praktis bagi pelajar. Pengecoh kronologi salah karena tidak ada urutan tahun atau sejarah penelitian.",
+    "options": [
+     "It compares two competing theories and rejects both.",
+     "It lists the history of sleep research in chronological order.",
+     "It describes a problem in schools and proposes a new curriculum.",
+     "It explains a process, distinguishes its stages, and draws a practical conclusion."
+    ],
+    "passage": 1,
+    "q": "How is the passage about sleep and memory organized?"
+   },
+   {
+    "answer": 0,
+    "explain": "Bacaan menyebut lansia dan pekerja luar ruangan berisiko dehidrasi dan sengatan panas, terutama saat gelombang panas berkepanjangan. Pengecoh warga dekat taman justru tinggal di tempat yang lebih sejuk menurut paragraf pertama.",
+    "options": [
+     "people who work outdoors during heat waves",
+     "drivers passing through the city at night",
+     "residents of neighborhoods with many parks",
+     "workers inside air-conditioned offices"
+    ],
+    "passage": 2,
+    "q": "It can be inferred that the urban heat island effect is most dangerous for"
+   },
+   {
+    "answer": 1,
+    "explain": "Bangunan menghalangi angin sehingga udara panas lingers di antaranya, artinya bertahan lama dan tidak segera pergi. Pengecoh bergerak cepat adalah kebalikannya dan bertentangan dengan sebab yang disebutkan.",
+    "options": [
+     "moves quickly",
+     "remains for a long time",
+     "rises into the sky",
+     "becomes cooler"
+    ],
+    "passage": 2,
+    "q": "The word \"lingers\" in the passage is closest in meaning to"
+   },
+   {
+    "answer": 2,
+    "explain": "Jalan dengan tutupan pohon dewasa lebih sejuk dibanding jalan serupa tanpa it, jadi it menunjuk tutupan pohon itu. Pengecoh lalu lintas dan tinggi bangunan disebut sesudahnya sebagai faktor yang dibuat sebanding, bukan yang dihilangkan.",
+    "options": [
+     "traffic",
+     "building height",
+     "mature tree cover",
+     "the surrounding air"
+    ],
+    "passage": 2,
+    "q": "The word \"it\" in the second paragraph (\"similar streets without it\") refers to"
+   },
+   {
+    "answer": 3,
+    "explain": "Bacaan menegaskan pohon muda butuh air, ruang akar, dan perlindungan, dan tanpa perawatan banyak yang mati dalam beberapa tahun. Pengecoh penyiraman berlebihan tidak disebut; masalahnya justru kurang perawatan.",
+    "options": [
+     "plant trees that grow too quickly",
+     "choose streets that are already cool",
+     "spend too much on watering",
+     "do not provide continuing care for young trees"
+    ],
+    "passage": 2,
+    "q": "It can be inferred that many city planting programs fail because they"
+   },
+   {
+    "answer": 0,
+    "explain": "Ringkasan ini memuat sebab panas, dua cara pohon mendinginkan, dan syarat perawatan di paragraf terakhir. Pengecoh soal aspal hanya mencakup sebagian paragraf pertama dan mengabaikan peran pohon.",
+    "options": [
+     "Trees cool cities through shade and evaporation, but only if they are maintained and well placed.",
+     "Asphalt is the main cause of heat in modern cities.",
+     "Elderly residents should avoid going outdoors in summer.",
+     "Parks are always cooler than streets in every city."
+    ],
+    "passage": 2,
+    "q": "Which of the following best summarizes the passage about cooling cities with trees?"
+   },
+   {
+    "answer": 3,
+    "explain": "Bacaan menyatakan lebah menggabungkan beberapa sumber informasi dan sumber lain mengompensasi bila satu tidak andal. Pengecoh satu indra sangat akurat justru dibantah kalimat pembuka paragraf pertama.",
+    "options": [
+     "never fly far from the hive",
+     "memorize every flower they visit",
+     "follow a single, very accurate sense",
+     "combine several sources of information"
+    ],
+    "passage": 3,
+    "q": "It can be inferred that bee navigation remains reliable mainly because bees"
+   },
+   {
+    "answer": 0,
+    "explain": "Bila satu sumber informasi tidak andal, sumber lain compensate, artinya menutupi kekurangan itu sehingga navigasi tetap kokoh. Pengecoh membayar uang adalah makna lain kata ini yang tidak cocok untuk indra lebah.",
+    "options": [
+     "make up for a weakness",
+     "pay money for damage",
+     "compete with each other",
+     "disappear completely"
+    ],
+    "passage": 3,
+    "q": "The word \"compensate\" in the passage is closest in meaning to"
+   },
+   {
+    "answer": 2,
+    "explain": "Kalimatnya menyebut lebah berpengalaman mungkin mengabaikan arah tarian dan mengunjungi lagi tempat yang they kenal, jadi they adalah lebah berpengalaman. Pengecoh lebah muda justru lebih bergantung pada informasi penari.",
+    "options": [
+     "young bees",
+     "dancers",
+     "experienced bees",
+     "food sources"
+    ],
+    "passage": 3,
+    "q": "The word \"they\" in the last paragraph (\"places they already know\") refers to"
+   },
+   {
+    "answer": 1,
+    "explain": "Bacaan menyebut lebah mendeteksi pola polarisasi cahaya matahari meski matahari tertutup awan. Pengecoh kecepatan gambar dipakai untuk mengukur jarak tempuh, bukan arah matahari.",
+    "options": [
+     "watching landmarks near the hive",
+     "detecting the polarization pattern of sunlight",
+     "counting how fast images move",
+     "following the waggle dance"
+    ],
+    "passage": 3,
+    "q": "According to the passage, bees estimate the sun's direction when it is cloudy by"
+   },
+   {
+    "answer": 1,
+    "explain": "Paragraf terakhir membandingkan lebah berpengalaman yang mengandalkan ingatan sendiri dengan lebah muda yang lebih bergantung pada informasi penari. Pengecoh soal tarian tidak disebut; yang dibahas adalah mengikuti arah, bukan menari.",
+    "options": [
+     "cannot perform the waggle dance",
+     "rely more on information from dancers",
+     "fly farther in search of food",
+     "ignore landmarks near the hive"
+    ],
+    "passage": 3,
+    "q": "It can be inferred that younger bees differ from experienced bees in that younger bees"
+   },
+   {
+    "answer": 0,
+    "explain": "Bacaan menegaskan berkas bisa tak terbaca bukan karena perangkat rusak, melainkan karena program pembuatnya sudah tidak ada. Pengecoh beberapa salinan adalah upaya perlindungan, bukan penyebab berkas tak terbaca.",
+    "options": [
+     "its storage device still works perfectly",
+     "it was created only last year",
+     "the archivist has several copies",
+     "its metadata is complete"
+    ],
+    "passage": 4,
+    "q": "It can be inferred that a digital file may become unreadable even when"
+   },
+   {
+    "answer": 0,
+    "explain": "Format obsolescence dijelaskan lewat contoh program yang sudah tidak ada sehingga berkas tak terbaca, artinya proses menjadi usang dan tak terpakai. Pengecoh menyalin berkas adalah solusi yang dibahas paragraf berikutnya, bukan masalahnya.",
+    "options": [
+     "the process of becoming outdated and unusable",
+     "the careful storage of old objects",
+     "the copying of files to new media",
+     "the loss of files in a fire"
+    ],
+    "passage": 4,
+    "q": "The word \"obsolescence\" in the passage is closest in meaning to"
+   },
+   {
+    "answer": 1,
+    "explain": "Kalimatnya menyatakan setiap migrasi harus diverifikasi karena converting a file dapat mengubah tata letaknya, jadi it menunjuk tindakan mengonversi berkas. Pengecoh jembatan dan buku adalah perumpamaan sesudahnya, bukan subjek kalimat itu.",
+    "options": [
+     "the task of preservation",
+     "converting a file",
+     "a bridge",
+     "a book on a shelf"
+    ],
+    "passage": 4,
+    "q": "The word \"it\" in the last paragraph (\"it can subtly alter its layout\") refers to"
+   },
+   {
+    "answer": 2,
+    "explain": "Bacaan menyebut sidik jari matematis bernama checksum dipakai untuk mendeteksi kerusakan diam-diam pada berkas. Pengecoh mencatat pembuat berkas adalah fungsi metadata, yang dibahas terpisah di kalimat berikutnya.",
+    "options": [
+     "compress files so they take less space",
+     "translate old formats into new ones",
+     "detect silent corruption of files",
+     "record who created each file"
+    ],
+    "passage": 4,
+    "q": "According to the passage, checksums are used to"
+   },
+   {
+    "answer": 0,
+    "explain": "Paragraf pertama memaparkan masalah keusangan format, paragraf kedua metode pelestarian, dan paragraf ketiga menegaskan tugasnya tidak pernah selesai. Pengecoh mengganti digital dengan kertas tidak pernah dianjurkan penulis.",
+    "options": [
+     "It presents a problem, describes methods for dealing with it, and notes that the work is ongoing.",
+     "It narrates the history of one archive from its founding to today.",
+     "It argues that paper records should replace all digital records.",
+     "It compares the costs of different storage devices."
+    ],
+    "passage": 4,
+    "q": "How is the passage about preserving digital records organized?"
+   },
+   {
+    "answer": 3,
+    "explain": "Bacaan menyebut abu segar belum subur dan dapat mengubur tanaman, mencemari air, serta merusak paru-paru. Pengecoh mineral berlebihan terbalik: mineral justru baru terlepas dan bermanfaat setelah abu lapuk.",
+    "options": [
+     "attracts heavy rainfall",
+     "makes slopes too steep",
+     "contains too many minerals",
+     "can bury crops and contaminate water"
+    ],
+    "passage": 5,
+    "q": "It can be inferred that fresh volcanic ash is harmful to farming because it"
+   },
+   {
+    "answer": 2,
+    "explain": "Risiko disebut intermittent sedangkan imbalan tanah subur hadir setiap panen, jadi artinya hanya terjadi sesekali. Pengecoh terus-menerus adalah kebalikan dari kontras yang dibangun kalimat itu.",
+    "options": [
+     "constant and unchanging",
+     "extremely severe",
+     "occurring only from time to time",
+     "impossible to predict at all"
+    ],
+    "passage": 5,
+    "q": "The word \"intermittent\" in the passage is closest in meaning to"
+   },
+   {
+    "answer": 3,
+    "explain": "Lereng landai menahan bahan yang sudah lapuk, sedangkan lereng curam kehilangannya karena erosi, jadi it adalah bahan lapuk itu. Pengecoh hujan deras adalah penyebab erosi, bukan benda yang ditahan lereng.",
+    "options": [
+     "the climate",
+     "the same process",
+     "heavy rain",
+     "the weathered material"
+    ],
+    "passage": 5,
+    "q": "The word \"it\" in the second paragraph (\"gentle slopes retain it\") refers to"
+   },
+   {
+    "answer": 0,
+    "explain": "Di daerah hangat dan basah abu lapuk cepat dan tanah menjadi kaya dalam hitungan dasawarsa. Pengecoh dingin dan kering justru membutuhkan berabad-abad menurut kalimat berikutnya.",
+    "options": [
+     "warm and wet",
+     "cold and dry",
+     "steep and rainy",
+     "flat and cold"
+    ],
+    "passage": 5,
+    "q": "According to the passage, ash becomes fertile soil fastest in regions that are"
+   },
+   {
+    "answer": 1,
+    "explain": "Bacaan menutup dengan peringatan bahwa memerintahkan orang pergi mengabaikan logika ekonomi tanah subur yang menahan mereka. Pengecoh prediksi letusan tidak dibahas; masalahnya adalah motif warga, bukan ramalan.",
+    "options": [
+     "cannot predict eruptions accurately",
+     "ignore the economic benefit that keeps people there",
+     "lack the authority to move settlements",
+     "underestimate the danger of fresh ash"
+    ],
+    "passage": 5,
+    "q": "It can be inferred that planners who simply order people to leave volcanic areas will probably fail because they"
+   },
+   {
+    "answer": 3,
+    "explain": "Bacaan menegaskan bahasa lenyap bukan saat buku tata bahasanya hilang, melainkan saat anak berhenti mempelajarinya di rumah. Pengecoh tata bahasa tertulis justru dibantah langsung oleh kalimat itu.",
+    "options": [
+     "researchers stop recording its elders",
+     "its grammar has never been written down",
+     "its speakers live in a remote area",
+     "parents stop passing it to their children"
+    ],
+    "passage": 6,
+    "q": "It can be inferred that a language is most likely to disappear when"
+   },
+   {
+    "answer": 0,
+    "explain": "Orang tua memilih bahasa dominant karena menjanjikan akses pendidikan dan pekerjaan yang lebih baik, artinya bahasa yang paling luas dipakai dan berkuasa. Pengecoh hanya dituturkan di rumah justru menggambarkan bahasa yang terancam.",
+    "options": [
+     "most widely used and powerful",
+     "oldest in the region",
+     "hardest to learn",
+     "spoken only at home"
+    ],
+    "passage": 6,
+    "q": "The word \"dominant\" in the passage is closest in meaning to"
+   },
+   {
+    "answer": 3,
+    "explain": "Kalimatnya menyebut researchers mengumpulkan percakapan dan they menulis kamus serta tata bahasa dari rekaman itu. Pengecoh anggota masyarakat baru disebut sesudahnya sebagai pihak yang dilatih merekam.",
+    "options": [
+     "fluent elders",
+     "community members",
+     "outside specialists",
+     "researchers"
+    ],
+    "passage": 6,
+    "q": "The word \"they\" in the second paragraph (\"they write dictionaries\") refers to"
+   },
+   {
+    "answer": 1,
+    "explain": "Ponsel merekam audio berkualitas tinggi dan anggota masyarakat dapat dilatih merekam serta mentranskrip sendiri. Pengecoh kamus tidak perlu salah karena kamus tetap ditulis dari rekaman tersebut.",
+    "options": [
+     "making dictionaries unnecessary",
+     "allowing community members to record material themselves",
+     "translating endangered languages automatically",
+     "replacing elders as fluent speakers"
+    ],
+    "passage": 6,
+    "q": "According to the passage, modern tools have changed documentation mainly by"
+   },
+   {
+    "answer": 2,
+    "explain": "Ringkasan ini mencakup ancaman kepunahan, upaya dokumentasi, dan kesimpulan bahwa pengajaran tetap diperlukan. Pengecoh separuh bahasa lenyap hanya mengulang kalimat pembuka dan melewatkan isi lainnya.",
+    "options": [
+     "Half of the world's languages may vanish this century.",
+     "Phones are useful tools for recording endangered languages.",
+     "Recording a language preserves knowledge, but revival also requires teaching new speakers.",
+     "Parents should always teach children the dominant language."
+    ],
+    "passage": 6,
+    "q": "Which of the following best summarizes the passage about documenting endangered languages?"
+   },
+   {
+    "answer": 3,
+    "explain": "Air naik membawa nutrien, fitoplankton berkembang pesat, lalu ikan kecil dan predator mengikutinya. Pengecoh luas permukaan justru dibantah: kawasan ini hanya sebagian kecil permukaan laut.",
+    "options": [
+     "are protected from fishing",
+     "have warm surface water all year",
+     "cover most of the ocean surface",
+     "receive abundant nutrients that fuel plant growth"
+    ],
+    "passage": 7,
+    "q": "It can be inferred that upwelling regions support large fish populations because they"
+   },
+   {
+    "answer": 1,
+    "explain": "Kawasan upwelling kecil luasnya tetapi menopang bagian hasil tangkapan dunia yang disproportionately besar, artinya jauh melebihi yang diduga dari ukurannya. Pengecoh sebanding persis adalah kebalikan makna kata itu.",
+    "options": [
+     "exactly in proportion",
+     "far more than expected from their size",
+     "slightly less than average",
+     "in a way that cannot be measured"
+    ],
+    "passage": 7,
+    "q": "The word \"disproportionately\" in the passage is closest in meaning to"
+   },
+   {
+    "answer": 2,
+    "explain": "Rantai makanannya berurutan: fitoplankton dimakan ikan kecil dan krustasea, lalu predator besar mengikuti them, yaitu ikan kecil dan krustasea itu. Pengecoh fitoplankton adalah makanan ikan kecil, bukan yang diikuti predator.",
+    "options": [
+     "nutrients",
+     "phytoplankton",
+     "small fish and crustaceans",
+     "upwelling regions"
+    ],
+    "passage": 7,
+    "q": "The word \"them\" in the second paragraph (\"larger predators follow them\") refers to"
+   },
+   {
+    "answer": 2,
+    "explain": "Bacaan mendefinisikan upwelling terjadi saat angin mendorong air permukaan menjauhi pantai dan air dalam naik menggantikannya. Pengecoh organisme mati tenggelam adalah asal nutrien, bukan pemicu naiknya air.",
+    "options": [
+     "dead organisms sink to the ocean floor",
+     "phytoplankton multiply in sunlight",
+     "winds push surface water away from the shore",
+     "fish populations decline sharply"
+    ],
+    "passage": 7,
+    "q": "According to the passage, upwelling begins when"
+   },
+   {
+    "answer": 1,
+    "explain": "Perubahan angin melemahkan upwelling dan menurunkan populasi ikan, sehingga pemantauan menjadi peringatan dini musim buruk. Pengecoh mencegah angin berubah mustahil dan tidak pernah diklaim bacaan.",
+    "options": [
+     "prevent winds from changing direction",
+     "predict poor fishing seasons in advance",
+     "measure the size of the ocean surface",
+     "protect phytoplankton from predators"
+    ],
+    "passage": 7,
+    "q": "It can be inferred that fisheries managers monitor wind and water temperature in order to"
+   },
+   {
+    "answer": 3,
+    "explain": "Sistem pencernaan manusia tidak bisa memecah banyak serat, sehingga dulu serat dianggap pengisi tak berguna. Pengecoh mikroba menolak justru terbalik: mikroba usus besarlah yang memfermentasinya.",
+    "options": [
+     "microbes refuse to ferment it",
+     "it is found only in processed foods",
+     "it contains no nutrients at all",
+     "the human body cannot digest much of it"
+    ],
+    "passage": 8,
+    "q": "It can be inferred that fiber was once considered useless because"
+   },
+   {
+    "answer": 2,
+    "explain": "Penelitian dua dasawarsa overturned pandangan lama bahwa serat tak berguna, artinya membalik dan membantah pandangan itu. Pengecoh membalik secara fisik adalah makna harfiah yang tidak cocok untuk gagasan.",
+    "options": [
+     "confirmed completely",
+     "turned upside down physically",
+     "completely changed or disproved",
+     "ignored for a long time"
+    ],
+    "passage": 8,
+    "q": "The word \"overturned\" in the passage is closest in meaning to"
+   },
+   {
+    "answer": 0,
+    "explain": "Kalimat sebelumnya memperkenalkan asam lemak rantai pendek sebagai produk terpenting, lalu These molecules merujuk asam itu. Pengecoh serat tumbuhan adalah bahan bakunya, bukan molekul hasil fermentasi.",
+    "options": [
+     "short-chain fatty acids",
+     "plant fibers",
+     "intestinal cells",
+     "processed foods"
+    ],
+    "passage": 8,
+    "q": "The word \"These\" in the second paragraph (\"These molecules nourish the cells\") refers to"
+   },
+   {
+    "answer": 2,
+    "explain": "Bacaan membandingkan pola makan kaya serat beragam yang mendukung mikroba beragam dengan makanan olahan yang memberi makan mikroba lebih sempit. Pengecoh memusnahkan mikroba terlalu mutlak dan tidak dinyatakan teks.",
+    "options": [
+     "support a very diverse microbial community",
+     "produce more short-chain fatty acids",
+     "feed a narrower range of microbes",
+     "eliminate gut microbes entirely"
+    ],
+    "passage": 8,
+    "q": "According to the passage, diets dominated by highly processed foods tend to"
+   },
+   {
+    "answer": 0,
+    "explain": "Paragraf pertama membantah pandangan lama, paragraf kedua menjelaskan mekanisme fermentasi, dan paragraf ketiga memberi kesimpulan hati-hati. Pengecoh eksperimen salah karena bukti yang disebut justru studi observasional.",
+    "options": [
+     "It rejects an old view, explains a mechanism, and ends with a cautious conclusion.",
+     "It compares two diets and declares one the winner.",
+     "It traces the history of nutrition science year by year.",
+     "It describes an experiment and reports its exact measurements."
+    ],
+    "passage": 8,
+    "q": "How is the passage about fiber and gut microbes organized?"
+   },
+   {
+    "answer": 3,
+    "explain": "Bacaan menyebut biaya memperpanjang jaringan bisa melebihi kemampuan desa membayar, karena tiang dan kabel harus melintasi medan sulit menuju sedikit rumah. Pengecoh diesel lebih murah terbalik: diesel disebut mahal dan mencemari.",
+    "options": [
+     "solar panels are banned in remote areas",
+     "diesel generators are cheaper than grid power everywhere",
+     "villagers refuse electricity",
+     "the cost of extending lines is too high for the number of households"
+    ],
+    "passage": 9,
+    "q": "It can be inferred that national grids have not reached many remote villages mainly because"
+   },
+   {
+    "answer": 1,
+    "explain": "Susunan panel yang modest mampu memasok satu desa, artinya ukurannya sedang atau tidak besar. Pengecoh rendah hati adalah makna sifat manusia yang tidak cocok untuk susunan panel.",
+    "options": [
+     "humble in behavior",
+     "moderate in size",
+     "extremely expensive",
+     "hidden from view"
+    ],
+    "passage": 9,
+    "q": "The word \"modest\" in the passage (\"a modest array of panels\") is closest in meaning to"
+   },
+   {
+    "answer": 2,
+    "explain": "Kalimat sebelumnya menyebut sistemnya lokal dan menghindari jalur transmisi panjang, lalu it dapat diperluas modul demi modul, yaitu sistem mikrogrid surya itu. Pengecoh jaringan nasional justru yang tidak bisa diperluas murah ke desa terpencil.",
+    "options": [
+     "the national grid",
+     "demand",
+     "the solar microgrid system",
+     "a diesel generator"
+    ],
+    "passage": 9,
+    "q": "The word \"it\" in the second paragraph (\"it can be expanded module by module\") refers to"
+   },
+   {
+    "answer": 2,
+    "explain": "Sistem sumbangan tanpa pelatihan teknisi dan tarif pemeliharaan sering berhenti dalam beberapa musim. Pengecoh tarif terlalu tinggi terbalik: tarif harus cukup tinggi untuk membiayai perawatan agar sistem bertahan.",
+    "options": [
+     "panels cannot work in sunny regions",
+     "villagers prefer kerosene lamps",
+     "no arrangement exists for maintenance and repairs",
+     "tariffs are set too high for residents"
+    ],
+    "passage": 9,
+    "q": "According to the passage, donated solar systems often stop working because"
+   },
+   {
+    "answer": 0,
+    "explain": "Ringkasan ini mencakup masalah biaya jaringan, solusi mikrogrid, dan syarat perawatan di paragraf terakhir. Pengecoh harga panel hanya satu detail pendukung dari paragraf kedua.",
+    "options": [
+     "Solar microgrids can electrify remote villages affordably, but they need local maintenance arrangements to last.",
+     "Kerosene lamps are the best lighting option for remote villages.",
+     "Panel prices have fallen sharply in recent years.",
+     "National grids should be extended to every village regardless of cost."
+    ],
+    "passage": 9,
+    "q": "Which of the following best summarizes the passage about solar microgrids?"
+   }
+  ]
+ },
+ "title": "Reading: Inferensi & Kosakata"
+}

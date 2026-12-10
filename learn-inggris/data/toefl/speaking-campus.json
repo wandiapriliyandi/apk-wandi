@@ -1,0 +1,124 @@
+{
+ "id": "speaking-campus",
+ "lesson": {
+  "intro": "Pada Integrated Campus Speaking kamu membaca pengumuman singkat tentang perubahan di kampus, lalu mendengar percakapan dua mahasiswa yang menanggapi perubahan itu. Tugasmu merangkum pendapat salah satu mahasiswa beserta alasannya dalam 60 detik, setelah 30 detik persiapan.",
+  "points": [
+   {
+    "body": "Saat membaca pengumuman, catat apa yang berubah dan dua alasan resmi perubahan itu. Catatan ini menjadi kerangka jawabanmu. Jangan menyalin kalimat pengumuman kata demi kata.",
+    "example": "Change: library closes at 10 p.m. Reasons: save electricity, few students at night.",
+    "h": "Tangkap perubahan dan dua alasannya"
+   },
+   {
+    "body": "Dalam percakapan, satu mahasiswa biasanya setuju atau tidak setuju dengan jelas. Catat posisinya dan dua alasan pribadinya. Pendapat mahasiswa lain cukup disebut sekilas bila perlu.",
+    "example": "The woman disagrees. She works during the day and studies late at night.",
+    "h": "Fokus pada pendapat satu mahasiswa"
+   },
+   {
+    "body": "Tugas ini menguji kemampuan merangkum, bukan berpendapat. Hindari kalimat seperti I think the change is good. Semua isi jawaban harus berasal dari bacaan dan audio.",
+    "example": "According to the woman, the new hours will hurt students who have jobs.",
+    "h": "Jangan tambahkan pendapatmu sendiri"
+   },
+   {
+    "body": "Kata seperti explains, argues, dan points out membuat rangkuman terdengar akademik. Kata ini juga membedakan suara pengumuman dari suara mahasiswa. Variasikan agar tidak monoton.",
+    "example": "She points out that the library is actually crowded after nine o'clock.",
+    "h": "Gunakan kata kerja pelaporan"
+   },
+   {
+    "body": "Mulai dengan perubahan kampus dalam satu kalimat, lalu posisi mahasiswa, kemudian dua alasannya. Urutan ini mengisi 60 detik dengan rapi. Akhiri tanpa kesimpulan pribadi.",
+    "example": "The university plans to ... The man supports this plan because ... He also mentions ...",
+    "h": "Susun jawaban dalam tiga bagian"
+   }
+  ],
+  "tips": [
+   "Buat tabel catatan dua kolom: pengumuman di kiri, pendapat mahasiswa di kanan.",
+   "Latih frasa pembuka baku seperti The announcement says that ... agar tidak membuang waktu.",
+   "Perhatikan nada suara mahasiswa; kata seperti actually dan honestly sering menandai alasan penting."
+  ]
+ },
+ "minutes": 15,
+ "section": "Speaking",
+ "subtitle": "Merangkum pengumuman kampus dan pendapat mahasiswa",
+ "test": {
+  "instructions": "Bayangkan pengumuman kampus menyatakan kantin utama akan tutup satu jam lebih awal untuk menghemat biaya. Seorang mahasiswa perempuan tidak setuju karena ia selesai kuliah malam dan kantin adalah satu-satunya tempat makan murah di dekat asrama. Siapkan rangkuman 30 detik, lalu berbicara 60 detik. Setelah itu jawab kuis 5 soal.",
+  "kind": "speaking",
+  "questions": [
+   {
+    "answer": 2,
+    "explain": "Kalimat pertama merangkum perubahan dan alasan resminya sebagai konteks sebelum pendapat mahasiswa disampaikan.",
+    "options": [
+     "State your own opinion about the change",
+     "Introduce both students by name",
+     "Describe the campus change and its official reason",
+     "Repeat the whole announcement word for word"
+    ],
+    "q": "What should the first sentence of your summary do?"
+   },
+   {
+    "answer": 0,
+    "explain": "Tugas ini merangkum sumber, jadi pendapat pribadi penutur tidak boleh masuk.",
+    "options": [
+     "I personally think the university is wrong.",
+     "The man supports the plan.",
+     "She argues that the change is unfair.",
+     "According to the announcement, costs will fall."
+    ],
+    "q": "Which sentence should NOT appear in this kind of summary?"
+   },
+   {
+    "answer": 3,
+    "explain": "Posisi dan dua alasan mahasiswa adalah inti jawaban; mencatat semua kata justru membuatmu tertinggal.",
+    "options": [
+     "Every word the students say",
+     "The names of buildings on campus",
+     "Your own reaction to the conversation",
+     "The student's position and two reasons"
+    ],
+    "q": "While listening, what is most important to write down?"
+   },
+   {
+    "answer": 1,
+    "explain": "Points out adalah kata pelaporan akademik yang tepat dan jelas.",
+    "options": [
+     "She goes like, no way.",
+     "She points out that the library is crowded.",
+     "She is super mad about it.",
+     "She says stuff about the hours."
+    ],
+    "q": "Which reporting verb best fits academic summarizing?"
+   },
+   {
+    "answer": 0,
+    "explain": "Integrated Campus memberi 30 detik persiapan dan 60 detik berbicara.",
+    "options": [
+     "30 seconds",
+     "15 seconds",
+     "45 seconds",
+     "60 seconds"
+    ],
+    "q": "How much preparation time do you have for this task?"
+   }
+  ],
+  "task": {
+   "checklist": [
+    "Aku menyebut perubahan kampus dan alasan resminya dalam satu kalimat.",
+    "Posisi mahasiswa kusebut dengan jelas.",
+    "Aku menyampaikan dua alasan mahasiswa secara lengkap.",
+    "Aku tidak menambahkan pendapatku sendiri.",
+    "Aku memakai kata pelaporan seperti explains dan points out.",
+    "Jawabanku selesai dalam 60 detik tanpa terpotong."
+   ],
+   "example": "The university plans to close the main cafeteria one hour earlier in order to reduce costs. The woman in the conversation disagrees with this plan. First, she explains that her evening classes finish late, so she usually eats dinner after class. If the cafeteria closes earlier, she will have no time to eat on campus. Second, she points out that the cafeteria is the only inexpensive place to eat near the dormitories. Restaurants outside campus are too expensive for many students. For these reasons, she believes the earlier closing time will create problems for students like her.",
+   "framework": [
+    "Satu kalimat perubahan: The university plans to close the main cafeteria one hour earlier to reduce costs.",
+    "Posisi mahasiswa: The woman disagrees with this plan.",
+    "Alasan pertama: kelas malamnya selesai terlambat sehingga ia butuh makan setelah kuliah.",
+    "Alasan kedua: kantin adalah pilihan makan murah terdekat dari asrama.",
+    "Tutup dengan merangkum keberatannya tanpa pendapat pribadi."
+   ],
+   "prepSec": 30,
+   "prompt": "The university plans to close the main cafeteria one hour earlier to reduce costs. A female student disagrees with this plan. Summarize her opinion and explain the reasons she gives.",
+   "speakSec": 60
+  }
+ },
+ "title": "Integrated Campus"
+}

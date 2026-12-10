@@ -1,0 +1,1724 @@
+{
+  "id": "dasar-adjective-phrase",
+  "section": "Phrases",
+  "title": "Adjective Phrase",
+  "subtitle": "Frasa sifat: penjelas noun sebelum dan sesudah kepala",
+  "minutes": 15,
+  "lesson": {
+    "intro": "Adjective phrase adalah kelompok kata yang berfungsi seperti adjective: menjelaskan noun atau pronoun. Kepala frasanya adjective, dan penjelasnya bisa adverb, prepositional phrase, atau infinitive.",
+    "points": [
+      {
+        "h": "Kepala adjective + penguat",
+        "body": "Adverb seperti very, quite, extremely menguatkan adjective kepala: very difficult, quite ready.",
+        "example": "The test was very difficult. (Tesnya sangat sulit.)"
+      },
+      {
+        "h": "Adjective + prepositional phrase",
+        "body": "Sesudah adjective sering ada frasa preposisi: afraid of spiders, proud of her son, different from mine.",
+        "example": "She is proud of her achievement. (Dia bangga atas pencapaiannya.)"
+      },
+      {
+        "h": "Adjective + infinitive",
+        "body": "Pola ready to go, easy to understand, happy to help menunjukkan kesiapan atau penilaian terhadap tindakan.",
+        "example": "This problem is easy to solve. (Soal ini mudah dipecahkan.)"
+      },
+      {
+        "h": "Sesudah linking verb",
+        "body": "Adjective phrase sesudah be, seem, look, become menjelaskan subjek, bukan kata kerjanya.",
+        "example": "He looks extremely tired today. (Dia tampak sangat lelah hari ini.)"
+      },
+      {
+        "h": "Sesudah noun tertentu",
+        "body": "Adjective phrase panjang diletakkan sesudah noun: a man proud of his family, something important.",
+        "example": "We need someone responsible for the project. (Kita butuh seseorang yang bertanggung jawab atas proyek.)"
+      }
+    ],
+    "tips": [
+      "Tanya noun apa yang dijelaskan; bila menjawab seperti apa noun itu, itu adjective phrase.",
+      "Hafalkan pasangan adjective + preposisi: afraid of, interested in, good at, different from.",
+      "Sesudah linking verb pakai adjective, bukan adverb: she looks happy, bukan happily."
+    ],
+    "comparisons": [
+      {
+        "title": "adjective phrase vs adverb phrase",
+        "left": "a very tall building (menjelaskan building)",
+        "right": "He ran very quickly. (menjelaskan ran)",
+        "note": "Adjective phrase menjelaskan noun, adverb phrase menjelaskan kata kerja. Kata very sama, fungsinya beda karena yang dijelaskan beda."
+      },
+      {
+        "title": "-ing vs -ed adjective",
+        "left": "an interesting book (bukunya menyebabkan rasa tertarik)",
+        "right": "an interested reader (pembacanya merasakan tertarik)",
+        "note": "Akhiran -ing untuk sumber perasaan, -ed untuk orang yang merasakan. Tertukar membuat makna terbalik."
+      },
+      {
+        "title": "good at vs good in",
+        "left": "good at mathematics, good at speaking (kemampuan)",
+        "right": "good in class tidak baku untuk kemampuan",
+        "note": "Untuk kemampuan selalu good at + noun/gerund. Bad at adalah lawannya, bukan bad in."
+      },
+      {
+        "title": "different from vs different than",
+        "left": "different from mine (baku, diikuti noun)",
+        "right": "different than sering lisan Amerika, hindari di tes tertulis",
+        "note": "Dalam tes formal pilih different from. Different with tidak pernah benar."
+      }
+    ]
+  },
+  "test": {
+    "kind": "mcq",
+    "instructions": "Langsung soal: pilih jawaban yang paling tepat tentang adjective phrase. Penjelasan perbedaan tampil sesudah kamu menjawab.",
+    "questions": [
+      {
+        "q": "Which group of words is an adjective phrase?",
+        "options": [
+          "proudly showed the photo",
+          "her daughter smiled",
+          "extremely proud of her daughter",
+          "showed with pride"
+        ],
+        "answer": 2,
+        "explain": "Extremely proud of her daughter berkepala adjective proud dan menjelaskan seseorang. Proudly showed adalah kata kerja + adverb, bukan frasa sifat."
+      },
+      {
+        "q": "She is afraid ___ spiders.",
+        "options": [
+          "of",
+          "at",
+          "from",
+          "with"
+        ],
+        "answer": 0,
+        "explain": "Pasangan tetapnya afraid of. Afraid from dan afraid with bukan kolokasi baku, sedangkan afraid at tidak dipakai untuk sumber ketakutan."
+      },
+      {
+        "q": "The lecture was ___ interesting that nobody left.",
+        "options": [
+          "such",
+          "very much",
+          "so",
+          "too many"
+        ],
+        "answer": 2,
+        "explain": "So + adjective + that menunjukkan akibat: so interesting that... Such harus diikuti noun phrase, bukan adjective tunggal."
+      },
+      {
+        "q": "He is good ___ solving math problems.",
+        "options": [
+          "in",
+          "at",
+          "on",
+          "for"
+        ],
+        "answer": 1,
+        "explain": "Good at + gerund menyatakan kemampuan. Good for berarti bermanfaat bagi, makna yang berbeda."
+      },
+      {
+        "q": "This soup tastes ___.",
+        "options": [
+          "delight",
+          "deliciously",
+          "delicious",
+          "delighted"
+        ],
+        "answer": 2,
+        "explain": "Sesudah linking verb tastes, yang menjelaskan subjek soup adalah adjective delicious. Deliciously adalah adverb untuk kata kerja aksi."
+      },
+      {
+        "q": "The book is different ___ the movie.",
+        "options": [
+          "from",
+          "than of",
+          "to of",
+          "with"
+        ],
+        "answer": 0,
+        "explain": "Different from adalah pasangan baku di tes tertulis. Different with tidak benar, dan than of/to of bukan gabungan yang gramatikal."
+      },
+      {
+        "q": "We are ready ___ the presentation now.",
+        "options": [
+          "for start",
+          "to start",
+          "start",
+          "starting of"
+        ],
+        "answer": 1,
+        "explain": "Ready to + kata kerja dasar adalah pola adjective + infinitive. Ready for harus diikuti noun, bukan kata kerja dasar start."
+      },
+      {
+        "q": "She felt ___ after the long trip.",
+        "options": [
+          "exhausted",
+          "exhaustedly",
+          "exhausting",
+          "exhaust"
+        ],
+        "answer": 0,
+        "explain": "Orangnya merasakan lelah, jadi -ed: exhausted. Exhausting untuk hal yang menyebabkan lelah, seperti perjalanan itu sendiri."
+      },
+      {
+        "q": "The movie was so ___ that we watched it twice.",
+        "options": [
+          "excitedly",
+          "excited",
+          "exciting",
+          "excite"
+        ],
+        "answer": 2,
+        "explain": "Film adalah sumber rasa seru, jadi exciting dengan -ing. Excited dipakai untuk penonton yang merasakan."
+      },
+      {
+        "q": "He is married ___ a doctor from Surabaya.",
+        "options": [
+          "from",
+          "to",
+          "with",
+          "by"
+        ],
+        "answer": 1,
+        "explain": "Married to adalah pasangan tetap untuk pasangan hidup. Married with sering salah kaprah dari bahasa lain dan tidak baku."
+      },
+      {
+        "q": "This box is too heavy ___ carry alone.",
+        "options": [
+          "so",
+          "that",
+          "to",
+          "for to"
+        ],
+        "answer": 2,
+        "explain": "Too + adjective + to infinitive: too heavy to carry. Pola so...that butuh klausa lengkap sesudah that."
+      },
+      {
+        "q": "She is interested ___ local history.",
+        "options": [
+          "in",
+          "about of",
+          "on",
+          "at"
+        ],
+        "answer": 0,
+        "explain": "Interested in adalah pasangan tetap. Interested on/at tidak baku, dan about of adalah gabungan yang salah."
+      },
+      {
+        "q": "The children were ___ about the school trip.",
+        "options": [
+          "excited",
+          "excitement",
+          "exciting",
+          "excite"
+        ],
+        "answer": 0,
+        "explain": "Anak-anak merasakan gembira, jadi excited. Exciting menjelaskan hal yang menimbulkan rasa itu, yaitu perjalanannya."
+      },
+      {
+        "q": "He looks ___ today than yesterday.",
+        "options": [
+          "happily",
+          "more happy of",
+          "happier",
+          "happy than"
+        ],
+        "answer": 2,
+        "explain": "Sesudah looks dipakai adjective, dan perbandingan happier than. Happily adalah adverb, tidak menjelaskan subjek he."
+      },
+      {
+        "q": "We need a room ___ for thirty people.",
+        "options": [
+          "enough large",
+          "large enough",
+          "so large of",
+          "large too"
+        ],
+        "answer": 1,
+        "explain": "Enough diletakkan sesudah adjective: large enough for... Enough large adalah urutan terbalik yang salah."
+      },
+      {
+        "q": "She is responsible ___ the new program.",
+        "options": [
+          "at",
+          "for",
+          "to of",
+          "with"
+        ],
+        "answer": 1,
+        "explain": "Responsible for menyatakan tanggung jawab atas program. Responsible to dipakai bila sesudahnya orang atasan."
+      },
+      {
+        "q": "The weather is ___ cold to swim today.",
+        "options": [
+          "too",
+          "very much",
+          "such",
+          "so much"
+        ],
+        "answer": 0,
+        "explain": "Too cold to swim berarti terlalu dingin sehingga tidak bisa berenang. Very cold saja tidak membawa akibat to infinitive seperti pola too...to."
+      },
+      {
+        "q": "He is similar ___ his father in many ways.",
+        "options": [
+          "as of",
+          "with",
+          "to",
+          "from"
+        ],
+        "answer": 2,
+        "explain": "Similar to adalah pasangan tetap, lawan dari different from. Similar with dan similar from tidak baku."
+      },
+      {
+        "q": "This exercise is easy ___ understand.",
+        "options": [
+          "for to",
+          "that",
+          "to",
+          "understanding of"
+        ],
+        "answer": 2,
+        "explain": "Easy to understand adalah pola adjective + infinitive yang umum. Easy for harus diikuti noun atau pronoun, bukan langsung kata kerja."
+      },
+      {
+        "q": "She was surprised ___ the news.",
+        "options": [
+          "at",
+          "to of",
+          "with of",
+          "from of"
+        ],
+        "answer": 0,
+        "explain": "Surprised at/by the news adalah pasangan yang benar. Bentuk dengan of sesudah preposisi lain tidak gramatikal."
+      },
+      {
+        "q": "The students are eager ___ learn new skills.",
+        "options": [
+          "to",
+          "that",
+          "for to",
+          "learning of"
+        ],
+        "answer": 0,
+        "explain": "Eager to + kata kerja dasar menunjukkan keinginan kuat. Eager for diikuti noun seperti eager for success."
+      },
+      {
+        "q": "His explanation was clear ___ everyone understood it.",
+        "options": [
+          "so as",
+          "enough that",
+          "too that",
+          "such that of"
+        ],
+        "answer": 1,
+        "explain": "Clear enough that... menunjukkan tingkat kecukupan berakibat. Too that dan such that of bukan pola yang benar di sini."
+      },
+      {
+        "q": "She is famous ___ her paintings.",
+        "options": [
+          "with",
+          "by of",
+          "for",
+          "from"
+        ],
+        "answer": 2,
+        "explain": "Famous for menyatakan alasan ketenaran. Famous by tidak dipakai, dan with menunjukkan kebersamaan."
+      },
+      {
+        "q": "The task seems ___ difficult than we expected.",
+        "options": [
+          "most",
+          "very",
+          "much of",
+          "more"
+        ],
+        "answer": 3,
+        "explain": "Than menuntut comparative: more difficult than. Most untuk superlative tanpa than, very tidak bisa dibandingkan."
+      },
+      {
+        "q": "We found the instructions ___ to follow.",
+        "options": [
+          "simplified of",
+          "simplicity",
+          "simply",
+          "simple"
+        ],
+        "answer": 3,
+        "explain": "Simple to follow adalah adjective phrase yang menjelaskan instructions. Simply adalah adverb, simplicity adalah noun."
+      },
+      {
+        "q": "Which group of words is an adjective phrase?",
+        "options": [
+          "she smiled happily",
+          "very proud of her son",
+          "runs very fast",
+          "in the morning"
+        ],
+        "answer": 1,
+        "explain": "Very proud of her son menjelaskan sifat seseorang, jadi itu frasa adjektiva. Runs very fast adalah frasa kata kerja, bukan sifat."
+      },
+      {
+        "q": "She is interested ___ science and technology.",
+        "options": [
+          "for",
+          "on",
+          "at",
+          "in"
+        ],
+        "answer": 3,
+        "explain": "Interested in adalah pola tetap. Interested on dan interested at tidak dipakai untuk minat terhadap bidang."
+      },
+      {
+        "q": "He is afraid ___ making mistakes.",
+        "options": [
+          "from",
+          "with",
+          "at",
+          "of"
+        ],
+        "answer": 3,
+        "explain": "Afraid of diikuti kata benda atau gerund. Afraid from bukan pasangan yang benar."
+      },
+      {
+        "q": "The students are excited ___ the science fair.",
+        "options": [
+          "for to",
+          "with of",
+          "at of",
+          "about"
+        ],
+        "answer": 3,
+        "explain": "Excited about dipakai untuk antusias terhadap acara. Excited for berarti ikut senang demi orang lain."
+      },
+      {
+        "q": "She is good ___ English but weak in math.",
+        "options": [
+          "at",
+          "on",
+          "in",
+          "for"
+        ],
+        "answer": 0,
+        "explain": "Good at menunjukkan kemampuan. Weak in adalah pasangannya untuk kelemahan, tetapi good memakai at."
+      },
+      {
+        "q": "He is bad ___ remembering names.",
+        "options": [
+          "on",
+          "at",
+          "in",
+          "for"
+        ],
+        "answer": 1,
+        "explain": "Bad at adalah pola tetap untuk tidak pandai melakukan sesuatu. Bad in tidak dipakai dalam arti kemampuan."
+      },
+      {
+        "q": "This bag is full ___ books and notebooks.",
+        "options": [
+          "from",
+          "by",
+          "of",
+          "with"
+        ],
+        "answer": 2,
+        "explain": "Full of berarti penuh berisi sesuatu. Full with tidak baku untuk isi tas."
+      },
+      {
+        "q": "She is tired ___ waiting for the bus.",
+        "options": [
+          "at",
+          "of",
+          "from",
+          "with"
+        ],
+        "answer": 1,
+        "explain": "Tired of berarti bosan atau jenuh melakukan sesuatu. Tired from berarti lelah karena aktivitas fisik."
+      },
+      {
+        "q": "He is tired ___ running five kilometers.",
+        "options": [
+          "with",
+          "from",
+          "at",
+          "of"
+        ],
+        "answer": 1,
+        "explain": "Tired from running berarti badan lelah setelah berlari. Tired of running berarti bosan berlari."
+      },
+      {
+        "q": "The room is crowded ___ students.",
+        "options": [
+          "with",
+          "of",
+          "by",
+          "from"
+        ],
+        "answer": 0,
+        "explain": "Crowded with berarti dipenuhi orang atau benda. Crowded of bukan pola yang benar."
+      },
+      {
+        "q": "She is famous ___ her beautiful voice.",
+        "options": [
+          "with",
+          "at",
+          "by of",
+          "for"
+        ],
+        "answer": 3,
+        "explain": "Famous for diikuti alasan terkenal. Famous with tidak dipakai untuk sebab ketenaran."
+      },
+      {
+        "q": "He is married ___ a teacher.",
+        "options": [
+          "by",
+          "to",
+          "from",
+          "with"
+        ],
+        "answer": 1,
+        "explain": "Married to adalah pola tetap. Married with sering dipakai penutur Indonesia, tetapi tidak baku dalam bahasa Inggris."
+      },
+      {
+        "q": "This exercise is similar ___ the previous one.",
+        "options": [
+          "to",
+          "as of",
+          "with",
+          "from"
+        ],
+        "answer": 0,
+        "explain": "Similar to berarti mirip dengan. Similar with dan similar from bukan pasangan yang benar."
+      },
+      {
+        "q": "She is different ___ her older sister.",
+        "options": [
+          "with",
+          "than of",
+          "to of",
+          "from"
+        ],
+        "answer": 3,
+        "explain": "Different from adalah pola baku untuk berbeda dari. Different with tidak benar."
+      },
+      {
+        "q": "The soup smells ___.",
+        "options": [
+          "delight",
+          "deliciously",
+          "delighted",
+          "delicious"
+        ],
+        "answer": 3,
+        "explain": "Sesudah linking verb smells, dipakai adjektiva delicious. Deliciously adalah adverbia untuk menjelaskan kata kerja aksi."
+      },
+      {
+        "q": "His voice sounds ___.",
+        "options": [
+          "calmness",
+          "calmly",
+          "calm",
+          "calming of"
+        ],
+        "answer": 2,
+        "explain": "Sounds adalah linking verb, jadi diikuti adjektiva calm. Calmly menjelaskan cara melakukan aksi, bukan keadaan suara."
+      },
+      {
+        "q": "She looks ___ in that blue dress.",
+        "options": [
+          "beauty",
+          "beautifully",
+          "beautiful",
+          "beautify"
+        ],
+        "answer": 2,
+        "explain": "Looks dalam arti tampak adalah linking verb dan diikuti adjektiva. Beautifully dipakai untuk cara melakukan sesuatu."
+      },
+      {
+        "q": "The children seem ___ today.",
+        "options": [
+          "happy",
+          "happen",
+          "happiness",
+          "happily"
+        ],
+        "answer": 0,
+        "explain": "Seem diikuti adjektiva happy untuk menyatakan keadaan. Happily adalah adverbia cara."
+      },
+      {
+        "q": "He became ___ after hearing the news.",
+        "options": [
+          "angrily",
+          "angering of",
+          "anger",
+          "angry"
+        ],
+        "answer": 3,
+        "explain": "Became menunjukkan perubahan keadaan dan diikuti adjektiva angry. Angrily menjelaskan cara bertindak."
+      },
+      {
+        "q": "The movie was ___ , so many viewers cried.",
+        "options": [
+          "touching",
+          "touch",
+          "touched",
+          "touchingly"
+        ],
+        "answer": 0,
+        "explain": "Film yang menyentuh perasaan memakai touching. Touched dipakai untuk orang yang merasa terharu."
+      },
+      {
+        "q": "She felt ___ by the touching story.",
+        "options": [
+          "touching",
+          "touch",
+          "touchingly",
+          "touched"
+        ],
+        "answer": 3,
+        "explain": "Orang yang merasa terharu memakai touched. Touching menjelaskan benda atau cerita yang menimbulkan perasaan."
+      },
+      {
+        "q": "The lesson was ___ , and the students yawned.",
+        "options": [
+          "bore",
+          "boringly",
+          "boring",
+          "bored"
+        ],
+        "answer": 2,
+        "explain": "Pelajaran yang membosankan memakai boring. Bored dipakai untuk orang yang merasa bosan."
+      },
+      {
+        "q": "I am ___ with this long meeting.",
+        "options": [
+          "boringly",
+          "bored",
+          "bore",
+          "boring"
+        ],
+        "answer": 1,
+        "explain": "Perasaan orang memakai bored. Boring menjelaskan hal yang menyebabkan rasa bosan."
+      },
+      {
+        "q": "The news was ___ for everyone.",
+        "options": [
+          "surprising",
+          "surprised",
+          "surprisingly of",
+          "surprise"
+        ],
+        "answer": 0,
+        "explain": "Berita yang mengejutkan memakai surprising. Surprised dipakai untuk orang yang terkejut."
+      },
+      {
+        "q": "We were ___ at the sudden news.",
+        "options": [
+          "surprise",
+          "surprised",
+          "surprisingly",
+          "surprising"
+        ],
+        "answer": 1,
+        "explain": "Orang yang terkejut memakai surprised. Surprising untuk benda atau kejadian penyebabnya."
+      },
+      {
+        "q": "This bag is too heavy ___ me to carry.",
+        "options": [
+          "to of",
+          "so",
+          "for",
+          "that"
+        ],
+        "answer": 2,
+        "explain": "Pola too heavy for me to carry berarti terlalu berat bagi saya untuk dibawa. For menunjukkan orang yang mengalami kesulitan."
+      },
+      {
+        "q": "The room is large enough ___ thirty students.",
+        "options": [
+          "for",
+          "that of",
+          "so",
+          "to of"
+        ],
+        "answer": 0,
+        "explain": "Large enough for diikuti orang atau jumlah yang ditampung. Enough selalu sesudah adjektiva, bukan sebelumnya."
+      },
+      {
+        "q": "She is old enough ___ drive a car.",
+        "options": [
+          "to",
+          "for",
+          "so",
+          "that"
+        ],
+        "answer": 0,
+        "explain": "Old enough to drive berarti cukup umur untuk mengemudi. Enough sesudah adjektiva dan diikuti to infinitive."
+      },
+      {
+        "q": "The coffee is too hot ___ drink now.",
+        "options": [
+          "that",
+          "so",
+          "to",
+          "for to"
+        ],
+        "answer": 2,
+        "explain": "Too hot to drink berarti terlalu panas untuk diminum. Pola too dan adjektiva selalu diikuti to infinitive."
+      },
+      {
+        "q": "He ran so fast ___ he won the race.",
+        "options": [
+          "for",
+          "such",
+          "that",
+          "to"
+        ],
+        "answer": 2,
+        "explain": "So fast that menunjukkan akibat. Such dipakai sebelum frasa kata benda, bukan sesudah adverbia fast."
+      },
+      {
+        "q": "It was such a hot day ___ we stayed indoors.",
+        "options": [
+          "to",
+          "for",
+          "that",
+          "so"
+        ],
+        "answer": 2,
+        "explain": "Such a hot day that adalah pola sebab-akibat. So dipakai sebelum adjektiva tanpa kata benda, seperti so hot that."
+      },
+      {
+        "q": "The test was ___ difficult that many students failed.",
+        "options": [
+          "so",
+          "such",
+          "too many",
+          "very much"
+        ],
+        "answer": 0,
+        "explain": "So difficult that menunjukkan tingkat kesulitan beserta akibatnya. Such harus diikuti frasa kata benda."
+      },
+      {
+        "q": "She is ___ clever than her brother.",
+        "options": [
+          "more",
+          "most",
+          "very",
+          "much of"
+        ],
+        "answer": 0,
+        "explain": "Perbandingan dua orang memakai comparative more clever than. Most dipakai untuk superlative di antara tiga atau lebih."
+      },
+      {
+        "q": "This is the ___ interesting book I have ever read.",
+        "options": [
+          "most",
+          "much",
+          "more",
+          "very"
+        ],
+        "answer": 0,
+        "explain": "The most interesting adalah superlative untuk yang paling menarik. More hanya untuk membandingkan dua hal."
+      },
+      {
+        "q": "He is ___ than I expected.",
+        "options": [
+          "more tall of",
+          "taller",
+          "tall",
+          "tallest"
+        ],
+        "answer": 1,
+        "explain": "Than menandakan comparative, jadi taller. Tallest adalah superlative dan tidak diikuti than."
+      },
+      {
+        "q": "Today is ___ than yesterday.",
+        "options": [
+          "hot",
+          "hotter",
+          "more hot of",
+          "hottest"
+        ],
+        "answer": 1,
+        "explain": "Adjektiva pendek hot menjadi hotter dalam comparative. Hottest dipakai untuk yang paling panas."
+      },
+      {
+        "q": "She is the ___ student in the class.",
+        "options": [
+          "smart",
+          "more smart",
+          "smarter",
+          "smartest"
+        ],
+        "answer": 3,
+        "explain": "The smartest adalah superlative untuk satu yang paling pintar di kelas. Smarter hanya membandingkan dua siswa."
+      },
+      {
+        "q": "This problem is ___ than the last one.",
+        "options": [
+          "most difficult",
+          "difficult",
+          "more difficult",
+          "difficulty"
+        ],
+        "answer": 2,
+        "explain": "Adjektiva panjang difficult memakai more difficult untuk comparative. Most difficult adalah superlative."
+      },
+      {
+        "q": "He is very ___ of his achievements.",
+        "options": [
+          "proudly",
+          "pride",
+          "proudness",
+          "proud"
+        ],
+        "answer": 3,
+        "explain": "Very menguatkan adjektiva proud. Proudly adalah adverbia dan tidak cocok sesudah is very."
+      },
+      {
+        "q": "The water is quite ___ today.",
+        "options": [
+          "coldness",
+          "cold",
+          "coldly",
+          "colding"
+        ],
+        "answer": 1,
+        "explain": "Quite cold adalah frasa adjektiva dengan penguat quite. Coldly adalah adverbia cara."
+      },
+      {
+        "q": "She is rather ___ about the exam.",
+        "options": [
+          "nervously",
+          "nervous",
+          "nerve",
+          "nervousness"
+        ],
+        "answer": 1,
+        "explain": "Rather nervous menyatakan tingkat kegugupan dengan adjektiva. Nervously menjelaskan cara melakukan aksi."
+      },
+      {
+        "q": "The instructions are clear ___.",
+        "options": [
+          "too",
+          "so",
+          "enough",
+          "very much"
+        ],
+        "answer": 2,
+        "explain": "Clear enough berarti cukup jelas, dan enough diletakkan sesudah adjektiva. Enough clear adalah urutan yang salah."
+      },
+      {
+        "q": "We need a ___ bag for the trip.",
+        "options": [
+          "red big",
+          "bigly red",
+          "big red",
+          "red bigly"
+        ],
+        "answer": 2,
+        "explain": "Urutan adjektiva ukuran sebelum warna, jadi big red bag. Red big bag terdengar tidak alami."
+      },
+      {
+        "q": "She bought a ___ dress yesterday.",
+        "options": [
+          "beautiful new",
+          "beautifully new",
+          "new beautiful",
+          "new beautifully"
+        ],
+        "answer": 0,
+        "explain": "Pendapat atau keindahan mendahului umur, jadi beautiful new dress. New beautiful dress urutannya terbalik."
+      },
+      {
+        "q": "He lives in a ___ house near the river.",
+        "options": [
+          "smallly wooden",
+          "wooden small",
+          "small wooden",
+          "wooden smallly"
+        ],
+        "answer": 2,
+        "explain": "Ukuran mendahului bahan, jadi small wooden house. Wooden small house tidak mengikuti urutan adjektiva."
+      },
+      {
+        "q": "The ___ students in the library are reading quietly.",
+        "options": [
+          "young hardworking",
+          "hardworkingly young",
+          "young hardworkingly",
+          "hardworking young"
+        ],
+        "answer": 3,
+        "explain": "Sifat atau pendapat umumnya sebelum umur dalam rangkaian ini, sehingga hardworking young students lebih alami. Urutan terbaliknya terdengar janggal."
+      },
+      {
+        "q": "She is responsible ___ checking the attendance.",
+        "options": [
+          "to of",
+          "for",
+          "with",
+          "at"
+        ],
+        "answer": 1,
+        "explain": "Responsible for diikuti tugas yang menjadi tanggung jawab. Responsible to diikuti atasan atau pihak yang menerima laporan."
+      },
+      {
+        "q": "He is responsible ___ his manager for the report.",
+        "options": [
+          "at",
+          "to",
+          "with",
+          "for"
+        ],
+        "answer": 1,
+        "explain": "Responsible to his manager berarti bertanggung jawab kepada manajer. Responsible for dipakai untuk tugas atau halnya."
+      },
+      {
+        "q": "The students are ready ___ the final exam.",
+        "options": [
+          "at",
+          "to of",
+          "with",
+          "for"
+        ],
+        "answer": 3,
+        "explain": "Ready for diikuti kata benda acara, seperti for the exam. Ready to harus diikuti kata kerja dasar."
+      },
+      {
+        "q": "We are ready ___ start the presentation.",
+        "options": [
+          "to",
+          "at",
+          "for",
+          "with"
+        ],
+        "answer": 0,
+        "explain": "Ready to start berarti siap memulai, dengan to infinitive. Ready for harus diikuti kata benda, bukan kata kerja dasar."
+      },
+      {
+        "q": "Our new manager is capable ___ handling difficult clients.",
+        "options": [
+          "to",
+          "for",
+          "with",
+          "of"
+        ],
+        "answer": 3,
+        "explain": "Capable of diikuti noun atau gerund, seperti capable of handling. Bentuk capable to handle tidak baku, berbeda dengan able to handle yang memang memakai to."
+      },
+      {
+        "q": "Passengers must be aware ___ the emergency exits.",
+        "options": [
+          "at",
+          "from",
+          "with",
+          "of"
+        ],
+        "answer": 3,
+        "explain": "Aware of berarti menyadari atau mengetahui keberadaan sesuatu. Aware at dan aware from bukan pasangan preposisi yang baku."
+      },
+      {
+        "q": "The new teacher is already familiar ___ the school rules.",
+        "options": [
+          "to",
+          "at",
+          "with",
+          "from"
+        ],
+        "answer": 2,
+        "explain": "Familiar with berarti seseorang mengenal atau memahami sesuatu. Familiar to dipakai terbalik, yaitu sesuatu yang dikenal oleh seseorang, seperti the rules are familiar to her."
+      },
+      {
+        "q": "Parents are naturally proud ___ their children's success.",
+        "options": [
+          "of",
+          "with",
+          "at",
+          "from"
+        ],
+        "answer": 0,
+        "explain": "Proud of adalah pasangan tetap untuk bangga atas seseorang atau sesuatu. Proud with tidak baku meskipun dalam bahasa Indonesia terasa seperti bangga dengan."
+      },
+      {
+        "q": "Several students are interested ___ joining the robotics club.",
+        "options": [
+          "on",
+          "in",
+          "at",
+          "for"
+        ],
+        "answer": 1,
+        "explain": "Interested in diikuti noun atau gerund, seperti interested in joining. Interested on dan interested at tidak dipakai untuk menyatakan minat."
+      },
+      {
+        "q": "Many people are afraid ___ heights.",
+        "options": [
+          "of",
+          "from",
+          "at",
+          "with"
+        ],
+        "answer": 0,
+        "explain": "Afraid of dipakai untuk hal yang ditakuti, termasuk heights. Afraid from bukan kolokasi yang benar dalam bahasa Inggris baku."
+      },
+      {
+        "q": "She is good ___ explaining difficult ideas simply.",
+        "options": [
+          "at",
+          "in",
+          "on",
+          "for"
+        ],
+        "answer": 0,
+        "explain": "Good at + gerund menyatakan pandai melakukan sesuatu. Good for berarti bermanfaat bagi, bukan menunjukkan kemampuan."
+      },
+      {
+        "q": "The librarian is responsible ___ maintaining the catalogue.",
+        "options": [
+          "at",
+          "for",
+          "with",
+          "to"
+        ],
+        "answer": 1,
+        "explain": "Responsible for diikuti tugas atau hal yang menjadi tanggung jawab. Responsible to dipakai bila sesudahnya pihak atasan, bukan tugas seperti maintaining."
+      },
+      {
+        "q": "The new design is similar ___ the earlier one.",
+        "options": [
+          "with",
+          "from",
+          "as",
+          "to"
+        ],
+        "answer": 3,
+        "explain": "Similar to adalah pasangan tetap yang berarti mirip dengan. Similar with dan similar from tidak baku, sedangkan from justru dipakai pada lawan katanya, different from."
+      },
+      {
+        "q": "The result was different ___ what we had expected.",
+        "options": [
+          "with",
+          "by",
+          "at",
+          "from"
+        ],
+        "answer": 3,
+        "explain": "Different from adalah bentuk baku untuk berbeda dari sesuatu. Different with tidak benar, dan by menunjukkan pelaku atau cara, bukan pembanding."
+      },
+      {
+        "q": "They have been married ___ each other for ten years.",
+        "options": [
+          "with",
+          "by",
+          "from",
+          "to"
+        ],
+        "answer": 3,
+        "explain": "Married to dipakai untuk pasangan hidup, termasuk married to each other. Married with adalah kesalahan umum dan tidak baku."
+      },
+      {
+        "q": "This town is famous ___ its spicy food.",
+        "options": [
+          "with",
+          "by",
+          "at",
+          "for"
+        ],
+        "answer": 3,
+        "explain": "Famous for diikuti alasan ketenaran, seperti makanan pedasnya. Famous with tidak menyatakan sebab terkenal."
+      },
+      {
+        "q": "Her notebook is full ___ interesting ideas.",
+        "options": [
+          "with",
+          "from",
+          "by",
+          "of"
+        ],
+        "answer": 3,
+        "explain": "Full of berarti penuh berisi sesuatu. Full with tidak baku untuk isi, berbeda dengan crowded with yang memang memakai with."
+      },
+      {
+        "q": "She is sick and tired ___ waiting in line every morning.",
+        "options": [
+          "from",
+          "with",
+          "at",
+          "of"
+        ],
+        "answer": 3,
+        "explain": "Ungkapan sick and tired of berarti muak atau jenuh terhadap sesuatu. Tired from berarti lelah secara fisik sesudah beraktivitas, bukan muak."
+      },
+      {
+        "q": "Young children are dependent ___ their parents.",
+        "options": [
+          "of",
+          "with",
+          "from",
+          "on"
+        ],
+        "answer": 3,
+        "explain": "Dependent on berarti bergantung pada seseorang atau sesuatu. Dependent of dan dependent with bukan pasangan yang benar."
+      },
+      {
+        "q": "The ladder is not long enough ___ reach the roof.",
+        "options": [
+          "for",
+          "so",
+          "that",
+          "to"
+        ],
+        "answer": 3,
+        "explain": "Pola adjective + enough + to infinitive berarti cukup untuk melakukan sesuatu, di sini justru tidak cukup panjang. Enough for harus diikuti noun, bukan kata kerja dasar reach."
+      },
+      {
+        "q": "He is still too young ___ vote in the election.",
+        "options": [
+          "to",
+          "for",
+          "so",
+          "that"
+        ],
+        "answer": 0,
+        "explain": "Too + adjective + to infinitive berarti terlalu muda sehingga belum boleh memilih. Too young for harus diikuti noun, bukan kata kerja vote."
+      },
+      {
+        "q": "She was so tired ___ she fell asleep on the sofa.",
+        "options": [
+          "to",
+          "for",
+          "that",
+          "such"
+        ],
+        "answer": 2,
+        "explain": "So + adjective + that menunjukkan tingkat beserta akibatnya. Such tidak bisa berdiri sesudah adjective tired tanpa noun phrase."
+      },
+      {
+        "q": "It was such a difficult question ___ nobody could answer it.",
+        "options": [
+          "so",
+          "to",
+          "for",
+          "that"
+        ],
+        "answer": 3,
+        "explain": "Such a + adjective + noun + that adalah pola sebab dan akibat. So dipakai sebelum adjective tanpa noun, seperti so difficult that."
+      },
+      {
+        "q": "They were ___ difficult questions that even the teacher paused.",
+        "options": [
+          "so",
+          "such",
+          "too",
+          "very"
+        ],
+        "answer": 1,
+        "explain": "Such dipakai sebelum adjective + noun jamak, yaitu such difficult questions. So difficult questions salah karena so tidak langsung diikuti noun phrase seperti itu."
+      },
+      {
+        "q": "We do not have ___ money to buy a new laptop.",
+        "options": [
+          "too enough",
+          "enough much",
+          "so enough",
+          "enough"
+        ],
+        "answer": 3,
+        "explain": "Enough diletakkan sebelum noun, seperti enough money. Aturan sesudah kata berlaku untuk adjective, misalnya rich enough, bukan untuk noun."
+      },
+      {
+        "q": "After months of training, he is finally ___ to lift the heavy box.",
+        "options": [
+          "strong enough",
+          "enough strong",
+          "strong too",
+          "too enough strong"
+        ],
+        "answer": 0,
+        "explain": "Enough selalu sesudah adjective, jadi strong enough to lift. Enough strong adalah urutan terbalik yang salah."
+      },
+      {
+        "q": "The hall is too small ___ all of us.",
+        "options": [
+          "to",
+          "so",
+          "for",
+          "that"
+        ],
+        "answer": 2,
+        "explain": "Too + adjective + for + noun berarti terlalu kecil bagi kami semua. Too small to harus diikuti kata kerja, bukan noun all of us."
+      },
+      {
+        "q": "There was ___ noise that we could not hear the speaker.",
+        "options": [
+          "such much",
+          "very much",
+          "too much of",
+          "so much"
+        ],
+        "answer": 3,
+        "explain": "So much + noun tak terhitung + that menunjukkan jumlah berlebih beserta akibatnya. Such much bukan gabungan yang benar, dan such harus diikuti noun phrase lengkap."
+      },
+      {
+        "q": "It was such ___ interesting story that the children asked for it again.",
+        "options": [
+          "a",
+          "the",
+          "one",
+          "an"
+        ],
+        "answer": 3,
+        "explain": "Such an + adjective + noun tunggal yang diawali bunyi vokal adalah polanya, jadi such an interesting story. A salah karena interesting diawali bunyi vokal."
+      },
+      {
+        "q": "Drivers must be ___ careful at night than during the day.",
+        "options": [
+          "most",
+          "very",
+          "much of",
+          "more"
+        ],
+        "answer": 3,
+        "explain": "Careful adalah adjective panjang sehingga comparative-nya more careful, dan than menuntut bentuk comparative. Most careful adalah superlative untuk yang paling hati-hati."
+      },
+      {
+        "q": "This is the ___ expensive hotel in the city.",
+        "options": [
+          "most",
+          "more",
+          "much",
+          "very"
+        ],
+        "answer": 0,
+        "explain": "The most expensive adalah superlative untuk yang paling mahal di antara banyak hotel. More expensive hanya membandingkan dua hal dan biasanya diikuti than."
+      },
+      {
+        "q": "Her second attempt was ___ than the first.",
+        "options": [
+          "more good",
+          "better",
+          "goodest",
+          "best"
+        ],
+        "answer": 1,
+        "explain": "Comparative dari good adalah better, bentuk tidak beraturan. More good dan goodest tidak pernah dipakai."
+      },
+      {
+        "q": "The traffic today is ___ than it was yesterday.",
+        "options": [
+          "worse",
+          "more bad",
+          "baddest",
+          "worst"
+        ],
+        "answer": 0,
+        "explain": "Comparative dari bad adalah worse. Worst adalah superlative untuk yang paling buruk, bukan untuk perbandingan dengan than."
+      },
+      {
+        "q": "He is the ___ player on the team.",
+        "options": [
+          "better",
+          "more good",
+          "best",
+          "goodest"
+        ],
+        "answer": 2,
+        "explain": "The best adalah superlative dari good untuk satu yang terbaik dalam kelompok. Better hanya untuk membandingkan dua pemain."
+      },
+      {
+        "q": "This beach is less crowded ___ the one near the port.",
+        "options": [
+          "than",
+          "from",
+          "as",
+          "to"
+        ],
+        "answer": 0,
+        "explain": "Less + adjective + than berarti tidak seramai pembandingnya. Less crowded from dan less crowded as bukan pola perbandingan yang benar."
+      },
+      {
+        "q": "The sequel is ___ more interesting than the original film.",
+        "options": [
+          "far",
+          "very",
+          "quite",
+          "extremely"
+        ],
+        "answer": 0,
+        "explain": "Far dapat menguatkan comparative, seperti far more interesting than. Very, quite, dan extremely tidak bisa langsung mendahului bentuk comparative more."
+      },
+      {
+        "q": "Of the two brothers, Andi is the ___.",
+        "options": [
+          "tallest",
+          "taller",
+          "more tall",
+          "tall"
+        ],
+        "answer": 1,
+        "explain": "Untuk membandingkan tepat dua orang dipakai comparative the taller of the two. Tallest adalah superlative untuk tiga orang atau lebih."
+      },
+      {
+        "q": "He is as tall ___ his older brother now.",
+        "options": [
+          "than",
+          "to",
+          "as",
+          "like"
+        ],
+        "answer": 2,
+        "explain": "Pola kesetaraan adalah as + adjective + as, jadi as tall as. Than dipakai sesudah comparative seperti taller than, bukan sesudah as tall."
+      },
+      {
+        "q": "This phone is not as expensive ___ that one.",
+        "options": [
+          "than",
+          "as",
+          "from",
+          "to"
+        ],
+        "answer": 1,
+        "explain": "Not as expensive as berarti tidak semahal pembandingnya. Than hanya mengikuti comparative seperti more expensive than."
+      },
+      {
+        "q": "The instructions were so ___ that nobody knew where to start.",
+        "options": [
+          "confused",
+          "confusing",
+          "confuse",
+          "confusingly"
+        ],
+        "answer": 1,
+        "explain": "Instruksi adalah sumber kebingungan, jadi memakai -ing: confusing. Confused dipakai untuk orang yang merasakan bingung."
+      },
+      {
+        "q": "The students were ___ by the confusing instructions.",
+        "options": [
+          "confusing",
+          "confused",
+          "confuse",
+          "confusedly"
+        ],
+        "answer": 1,
+        "explain": "Siswa adalah pihak yang merasakan bingung, jadi memakai -ed: confused. Confusing menjelaskan hal penyebabnya, yaitu instruksinya."
+      },
+      {
+        "q": "Soft music can be very ___ after a long day.",
+        "options": [
+          "relaxed",
+          "relaxing",
+          "relax",
+          "relaxingly"
+        ],
+        "answer": 1,
+        "explain": "Musik yang membuat rileks memakai relaxing dengan -ing. Relaxed dipakai untuk orang yang merasa rileks."
+      },
+      {
+        "q": "After the holiday, she felt completely ___.",
+        "options": [
+          "relaxing",
+          "relax",
+          "relaxedly",
+          "relaxed"
+        ],
+        "answer": 3,
+        "explain": "Perasaan orang sesudah liburan memakai relaxed dengan -ed. Relaxing menjelaskan hal yang menimbulkan rasa rileks, seperti musik atau suasana."
+      },
+      {
+        "q": "The dancers gave an ___ performance last night.",
+        "options": [
+          "amazed",
+          "amaze",
+          "amazingly",
+          "amazing"
+        ],
+        "answer": 3,
+        "explain": "Pertunjukan yang menimbulkan kekaguman memakai amazing. Amazed dipakai untuk penonton yang merasa kagum."
+      },
+      {
+        "q": "We were ___ at how quickly she solved the puzzle.",
+        "options": [
+          "amazing",
+          "amaze",
+          "amazed",
+          "amazedly"
+        ],
+        "answer": 2,
+        "explain": "Orang yang merasa kagum memakai amazed dengan -ed. Amazing menjelaskan hal yang mengagumkan, bukan perasaan orangnya."
+      },
+      {
+        "q": "The exam result was ___ for the whole class.",
+        "options": [
+          "disappointing",
+          "disappointed",
+          "disappoint",
+          "disappointingly"
+        ],
+        "answer": 0,
+        "explain": "Hasil yang mengecewakan adalah sumber perasaan, jadi disappointing. Disappointed dipakai untuk orang yang merasa kecewa."
+      },
+      {
+        "q": "She was ___ with her exam result.",
+        "options": [
+          "disappointing",
+          "disappointed",
+          "disappoint",
+          "disappointedly"
+        ],
+        "answer": 1,
+        "explain": "Orang yang merasa kecewa memakai disappointed. Disappointing menjelaskan hasil atau kejadian penyebab kekecewaan."
+      },
+      {
+        "q": "Teaching young children is hard but deeply ___.",
+        "options": [
+          "satisfied",
+          "satisfying",
+          "satisfy",
+          "satisfyingly"
+        ],
+        "answer": 1,
+        "explain": "Pekerjaan yang memberi kepuasan memakai satisfying dengan -ing. Satisfied dipakai untuk orang yang merasa puas."
+      },
+      {
+        "q": "Most customers were ___ with the service.",
+        "options": [
+          "satisfying",
+          "satisfied",
+          "satisfy",
+          "satisfiedly"
+        ],
+        "answer": 1,
+        "explain": "Pelanggan yang merasa puas memakai satisfied. Satisfying menjelaskan layanan yang menimbulkan kepuasan."
+      },
+      {
+        "q": "I need something ___ for the long trip.",
+        "options": [
+          "useful",
+          "usefully",
+          "usefulness",
+          "use"
+        ],
+        "answer": 0,
+        "explain": "Sesudah something, adjective diletakkan sesudah noun tak tentu itu: something useful. Usefully adalah adverb dan usefulness adalah noun, keduanya tidak bisa mengisi posisi itu."
+      },
+      {
+        "q": "Anyone ___ in joining the club should sign up today.",
+        "options": [
+          "interesting",
+          "interested",
+          "interest",
+          "interestedly"
+        ],
+        "answer": 1,
+        "explain": "Frasa interested in joining diletakkan sesudah anyone dan menjelaskan orangnya. Interesting berarti menarik, sehingga maknanya berubah dan pasangannya pun janggal."
+      },
+      {
+        "q": "We met a man ___ of his children.",
+        "options": [
+          "proud",
+          "proudly",
+          "pride",
+          "proudness"
+        ],
+        "answer": 0,
+        "explain": "Frasa adjective proud of his children mengikuti noun a man karena membawa pelengkap of his children. Proudly adalah adverb dan pride adalah noun."
+      },
+      {
+        "q": "They live in a ___ house near the lake.",
+        "options": [
+          "lovely small old",
+          "small lovely old",
+          "old small lovely",
+          "small old lovely"
+        ],
+        "answer": 0,
+        "explain": "Urutan adjective umumnya pendapat, lalu ukuran, lalu umur: lovely small old house. Urutan lain menaruh umur atau ukuran sebelum pendapat sehingga terdengar tidak alami."
+      },
+      {
+        "q": "She carries a ___ bag to work.",
+        "options": [
+          "black new leather",
+          "leather black new",
+          "new black leather",
+          "black leather new"
+        ],
+        "answer": 2,
+        "explain": "Urutan adjective di sini umur, warna, lalu bahan: new black leather bag. Bahan seperti leather diletakkan paling dekat dengan noun."
+      },
+      {
+        "q": "The hall has several ___ tables.",
+        "options": [
+          "wooden large",
+          "largely wooden",
+          "large wooden",
+          "wooden largely"
+        ],
+        "answer": 2,
+        "explain": "Ukuran mendahului bahan, jadi large wooden tables. Wooden large tables membalik urutan itu dan terdengar janggal."
+      },
+      {
+        "q": "All the students ___ at the meeting received a certificate.",
+        "options": [
+          "presents",
+          "present",
+          "presence",
+          "presently"
+        ],
+        "answer": 1,
+        "explain": "Present sesudah noun berarti hadir, seperti students present at the meeting. Present sebelum noun berarti saat ini, dan presently adalah adverb."
+      },
+      {
+        "q": "It is the only solution ___ at the moment.",
+        "options": [
+          "available",
+          "availably",
+          "availability",
+          "avail"
+        ],
+        "answer": 0,
+        "explain": "Available sering diletakkan sesudah noun dalam frasa the only solution available. Availability adalah noun dan avail adalah kata kerja."
+      },
+      {
+        "q": "The team needs a woman ___ of leading the project.",
+        "options": [
+          "capability",
+          "capably",
+          "capable to",
+          "capable"
+        ],
+        "answer": 3,
+        "explain": "Frasa capable of leading mengikuti noun a woman karena adjective-nya membawa pelengkap. Capability adalah noun dan capably adalah adverb."
+      },
+      {
+        "q": "The library has many books ___ for children.",
+        "options": [
+          "suitably",
+          "suitability",
+          "suitable",
+          "suitable with"
+        ],
+        "answer": 2,
+        "explain": "Suitable for children adalah frasa adjective sesudah noun books. Suitably adalah adverb dan suitability adalah noun."
+      },
+      {
+        "q": "The milk has gone ___ , so do not drink it.",
+        "options": [
+          "sourly",
+          "sour",
+          "sourness",
+          "souring"
+        ],
+        "answer": 1,
+        "explain": "Go adalah linking verb perubahan keadaan dan diikuti adjective sour. Sourly adalah adverb cara, bukan keadaan susu."
+      },
+      {
+        "q": "She remained ___ during the emergency.",
+        "options": [
+          "calmly",
+          "calm",
+          "calming",
+          "calmed"
+        ],
+        "answer": 1,
+        "explain": "Remain adalah linking verb sehingga diikuti adjective calm yang menjelaskan subjek. Calmly menjelaskan cara melakukan aksi, bukan keadaan subjek."
+      },
+      {
+        "q": "These flowers smell ___.",
+        "options": [
+          "sweet",
+          "sweetly",
+          "sweetness",
+          "sweeten"
+        ],
+        "answer": 0,
+        "explain": "Smell dalam arti berbau adalah linking verb dan diikuti adjective sweet. Sweetly dipakai untuk cara seseorang melakukan sesuatu."
+      },
+      {
+        "q": "His plan sounds ___ to me.",
+        "options": [
+          "reasonably",
+          "reason",
+          "reasonable",
+          "reasoning"
+        ],
+        "answer": 2,
+        "explain": "Sound dalam arti terdengar adalah linking verb, jadi diikuti adjective reasonable. Reasonably adalah adverb dan reason adalah noun."
+      },
+      {
+        "q": "This fabric feels ___ against the skin.",
+        "options": [
+          "softly",
+          "softness",
+          "soft",
+          "soften"
+        ],
+        "answer": 2,
+        "explain": "Feel yang menyatakan sifat benda adalah linking verb dan diikuti adjective soft. Softly menjelaskan cara menyentuh, bukan sifat kainnya."
+      },
+      {
+        "q": "He grew ___ while waiting for the delayed train.",
+        "options": [
+          "impatiently",
+          "impatience",
+          "impatient",
+          "impatienting"
+        ],
+        "answer": 2,
+        "explain": "Grow yang berarti menjadi adalah linking verb dan diikuti adjective impatient. Impatience adalah noun dan impatiently adalah adverb."
+      },
+      {
+        "q": "Leave the soup too long and it will turn ___.",
+        "options": [
+          "coldly",
+          "coldness",
+          "colding",
+          "cold"
+        ],
+        "answer": 3,
+        "explain": "Turn yang berarti berubah menjadi adalah linking verb dan diikuti adjective cold. Coldly berarti dengan sikap dingin, bukan suhu sup."
+      },
+      {
+        "q": "She appeared ___ before the interview.",
+        "options": [
+          "nervously",
+          "nervousness",
+          "nervous",
+          "nerve"
+        ],
+        "answer": 2,
+        "explain": "Appear dalam arti tampak adalah linking verb sehingga diikuti adjective nervous. Nervously menjelaskan cara bertindak, bukan keadaan yang tampak."
+      },
+      {
+        "q": "He looks ___ in this photograph.",
+        "options": [
+          "tired",
+          "tiredly",
+          "tiring",
+          "tiredness"
+        ],
+        "answer": 0,
+        "explain": "Look dalam arti tampak diikuti adjective tired yang menjelaskan orangnya. Tiring berarti melelahkan bagi orang lain, maknanya terbalik."
+      },
+      {
+        "q": "Her voice became ___ as she calmed down.",
+        "options": [
+          "softly",
+          "softness",
+          "softer",
+          "softening"
+        ],
+        "answer": 2,
+        "explain": "Become diikuti adjective, dan softer menunjukkan perubahan tingkat kelembutan suara. Softly adalah adverb cara, bukan pelengkap become."
+      },
+      {
+        "q": "This small tool is ___ useful in the kitchen.",
+        "options": [
+          "extremely",
+          "extreme",
+          "extremity",
+          "extremes"
+        ],
+        "answer": 0,
+        "explain": "Extremely adalah adverb penguat yang memodifikasi adjective kepala useful. Extreme adalah adjective lain dan tidak bisa menguatkan useful dengan cara itu."
+      },
+      {
+        "q": "We are quite ___ to leave now.",
+        "options": [
+          "readily",
+          "readiness",
+          "ready",
+          "readies"
+        ],
+        "answer": 2,
+        "explain": "Quite menguatkan adjective kepala ready dalam frasa quite ready to leave. Readily adalah adverb dan readiness adalah noun."
+      },
+      {
+        "q": "She is always happy ___ you with your homework.",
+        "options": [
+          "help",
+          "helping of",
+          "to help",
+          "for help"
+        ],
+        "answer": 2,
+        "explain": "Happy to help adalah pola adjective + infinitive yang menunjukkan kesediaan. Happy for harus diikuti noun dan maknanya ikut senang demi seseorang."
+      },
+      {
+        "q": "I am certain ___ he will arrive on time.",
+        "options": [
+          "what",
+          "whether of",
+          "to that",
+          "that"
+        ],
+        "answer": 3,
+        "explain": "Adjective certain dapat diikuti klausa that: certain that he will arrive. What tidak bisa membuka klausa pelengkap sesudah certain seperti itu."
+      },
+      {
+        "q": "We are glad ___ you could come to the ceremony.",
+        "options": [
+          "what",
+          "that",
+          "to that",
+          "for that"
+        ],
+        "answer": 1,
+        "explain": "Glad that + klausa menyatakan alasan kegembiraan. Glad to harus diikuti kata kerja, seperti glad to see you, bukan klausa lengkap."
+      },
+      {
+        "q": "This text is difficult ___ beginners to understand.",
+        "options": [
+          "to",
+          "for",
+          "of",
+          "with"
+        ],
+        "answer": 1,
+        "explain": "Pola difficult for beginners to understand menaruh pelaku infinitive sesudah for. Difficult to beginners membalik peran dan tidak gramatikal di sini."
+      },
+      {
+        "q": "It was kind ___ you to help us carry the boxes.",
+        "options": [
+          "for",
+          "to",
+          "with",
+          "of"
+        ],
+        "answer": 3,
+        "explain": "Kind of you to help adalah pola tetap untuk menilai sikap seseorang. Kind for you tidak dipakai dalam ungkapan penilaian ini."
+      },
+      {
+        "q": "Which of the following is an adjective phrase?",
+        "options": [
+          "pleased the teacher greatly",
+          "she smiled with pleasure",
+          "in the final result",
+          "very pleased with the result"
+        ],
+        "answer": 3,
+        "explain": "Very pleased with the result berkepala adjective pleased dan menjelaskan keadaan seseorang. Pilihan lain adalah frasa kata kerja atau frasa preposisi tempat, bukan frasa sifat."
+      },
+      {
+        "q": "In the phrase extremely difficult for beginners, what is the head word?",
+        "options": [
+          "extremely",
+          "for",
+          "difficult",
+          "beginners"
+        ],
+        "answer": 2,
+        "explain": "Kepala frasa adjective adalah adjective-nya, yaitu difficult, sedangkan extremely hanya penguat. Beginners adalah pelengkap sesudah preposisi for."
+      },
+      {
+        "q": "In a surprisingly easy test, the word surprisingly modifies ___.",
+        "options": [
+          "test",
+          "a",
+          "the whole sentence",
+          "easy"
+        ],
+        "answer": 3,
+        "explain": "Surprisingly adalah adverb yang memodifikasi adjective easy, membentuk frasa surprisingly easy. Kata itu tidak langsung menjelaskan noun test."
+      }
+    ]
+  }
+}

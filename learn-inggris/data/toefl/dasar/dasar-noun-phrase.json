@@ -1,0 +1,1724 @@
+{
+ "id": "dasar-noun-phrase",
+ "section": "Phrases",
+ "title": "Noun Phrase",
+ "subtitle": "Frasa benda: penentu, penjelas, dan kepala frasa",
+ "minutes": 15,
+ "lesson": {
+  "intro": "Noun phrase adalah kelompok kata yang berfungsi sebagai noun, dengan satu noun kepala dan penjelas di sekitarnya.",
+  "points": [
+   {
+    "h": "Kepala frasa (head noun)",
+    "body": "Noun utama menentukan jumlah dan kata kerja. Dalam the results of the study, kepala adalah results sehingga jamak.",
+    "example": "The results of the study are clear. (Hasil penelitian itu jelas.)"
+   },
+   {
+    "h": "Determiner di awal frasa",
+    "body": "A, an, the, this, my, some, many membuka noun phrase dan menunjukkan rujukan serta jumlah.",
+    "example": "Many students joined the program. (Banyak siswa mengikuti program.)"
+   },
+   {
+    "h": "Penjelas sebelum kepala",
+    "body": "Adjective dan noun modifier diletakkan sebelum kepala: a difficult research problem. Urutannya mengikuti aturan adjective.",
+    "example": "A difficult research problem needs time. (Masalah penelitian yang sulit butuh waktu.)"
+   },
+   {
+    "h": "Penjelas sesudah kepala",
+    "body": "Frasa preposisi dan klausa relatif menjelaskan sesudah kepala: the book on the table, the student who won.",
+    "example": "The book on the table is mine. (Buku di atas meja itu milikku.)"
+   },
+   {
+    "h": "Noun phrase vs clause",
+    "body": "Noun phrase tidak punya subjek dan verb lengkap. Clause punya subjek dan verb. The rapid growth of cities adalah frasa, cities grow rapidly adalah klausa.",
+    "example": "The rapid growth of cities creates challenges. (Pertumbuhan kota yang cepat menimbulkan tantangan.)"
+   }
+  ],
+  "tips": [
+   "Cari head noun dulu; abaikan penjelas panjang sesudah of.",
+   "Kata kerja cocok dengan head noun, bukan noun terdekat.",
+   "Frasa tidak punya verb lengkap; klausa punya."
+  ],
+  "comparisons": [
+   {
+    "title": "Noun Phrase vs Clause",
+    "left": "Frasa: the rapid growth of cities (tanpa verb)",
+    "right": "Klausa: cities grow rapidly (subjek + verb)",
+    "note": "Frasa berfungsi sebagai satu noun dan butuh verb utama di luar dirinya. Klausa sudah punya subjek dan verb sendiri."
+   },
+   {
+    "title": "Head Noun vs Noun Terdekat",
+    "left": "The results of the study are clear. (results jamak)",
+    "right": "The result of the studies is clear. (result tunggal)",
+    "note": "Kata kerja mengikuti head noun di awal frasa, bukan noun sesudah of yang paling dekat dengan verb."
+   },
+   {
+    "title": "A vs The dalam Frasa",
+    "left": "A student (salah satu, belum spesifik)",
+    "right": "The student in the front row (spesifik, sudah jelas)",
+    "note": "A memperkenalkan rujukan baru yang umum. The menunjuk rujukan spesifik yang dapat diidentifikasi pembaca."
+   },
+   {
+    "title": "Penjelas Sebelum vs Sesudah Kepala",
+    "left": "A difficult problem (adjective sebelum kepala)",
+    "right": "The problem on the desk (frasa preposisi sesudah kepala)",
+    "note": "Adjective tunggal umumnya sebelum head noun. Frasa preposisi penjelas diletakkan sesudah head noun."
+   }
+  ]
+ },
+ "test": {
+  "kind": "mcq",
+  "instructions": "Pilih jawaban yang paling tepat. Soal bertingkat dari dasar ke lebih sulit; kunci dan penjelasan tampil sesudah menjawab.",
+  "questions": [
+   {
+    "q": "In 'the tall student in the library', the head noun is ___.",
+    "options": [
+     "tall",
+     "student",
+     "library",
+     "the"
+    ],
+    "answer": 1,
+    "explain": "Kepala frasa adalah student; tall dan in the library hanya penjelas. Library bukan kepala meskipun noun juga."
+   },
+   {
+    "q": "Which group of words is a noun phrase?",
+    "options": [
+     "the rapid growth of cities",
+     "cities grow rapidly",
+     "because the city grew",
+     "grow rapidly"
+    ],
+    "answer": 0,
+    "explain": "The rapid growth of cities tidak punya verb lengkap dan berfungsi sebagai noun. Cities grow rapidly adalah klausa karena ada subjek dan verb."
+   },
+   {
+    "q": "The results of the study ___ surprising.",
+    "options": [
+     "be",
+     "is",
+     "are",
+     "was"
+    ],
+    "answer": 2,
+    "explain": "Kepala frasa results jamak sehingga are. Study tunggal adalah noun terdekat tetapi bukan kepala, jadi is salah."
+   },
+   {
+    "q": "The result of the studies ___ surprising.",
+    "options": [
+     "is",
+     "were",
+     "be",
+     "are"
+    ],
+    "answer": 0,
+    "explain": "Kepala frasa result tunggal sehingga is. Studies jamak sesudah of tidak menentukan kata kerja."
+   },
+   {
+    "q": "Choose the correct noun phrase.",
+    "options": [
+     "problem a difficult",
+     "a problem difficult",
+     "a difficult problem",
+     "difficult a problem"
+    ],
+    "answer": 2,
+    "explain": "Adjective difficult diletakkan sebelum head noun problem. A problem difficult salah urutan dalam bahasa Inggris baku."
+   },
+   {
+    "q": "___ student in the front row answered the question. (specific student)",
+    "options": [
+     "The",
+     "An",
+     "Some",
+     "A"
+    ],
+    "answer": 0,
+    "explain": "Siswa spesifik di baris depan memakai the. A berarti salah satu siswa yang belum spesifik."
+   },
+   {
+    "q": "Many ___ joined the competition.",
+    "options": [
+     "studied",
+     "studying",
+     "student",
+     "students"
+    ],
+    "answer": 3,
+    "explain": "Many diikuti countable noun jamak students sebagai kepala frasa. Student tunggal bertentangan dengan many."
+   },
+   {
+    "q": "In 'a difficult research problem', 'research' functions as ___.",
+    "options": [
+     "a verb",
+     "a noun modifier",
+     "an adverb",
+     "a determiner"
+    ],
+    "answer": 1,
+    "explain": "Research adalah noun yang menjelaskan problem. Ia bukan kepala frasa; kepala adalah problem."
+   },
+   {
+    "q": "The book ___ the table belongs to me.",
+    "options": [
+     "on",
+     "in to",
+     "at to",
+     "onto of"
+    ],
+    "answer": 0,
+    "explain": "Frasa preposisi on the table menjelaskan book sesudah kepala. On menunjukkan permukaan meja."
+   },
+   {
+    "q": "Which sentence has a noun phrase as subject?",
+    "options": [
+     "The development of technology changed education.",
+     "Technology developed rapidly.",
+     "Because technology developed, education changed.",
+     "Develop technology carefully."
+    ],
+    "answer": 0,
+    "explain": "The development of technology adalah noun phrase subjek. Technology developed rapidly subjeknya noun tunggal biasa dengan klausa lengkap."
+   },
+   {
+    "q": "A ___ of fresh water is essential for life.",
+    "options": [
+     "supplies",
+     "supplied",
+     "supplying",
+     "supply"
+    ],
+    "answer": 3,
+    "explain": "Sesudah A dibutuhkan head noun tunggal supply. Supplies jamak bertentangan dengan a dan is."
+   },
+   {
+    "q": "The quality of the products ___ improved.",
+    "options": [
+     "were",
+     "have",
+     "has",
+     "are"
+    ],
+    "answer": 2,
+    "explain": "Kepala frasa quality tunggal sehingga has. Products jamak adalah penjelas sesudah of, bukan kepala."
+   },
+   {
+    "q": "Choose the correct phrase.",
+    "options": [
+     "the student in class tall",
+     "the student tall in class",
+     "the tall student in class",
+     "tall the student in class"
+    ],
+    "answer": 2,
+    "explain": "Urutan baku: determiner, adjective, head noun, lalu frasa penjelas. The tall student in class mengikuti urutan itu."
+   },
+   {
+    "q": "In 'my younger brother', the determiner is ___.",
+    "options": [
+     "none",
+     "younger",
+     "brother",
+     "my"
+    ],
+    "answer": 3,
+    "explain": "My membuka frasa dan menunjukkan kepemilikan, jadi determiner. Younger adjective dan brother head noun."
+   },
+   {
+    "q": "The ___ of online learning are widely discussed.",
+    "options": [
+     "advantage",
+     "advantages",
+     "advantaged",
+     "advantageous"
+    ],
+    "answer": 1,
+    "explain": "Kata kerja are jamak menuntut head noun jamak advantages. Advantage tunggal tidak cocok dengan are."
+   },
+   {
+    "q": "Which phrase contains a prepositional phrase modifier?",
+    "options": [
+     "an extremely difficult exam",
+     "a difficult final exam",
+     "a very difficult exam",
+     "the exam in the morning"
+    ],
+    "answer": 3,
+    "explain": "In the morning adalah frasa preposisi sesudah head noun exam. Pilihan lain hanya adjective sebelum kepala."
+   },
+   {
+    "q": "___ information in this report is outdated.",
+    "options": [
+     "Many",
+     "The",
+     "A",
+     "An"
+    ],
+    "answer": 1,
+    "explain": "Information uncountable dan spesifik dalam laporan ini sehingga the. A dan many tidak cocok untuk uncountable noun."
+   },
+   {
+    "q": "The man ___ won the award is my teacher.",
+    "options": [
+     "who",
+     "which",
+     "whom book",
+     "whose"
+    ],
+    "answer": 0,
+    "explain": "Who membuka klausa relatif penjelas man sebagai subjek won. Which untuk benda, bukan orang."
+   },
+   {
+    "q": "In 'the rapid development of online education', the head noun is ___.",
+    "options": [
+     "rapid",
+     "development",
+     "online",
+     "education"
+    ],
+    "answer": 1,
+    "explain": "Kepala frasa adalah development; rapid adjective dan of online education penjelas. Education bukan kepala meskipun di akhir."
+   },
+   {
+    "q": "A group of students ___ waiting outside.",
+    "options": [
+     "are",
+     "is",
+     "were",
+     "be"
+    ],
+    "answer": 1,
+    "explain": "Kepala frasa group tunggal sehingga is dalam pemakaian baku soal ini. Students jamak adalah penjelas sesudah of."
+   },
+   {
+    "q": "Choose the correct noun phrase about a discovery.",
+    "options": [
+     "a scientific important discovery",
+     "an discovery important scientific",
+     "important an scientific discovery",
+     "an important scientific discovery"
+    ],
+    "answer": 3,
+    "explain": "Urutan pendapat sebelum bidang: important scientific discovery, dan an sebelum bunyi vokal important. Urutan lain melanggar pola adjective."
+   },
+   {
+    "q": "The price of the tickets ___ increased.",
+    "options": [
+     "are",
+     "were",
+     "have",
+     "has"
+    ],
+    "answer": 3,
+    "explain": "Kepala price tunggal sehingga has. Tickets jamak sesudah of tidak menentukan verb."
+   },
+   {
+    "q": "Which group is NOT a noun phrase?",
+    "options": [
+     "the students in my class",
+     "a beautiful old house",
+     "the students are happy",
+     "my best friend"
+    ],
+    "answer": 2,
+    "explain": "The students are happy adalah klausa lengkap dengan verb are. Pilihan lain kelompok kata berfungsi sebagai noun tanpa verb lengkap."
+   },
+   {
+    "q": "In 'some useful advice', 'advice' is ___.",
+    "options": [
+     "a verb",
+     "an adjective",
+     "countable plural",
+     "uncountable"
+    ],
+    "answer": 3,
+    "explain": "Advice uncountable sehingga some useful advice benar. Advices dan many advice salah bentuk."
+   },
+   {
+    "q": "The effect of the new policy ___ still unclear.",
+    "options": [
+     "have",
+     "are",
+     "is",
+     "were"
+    ],
+    "answer": 2,
+    "explain": "Kepala effect tunggal sehingga is. Policy tunggal juga, tetapi penentu utamanya head noun effect di awal frasa."
+   },
+   {
+    "q": "In 'the old wooden bridge across the river', the head noun is ___.",
+    "options": [
+     "bridge",
+     "wooden",
+     "river",
+     "old"
+    ],
+    "answer": 0,
+    "explain": "Kepala frasa adalah bridge karena seluruh frasa membicarakan jembatan itu. River hanya bagian penjelas sesudah across, sedangkan old dan wooden adalah kata sifat penjelas."
+   },
+   {
+    "q": "Which phrase has a possessive determiner?",
+    "options": [
+     "the desk near the door",
+     "the teacher's desk",
+     "desks in rows",
+     "a large desk"
+    ],
+    "answer": 1,
+    "explain": "The teacher's menunjukkan kepemilikan sehingga berfungsi sebagai penentu posesif. Pilihan lain memakai artikel, frasa preposisi, atau bentuk jamak tanpa posesif."
+   },
+   {
+    "q": "Choose the correct noun phrase.",
+    "options": [
+     "a small wooden round table",
+     "a wooden small round table",
+     "a small round wooden table",
+     "a round wooden small table"
+    ],
+    "answer": 2,
+    "explain": "Urutan kata sifat yang wajar adalah ukuran, bentuk, lalu bahan: small round wooden. Urutan lain menukar urutan baku itu sehingga terdengar tidak alami."
+   },
+   {
+    "q": "The number of applicants ___ increased this year.",
+    "options": [
+     "were",
+     "has",
+     "have",
+     "are"
+    ],
+    "answer": 1,
+    "explain": "Kepala frasa adalah number yang tunggal, jadi kata kerjanya has. Applicants hanya penjelas sesudah of, berbeda dengan a number of yang bermakna banyak dan memakai kata kerja jamak."
+   },
+   {
+    "q": "A number of students ___ absent today.",
+    "options": [
+     "has",
+     "are",
+     "was",
+     "is"
+    ],
+    "answer": 1,
+    "explain": "A number of berarti sejumlah dan diikuti kata kerja jamak are. Ini beda dari the number of yang kepalanya number sehingga tunggal."
+   },
+   {
+    "q": "Each of the participants ___ a certificate.",
+    "options": [
+     "receives",
+     "receive",
+     "have received",
+     "are receiving"
+    ],
+    "answer": 0,
+    "explain": "Each selalu tunggal walau diikuti frasa jamak of the participants, jadi receives. Receive dan have received salah karena mengira subjeknya jamak."
+   },
+   {
+    "q": "One of the books on the shelf ___ missing.",
+    "options": [
+     "is",
+     "have",
+     "are",
+     "were"
+    ],
+    "answer": 0,
+    "explain": "Subjeknya one yang tunggal, bukan books, jadi is. On the shelf hanya penjelas tempat dan tidak mengubah jumlah subjek."
+   },
+   {
+    "q": "In 'a cup of hot tea', the head noun is ___.",
+    "options": [
+     "of",
+     "cup",
+     "tea",
+     "hot"
+    ],
+    "answer": 1,
+    "explain": "Kepala frasanya cup karena yang dihitung adalah cangkirnya. Tea adalah isi yang dijelaskan sesudah of, berbeda dari frasa yang kepalanya tea."
+   },
+   {
+    "q": "Which noun phrase contains a relative clause?",
+    "options": [
+     "the city where I was born",
+     "the city with tall buildings",
+     "my favorite city",
+     "a very tall building"
+    ],
+    "answer": 0,
+    "explain": "Where I was born adalah klausa relatif yang menjelaskan city. With tall buildings adalah frasa preposisi, bukan klausa karena tidak ada subjek dan kata kerja."
+   },
+   {
+    "q": "The woman ___ bag was stolen reported it to the police.",
+    "options": [
+     "who",
+     "whom",
+     "whose",
+     "which"
+    ],
+    "answer": 2,
+    "explain": "Whose menunjukkan kepemilikan bag milik woman itu. Who untuk subjek orang dan whom untuk objek, keduanya tidak menunjukkan milik."
+   },
+   {
+    "q": "Choose the correct phrase.",
+    "options": [
+     "some information useful",
+     "information useful some",
+     "useful some information",
+     "some useful information"
+    ],
+    "answer": 3,
+    "explain": "Penentu some datang dulu, lalu kata sifat useful, lalu kepala information. Information tidak dapat dihitung sehingga tidak memakai a atau bentuk jamak."
+   },
+   {
+    "q": "In 'the children's playground', 'children's' shows ___.",
+    "options": [
+     "a comparison",
+     "possession",
+     "plural verb",
+     "a location"
+    ],
+    "answer": 1,
+    "explain": "Children's dengan apostrof s menunjukkan taman bermain milik anak-anak. Bentuk jamaknya children, dan tambahan 's menandai kepemilikan, bukan kata kerja."
+   },
+   {
+    "q": "Half of the cake ___ eaten already.",
+    "options": [
+     "was",
+     "are",
+     "were",
+     "have"
+    ],
+    "answer": 0,
+    "explain": "Half of mengikuti kata sesudah of; cake tunggal sehingga was. Bila sesudah of benda jamak, kata kerjanya jamak, jadi penentunya bukan half saja."
+   },
+   {
+    "q": "Half of the students ___ present.",
+    "options": [
+     "was",
+     "has",
+     "is",
+     "were"
+    ],
+    "answer": 3,
+    "explain": "Students jamak sehingga kata kerjanya were. Ini pasangan beda dari half of the cake yang tunggal karena cake tidak dihitung sebagai banyak benda."
+   },
+   {
+    "q": "Which group is a noun phrase with an appositive?",
+    "options": [
+     "Teaching my class today",
+     "My teacher is very kind.",
+     "My teacher, Mrs. Sari, is kind.",
+     "Because my teacher is kind"
+    ],
+    "answer": 2,
+    "explain": "Mrs. Sari adalah apositif yang menjelaskan my teacher dan diapit koma. Pilihan lain adalah kalimat utuh, klausa sebab, atau frasa gerund."
+   },
+   {
+    "q": "The ___ in the report need checking.",
+    "options": [
+     "figuring",
+     "figures",
+     "figured",
+     "figure"
+    ],
+    "answer": 1,
+    "explain": "Need menunjukkan subjek jamak sehingga figures. Figure tunggal akan memakai needs, sedangkan figured dan figuring adalah bentuk kata kerja."
+   },
+   {
+    "q": "Choose the correct noun phrase.",
+    "options": [
+     "a boy five-years-old",
+     "a five-year-old boy",
+     "a five year olds boy",
+     "a five-years-old boy"
+    ],
+    "answer": 1,
+    "explain": "Dalam frasa sifat majemuk sebelum kata benda, year tetap tunggal: five-year-old. Years hanya dipakai bila tidak menjadi penjelas majemuk di depan noun."
+   },
+   {
+    "q": "In 'a ten-minute break', 'ten-minute' functions as ___.",
+    "options": [
+     "a verb",
+     "an adjective",
+     "an adverb",
+     "a noun"
+    ],
+    "answer": 1,
+    "explain": "Ten-minute menjelaskan break sehingga berfungsi sebagai kata sifat majemuk. Minute tetap tunggal karena menjadi bagian kata sifat, bukan kepala frasa."
+   },
+   {
+    "q": "The committee ___ made its decision.",
+    "options": [
+     "are",
+     "has",
+     "were",
+     "have"
+    ],
+    "answer": 1,
+    "explain": "Committee diperlakukan sebagai satu kesatuan dan its juga tunggal, jadi has. Kata kerja jamak dipakai bila anggota-anggotanya ditekankan sebagai individu."
+   },
+   {
+    "q": "Which phrase is correct?",
+    "options": [
+     "the long girl with black hair",
+     "the girl with black long hair",
+     "the girl with long black hair",
+     "the girl black with long hair"
+    ],
+    "answer": 2,
+    "explain": "Long sebelum black mengikuti urutan ukuran/panjang lalu warna. Pilihan lain menukar urutan kata sifat atau menaruhnya sesudah kepala secara salah."
+   },
+   {
+    "q": "A ___ of advice helped me a lot.",
+    "options": [
+     "many",
+     "piece",
+     "much",
+     "pieces"
+    ],
+    "answer": 1,
+    "explain": "Advice tidak dapat dihitung, jadi dihitung dengan a piece of advice. Pieces butuh bentuk jamak dan many tidak cocok untuk advice."
+   },
+   {
+    "q": "In 'the destruction of the forest', 'destruction' is ___.",
+    "options": [
+     "a nominalization",
+     "a determiner",
+     "a verb",
+     "an adjective"
+    ],
+    "answer": 0,
+    "explain": "Destruction adalah bentuk kata benda dari destroy, disebut nominalisasi. Ia menjadi kepala frasa, sedangkan of the forest menjelaskan sasarannya."
+   },
+   {
+    "q": "The rapid ___ of the city surprised many people.",
+    "options": [
+     "growing fast",
+     "grew",
+     "growth",
+     "grow"
+    ],
+    "answer": 2,
+    "explain": "Sesudah kata sifat rapid dibutuhkan kata benda growth sebagai kepala frasa. Grow dan grew adalah kata kerja sehingga tidak bisa mengisi posisi itu."
+   },
+   {
+    "q": "Which noun phrase can be an object of a preposition?",
+    "options": [
+     "the new students arrived",
+     "arrive early",
+     "because students arrived",
+     "for the new students"
+    ],
+    "answer": 3,
+    "explain": "Sesudah for, frasa the new students menjadi objek preposisi. Pilihan lain adalah kalimat atau klausa, bukan frasa benda murni."
+   },
+   {
+    "q": "The students ___ hard passed the exam. (who studied)",
+    "options": [
+     "study",
+     "studies",
+     "studied",
+     "studying"
+    ],
+    "answer": 3,
+    "explain": "Studying adalah penjelas partisipel yang dipersingkat dari who studied. Studied akan membuat dua kata kerja utama tanpa penghubung."
+   },
+   {
+    "q": "The book ___ by a famous author sold well.",
+    "options": [
+     "written",
+     "write",
+     "writes",
+     "writing"
+    ],
+    "answer": 0,
+    "explain": "Written adalah partisipel pasif karena buku ditulis oleh penulis. Writing berarti buku yang menulis, berlawanan makna."
+   },
+   {
+    "q": "Choose the correct phrase.",
+    "options": [
+     "a decision leave early",
+     "decision a to leave",
+     "a decision leaving early to",
+     "a decision to leave early"
+    ],
+    "answer": 3,
+    "explain": "Infinitive to leave early menjelaskan decision. Bentuk tanpa to salah karena decision diikuti pola to infinitive dalam konteks ini."
+   },
+   {
+    "q": "In 'her ability to speak clearly', the modifier of ability is ___.",
+    "options": [
+     "speak",
+     "her",
+     "to speak clearly",
+     "clearly"
+    ],
+    "answer": 2,
+    "explain": "To speak clearly menjelaskan kemampuan apa, jadi penjelas infinitive bagi ability. Her adalah penentu posesif, bukan penjelas isi kemampuan."
+   },
+   {
+    "q": "___ of the two options is perfect.",
+    "options": [
+     "All",
+     "Neither",
+     "Both",
+     "Many"
+    ],
+    "answer": 1,
+    "explain": "Neither dipakai untuk dua pilihan dan bermakna tidak satu pun, cocok dengan kata kerja tunggal is. Both dan all bermakna positif dan butuh kata kerja jamak."
+   },
+   {
+    "q": "Most of the water ___ stored in the tank.",
+    "options": [
+     "were",
+     "have",
+     "is",
+     "are"
+    ],
+    "answer": 2,
+    "explain": "Water tidak dapat dihitung dan diperlakukan tunggal, jadi is. Most of mengikuti kata sesudah of, bukan selalu jamak."
+   },
+   {
+    "q": "Which phrase contains a compound noun?",
+    "options": [
+     "a bus stop",
+     "a busy stop",
+     "stopping a bus",
+     "the bus stops"
+    ],
+    "answer": 0,
+    "explain": "Bus stop adalah kata benda majemuk dengan bus sebagai penjelas stop. Busy stop memakai kata sifat, sedangkan pilihan lain berbentuk klausa atau kalimat."
+   },
+   {
+    "q": "The ___ of the mountain is covered with snow.",
+    "options": [
+     "topped",
+     "topping",
+     "tops are",
+     "top"
+    ],
+    "answer": 3,
+    "explain": "Top adalah kepala tunggal yang cocok dengan is. Tops jamak tidak cocok, sedangkan topped dan topping adalah bentuk kata kerja."
+   },
+   {
+    "q": "Choose the correct noun phrase.",
+    "options": [
+     "an book old interesting",
+     "interesting an old book",
+     "an old interesting book",
+     "an interesting old book"
+    ],
+    "answer": 3,
+    "explain": "Opinion interesting datang sebelum usia old dalam urutan kata sifat. Urutan terbalik terdengar tidak baku dalam bahasa Inggris."
+   },
+   {
+    "q": "In 'some of my closest friends', the head noun is ___.",
+    "options": [
+     "my",
+     "some",
+     "friends",
+     "closest"
+    ],
+    "answer": 2,
+    "explain": "Kepala frasanya friends; some of my closest hanya menunjukkan sebagian dari teman-teman itu. My adalah penentu posesif dan closest kata sifat superlatif."
+   },
+   {
+    "q": "The price ___ the two houses is different.",
+    "options": [
+     "between of",
+     "for of",
+     "at of",
+     "of"
+    ],
+    "answer": 3,
+    "explain": "Price of menunjukkan harga dari rumah-rumah itu. Between dipakai untuk hubungan di antara dua hal, bukan sesudah price dalam pola ini."
+   },
+   {
+    "q": "Which sentence contains a noun phrase as object?",
+    "options": [
+     "She bought a new laptop yesterday.",
+     "Yesterday was busy.",
+     "Buying is fun.",
+     "She bought quickly yesterday."
+    ],
+    "answer": 0,
+    "explain": "A new laptop adalah objek bought. Pilihan lain tidak mempunyai frasa benda sebagai objek kata kerja transitif."
+   },
+   {
+    "q": "A ___ of sheep is grazing in the field.",
+    "options": [
+     "herds",
+     "flocks are",
+     "group are",
+     "flock"
+    ],
+    "answer": 3,
+    "explain": "Flock adalah kata kolektif untuk kawanan domba dan tunggal di sini. Herds jamak dan tidak cocok dengan is grazing."
+   },
+   {
+    "q": "The information ___ by the office was wrong.",
+    "options": [
+     "providing",
+     "provide",
+     "provides",
+     "provided"
+    ],
+    "answer": 3,
+    "explain": "Provided adalah partisipel pasif: informasi yang disediakan kantor. Providing berarti informasi yang menyediakan, tidak masuk akal."
+   },
+   {
+    "q": "Choose the correct phrase.",
+    "options": [
+     "the three first chapters",
+     "first the three chapters",
+     "the first three chapters",
+     "the chapters first three"
+    ],
+    "answer": 2,
+    "explain": "Ordinal first datang sebelum angka three dalam frasa benda. Urutan three first chapters tidak baku untuk makna tiga bab pertama."
+   },
+   {
+    "q": "In 'my two younger sisters', the quantifier/number is ___.",
+    "options": [
+     "younger",
+     "sisters",
+     "two",
+     "my"
+    ],
+    "answer": 2,
+    "explain": "Two menunjukkan jumlah. My adalah posesif, younger kata sifat perbandingan, dan sisters kepala frasa."
+   },
+   {
+    "q": "The ___ of the novel is a young woman.",
+    "options": [
+     "characterized",
+     "characters are",
+     "characterize",
+     "main character"
+    ],
+    "answer": 3,
+    "explain": "Main character adalah frasa benda tunggal yang cocok dengan is. Characterize adalah kata kerja sehingga tidak bisa menjadi subjek di sini."
+   },
+   {
+    "q": "Which phrase has a gerund as head?",
+    "options": [
+     "Reading books is useful.",
+     "Read books carefully.",
+     "Books to read are useful.",
+     "The books are useful."
+    ],
+    "answer": 0,
+    "explain": "Reading books berfungsi sebagai subjek benda, jadi gerund menjadi kepala frasa. Pilihan lain kepala frasanya books atau berbentuk perintah."
+   },
+   {
+    "q": "___ knowledge of English helped her get the job. (her)",
+    "options": [
+     "Her",
+     "Herself",
+     "Hers",
+     "She"
+    ],
+    "answer": 0,
+    "explain": "Her adalah penentu posesif sebelum knowledge. Hers berdiri sendiri tanpa kata benda sesudahnya, sedangkan she adalah subjek."
+   },
+   {
+    "q": "The teacher gave ___ student a worksheet. (each one)",
+    "options": [
+     "every",
+     "many",
+     "all",
+     "few"
+    ],
+    "answer": 0,
+    "explain": "Every diikuti kata benda tunggal student. All, many, dan few membutuhkan kata benda jamak."
+   },
+   {
+    "q": "Choose the correct noun phrase.",
+    "options": [
+     "many useful advices",
+     "a lot of useful advice",
+     "a lot of useful advices",
+     "much useful advices"
+    ],
+    "answer": 1,
+    "explain": "Advice tidak dapat dihitung sehingga tidak ada advices; a lot of bisa untuk benda tak terhitung. Many juga hanya untuk benda terhitung jamak."
+   },
+   {
+    "q": "In 'the man in the blue shirt', the modifier is ___.",
+    "options": [
+     "the man",
+     "blue",
+     "in the blue shirt",
+     "shirt"
+    ],
+    "answer": 2,
+    "explain": "Seluruh frasa preposisi in the blue shirt menjelaskan man yang mana. Blue saja hanya menjelaskan shirt di dalam penjelas itu."
+   },
+   {
+    "q": "The ___ to the problem is simple.",
+    "options": [
+     "solve",
+     "solution",
+     "solving is",
+     "solved"
+    ],
+    "answer": 1,
+    "explain": "Solution adalah kata benda kepala yang diikuti to the problem. Solve adalah kata kerja dan solved bentuk lampau/partisipel, bukan kepala frasa."
+   },
+   {
+    "q": "Which phrase is NOT correct?",
+    "options": [
+     "some furniture",
+     "two pieces of furniture",
+     "a piece of furniture",
+     "two furnitures"
+    ],
+    "answer": 3,
+    "explain": "Furniture tidak dapat dihitung sehingga furnitures salah. Jumlah dinyatakan dengan pieces of furniture."
+   },
+   {
+    "q": "The students' ___ were collected by the teacher.",
+    "options": [
+     "assignments",
+     "assignment",
+     "assign",
+     "assigned"
+    ],
+    "answer": 0,
+    "explain": "Were menunjukkan subjek jamak assignments. Students' posesif jamak menunjukkan tugas milik para siswa."
+   },
+   {
+    "q": "In 'a very difficult question', 'very' modifies ___.",
+    "options": [
+     "the whole sentence",
+     "a",
+     "difficult",
+     "question"
+    ],
+    "answer": 2,
+    "explain": "Very menguatkan kata sifat difficult, bukan langsung question. Ini beda dari kata sifat yang menjelaskan kepala frasa."
+   },
+   {
+    "q": "In 'the sudden closure of the main road near the campus', the head noun is ___.",
+    "options": [
+     "road",
+     "campus",
+     "sudden",
+     "closure"
+    ],
+    "answer": 3,
+    "explain": "Kepala frasa adalah closure, kata benda utama yang dijelaskan oleh sudden dan frasa sesudahnya. Road dan campus hanya kata benda di dalam penjelas, bukan kepala."
+   },
+   {
+    "q": "In 'a detailed report on water quality in rural areas', the head noun is ___.",
+    "options": [
+     "quality",
+     "areas",
+     "detailed",
+     "report"
+    ],
+    "answer": 3,
+    "explain": "Report adalah kepala frasa, sedangkan on water quality in rural areas adalah penjelas sesudahnya. Quality memang kata benda, tetapi ia berada di dalam frasa preposisi penjelas."
+   },
+   {
+    "q": "In 'the oldest building in the village by the river', the head noun is ___.",
+    "options": [
+     "village",
+     "river",
+     "building",
+     "oldest"
+    ],
+    "answer": 2,
+    "explain": "Kepala frasanya building, yang dijelaskan oleh oldest sebelum dan dua frasa preposisi sesudahnya. Village dan river hanya bagian dari penjelas lokasi."
+   },
+   {
+    "q": "In 'several boxes of old photographs from my grandmother', the head noun is ___.",
+    "options": [
+     "boxes",
+     "photographs",
+     "grandmother",
+     "several"
+    ],
+    "answer": 0,
+    "explain": "Boxes adalah kepala frasa dan berbentuk jamak, sesuai penentu several. Photographs adalah kata benda sesudah of, jadi bukan kepala meskipun maknanya menonjol."
+   },
+   {
+    "q": "In 'the ability of young children to learn languages quickly', the head noun is ___.",
+    "options": [
+     "children",
+     "ability",
+     "languages",
+     "young"
+    ],
+    "answer": 1,
+    "explain": "Ability adalah kepala frasa, lalu diikuti penjelas of young children dan to learn languages quickly. Children dan languages berada di dalam penjelas, bukan kepala."
+   },
+   {
+    "q": "In 'a long list of the names of the winners', the head noun is ___.",
+    "options": [
+     "list",
+     "names",
+     "winners",
+     "long"
+    ],
+    "answer": 0,
+    "explain": "List adalah kepala frasa tunggal, sedangkan of the names of the winners hanya menjelaskan isi daftar itu. Names dan winners adalah kata benda di dalam penjelas sesudah of."
+   },
+   {
+    "q": "In 'the woman with a red umbrella at the station', the head noun is ___.",
+    "options": [
+     "woman",
+     "umbrella",
+     "station",
+     "red"
+    ],
+    "answer": 0,
+    "explain": "Woman adalah kepala frasa karena frasa ini menunjuk orang tersebut. Umbrella dan station hanya muncul di dalam frasa preposisi penjelas."
+   },
+   {
+    "q": "In 'two cups of strong coffee without sugar', the head noun is ___.",
+    "options": [
+     "coffee",
+     "cups",
+     "sugar",
+     "strong"
+    ],
+    "answer": 1,
+    "explain": "Cups adalah kepala frasa jamak yang dihitung oleh two. Coffee adalah isi sesudah of dan sugar bagian penjelas without, sehingga keduanya bukan kepala."
+   },
+   {
+    "q": "In 'the new policy on student attendance at school', the head noun is ___.",
+    "options": [
+     "attendance",
+     "school",
+     "student",
+     "policy"
+    ],
+    "answer": 3,
+    "explain": "Policy adalah kepala frasa, dijelaskan oleh new dan frasa on student attendance at school. Attendance memang kata benda penting, tetapi posisinya di dalam penjelas."
+   },
+   {
+    "q": "In 'an interesting story about a sailor from a small island', the head noun is ___.",
+    "options": [
+     "sailor",
+     "island",
+     "interesting",
+     "story"
+    ],
+    "answer": 3,
+    "explain": "Story adalah kepala frasa, sedangkan about a sailor from a small island menjelaskan isi cerita. Sailor dan island adalah kata benda di dalam penjelas sesudahnya."
+   },
+   {
+    "q": "The quality of the roads in the village ___ improved recently.",
+    "options": [
+     "have",
+     "are",
+     "were",
+     "has"
+    ],
+    "answer": 3,
+    "explain": "Kepala subjek adalah quality yang tunggal, sehingga kata kerjanya has. Roads yang jamak adalah kata benda terdekat sesudah of, jadi have adalah pengecoh yang salah."
+   },
+   {
+    "q": "The photographs in the old album ___ faded over time.",
+    "options": [
+     "has",
+     "is",
+     "have",
+     "was"
+    ],
+    "answer": 2,
+    "explain": "Kepala subjek photographs berbentuk jamak, sehingga memakai have. Album tunggal hanya bagian penjelas in the old album, jadi has tidak cocok."
+   },
+   {
+    "q": "A series of lectures on climate change ___ scheduled for next month.",
+    "options": [
+     "are",
+     "were",
+     "have",
+     "is"
+    ],
+    "answer": 3,
+    "explain": "Kepala frasa adalah series dalam bentuk a series yang diperlakukan tunggal, sehingga is yang tepat. Lectures jamak adalah penjelas sesudah of, bukan penentu kata kerja."
+   },
+   {
+    "q": "The effects of the drought on local farmers ___ severe last year.",
+    "options": [
+     "was",
+     "is",
+     "were",
+     "has"
+    ],
+    "answer": 2,
+    "explain": "Kepala subjek effects jamak dan keterangan last year menunjukkan masa lalu, sehingga were. Drought tunggal adalah pengecoh terdekat, jadi was salah."
+   },
+   {
+    "q": "The leader of the three teams ___ arrived at the hall.",
+    "options": [
+     "have",
+     "are",
+     "were",
+     "has"
+    ],
+    "answer": 3,
+    "explain": "Kepala subjek leader tunggal, sehingga kata kerjanya has arrived. Teams jamak hanya penjelas sesudah of, jadi have tidak sesuai."
+   },
+   {
+    "q": "The students in the advanced class ___ submitted their essays.",
+    "options": [
+     "has",
+     "is",
+     "have",
+     "was"
+    ],
+    "answer": 2,
+    "explain": "Kepala subjek students jamak, sehingga memakai have submitted. Class tunggal berada di dalam penjelas in the advanced class, jadi has adalah pengecoh."
+   },
+   {
+    "q": "The price of houses near the station ___ rising quickly.",
+    "options": [
+     "is",
+     "are",
+     "were",
+     "have"
+    ],
+    "answer": 0,
+    "explain": "Kepala subjek price tunggal, sehingga is rising yang benar. Houses jamak adalah kata benda sesudah of dan tidak menentukan kata kerja."
+   },
+   {
+    "q": "The windows of the classroom ___ cleaned every Friday.",
+    "options": [
+     "is",
+     "was",
+     "are",
+     "has"
+    ],
+    "answer": 2,
+    "explain": "Kepala subjek windows jamak dan kebiasaan every Friday memakai bentuk sekarang, sehingga are cleaned. Classroom tunggal hanya penjelas, jadi is salah."
+   },
+   {
+    "q": "One of the bridges across the river ___ closed for repairs today.",
+    "options": [
+     "are",
+     "were",
+     "have",
+     "is"
+    ],
+    "answer": 3,
+    "explain": "Kepala subjek adalah one yang tunggal, sehingga kata kerjanya is. Bridges jamak sesudah of adalah pengecoh yang paling dekat dengan kata kerja."
+   },
+   {
+    "q": "Each of the answers in the key ___ correct.",
+    "options": [
+     "are",
+     "is",
+     "were",
+     "have been"
+    ],
+    "answer": 1,
+    "explain": "Each selalu menunjuk satu per satu sehingga tunggal dan memakai is. Answers jamak sesudah of tidak mengubah kesesuaian kata kerja."
+   },
+   {
+    "q": "Choose the correct noun phrase.",
+    "options": [
+     "a large beautiful old house",
+     "a old large beautiful house",
+     "an old beautiful large house",
+     "a beautiful large old house"
+    ],
+    "answer": 3,
+    "explain": "Urutan kata sifat umumnya pendapat, ukuran, lalu usia, sehingga beautiful large old house yang benar. Large beautiful old menukar pendapat dan ukuran, jadi kurang tepat."
+   },
+   {
+    "q": "Choose the correct noun phrase.",
+    "options": [
+     "a small round plastic bowl",
+     "a round small plastic bowl",
+     "a plastic small round bowl",
+     "a small plastic round bowl"
+    ],
+    "answer": 0,
+    "explain": "Urutan yang baku adalah ukuran, bentuk, lalu bahan: small round plastic bowl. Plastic small round salah karena bahan seharusnya paling dekat dengan kepala bowl."
+   },
+   {
+    "q": "Choose the correct noun phrase.",
+    "options": [
+     "a new expensive Italian car",
+     "an Italian expensive new car",
+     "an expensive new Italian car",
+     "a expensive Italian new car"
+    ],
+    "answer": 2,
+    "explain": "Pendapat expensive mendahului usia new dan asal Italian, sehingga an expensive new Italian car yang tepat. Italian expensive new menaruh asal terlalu jauh dari kepala car."
+   },
+   {
+    "q": "Choose the correct noun phrase.",
+    "options": [
+     "a long lovely black dress",
+     "a black long lovely dress",
+     "a lovely long black dress",
+     "a lovely black long dress"
+    ],
+    "answer": 2,
+    "explain": "Pendapat lovely datang sebelum panjang long dan warna black. Lovely black long salah karena warna seharusnya sesudah ukuran atau panjang."
+   },
+   {
+    "q": "Choose the correct noun phrase.",
+    "options": [
+     "a wooden big old door",
+     "an old wooden big door",
+     "a big wooden old door",
+     "a big old wooden door"
+    ],
+    "answer": 3,
+    "explain": "Urutan ukuran, usia, lalu bahan menghasilkan big old wooden door. Big wooden old salah karena bahan wooden harus paling dekat dengan kepala door."
+   },
+   {
+    "q": "Choose the correct noun phrase.",
+    "options": [
+     "new three red bicycles",
+     "three red new bicycles",
+     "red new three bicycles",
+     "three new red bicycles"
+    ],
+    "answer": 3,
+    "explain": "Angka three membuka frasa, lalu usia new sebelum warna red. Three red new salah karena warna seharusnya lebih dekat ke kepala bicycles daripada usia."
+   },
+   {
+    "q": "Choose the correct noun phrase.",
+    "options": [
+     "my first two attempts",
+     "my two first attempts",
+     "first my two attempts",
+     "two my first attempts"
+    ],
+    "answer": 0,
+    "explain": "Sesudah posesif my, urutan baku adalah bilangan urut first lalu bilangan pokok two. My two first attempts membalik urutan itu sehingga salah."
+   },
+   {
+    "q": "Choose the correct noun phrase.",
+    "options": [
+     "a hot delicious chicken soup",
+     "a delicious hot chicken soup",
+     "a chicken delicious hot soup",
+     "a delicious chicken hot soup"
+    ],
+    "answer": 1,
+    "explain": "Pendapat delicious mendahului suhu hot, dan chicken sebagai penjelas benda paling dekat dengan soup. Hot delicious chicken menukar pendapat dan suhu."
+   },
+   {
+    "q": "Choose the correct noun phrase.",
+    "options": [
+     "a tall young Indonesian teacher",
+     "a young tall Indonesian teacher",
+     "an Indonesian tall young teacher",
+     "a tall Indonesian young teacher"
+    ],
+    "answer": 0,
+    "explain": "Ukuran tall mendahului usia young dan asal Indonesian sebelum kepala teacher. Tall Indonesian young salah karena asal seharusnya sesudah usia."
+   },
+   {
+    "q": "Choose the correct noun phrase.",
+    "options": [
+     "a small useful electronic device",
+     "an electronic useful small device",
+     "a useful small electronic device",
+     "a useful electronic small device"
+    ],
+    "answer": 2,
+    "explain": "Pendapat useful datang sebelum ukuran small, sedangkan electronic sebagai jenis paling dekat dengan device. Useful electronic small salah karena jenis seharusnya menempel pada kepala."
+   },
+   {
+    "q": "The girl ___ a blue bag is my sister.",
+    "options": [
+     "carrying",
+     "carry",
+     "carries",
+     "carried"
+    ],
+    "answer": 0,
+    "explain": "Carrying adalah penjelas partisip sesudah kepala girl, setara dengan who is carrying. Carries akan menjadi kata kerja utama kedua sehingga kalimatnya rusak."
+   },
+   {
+    "q": "The letter ___ yesterday arrived this morning.",
+    "options": [
+     "sent",
+     "sending",
+     "send",
+     "sends"
+    ],
+    "answer": 0,
+    "explain": "Sent adalah partisip pasif penjelas letter, setara dengan which was sent yesterday. Sending bermakna aktif sehingga surat seolah mengirim sesuatu."
+   },
+   {
+    "q": "The city ___ I grew up is near the coast.",
+    "options": [
+     "which",
+     "where",
+     "whom",
+     "whose"
+    ],
+    "answer": 1,
+    "explain": "Where dipakai karena klausa relatif menjelaskan tempat, yaitu city sebagai lokasi tumbuh. Which saja tidak bisa berfungsi sebagai keterangan tempat di sini."
+   },
+   {
+    "q": "The book ___ cover is torn belongs to the library.",
+    "options": [
+     "who",
+     "whose",
+     "whom",
+     "where"
+    ],
+    "answer": 1,
+    "explain": "Whose menunjukkan kepemilikan, yaitu cover milik book tersebut. Who hanya untuk orang dan tidak menunjukkan milik."
+   },
+   {
+    "q": "The reason ___ she left early was not explained.",
+    "options": [
+     "when",
+     "why",
+     "where",
+     "whom"
+    ],
+    "answer": 1,
+    "explain": "Why cocok sesudah reason karena klausa itu menjelaskan alasan. When dan where menunjuk waktu atau tempat, bukan alasan."
+   },
+   {
+    "q": "She finally got a chance ___ abroad.",
+    "options": [
+     "to study",
+     "study",
+     "studies",
+     "studied"
+    ],
+    "answer": 0,
+    "explain": "Sesudah kepala chance, penjelas infinitif to study menjelaskan kesempatan untuk apa. Study tanpa to tidak bisa menjadi penjelas infinitif di posisi ini."
+   },
+   {
+    "q": "I cannot find the key ___ the front door.",
+    "options": [
+     "of",
+     "to",
+     "for to",
+     "at of"
+    ],
+    "answer": 1,
+    "explain": "Pasangan baku dalam frasa ini adalah the key to the front door. Of tidak dipakai untuk kunci yang membuka pintu tertentu."
+   },
+   {
+    "q": "Students interested ___ science joined the club.",
+    "options": [
+     "on",
+     "in",
+     "at",
+     "for to"
+    ],
+    "answer": 1,
+    "explain": "Kata sifat interested berpasangan dengan in, dan frasa interested in science menjelaskan students. On dan at bukan pasangan yang baku untuk interested."
+   },
+   {
+    "q": "The damage ___ the building was caused by fire.",
+    "options": [
+     "of to",
+     "at",
+     "on of",
+     "to"
+    ],
+    "answer": 3,
+    "explain": "Damage berpasangan dengan to untuk menunjukkan benda yang rusak, yaitu the building. At tidak membentuk frasa penjelas yang benar di sini."
+   },
+   {
+    "q": "The report written ___ the committee was published today.",
+    "options": [
+     "from of",
+     "with to",
+     "at",
+     "by"
+    ],
+    "answer": 3,
+    "explain": "By menunjukkan pelaku dalam penjelas pasif written by the committee. From of dan with to bukan frasa preposisi yang benar."
+   },
+   {
+    "q": "Please give me ___ honest answer.",
+    "options": [
+     "a",
+     "many",
+     "an",
+     "several"
+    ],
+    "answer": 2,
+    "explain": "Honest diawali bunyi vokal karena h tidak dibunyikan, sehingga artikelnya an. A dipakai sebelum bunyi konsonan, jadi tidak cocok di sini."
+   },
+   {
+    "q": "She is ___ university student.",
+    "options": [
+     "a",
+     "an",
+     "many",
+     "several"
+    ],
+    "answer": 0,
+    "explain": "University diawali bunyi yu yang bersifat konsonan, sehingga artikelnya a. An hanya dipakai sebelum bunyi vokal."
+   },
+   {
+    "q": "___ water in this bottle is clean.",
+    "options": [
+     "A",
+     "The",
+     "An",
+     "Many"
+    ],
+    "answer": 1,
+    "explain": "The dipakai karena airnya spesifik, yaitu yang ada di botol ini. A dan an tidak cocok untuk water yang tidak terhitung dalam konteks spesifik ini."
+   },
+   {
+    "q": "I need ___ advice before I decide.",
+    "options": [
+     "a",
+     "some",
+     "an",
+     "many"
+    ],
+    "answer": 1,
+    "explain": "Advice tidak terhitung, sehingga some advice yang benar untuk jumlah yang tidak ditentukan. Many hanya untuk benda terhitung jamak."
+   },
+   {
+    "q": "There are only ___ chairs in the room, so some students must stand.",
+    "options": [
+     "a few",
+     "few",
+     "little",
+     "much"
+    ],
+    "answer": 1,
+    "explain": "Few menekankan jumlah yang sangat sedikit dan tidak cukup, sesuai akibatnya. A few bermakna ada beberapa dan bernada cukup, jadi bertentangan dengan konteks."
+   },
+   {
+    "q": "He has ___ money left, not enough for the ticket.",
+    "options": [
+     "little",
+     "a little",
+     "few",
+     "many"
+    ],
+    "answer": 0,
+    "explain": "Little menunjukkan uang yang sangat sedikit dan tidak cukup. A little bernada masih ada sedikit yang cukup, sehingga tidak sesuai konteks."
+   },
+   {
+    "q": "How ___ information do you need for the report?",
+    "options": [
+     "many",
+     "much",
+     "few",
+     "several"
+    ],
+    "answer": 1,
+    "explain": "Information tidak terhitung, sehingga pertanyaan jumlahnya memakai much. Many dan several hanya untuk benda terhitung jamak."
+   },
+   {
+    "q": "___ student must bring an identity card.",
+    "options": [
+     "Every",
+     "All",
+     "Many",
+     "Several"
+    ],
+    "answer": 0,
+    "explain": "Every diikuti kata benda tunggal student untuk menunjuk tiap siswa. All, many, dan several membutuhkan kata benda jamak."
+   },
+   {
+    "q": "This is ___ best solution we have found.",
+    "options": [
+     "the",
+     "a",
+     "an",
+     "some"
+    ],
+    "answer": 0,
+    "explain": "Bentuk superlatif best hampir selalu didahului the dalam frasa benda. A best solution tidak baku karena yang dimaksud satu yang terbaik."
+   },
+   {
+    "q": "She bought ___ umbrella at the market.",
+    "options": [
+     "a",
+     "many",
+     "an",
+     "several"
+    ],
+    "answer": 2,
+    "explain": "Umbrella diawali bunyi vokal dan tunggal, sehingga artikelnya an. A dipakai sebelum bunyi konsonan."
+   },
+   {
+    "q": "He joined a ___ race last Sunday.",
+    "options": [
+     "ten-kilometers",
+     "ten-kilometer",
+     "ten kilometer's",
+     "ten kilometers long"
+    ],
+    "answer": 1,
+    "explain": "Penjelas majemuk sebelum kepala race memakai bentuk tunggal dan tanda hubung: ten-kilometer. Ten-kilometers salah karena satuan dalam penjelas majemuk tidak dijamakkan."
+   },
+   {
+    "q": "Choose the correct noun phrase.",
+    "options": [
+     "a schools buses driver",
+     "a school bus driver",
+     "a school's buses drivers",
+     "a bus school driver"
+    ],
+    "answer": 1,
+    "explain": "School dan bus adalah penjelas benda sebelum kepala driver dan tetap bentuk dasar. Schools buses driver salah karena penjelas benda umumnya tidak dijamakkan."
+   },
+   {
+    "q": "In 'a history teacher', 'history' functions as ___.",
+    "options": [
+     "a noun modifier",
+     "a verb",
+     "a determiner",
+     "an adverb"
+    ],
+    "answer": 0,
+    "explain": "History adalah kata benda yang menjelaskan jenis teacher, sehingga berfungsi sebagai noun modifier. Ia bukan determiner karena tidak membuka frasa seperti a."
+   },
+   {
+    "q": "The ___ toys are scattered on the floor.",
+    "options": [
+     "childrens",
+     "childrens'",
+     "children",
+     "children's"
+    ],
+    "answer": 3,
+    "explain": "Bentuk posesif jamak dari children adalah children's dengan apostrof sebelum s. Childrens bukan bentuk yang benar."
+   },
+   {
+    "q": "Choose the correct noun phrase.",
+    "options": [
+     "a two-hours meeting",
+     "a two hour's meeting",
+     "a two-hour meeting",
+     "a meeting two-hours"
+    ],
+    "answer": 2,
+    "explain": "Penjelas majemuk two-hour memakai hour tunggal dan diletakkan sebelum kepala meeting. Two-hours salah karena satuan dalam penjelas majemuk tidak dijamakkan."
+   },
+   {
+    "q": "In 'a coffee cup', 'coffee' mainly shows ___.",
+    "options": [
+     "the owner of the cup",
+     "the type of cup",
+     "the number of cups",
+     "the location of the cup"
+    ],
+    "answer": 1,
+    "explain": "Coffee adalah penjelas benda yang menunjukkan jenis cup, bukan pemiliknya. Kepemilikan akan ditandai posesif seperti cup's owner."
+   },
+   {
+    "q": "Choose the correct noun phrase.",
+    "options": [
+     "a womens' clothing store",
+     "a women's clothing store",
+     "a women clothing's store",
+     "a womens clothing store"
+    ],
+    "answer": 1,
+    "explain": "Posesif jamak women adalah women's karena women sudah jamak tidak beraturan. Womens' salah karena menambahkan s jamak kedua."
+   },
+   {
+    "q": "The ___ decision, made by the only committee, surprised us.",
+    "options": [
+     "committee's",
+     "committees",
+     "committees'",
+     "committee are"
+    ],
+    "answer": 0,
+    "explain": "Satu committee memiliki decision itu, sehingga posesif tunggalnya committee's. Committees' menunjukkan lebih dari satu komite, bertentangan dengan konteks."
+   },
+   {
+    "q": "They have a ___ baby.",
+    "options": [
+     "six-months-old",
+     "six month olds",
+     "six-month-old",
+     "six-months old's"
+    ],
+    "answer": 2,
+    "explain": "Penjelas usia sebelum kepala baby memakai bentuk tunggal bertanda hubung: six-month-old. Six-months-old salah karena month dalam penjelas majemuk tidak dijamakkan."
+   },
+   {
+    "q": "In 'a student loan program', the head noun is ___.",
+    "options": [
+     "student",
+     "loan",
+     "program",
+     "a"
+    ],
+    "answer": 2,
+    "explain": "Program adalah kepala frasa, sedangkan student dan loan adalah penjelas benda bertumpuk sebelum kepala. Loan memang kata benda, tetapi ia hanya menjelaskan jenis program."
+   },
+   {
+    "q": "Which sentence has a noun phrase as object?",
+    "options": [
+     "The heavy wooden door opened slowly.",
+     "Opening doors is tiring.",
+     "She opened the heavy wooden door slowly.",
+     "Because the door was heavy"
+    ],
+    "answer": 2,
+    "explain": "The heavy wooden door adalah objek dari opened karena menerima tindakan membuka. Pada kalimat kedua frasa yang sama menjadi subjek, bukan objek."
+   },
+   {
+    "q": "Which sentence has a noun phrase as subject?",
+    "options": [
+     "The passengers welcomed the arrival of the train.",
+     "Arrive early at the station.",
+     "Because the train arrived",
+     "The arrival of the train surprised the passengers."
+    ],
+    "answer": 3,
+    "explain": "The arrival of the train adalah subjek yang melakukan surprised. Pada kalimat kedua frasa itu menjadi objek dari welcomed."
+   },
+   {
+    "q": "She sat beside ___.",
+    "options": [
+     "he tall in a hat",
+     "tall man is there",
+     "the tall man in a hat",
+     "because the man"
+    ],
+    "answer": 2,
+    "explain": "Sesudah preposisi beside dibutuhkan frasa benda sebagai objek preposisi, yaitu the tall man in a hat. Tall man is there adalah klausa, bukan frasa benda."
+   },
+   {
+    "q": "In 'My neighbor, a retired teacher, grows vegetables', the appositive is ___.",
+    "options": [
+     "a retired teacher",
+     "my neighbor",
+     "grows vegetables",
+     "vegetables"
+    ],
+    "answer": 0,
+    "explain": "A retired teacher adalah apositif yang menjelaskan ulang my neighbor. Grows vegetables adalah predikat dan objek, bukan apositif."
+   },
+   {
+    "q": "Which group can be the subject of a sentence?",
+    "options": [
+     "Swim in cold water",
+     "Because swimming is cold",
+     "Swimming in cold water",
+     "In cold water quickly"
+    ],
+    "answer": 2,
+    "explain": "Swimming in cold water adalah frasa gerund yang bisa menjadi subjek, misalnya Swimming in cold water is refreshing. Swim in cold water adalah perintah, bukan subjek."
+   },
+   {
+    "q": "In 'He became a successful doctor', 'a successful doctor' functions as ___.",
+    "options": [
+     "a subject complement",
+     "an object",
+     "an adverb",
+     "a verb"
+    ],
+    "answer": 0,
+    "explain": "Sesudah kata kerja penghubung became, frasa a successful doctor melengkapi subjek he. Ia bukan objek karena became tidak menerima objek tindakan."
+   },
+   {
+    "q": "They elected her ___ of the club.",
+    "options": [
+     "presidents are",
+     "president",
+     "presidentially",
+     "preside"
+    ],
+    "answer": 1,
+    "explain": "President adalah pelengkap objek yang menjelaskan jabatan her sesudah elected. Preside adalah kata kerja sehingga tidak bisa mengisi posisi frasa benda itu."
+   },
+   {
+    "q": "Which phrase can correctly follow 'for'?",
+    "options": [
+     "for children are in the park",
+     "for because the children",
+     "for the children in the park",
+     "for play in the park yesterday"
+    ],
+    "answer": 2,
+    "explain": "For membutuhkan objek berupa frasa benda, yaitu the children in the park. Children are in the park adalah klausa lengkap, bukan objek preposisi."
+   },
+   {
+    "q": "Choose the noun phrase.",
+    "options": [
+     "the bridge was suddenly destroyed",
+     "destroy the bridge suddenly",
+     "the sudden destruction of the bridge",
+     "because the bridge fell"
+    ],
+    "answer": 2,
+    "explain": "The sudden destruction of the bridge adalah frasa benda tanpa kata kerja lengkap, dengan kepala destruction. The bridge was suddenly destroyed adalah klausa karena ada subjek dan predikat."
+   },
+   {
+    "q": "Which group is a clause, not a noun phrase?",
+    "options": [
+     "the bridge collapsed suddenly",
+     "the sudden collapse of the bridge",
+     "the old bridge over the river",
+     "a bridge of steel"
+    ],
+    "answer": 0,
+    "explain": "The bridge collapsed suddenly punya subjek bridge dan kata kerja collapsed, sehingga itu klausa. The sudden collapse of the bridge hanya frasa benda tanpa kata kerja lengkap."
+   },
+   {
+    "q": "Choose the correct sentence.",
+    "options": [
+     "The results of the experiment conducted last year was published in a journal.",
+     "The results of the experiment conducted last year were published in a journal.",
+     "The result of the experiments conducted last year were published in a journal.",
+     "Results the of experiment conducted last year were published in a journal."
+    ],
+    "answer": 1,
+    "explain": "Kepala subjek results jamak sehingga kata kerjanya were published, dan conducted last year adalah penjelas partisip. Was salah karena mengikuti experiment yang bukan kepala."
+   },
+   {
+    "q": "Choose the correct noun phrase.",
+    "options": [
+     "a large numbers of students from rural areas",
+     "large a number students from rural areas",
+     "a number large of student from rural areas",
+     "a large number of students from rural areas"
+    ],
+    "answer": 3,
+    "explain": "Pola bakunya a large number of diikuti kata benda jamak students. A large numbers salah karena number dalam pola ini berbentuk tunggal."
+   },
+   {
+    "q": "In 'The increase in the number of cars on the road has caused traffic problems', the head of the subject phrase is ___.",
+    "options": [
+     "number",
+     "cars",
+     "road",
+     "increase"
+    ],
+    "answer": 3,
+    "explain": "Kepala frasa subjek adalah increase yang tunggal, sesuai kata kerja has caused. Number dan cars berada di dalam penjelas sesudahnya sehingga bukan kepala."
+   },
+   {
+    "q": "Choose the correct sentence.",
+    "options": [
+     "A list of required documents are attached to the email.",
+     "A lists of required document is attached to the email.",
+     "A list of required documents is attached to the email.",
+     "List a of required documents is attached to the email."
+    ],
+    "answer": 2,
+    "explain": "Kepala subjek list tunggal sehingga kata kerjanya is attached. Are salah karena mengikuti documents yang hanya penjelas sesudah of."
+   },
+   {
+    "q": "Choose the correct noun phrase.",
+    "options": [
+     "the chapter first of the book that we read",
+     "first the chapter of the book that we read",
+     "the first chapters of the book that we reads",
+     "the first chapter of the book that we read"
+    ],
+    "answer": 3,
+    "explain": "Urutan baku adalah the first chapter, lalu penjelas of the book dan klausa that we read. The chapter first salah karena bilangan urut harus sebelum kepala chapter."
+   }
+  ]
+ }
+}

@@ -1,0 +1,716 @@
+{
+ "id": "dasar-listening-kuliah",
+ "lesson": {
+  "comparisons": [
+   {
+    "left": "Ide utama: Tides follow a regular pattern caused mainly by the Moon.",
+    "note": "Ide utama mencakup seluruh kuliah, sedangkan detail hanya satu fakta pendukung di dalamnya.",
+    "right": "Detail: Spring tides occur when the Sun, Moon, and Earth align.",
+    "title": "Ide utama vs detail"
+   },
+   {
+    "left": "Definisi: A neap tide is a tide with a small difference between high and low water.",
+    "note": "Definisi menjelaskan arti istilah secara umum, contoh menunjukkan satu kejadian konkretnya.",
+    "right": "Contoh: Last Tuesday, the harbor recorded a neap tide of only half a meter.",
+    "title": "Contoh vs definisi"
+   },
+   {
+    "left": "Sebab: The Sun and Moon pull in the same direction.",
+    "note": "Sebab terjadi lebih dulu dan menimbulkan akibat; pengecoh sering menukar urutan keduanya.",
+    "right": "Akibat: The combined pull produces an especially high tide.",
+    "title": "Sebab vs akibat"
+   },
+   {
+    "left": "Fakta: The experiment was repeated three times.",
+    "note": "Kata unfortunately tidak mengubah fakta, tetapi menunjukkan penilaian negatif profesor terhadapnya.",
+    "right": "Sikap: Unfortunately, the experiment had to be repeated three times.",
+    "title": "Fakta vs sikap profesor"
+   }
+  ],
+  "intro": "Dalam kuliah akademik, profesor biasanya membuka dengan topik, mengembangkan beberapa gagasan pendukung, memberi contoh, lalu menutup dengan kesimpulan. Tugasmu bukan mengingat semua kata, melainkan mengikuti peta gagasan itu sambil mencatat kata kunci.",
+  "points": [
+   {
+    "body": "Kalimat awal sering mengumumkan topik dan arah kuliah, sedangkan kalimat akhir merangkum kesimpulan. Bila keduanya sejalan, itulah ide utama; detail di tengah hanya mendukungnya.",
+    "example": "Today we will examine why ocean tides rise and fall in a regular pattern.",
+    "h": "Tangkap ide utama dari pembuka dan penutup"
+   },
+   {
+    "body": "Kata seperti first, however, for example, as a result, dan in contrast memberi tahu hubungan antargagasan: urutan, pertentangan, contoh, atau akibat. Catat penanda ini karena soal organisasi menanyakan cara profesor menyusun penjelasan.",
+    "example": "When the pulls combine, however, the result is a much higher tide.",
+    "h": "Ikuti penanda organisasi"
+   },
+   {
+    "body": "Detail adalah fakta pendukung, sedangkan contoh adalah kasus konkret yang membuat gagasan abstrak menjadi jelas. Soal sering menanyakan fungsi contoh, bukan sekadar isinya.",
+    "example": "For instance, a harbor may delay a large ship until the water is deep enough.",
+    "h": "Pisahkan detail dari contoh"
+   },
+   {
+    "body": "Dengarkan kata because, therefore, leads to, dan consequently. Tulis sebab di kiri dan akibat di kanan agar pengecoh yang membalik arah hubungan mudah dikenali.",
+    "example": "Because the Moon is closer, its gravitational pull has the stronger effect.",
+    "h": "Tandai rantai sebab-akibat"
+   },
+   {
+    "body": "Inferensi adalah kesimpulan yang didukung bukti audio meski tidak diucapkan persis. Sikap profesor terlihat dari pilihan kata seperti surprisingly, unfortunately, atau clearly, serta penekanan dan pengulangan.",
+    "example": "Surprisingly, the smaller object can matter more than the larger one.",
+    "h": "Inferensi dan sikap profesor"
+   }
+  ],
+  "tips": [
+   "Buat catatan berbentuk peta: ide utama di atas, cabang detail dan contoh di bawahnya, jangan menulis kalimat lengkap.",
+   "Bila melewatkan satu detail, jangan berhenti; penanda organisasi berikutnya akan membantumu kembali mengikuti kuliah.",
+   "Untuk soal inferensi, pilih opsi yang paling didukung bukti audio, bukan opsi yang benar secara umum tetapi tidak dibahas."
+  ]
+ },
+ "minutes": 20,
+ "section": "Listening Dasar",
+ "subtitle": "Menangkap ide utama, organisasi, detail, sebab-akibat, dan inferensi dalam kuliah profesor",
+ "test": {
+  "audios": [
+   {
+    "title": "Why Ocean Tides Rise and Fall",
+    "transcript": "Good morning. Today we will examine why ocean tides rise and fall in a regular pattern. The main cause is the Moon's gravity pulling on Earth's water. As Earth rotates, coastal areas move through regions where water bulges toward the Moon and also on the opposite side of the planet. This explains why many places experience two high tides each day. The Sun also affects tides, although its effect is weaker because it is much farther away. When the Sun, Moon, and Earth align, their pulls combine and produce especially high spring tides. When they form a right angle, the pulls partly cancel, creating smaller neap tides. Local coastline shape and ocean depth then modify the timing and height that people actually observe. Understanding this pattern helps harbors plan safe arrival times for large ships."
+   },
+   {
+    "title": "How Sleep Strengthens Memory",
+    "transcript": "Let us turn to the relationship between sleep and memory. During the day, the brain collects new information, but those memories are fragile at first. While we sleep, especially during deep sleep, the brain reactivates patterns formed earlier and gradually transfers them into long-term storage. In one experiment, students who slept after studying a list of words remembered more the next morning than students who stayed awake. Interestingly, a short nap helped, although a full night of sleep produced the strongest improvement. Sleep also seems to protect memories from interference by new information. So studying all night may feel productive, but it removes the very process that makes learning last. A regular sleep schedule is therefore part of effective study, not a reward after it."
+   },
+   {
+    "title": "Roman Aqueducts and Gravity",
+    "transcript": "Today we will look at how Roman engineers moved water across long distances without pumps. Their aqueducts relied almost entirely on gravity. Water flowed through channels that sloped downward very gently, sometimes dropping only a few centimeters over each kilometer. If the slope was too steep, the water moved too fast and damaged the channel. If it was too flat, the water slowed and sediment collected. Engineers therefore surveyed the land carefully before building. Where a valley blocked the route, they built arched bridges to keep the channel at the right height. Where a hill stood in the way, they dug tunnels. The system was not perfect, and channels needed regular cleaning, but some aqueducts supplied cities reliably for centuries."
+   },
+   {
+    "title": "Why Rainforests Hold So Much Life",
+    "transcript": "Rainforests cover only a small part of Earth's land, yet they contain an enormous share of its species. Several conditions work together to create this diversity. Warm temperatures and heavy rainfall allow plants to grow throughout the year, producing food in every season. The forest itself is layered, from tall canopy trees down to shaded plants near the ground, and each layer offers different light, shelter, and food. Because resources are divided in so many ways, species can specialize instead of competing directly for exactly the same niche. Over long periods, this specialization encourages new species to evolve. Unfortunately, when forest is cleared, those specialized species often cannot survive elsewhere, so diversity can disappear much faster than it formed."
+   },
+   {
+    "title": "Reading Starlight with a Spectrum",
+    "transcript": "Astronomers cannot travel to most stars, so they learn about them by analyzing their light. When starlight passes through an instrument called a spectroscope, it spreads into a band of colors crossed by dark lines. Each chemical element absorbs light at specific wavelengths, producing a pattern of lines that works like a fingerprint. By comparing that pattern with laboratory samples, scientists can identify elements in a star they will never touch. The lines also shift position if the star is moving toward or away from Earth, which lets astronomers measure its motion. Remarkably, a single beam of light can therefore reveal composition, temperature, and movement. This is why telescopes are often described as time machines as well as cameras."
+   },
+   {
+    "title": "How Children Learn Language",
+    "transcript": "Children learn language far faster than adults usually do, and researchers believe interaction is a central reason. Babies first pay attention to the rhythm and sounds of speech around them. Gradually, they connect words with objects and actions, especially when caregivers point, repeat, and respond to the child's own sounds. This back-and-forth exchange matters more than simply hearing recordings, because the adult adjusts to what the child is noticing. Children also make systematic mistakes, such as saying goed instead of went. Far from being careless, those errors show that the child has learned a general rule and is applying it too widely. With more experience, exceptions are sorted out. Language growth is therefore active construction, not passive copying."
+   },
+   {
+    "title": "Ocean Currents and Climate",
+    "transcript": "Ocean currents act like a giant delivery system for heat. Warm water flows from the equator toward the poles, while cold water returns along other routes. Because water stores heat well, these currents moderate coastal climates. For example, a warm current helps keep some northern ports free of ice in winter even though they lie at high latitudes. Currents also move nutrients that support plankton, and plankton in turn supports fish populations. If a current weakens or shifts, both weather patterns and fisheries can change. Scientists therefore monitor currents carefully, not only for climate forecasts but also for food supplies. The ocean is not a passive background to climate; it is one of its main engines."
+   },
+   {
+    "title": "The Price of a Scarce Resource",
+    "transcript": "Consider what happens when a resource becomes scarce. If demand stays the same while supply falls, buyers compete for a smaller amount, and the price usually rises. That higher price sends two signals at once. Consumers are encouraged to use less or find substitutes, while producers are encouraged to supply more. During a drought, for instance, the price of certain crops may climb, leading families to buy alternatives and farmers in wetter regions to plant more. Prices do not solve every problem, especially when people cannot afford essentials. Still, in a market system, price is information: it summarizes scarcity in a form that millions of people can respond to without central instructions."
+   },
+   {
+    "title": "How Volcanoes Build Islands",
+    "transcript": "Some islands begin far below the ocean surface. Near certain plate boundaries, molten rock rises and erupts on the sea floor. Layer after layer of lava cools and hardens, gradually building an underwater mountain. If eruptions continue long enough, the summit finally breaks through the surface and a new island appears. The process is usually slow, but it is not always gentle; explosive eruptions can reshape the young island in hours. Once land is exposed, wind and waves begin eroding it, while seeds carried by birds or ocean currents start the first plant communities. An island is therefore the result of construction and destruction happening at the same time, with life arriving as soon as conditions allow."
+   },
+   {
+    "title": "Antibiotic Resistance",
+    "transcript": "Antibiotics transformed medicine, but their overuse has created a serious problem. In any large population of bacteria, a few individuals may naturally resist a particular drug. When the antibiotic is used, susceptible bacteria die, while resistant ones survive and multiply. The next generation is therefore harder to treat with the same medicine. This process speeds up when antibiotics are taken for viral illnesses, where they do no good, or when patients stop treatment too early and leave the toughest bacteria alive. Hospitals respond by testing which drug works before prescribing and by isolating infections quickly. The key point is that resistance is evolution in action, driven by selection pressure that human behavior can either increase or reduce."
+   }
+  ],
+  "instructions": "Dengarkan setiap audio kuliah, lalu jawab lima soal tentang audio tersebut. Transkrip hanya tampil sesudah tes selesai, jadi buat catatan kata kunci selama mendengarkan.",
+  "kind": "listening",
+  "questions": [
+   {
+    "answer": 0,
+    "audio": 0,
+    "explain": "Profesor membuka dengan tujuan memeriksa mengapa pasang surut naik dan turun secara teratur, lalu seluruh kuliah menjelaskan penyebabnya. Jadwal pelabuhan hanya disebut sebagai manfaat di akhir, bukan topik utama.",
+    "options": [
+     "Why tides follow a regular pattern",
+     "How harbors schedule large ships",
+     "Why the Moon orbits Earth",
+     "How coastlines are formed"
+    ],
+    "q": "What is the lecture on tides mainly about?"
+   },
+   {
+    "answer": 1,
+    "audio": 0,
+    "explain": "Audio menyebut daerah pesisir bergerak melewati tonjolan air ke arah Bulan dan di sisi berlawanan planet karena rotasi Bumi. Tarikan Matahari justru disebut lebih lemah, bukan dua kali lebih kuat.",
+    "options": [
+     "The Sun pulls water twice as strongly as the Moon",
+     "Coastal areas rotate through two bulges of water",
+     "Ocean depth doubles during the day",
+     "Winds push water toward shore twice daily"
+    ],
+    "q": "Why do many places experience two high tides each day?"
+   },
+   {
+    "answer": 2,
+    "audio": 0,
+    "explain": "Saat ketiganya segaris, tarikan Matahari dan Bulan bergabung sehingga menghasilkan spring tide yang sangat tinggi. Pasang kecil atau neap tide terjadi saat posisinya membentuk sudut siku-siku.",
+    "options": [
+     "Tides almost disappear",
+     "Neap tides become smaller",
+     "Their pulls combine into especially high spring tides",
+     "The Moon's gravity stops affecting the ocean"
+    ],
+    "q": "What happens when the Sun, Moon, and Earth align?"
+   },
+   {
+    "answer": 3,
+    "audio": 0,
+    "explain": "Penjelasan dimulai dari penyebab utama, gravitasi Bulan, lalu menambahkan pengaruh Matahari serta bentuk pantai dan kedalaman laut. Tidak ada perbandingan teori kuno dan modern dalam audio.",
+    "options": [
+     "By comparing ancient and modern tide theories",
+     "By describing one harbor in detail",
+     "By listing exceptions before the main rule",
+     "By starting with the main cause, then adding modifying factors"
+    ],
+    "q": "How does the professor organize the explanation?"
+   },
+   {
+    "answer": 0,
+    "audio": 0,
+    "explain": "Profesor menekankan bentuk pantai dan kedalaman laut mengubah waktu serta ketinggian pasang yang diamati, jadi posisi Bulan saja tidak cukup. Opsi kedua bertentangan langsung dengan penekanan tersebut.",
+    "options": [
+     "Local conditions must be considered, not only the Moon's position",
+     "The Moon's position alone gives an exact prediction",
+     "Spring tides are the only tides worth predicting",
+     "Large ships never need tide information"
+    ],
+    "q": "What can be inferred about predicting tides at a specific harbor?"
+   },
+   {
+    "answer": 1,
+    "audio": 1,
+    "explain": "Ide utamanya adalah tidur, terutama tidur nyenyak, mengaktifkan kembali pola ingatan dan memindahkannya ke penyimpanan jangka panjang. Tidur siang hanya membantu sebagian, sedangkan semalam penuh memberi hasil terkuat.",
+    "options": [
+     "Students should study longer at night",
+     "Sleep helps convert fragile memories into lasting ones",
+     "Naps are better than a full night of sleep",
+     "Word lists are the best study method"
+    ],
+    "q": "What is the main point of the lecture on sleep?"
+   },
+   {
+    "answer": 2,
+    "audio": 1,
+    "explain": "Eksperimen menunjukkan siswa yang tidur sesudah belajar mengingat lebih banyak keesokan paginya dibanding yang tetap terjaga. Audio tidak membandingkan belajar pagi atau mendengar daftar dua kali.",
+    "options": [
+     "Students who stayed awake after studying",
+     "Students who studied in the morning only",
+     "Students who slept after studying",
+     "Students who heard the list twice"
+    ],
+    "q": "According to the experiment mentioned, who remembered more words?"
+   },
+   {
+    "answer": 3,
+    "audio": 1,
+    "explain": "Belajar semalam suntuk disebut sebagai kebiasaan yang terasa produktif tetapi menghilangkan proses tidur yang membuat ingatan bertahan. Jadi fungsinya peringatan, bukan rekomendasi.",
+    "options": [
+     "To recommend it before important exams",
+     "To explain how interference works",
+     "To compare two kinds of word lists",
+     "To warn that it removes the process that makes learning last"
+    ],
+    "q": "Why does the professor mention studying all night?"
+   },
+   {
+    "answer": 0,
+    "audio": 1,
+    "explain": "Selain memperkuat, tidur melindungi ingatan dari gangguan informasi baru. Audio tidak mengatakan tidur menghapus pelajaran atau menggantikan belajar.",
+    "options": [
+     "It protects them from interference by new information",
+     "It erases information learned during the day",
+     "It makes new information unnecessary",
+     "It replaces the need to study"
+    ],
+    "q": "What else does sleep do for memories, besides strengthening them?"
+   },
+   {
+    "answer": 1,
+    "audio": 1,
+    "explain": "Kalimat penutup menyatakan jadwal tidur teratur adalah bagian dari belajar efektif, bukan hadiah sesudahnya. Sikap ini menolak opsi pertama secara eksplisit.",
+    "options": [
+     "It is a reward students earn after studying",
+     "It is an essential part of effective study",
+     "It matters only before exams",
+     "It is less important than study time"
+    ],
+    "q": "What is the professor's attitude toward regular sleep?"
+   },
+   {
+    "answer": 2,
+    "audio": 2,
+    "explain": "Topik utamanya adalah cara insinyur Romawi memindahkan air jarak jauh tanpa pompa, yaitu mengandalkan gravitasi. Jembatan dan terowongan hanya contoh solusi untuk rintangan tertentu.",
+    "options": [
+     "How Romans built arched bridges",
+     "Why Roman cities needed water",
+     "How aqueducts moved water using gravity",
+     "How tunnels were dug in ancient Rome"
+    ],
+    "q": "What is the lecture on aqueducts mainly about?"
+   },
+   {
+    "answer": 3,
+    "audio": 2,
+    "explain": "Kemiringan terlalu curam membuat air mengalir terlalu cepat dan merusak saluran. Endapan justru terkumpul bila kemiringannya terlalu datar.",
+    "options": [
+     "Sediment collected in the channel",
+     "Water stopped flowing completely",
+     "The channel froze in winter",
+     "Water moved too fast and damaged the channel"
+    ],
+    "q": "What happened if an aqueduct's slope was too steep?"
+   },
+   {
+    "answer": 0,
+    "audio": 2,
+    "explain": "Survei diperlukan karena kemiringan harus sangat landai dan tepat, tidak terlalu curam dan tidak terlalu datar. Audio tidak menyebut rute terpendek ke laut sebagai alasannya.",
+    "options": [
+     "To keep the channel's slope within a narrow, workable range",
+     "To find the shortest route to the sea",
+     "To avoid building near cities",
+     "To locate underground water sources"
+    ],
+    "q": "Why did engineers survey the land carefully before building?"
+   },
+   {
+    "answer": 1,
+    "audio": 2,
+    "explain": "Untuk lembah, insinyur membangun jembatan melengkung agar saluran tetap pada ketinggian yang benar. Terowongan dipakai untuk menembus bukit, bukan menyeberangi lembah.",
+    "options": [
+     "They dug a tunnel under it",
+     "They built arched bridges to maintain the channel's height",
+     "They pumped water across it",
+     "They ended the aqueduct at the valley"
+    ],
+    "q": "How did engineers deal with a valley blocking the route?"
+   },
+   {
+    "answer": 2,
+    "audio": 2,
+    "explain": "Profesor mengakui sistemnya tidak sempurna dan butuh pembersihan rutin, tetapi sebagian memasok kota dengan andal selama berabad-abad. Jadi kesimpulannya desain yang cermat membuatnya tahan lama, bukan tanpa perawatan.",
+    "options": [
+     "They worked perfectly without maintenance",
+     "They were abandoned after a few years",
+     "Careful design let them serve cities reliably for a long time",
+     "They depended on pumps powered by rivers"
+    ],
+    "q": "What can be inferred about Roman aqueducts?"
+   },
+   {
+    "answer": 1,
+    "audio": 3,
+    "explain": "Kuliah menjelaskan mengapa hutan hujan yang luasnya kecil menampung bagian sangat besar spesies Bumi. Tanaman teduh dan penamaan spesies tidak dibahas sebagai topik.",
+    "options": [
+     "How rainforest plants survive shade",
+     "Why rainforests contain so many species",
+     "How new species are named",
+     "Why rainfall differs by season"
+    ],
+    "q": "What is the main topic of the lecture?"
+   },
+   {
+    "answer": 3,
+    "audio": 3,
+    "explain": "Lapisan dari tajuk tinggi sampai tanaman teduh di tanah menyediakan cahaya, perlindungan, dan makanan yang berbeda-beda. Perbedaan itu memungkinkan spesialisasi, bukan memaksa semua spesies ke satu ceruk.",
+    "options": [
+     "They block rainfall from reaching the ground",
+     "They force all species into one niche",
+     "They keep temperatures identical everywhere",
+     "Each layer offers different light, shelter, and food"
+    ],
+    "q": "How do the forest layers contribute to diversity?"
+   },
+   {
+    "answer": 0,
+    "audio": 3,
+    "explain": "Karena sumber daya terbagi dalam banyak cara, spesies dapat berspesialisasi dan dalam jangka panjang spesies baru berevolusi. Persaingan langsung justru berkurang karena ceruknya berbeda.",
+    "options": [
+     "New species evolve",
+     "Competition becomes more direct",
+     "Rainfall increases",
+     "Plants stop growing in some seasons"
+    ],
+    "q": "According to the professor, specialization leads to what over long periods?"
+   },
+   {
+    "answer": 1,
+    "audio": 3,
+    "explain": "Spesies yang sangat terspesialisasi sering tidak mampu bertahan di tempat lain setelah hutan ditebang. Karena itu keanekaragaman hilang jauh lebih cepat daripada terbentuknya.",
+    "options": [
+     "Rainfall stops immediately",
+     "Specialized species often cannot survive elsewhere",
+     "New species evolve too slowly to be counted",
+     "Canopy trees grow back too fast"
+    ],
+    "q": "Why can diversity disappear quickly when forest is cleared?"
+   },
+   {
+    "answer": 2,
+    "audio": 3,
+    "explain": "Kata unfortunately dan penekanan bahwa keanekaragaman hilang jauh lebih cepat daripada terbentuk menunjukkan keprihatinan. Sikap itu berlawanan dengan netral atau optimistis.",
+    "options": [
+     "Neutral, because species recover quickly",
+     "Optimistic, because new niches appear",
+     "Concerned, because the loss is fast and hard to reverse",
+     "Uncertain, because effects are unknown"
+    ],
+    "q": "What is the professor's attitude toward forest clearing?"
+   },
+   {
+    "answer": 2,
+    "audio": 4,
+    "explain": "Ide utamanya adalah astronom mempelajari bintang yang tidak bisa dikunjungi dengan menganalisis cahayanya. Pembangunan teleskop dan penyiapan sampel lab tidak menjadi fokus.",
+    "options": [
+     "How telescopes are built",
+     "Why stars change color",
+     "How astronomers learn about stars from their light",
+     "How laboratory samples are prepared"
+    ],
+    "q": "What is the lecture on starlight mainly about?"
+   },
+   {
+    "answer": 0,
+    "audio": 4,
+    "explain": "Setiap unsur menyerap cahaya pada panjang gelombang tertentu sehingga membentuk pola garis seperti sidik jari. Garis itu bukan tanda kerusakan lensa atau awan.",
+    "options": [
+     "Elements absorbing light at specific wavelengths",
+     "Damage to the telescope lens",
+     "Clouds between Earth and the star",
+     "The star's exact age"
+    ],
+    "q": "What do the dark lines in a spectrum indicate?"
+   },
+   {
+    "answer": 1,
+    "audio": 4,
+    "explain": "Pola garis bintang dibandingkan dengan sampel laboratorium untuk mengenali unsurnya tanpa menyentuh bintang itu. Kecerahan saja tidak disebut sebagai cara identifikasi unsur.",
+    "options": [
+     "By collecting material from the star",
+     "By comparing its line pattern with laboratory samples",
+     "By measuring the star's brightness only",
+     "By waiting for the star to move closer"
+    ],
+    "q": "How do astronomers identify elements in a distant star?"
+   },
+   {
+    "answer": 2,
+    "audio": 4,
+    "explain": "Pergeseran posisi garis menunjukkan bintang bergerak mendekati atau menjauhi Bumi sehingga gerakannya dapat diukur. Komposisi diketahui dari pola garisnya, bukan pergeserannya.",
+    "options": [
+     "The star's chemical composition",
+     "The star's temperature",
+     "Whether the star is moving toward or away from Earth",
+     "How many planets the star has"
+    ],
+    "q": "What does a shift in the position of the lines reveal?"
+   },
+   {
+    "answer": 3,
+    "audio": 4,
+    "explain": "Sebutan itu kiasan: seberkas cahaya saja mengungkap komposisi, suhu, dan gerakan bintang yang jauh. Profesor tidak mengklaim teleskop benar-benar bepergian ke masa lalu.",
+    "options": [
+     "They can travel back in time",
+     "They photograph the future",
+     "They repair old instruments",
+     "Their light carries rich information about distant objects"
+    ],
+    "q": "Why does the professor call telescopes time machines as well as cameras?"
+   },
+   {
+    "answer": 0,
+    "audio": 5,
+    "explain": "Kesimpulan kuliah adalah pertumbuhan bahasa merupakan konstruksi aktif, dengan interaksi bolak-balik sebagai alasan utama anak belajar cepat. Rekaman saja justru disebut kurang efektif dibanding interaksi.",
+    "options": [
+     "Children learn language through active interaction",
+     "Recordings are the fastest way to teach babies",
+     "Adults learn grammar better than children",
+     "Children copy speech exactly from birth"
+    ],
+    "q": "What is the main point of the lecture on language learning?"
+   },
+   {
+    "answer": 1,
+    "audio": 5,
+    "explain": "Dalam interaksi, orang dewasa menyesuaikan diri dengan hal yang sedang diperhatikan anak, misalnya menunjuk dan mengulang. Audio tidak menyalahkan volume atau kecepatan rekaman.",
+    "options": [
+     "Recordings are always too quiet",
+     "The adult adjusts to what the child is noticing",
+     "Children ignore all recorded voices",
+     "Adults speak more slowly than recordings"
+    ],
+    "q": "Why is interaction better than simply hearing recordings?"
+   },
+   {
+    "answer": 2,
+    "audio": 5,
+    "explain": "Kesalahan sistematis itu menunjukkan anak sudah mempelajari aturan umum bentuk lampau dan menerapkannya terlalu luas. Profesor secara eksplisit menolak tafsir bahwa anak ceroboh.",
+    "options": [
+     "The child is being careless",
+     "The child has not heard the word went",
+     "The child learned a general rule and applied it too widely",
+     "The child is copying an adult's mistake"
+    ],
+    "q": "What does the example of saying goed instead of went show?"
+   },
+   {
+    "answer": 3,
+    "audio": 5,
+    "explain": "Penjelasan bergerak mengikuti perkembangan: ritme dan bunyi, menghubungkan kata dengan benda, lalu kesalahan aturan. Tidak ada perbandingan antarnegara atau kisah satu anak.",
+    "options": [
+     "It compares languages from different countries",
+     "It lists teaching methods from worst to best",
+     "It tells the story of one child's life",
+     "It follows development from early sounds to rule learning"
+    ],
+    "q": "How is the lecture organized?"
+   },
+   {
+    "answer": 0,
+    "audio": 5,
+    "explain": "Karena kesalahan seperti goed membuktikan anak menguasai aturan umum, kesalahan dapat menjadi bukti belajar. Audio tidak menganjurkan koreksi segera setiap kali.",
+    "options": [
+     "They can be evidence of learning, not failure",
+     "They should always be corrected immediately",
+     "They mean interaction is not working",
+     "They disappear before children learn rules"
+    ],
+    "q": "What can be inferred about children's language mistakes?"
+   },
+   {
+    "answer": 1,
+    "audio": 6,
+    "explain": "Kuliah membahas arus laut sebagai sistem pengiriman panas yang memoderasi iklim pesisir dan memindahkan nutrisi penunjang ikan. Plankton dan pelabuhan hanya bagian pendukung.",
+    "options": [
+     "How plankton reproduce",
+     "How ocean currents influence climate and food supplies",
+     "Why ports freeze in winter",
+     "How scientists forecast storms"
+    ],
+    "q": "What is the lecture on ocean currents mainly about?"
+   },
+   {
+    "answer": 2,
+    "audio": 6,
+    "explain": "Air menyimpan panas dengan baik dan arus memindahkan air hangat dari khatulistiwa ke kutub serta air dingin kembali. Angin dan pantulan cahaya tidak disebut sebagai sebabnya.",
+    "options": [
+     "They stop winds from reaching the coast",
+     "They make ocean water shallower",
+     "Water stores heat well and currents move that heat",
+     "They reflect sunlight away from land"
+    ],
+    "q": "Why do currents moderate coastal climates?"
+   },
+   {
+    "answer": 0,
+    "audio": 6,
+    "explain": "Pelabuhan utara adalah contoh konkret pengaruh arus hangat: tetap bebas es di musim dingin meski lintangnya tinggi. Contoh itu bukan bukti arus tidak pernah berubah.",
+    "options": [
+     "To show a warm current can keep high-latitude ports ice-free",
+     "To explain how ships are built",
+     "To compare two fishing methods",
+     "To prove currents never change"
+    ],
+    "q": "Why does the professor mention northern ports?"
+   },
+   {
+    "answer": 1,
+    "audio": 6,
+    "explain": "Profesor menyatakan pola cuaca dan perikanan sama-sama dapat berubah bila arus melemah atau bergeser. Dampaknya tidak terbatas pada rute pelayaran.",
+    "options": [
+     "Only shipping routes would change",
+     "Weather patterns and fisheries could both change",
+     "Plankton would increase everywhere",
+     "Coastal climates would become identical"
+    ],
+    "q": "What could happen if a current weakens or shifts?"
+   },
+   {
+    "answer": 2,
+    "audio": 6,
+    "explain": "Kalimat penutup menegaskan lautan bukan latar pasif, melainkan salah satu mesin utama iklim. Opsi pertama adalah pandangan yang secara eksplisit ditolak profesor.",
+    "options": [
+     "It is a passive background",
+     "It matters only for fisheries",
+     "It is one of climate's main engines",
+     "It is too complex to monitor"
+    ],
+    "q": "What is the professor's view of the ocean's role in climate?"
+   },
+   {
+    "answer": 3,
+    "audio": 7,
+    "explain": "Gagasan utamanya adalah harga merangkum kelangkaan dan memberi sinyal kepada konsumen serta produsen untuk merespons. Kekeringan hanya contoh, dan penetapan harga oleh pemerintah tidak dianjurkan.",
+    "options": [
+     "Droughts always raise crop prices",
+     "Governments should set all prices",
+     "Consumers ignore price changes",
+     "Price signals scarcity and guides responses"
+    ],
+    "q": "What is the main idea of the lecture?"
+   },
+   {
+    "answer": 0,
+    "audio": 7,
+    "explain": "Pembeli bersaing memperebutkan jumlah yang lebih kecil sehingga harga biasanya naik. Kelangkaan tidak membuat harga turun dalam penjelasan ini.",
+    "options": [
+     "The price rises as buyers compete for less",
+     "The price falls because goods are scarce",
+     "Demand immediately disappears",
+     "Producers stop supplying the good"
+    ],
+    "q": "What usually happens when supply falls but demand stays the same?"
+   },
+   {
+    "answer": 1,
+    "audio": 7,
+    "explain": "Harga tinggi mendorong konsumen mengurangi pemakaian atau mencari pengganti, sekaligus mendorong produsen menambah pasokan. Opsi pertama membalik kedua arah respons tersebut.",
+    "options": [
+     "Consumers buy more and producers supply less",
+     "Consumers use less or substitute, and producers supply more",
+     "Consumers save money and producers close",
+     "Consumers demand imports and producers raise quality"
+    ],
+    "q": "What two responses does a higher price encourage?"
+   },
+   {
+    "answer": 2,
+    "audio": 7,
+    "explain": "Kekeringan adalah contoh konkret: harga tanaman naik, keluarga membeli alternatif, petani di daerah basah menanam lebih banyak. Contoh itu mengilustrasikan sinyal harga, bukan ramalan cuaca.",
+    "options": [
+     "To explain weather forecasting",
+     "To criticize farmers in wet regions",
+     "To give a concrete example of price signals at work",
+     "To argue that crops should be free"
+    ],
+    "q": "Why does the professor mention a drought?"
+   },
+   {
+    "answer": 3,
+    "audio": 7,
+    "explain": "Profesor mengakui harga tidak menyelesaikan semua masalah, terutama bila orang tidak mampu membeli kebutuhan pokok. Namun ia tetap menegaskan harga adalah informasi kelangkaan.",
+    "options": [
+     "Prices change too slowly to notice",
+     "Prices work only during droughts",
+     "Prices cannot signal scarcity",
+     "Prices do not solve problems when people cannot afford essentials"
+    ],
+    "q": "What limitation of prices does the professor acknowledge?"
+   },
+   {
+    "answer": 0,
+    "audio": 8,
+    "explain": "Topik utamanya adalah gunung bawah laut yang terbangun lapis demi lapis oleh lava hingga muncul sebagai pulau. Biji dan erosi dibahas sesudah daratan terbentuk.",
+    "options": [
+     "How underwater eruptions can build islands",
+     "How seeds travel across oceans",
+     "Why waves erode coastlines",
+     "How plate boundaries are measured"
+    ],
+    "q": "What is the lecture on island formation mainly about?"
+   },
+   {
+    "answer": 1,
+    "audio": 8,
+    "explain": "Letusan di dasar laut menghasilkan lava yang mendingin dan mengeras lapis demi lapis hingga gunungnya meninggi. Pasir arus laut bukan mekanisme yang dijelaskan.",
+    "options": [
+     "Sand piles up from ocean currents",
+     "Layers of lava cool and harden after eruptions",
+     "Coral grows on top of ships",
+     "Ice pushes rock upward"
+    ],
+    "q": "How does an underwater mountain grow?"
+   },
+   {
+    "answer": 2,
+    "audio": 8,
+    "explain": "Saat puncak menembus permukaan, pulau baru muncul, lalu angin dan ombak mulai mengikisnya sementara biji tiba. Letusan tidak selalu berhenti dan tumbuhan tidak menutupinya dalam hitungan jam.",
+    "options": [
+     "Eruptions always stop",
+     "The island immediately sinks",
+     "A new island appears and erosion begins",
+     "Plants cover it within hours"
+    ],
+    "q": "What happens once the summit breaks through the surface?"
+   },
+   {
+    "answer": 1,
+    "audio": 8,
+    "explain": "Biji yang dibawa burung atau arus laut memulai komunitas tumbuhan pertama begitu kondisi memungkinkan. Petani tidak disebut dalam proses alami ini.",
+    "options": [
+     "Farmers plant crops on the island",
+     "Seeds arrive by birds or ocean currents",
+     "Lava turns directly into soil with seeds",
+     "Rain creates seeds in the rock"
+    ],
+    "q": "How do the first plant communities start?"
+   },
+   {
+    "answer": 0,
+    "audio": 8,
+    "explain": "Penutup kuliah menyebut pulau adalah hasil pembangunan dan perusakan yang terjadi bersamaan, dengan kehidupan datang segera setelah kondisi memungkinkan. Letusan eksplosif juga membantah kesan prosesnya selalu lembut.",
+    "options": [
+     "Construction and destruction happen at the same time",
+     "Islands form only through gentle processes",
+     "Life arrives before land is exposed",
+     "Erosion matters only after millions of years"
+    ],
+    "q": "What does the professor imply about island formation?"
+   },
+   {
+    "answer": 2,
+    "audio": 9,
+    "explain": "Ide utamanya adalah penggunaan antibiotik berlebihan memberi tekanan seleksi sehingga bakteri resisten bertahan dan berkembang biak. Profesor tidak melarang antibiotik sama sekali.",
+    "options": [
+     "Antibiotics should never be used",
+     "Hospitals cause all antibiotic resistance",
+     "Overuse of antibiotics drives the evolution of resistant bacteria",
+     "Viral illnesses need stronger antibiotics"
+    ],
+    "q": "What is the main point of the lecture on antibiotics?"
+   },
+   {
+    "answer": 1,
+    "audio": 9,
+    "explain": "Bakteri yang peka mati oleh obat, sedangkan yang resisten bertahan dan memperbanyak diri sehingga generasi berikutnya lebih sulit diobati. Ini seleksi alam, bukan bakteri belajar menghindari rumah sakit.",
+    "options": [
+     "The drug becomes weaker in storage",
+     "Resistant bacteria survive and multiply after susceptible ones die",
+     "Bacteria learn to avoid hospitals",
+     "Patients develop immunity to the drug"
+    ],
+    "q": "Why does the next generation of bacteria become harder to treat?"
+   },
+   {
+    "answer": 2,
+    "audio": 9,
+    "explain": "Memakai antibiotik untuk penyakit virus tidak bermanfaat dan mempercepat resistensi, sama seperti berhenti berobat terlalu dini. Pengujian obat dan isolasi justru respons rumah sakit untuk menekan masalah.",
+    "options": [
+     "Testing which drug works before prescribing",
+     "Isolating infections quickly",
+     "Taking antibiotics for viral illnesses",
+     "Completing the full treatment"
+    ],
+    "q": "Which practice speeds up resistance, according to the professor?"
+   },
+   {
+    "answer": 0,
+    "audio": 9,
+    "explain": "Rumah sakit menguji obat yang efektif sebelum meresepkan dan mengisolasi infeksi dengan cepat. Memberi obat terkuat ke semua orang berlawanan dengan kehati-hatian itu.",
+    "options": [
+     "They test which drug works and isolate infections quickly",
+     "They prescribe the strongest drug to everyone",
+     "They stop treating bacterial infections",
+     "They ask patients to stop treatment early"
+    ],
+    "q": "How do hospitals respond to resistance?"
+   },
+   {
+    "answer": 1,
+    "audio": 9,
+    "explain": "Kesimpulannya menyebut resistensi adalah evolusi yang digerakkan tekanan seleksi yang dapat ditambah atau dikurangi perilaku manusia. Jadi resistensi bukan hal yang sepenuhnya tak terhindarkan.",
+    "options": [
+     "Resistance is unavoidable no matter what people do",
+     "Human behavior can increase or reduce selection pressure",
+     "Evolution stops inside hospitals",
+     "Resistant bacteria appear only in viruses"
+    ],
+    "q": "What can be inferred from the professor's conclusion?"
+   }
+  ]
+ },
+ "title": "Listening: Kuliah Akademik"
+}

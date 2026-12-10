@@ -1,0 +1,1724 @@
+{
+  "id": "dasar-articles",
+  "section": "Grammar Dasar",
+  "title": "Articles (a, an, the)",
+  "subtitle": "Memilih a, an, the, atau tanpa article",
+  "minutes": 20,
+  "lesson": {
+    "intro": "Article kecil tapi menentukan ketepatan kalimat akademik. Kuncinya: benda itu umum atau sudah tertentu.",
+    "points": [
+      {
+        "h": "a dan an untuk umum tunggal",
+        "body": "Pakai a sebelum bunyi konsonan, an sebelum bunyi vokal. Penentunya bunyi, bukan huruf.",
+        "example": "a university, an hour = sebuah universitas, satu jam"
+      },
+      {
+        "h": "the untuk yang tertentu",
+        "body": "Pakai the bila pembaca tahu benda mana: sudah disebut, satu-satunya, atau jelas dari konteks.",
+        "example": "The results were clear. = Hasilnya jelas."
+      },
+      {
+        "h": "Tanpa article",
+        "body": "Jamak umum, abstrak umum, nama bahasa, kota, dan gunung tunggal biasanya tanpa article.",
+        "example": "Students need sleep. = Siswa butuh tidur."
+      },
+      {
+        "h": "Superlative dan ordinal",
+        "body": "Superlative, ordinal, dan same memakai the.",
+        "example": "the best method, the first chapter = metode terbaik, bab pertama"
+      },
+      {
+        "h": "Nama khas",
+        "body": "Sungai, samudra, dan negara jamak memakai the.",
+        "example": "the Nile, the Pacific Ocean, the United States"
+      }
+    ],
+    "tips": [
+      "Tanya: umum atau tertentu?",
+      "Dengarkan bunyi awal untuk a/an.",
+      "Jamak dan abstrak umum biasanya tanpa article."
+    ],
+    "comparisons": [
+      {
+        "title": "a/an vs the",
+        "left": "a book = sebuah buku (umum, baru disebut)",
+        "right": "the book = buku itu (tertentu, sudah jelas)",
+        "note": "Pakai a/an saat benda belum tertentu; the saat pembaca tahu benda mana. Tertukar membuat benda umum terdengar sudah dikenal, atau sebaliknya."
+      },
+      {
+        "title": "a vs an",
+        "left": "a university = bunyi yu",
+        "right": "an hour = bunyi vokal, h senyap",
+        "note": "Penentunya bunyi awal, bukan huruf. University dan European memakai a; hour, honest, MBA memakai an."
+      },
+      {
+        "title": "the vs tanpa article",
+        "left": "the students in this class = siswa tertentu",
+        "right": "students in general = siswa secara umum",
+        "note": "The mempersempit ke kelompok tertentu; tanpa article membuat pernyataan umum. Tertukar mengubah cakupan makna."
+      },
+      {
+        "title": "Superlative vs biasa",
+        "left": "the best method = metode terbaik",
+        "right": "a good method = metode yang baik",
+        "note": "Superlative dan ordinal wajib the karena hanya ada satu yang paling atau yang pertama."
+      }
+    ]
+  },
+  "test": {
+    "kind": "mcq",
+    "instructions": "Pilih jawaban yang paling tepat. Soal tersusun dalam paket 10 soal bertingkat dari mudah ke sulit; kunci dan penjelasan tampil sesudah menjawab.",
+    "questions": [
+      {
+        "q": "He is ___ honest student.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "no article"
+        ],
+        "answer": 1,
+        "explain": "Honest student berbunyi vokal di awal, jadi an. Bedanya, a/an menandai benda umum tunggal, the menandai benda tertentu yang sudah jelas, dan tanpa article untuk jamak atau abstrak umum; pengecoh terdekat salah karena mengubah tingkat kepastian bendanya."
+      },
+      {
+        "q": "He is ___ engineer.",
+        "options": [
+          "a",
+          "the",
+          "an",
+          "no article"
+        ],
+        "answer": 2,
+        "explain": "Engineer berbunyi vokal di awal, jadi an. Bedanya, a/an menandai benda umum tunggal, the menandai benda tertentu yang sudah jelas, dan tanpa article untuk jamak atau abstrak umum; pengecoh terdekat salah karena mengubah tingkat kepastian bendanya."
+      },
+      {
+        "q": "He is ___ elephant.",
+        "options": [
+          "an",
+          "a",
+          "the",
+          "no article"
+        ],
+        "answer": 0,
+        "explain": "Elephant berbunyi vokal di awal, jadi an. Bedanya, a/an menandai benda umum tunggal, the menandai benda tertentu yang sudah jelas, dan tanpa article untuk jamak atau abstrak umum; pengecoh terdekat salah karena mengubah tingkat kepastian bendanya."
+      },
+      {
+        "q": "She needs ___ umbrella for the activity.",
+        "options": [
+          "a",
+          "the",
+          "no article",
+          "an"
+        ],
+        "answer": 3,
+        "explain": "Umbrella berbunyi vokal di awal, jadi an. Bedanya, a/an menandai benda umum tunggal, the menandai benda tertentu yang sudah jelas, dan tanpa article untuk jamak atau abstrak umum; pengecoh terdekat salah karena mengubah tingkat kepastian bendanya."
+      },
+      {
+        "q": "She needs ___ apple for the activity.",
+        "options": [
+          "a",
+          "the",
+          "an",
+          "no article"
+        ],
+        "answer": 2,
+        "explain": "Apple berbunyi vokal di awal, jadi an. Bedanya, a/an menandai benda umum tunggal, the menandai benda tertentu yang sudah jelas, dan tanpa article untuk jamak atau abstrak umum; pengecoh terdekat salah karena mengubah tingkat kepastian bendanya."
+      },
+      {
+        "q": "She needs ___ orange for the activity.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "no article"
+        ],
+        "answer": 1,
+        "explain": "Orange berbunyi vokal di awal, jadi an. Bedanya, a/an menandai benda umum tunggal, the menandai benda tertentu yang sudah jelas, dan tanpa article untuk jamak atau abstrak umum; pengecoh terdekat salah karena mengubah tingkat kepastian bendanya."
+      },
+      {
+        "q": "He is ___ island.",
+        "options": [
+          "a",
+          "the",
+          "no article",
+          "an"
+        ],
+        "answer": 3,
+        "explain": "Island berbunyi vokal di awal, jadi an. Bedanya, a/an menandai benda umum tunggal, the menandai benda tertentu yang sudah jelas, dan tanpa article untuk jamak atau abstrak umum; pengecoh terdekat salah karena mengubah tingkat kepastian bendanya."
+      },
+      {
+        "q": "He is ___ artist.",
+        "options": [
+          "an",
+          "a",
+          "the",
+          "no article"
+        ],
+        "answer": 0,
+        "explain": "Artist berbunyi vokal di awal, jadi an. Bedanya, a/an menandai benda umum tunggal, the menandai benda tertentu yang sudah jelas, dan tanpa article untuk jamak atau abstrak umum; pengecoh terdekat salah karena mengubah tingkat kepastian bendanya."
+      },
+      {
+        "q": "She needs ___ egg for the activity.",
+        "options": [
+          "a",
+          "the",
+          "no article",
+          "an"
+        ],
+        "answer": 3,
+        "explain": "Egg berbunyi vokal di awal, jadi an. Bedanya, a/an menandai benda umum tunggal, the menandai benda tertentu yang sudah jelas, dan tanpa article untuk jamak atau abstrak umum; pengecoh terdekat salah karena mengubah tingkat kepastian bendanya."
+      },
+      {
+        "q": "He is ___ hour.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "no article"
+        ],
+        "answer": 1,
+        "explain": "Hour berbunyi vokal di awal, jadi an. Bedanya, a/an menandai benda umum tunggal, the menandai benda tertentu yang sudah jelas, dan tanpa article untuk jamak atau abstrak umum; pengecoh terdekat salah karena mengubah tingkat kepastian bendanya."
+      },
+      {
+        "q": "He works at ___ university.",
+        "options": [
+          "an",
+          "a",
+          "the",
+          "no article"
+        ],
+        "answer": 1,
+        "explain": "University berbunyi konsonan di awal (termasuk bunyi yu/wa), jadi a. Bedanya, a/an menandai benda umum tunggal, the menandai benda tertentu yang sudah jelas, dan tanpa article untuk jamak atau abstrak umum; pengecoh terdekat salah karena mengubah tingkat kepastian bendanya."
+      },
+      {
+        "q": "She bought ___ notebook yesterday.",
+        "options": [
+          "an",
+          "the",
+          "a",
+          "no article"
+        ],
+        "answer": 2,
+        "explain": "Notebook berbunyi konsonan di awal (termasuk bunyi yu/wa), jadi a. Bedanya, a/an menandai benda umum tunggal, the menandai benda tertentu yang sudah jelas, dan tanpa article untuk jamak atau abstrak umum; pengecoh terdekat salah karena mengubah tingkat kepastian bendanya."
+      },
+      {
+        "q": "She bought ___ bag yesterday.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "no article"
+        ],
+        "answer": 0,
+        "explain": "Bag berbunyi konsonan di awal (termasuk bunyi yu/wa), jadi a. Bedanya, a/an menandai benda umum tunggal, the menandai benda tertentu yang sudah jelas, dan tanpa article untuk jamak atau abstrak umum; pengecoh terdekat salah karena mengubah tingkat kepastian bendanya."
+      },
+      {
+        "q": "He works at ___ hotel.",
+        "options": [
+          "an",
+          "the",
+          "no article",
+          "a"
+        ],
+        "answer": 3,
+        "explain": "Hotel berbunyi konsonan di awal (termasuk bunyi yu/wa), jadi a. Bedanya, a/an menandai benda umum tunggal, the menandai benda tertentu yang sudah jelas, dan tanpa article untuk jamak atau abstrak umum; pengecoh terdekat salah karena mengubah tingkat kepastian bendanya."
+      },
+      {
+        "q": "She is ___ European writer.",
+        "options": [
+          "an",
+          "the",
+          "a",
+          "no article"
+        ],
+        "answer": 2,
+        "explain": "European writer berbunyi konsonan di awal (termasuk bunyi yu/wa), jadi a. Bedanya, a/an menandai benda umum tunggal, the menandai benda tertentu yang sudah jelas, dan tanpa article untuk jamak atau abstrak umum; pengecoh terdekat salah karena mengubah tingkat kepastian bendanya."
+      },
+      {
+        "q": "She bought ___ useful tool yesterday.",
+        "options": [
+          "an",
+          "a",
+          "the",
+          "no article"
+        ],
+        "answer": 1,
+        "explain": "Useful tool berbunyi konsonan di awal (termasuk bunyi yu/wa), jadi a. Bedanya, a/an menandai benda umum tunggal, the menandai benda tertentu yang sudah jelas, dan tanpa article untuk jamak atau abstrak umum; pengecoh terdekat salah karena mengubah tingkat kepastian bendanya."
+      },
+      {
+        "q": "She bought ___ book yesterday.",
+        "options": [
+          "an",
+          "the",
+          "no article",
+          "a"
+        ],
+        "answer": 3,
+        "explain": "Book berbunyi konsonan di awal (termasuk bunyi yu/wa), jadi a. Bedanya, a/an menandai benda umum tunggal, the menandai benda tertentu yang sudah jelas, dan tanpa article untuk jamak atau abstrak umum; pengecoh terdekat salah karena mengubah tingkat kepastian bendanya."
+      },
+      {
+        "q": "She is ___ teacher.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "no article"
+        ],
+        "answer": 0,
+        "explain": "Teacher berbunyi konsonan di awal (termasuk bunyi yu/wa), jadi a. Bedanya, a/an menandai benda umum tunggal, the menandai benda tertentu yang sudah jelas, dan tanpa article untuk jamak atau abstrak umum; pengecoh terdekat salah karena mengubah tingkat kepastian bendanya."
+      },
+      {
+        "q": "She is ___ unit.",
+        "options": [
+          "an",
+          "the",
+          "no article",
+          "a"
+        ],
+        "answer": 3,
+        "explain": "Unit berbunyi konsonan di awal (termasuk bunyi yu/wa), jadi a. Bedanya, a/an menandai benda umum tunggal, the menandai benda tertentu yang sudah jelas, dan tanpa article untuk jamak atau abstrak umum; pengecoh terdekat salah karena mengubah tingkat kepastian bendanya."
+      },
+      {
+        "q": "She bought ___ one-way ticket yesterday.",
+        "options": [
+          "an",
+          "a",
+          "the",
+          "no article"
+        ],
+        "answer": 1,
+        "explain": "One-way ticket berbunyi konsonan di awal (termasuk bunyi yu/wa), jadi a. Bedanya, a/an menandai benda umum tunggal, the menandai benda tertentu yang sudah jelas, dan tanpa article untuk jamak atau abstrak umum; pengecoh terdekat salah karena mengubah tingkat kepastian bendanya."
+      },
+      {
+        "q": "___ sun rises in the east.",
+        "options": [
+          "A",
+          "The",
+          "An",
+          "No article"
+        ],
+        "answer": 1,
+        "explain": "Matahari hanya satu, jadi the. Bedanya, a/an menandai benda umum tunggal, the menandai benda tertentu yang sudah jelas, dan tanpa article untuk jamak atau abstrak umum; pengecoh terdekat salah karena mengubah tingkat kepastian bendanya."
+      },
+      {
+        "q": "___ moon is bright tonight.",
+        "options": [
+          "A",
+          "An",
+          "The",
+          "No article"
+        ],
+        "answer": 2,
+        "explain": "Bulan hanya satu, jadi the. Bedanya, a/an menandai benda umum tunggal, the menandai benda tertentu yang sudah jelas, dan tanpa article untuk jamak atau abstrak umum; pengecoh terdekat salah karena mengubah tingkat kepastian bendanya."
+      },
+      {
+        "q": "Please close ___ door behind you.",
+        "options": [
+          "The",
+          "A",
+          "An",
+          "No article"
+        ],
+        "answer": 0,
+        "explain": "Pintu tertentu dari konteks, jadi the. Bedanya, a/an menandai benda umum tunggal, the menandai benda tertentu yang sudah jelas, dan tanpa article untuk jamak atau abstrak umum; pengecoh terdekat salah karena mengubah tingkat kepastian bendanya."
+      },
+      {
+        "q": "This is ___ best solution.",
+        "options": [
+          "A",
+          "An",
+          "No article",
+          "The"
+        ],
+        "answer": 3,
+        "explain": "Superlative memakai the, jadi the. Bedanya, a/an menandai benda umum tunggal, the menandai benda tertentu yang sudah jelas, dan tanpa article untuk jamak atau abstrak umum; pengecoh terdekat salah karena mengubah tingkat kepastian bendanya."
+      },
+      {
+        "q": "Read ___ first chapter tonight.",
+        "options": [
+          "A",
+          "An",
+          "The",
+          "No article"
+        ],
+        "answer": 2,
+        "explain": "Ordinal memakai the, jadi the. Bedanya, a/an menandai benda umum tunggal, the menandai benda tertentu yang sudah jelas, dan tanpa article untuk jamak atau abstrak umum; pengecoh terdekat salah karena mengubah tingkat kepastian bendanya."
+      },
+      {
+        "q": "They crossed ___ Pacific Ocean.",
+        "options": [
+          "A",
+          "The",
+          "An",
+          "No article"
+        ],
+        "answer": 1,
+        "explain": "Nama samudra memakai the, jadi the. Bedanya, a/an menandai benda umum tunggal, the menandai benda tertentu yang sudah jelas, dan tanpa article untuk jamak atau abstrak umum; pengecoh terdekat salah karena mengubah tingkat kepastian bendanya."
+      },
+      {
+        "q": "___ Nile River flows through Egypt.",
+        "options": [
+          "A",
+          "An",
+          "No article",
+          "The"
+        ],
+        "answer": 3,
+        "explain": "Nama sungai memakai the, jadi the. Bedanya, a/an menandai benda umum tunggal, the menandai benda tertentu yang sudah jelas, dan tanpa article untuk jamak atau abstrak umum; pengecoh terdekat salah karena mengubah tingkat kepastian bendanya."
+      },
+      {
+        "q": "She visited ___ United States.",
+        "options": [
+          "The",
+          "A",
+          "An",
+          "No article"
+        ],
+        "answer": 0,
+        "explain": "Negara jamak memakai the, jadi the. Bedanya, a/an menandai benda umum tunggal, the menandai benda tertentu yang sudah jelas, dan tanpa article untuk jamak atau abstrak umum; pengecoh terdekat salah karena mengubah tingkat kepastian bendanya."
+      },
+      {
+        "q": "He plays ___ piano every morning.",
+        "options": [
+          "A",
+          "An",
+          "No article",
+          "The"
+        ],
+        "answer": 3,
+        "explain": "Alat musik memakai the, jadi the. Bedanya, a/an menandai benda umum tunggal, the menandai benda tertentu yang sudah jelas, dan tanpa article untuk jamak atau abstrak umum; pengecoh terdekat salah karena mengubah tingkat kepastian bendanya."
+      },
+      {
+        "q": "We gave ___ same answer.",
+        "options": [
+          "A",
+          "The",
+          "An",
+          "No article"
+        ],
+        "answer": 1,
+        "explain": "Same memakai the, jadi the. Bedanya, a/an menandai benda umum tunggal, the menandai benda tertentu yang sudah jelas, dan tanpa article untuk jamak atau abstrak umum; pengecoh terdekat salah karena mengubah tingkat kepastian bendanya."
+      },
+      {
+        "q": "___ students in general need sleep.",
+        "options": [
+          "The",
+          "No article",
+          "A",
+          "An"
+        ],
+        "answer": 1,
+        "explain": "Jamak umum tanpa article. Bedanya, a/an menandai benda umum tunggal, the menandai benda tertentu yang sudah jelas, dan tanpa article untuk jamak atau abstrak umum; pengecoh terdekat salah karena mengubah tingkat kepastian bendanya."
+      },
+      {
+        "q": "___ honesty is important.",
+        "options": [
+          "The",
+          "A",
+          "No article",
+          "An"
+        ],
+        "answer": 2,
+        "explain": "Abstrak umum tanpa article. Bedanya, a/an menandai benda umum tunggal, the menandai benda tertentu yang sudah jelas, dan tanpa article untuk jamak atau abstrak umum; pengecoh terdekat salah karena mengubah tingkat kepastian bendanya."
+      },
+      {
+        "q": "She speaks ___ English well.",
+        "options": [
+          "No article",
+          "The",
+          "A",
+          "An"
+        ],
+        "answer": 0,
+        "explain": "Nama bahasa tanpa article. Bedanya, a/an menandai benda umum tunggal, the menandai benda tertentu yang sudah jelas, dan tanpa article untuk jamak atau abstrak umum; pengecoh terdekat salah karena mengubah tingkat kepastian bendanya."
+      },
+      {
+        "q": "___ rice is a staple food here.",
+        "options": [
+          "The",
+          "A",
+          "An",
+          "No article"
+        ],
+        "answer": 3,
+        "explain": "Bahan makanan umum tanpa article. Bedanya, a/an menandai benda umum tunggal, the menandai benda tertentu yang sudah jelas, dan tanpa article untuk jamak atau abstrak umum; pengecoh terdekat salah karena mengubah tingkat kepastian bendanya."
+      },
+      {
+        "q": "___ Mount Everest is very high.",
+        "options": [
+          "The",
+          "A",
+          "No article",
+          "An"
+        ],
+        "answer": 2,
+        "explain": "Gunung tunggal tanpa article. Bedanya, a/an menandai benda umum tunggal, the menandai benda tertentu yang sudah jelas, dan tanpa article untuk jamak atau abstrak umum; pengecoh terdekat salah karena mengubah tingkat kepastian bendanya."
+      },
+      {
+        "q": "___ knowledge grows with practice.",
+        "options": [
+          "The",
+          "No article",
+          "A",
+          "An"
+        ],
+        "answer": 1,
+        "explain": "Abstrak umum tanpa article. Bedanya, a/an menandai benda umum tunggal, the menandai benda tertentu yang sudah jelas, dan tanpa article untuk jamak atau abstrak umum; pengecoh terdekat salah karena mengubah tingkat kepastian bendanya."
+      },
+      {
+        "q": "___ children learn by playing.",
+        "options": [
+          "The",
+          "A",
+          "An",
+          "No article"
+        ],
+        "answer": 3,
+        "explain": "Jamak umum tanpa article. Bedanya, a/an menandai benda umum tunggal, the menandai benda tertentu yang sudah jelas, dan tanpa article untuk jamak atau abstrak umum; pengecoh terdekat salah karena mengubah tingkat kepastian bendanya."
+      },
+      {
+        "q": "He lives in ___ Jakarta.",
+        "options": [
+          "No article",
+          "The",
+          "A",
+          "An"
+        ],
+        "answer": 0,
+        "explain": "Nama kota tanpa article. Bedanya, a/an menandai benda umum tunggal, the menandai benda tertentu yang sudah jelas, dan tanpa article untuk jamak atau abstrak umum; pengecoh terdekat salah karena mengubah tingkat kepastian bendanya."
+      },
+      {
+        "q": "___ breakfast is ready at seven.",
+        "options": [
+          "The",
+          "A",
+          "An",
+          "No article"
+        ],
+        "answer": 3,
+        "explain": "Nama waktu makan umum tanpa article. Bedanya, a/an menandai benda umum tunggal, the menandai benda tertentu yang sudah jelas, dan tanpa article untuk jamak atau abstrak umum; pengecoh terdekat salah karena mengubah tingkat kepastian bendanya."
+      },
+      {
+        "q": "___ music can reduce stress.",
+        "options": [
+          "The",
+          "No article",
+          "A",
+          "An"
+        ],
+        "answer": 1,
+        "explain": "Abstrak umum tanpa article. Bedanya, a/an menandai benda umum tunggal, the menandai benda tertentu yang sudah jelas, dan tanpa article untuk jamak atau abstrak umum; pengecoh terdekat salah karena mengubah tingkat kepastian bendanya."
+      },
+      {
+        "q": "I saw a dog. ___ dog was friendly.",
+        "options": [
+          "a",
+          "The",
+          "an",
+          "the"
+        ],
+        "answer": 1,
+        "explain": "Sudah disebut sebelumnya, jadi the. Bedanya, a/an menandai benda umum tunggal, the menandai benda tertentu yang sudah jelas, dan tanpa article untuk jamak atau abstrak umum; pengecoh terdekat salah karena mengubah tingkat kepastian bendanya."
+      },
+      {
+        "q": "She is ___ tallest student in class.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "No article"
+        ],
+        "answer": 2,
+        "explain": "Superlative tallest memakai the. Bedanya, a/an menandai benda umum tunggal, the menandai benda tertentu yang sudah jelas, dan tanpa article untuk jamak atau abstrak umum; pengecoh terdekat salah karena mengubah tingkat kepastian bendanya."
+      },
+      {
+        "q": "He waited for ___ hour and a half.",
+        "options": [
+          "an",
+          "a",
+          "the",
+          "No article"
+        ],
+        "answer": 0,
+        "explain": "Hour berbunyi vokal, jadi an. Bedanya, a/an menandai benda umum tunggal, the menandai benda tertentu yang sudah jelas, dan tanpa article untuk jamak atau abstrak umum; pengecoh terdekat salah karena mengubah tingkat kepastian bendanya."
+      },
+      {
+        "q": "They stayed at ___ hotel; the hotel was quiet.",
+        "options": [
+          "an",
+          "the",
+          "No article",
+          "a"
+        ],
+        "answer": 3,
+        "explain": "Disebut pertama kali, jadi a. Bedanya, a/an menandai benda umum tunggal, the menandai benda tertentu yang sudah jelas, dan tanpa article untuk jamak atau abstrak umum; pengecoh terdekat salah karena mengubah tingkat kepastian bendanya."
+      },
+      {
+        "q": "___ information in this report is useful.",
+        "options": [
+          "a",
+          "an",
+          "The",
+          "the"
+        ],
+        "answer": 2,
+        "explain": "Information tertentu dalam laporan ini, jadi the. Bedanya, a/an menandai benda umum tunggal, the menandai benda tertentu yang sudah jelas, dan tanpa article untuk jamak atau abstrak umum; pengecoh terdekat salah karena mengubah tingkat kepastian bendanya."
+      },
+      {
+        "q": "My sister is ___ doctor at that hospital.",
+        "options": [
+          "an",
+          "a",
+          "the",
+          "No article"
+        ],
+        "answer": 1,
+        "explain": "Profesi umum tunggal, jadi a. Bedanya, a/an menandai benda umum tunggal, the menandai benda tertentu yang sudah jelas, dan tanpa article untuk jamak atau abstrak umum; pengecoh terdekat salah karena mengubah tingkat kepastian bendanya."
+      },
+      {
+        "q": "___ Amazon is a large river.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "The"
+        ],
+        "answer": 3,
+        "explain": "Nama sungai memakai the. Bedanya, a/an menandai benda umum tunggal, the menandai benda tertentu yang sudah jelas, dan tanpa article untuk jamak atau abstrak umum; pengecoh terdekat salah karena mengubah tingkat kepastian bendanya."
+      },
+      {
+        "q": "He has ___ MBA degree.",
+        "options": [
+          "an",
+          "a",
+          "the",
+          "No article"
+        ],
+        "answer": 0,
+        "explain": "MBA dibaca em, berbunyi vokal, jadi an. Bedanya, a/an menandai benda umum tunggal, the menandai benda tertentu yang sudah jelas, dan tanpa article untuk jamak atau abstrak umum; pengecoh terdekat salah karena mengubah tingkat kepastian bendanya."
+      },
+      {
+        "q": "___ life in a village is peaceful.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "No article"
+        ],
+        "answer": 3,
+        "explain": "Life secara umum tanpa article dalam kalimat ini. Bedanya, a/an menandai benda umum tunggal, the menandai benda tertentu yang sudah jelas, dan tanpa article untuk jamak atau abstrak umum; pengecoh terdekat salah karena mengubah tingkat kepastian bendanya."
+      },
+      {
+        "q": "It was ___ unique experience.",
+        "options": [
+          "an",
+          "a",
+          "the",
+          "No article"
+        ],
+        "answer": 1,
+        "explain": "Unique berbunyi yu, jadi a. Bedanya, a/an menandai benda umum tunggal, the menandai benda tertentu yang sudah jelas, dan tanpa article untuk jamak atau abstrak umum; pengecoh terdekat salah karena mengubah tingkat kepastian bendanya."
+      },
+      {
+        "q": "She is ___ honest person.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "no article"
+        ],
+        "answer": 1,
+        "explain": "An dipakai sebelum bunyi vokal, dan honest dibaca tanpa h sehingga bunyi awalnya vokal. A dipakai sebelum bunyi konsonan, jadi penentunya bunyi, bukan huruf."
+      },
+      {
+        "q": "He waited for ___ hour.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "no article"
+        ],
+        "answer": 1,
+        "explain": "Hour dibaca aur, bunyi awal vokal, jadi an hour. The hanya bila jam tertentu yang sudah jelas, bukan satu jam berapa saja."
+      },
+      {
+        "q": "She studies at ___ university in Bandung.",
+        "options": [
+          "an",
+          "a",
+          "the",
+          "no article"
+        ],
+        "answer": 1,
+        "explain": "University dibaca yu-niversity, bunyi awalnya konsonan y, jadi a university. An akan salah meski huruf pertamanya u."
+      },
+      {
+        "q": "It was ___ unique opportunity.",
+        "options": [
+          "an",
+          "a",
+          "the",
+          "no article"
+        ],
+        "answer": 1,
+        "explain": "Unique dibaca yu-nique, bunyi awal konsonan, jadi a unique. Ini bedanya dengan an umbrella yang bunyi awalnya benar-benar vokal."
+      },
+      {
+        "q": "He is ___ European artist.",
+        "options": [
+          "an",
+          "a",
+          "the",
+          "no article"
+        ],
+        "answer": 1,
+        "explain": "European dibaca yu-ropean, bunyi awal konsonan, jadi a European. Huruf e menipu, yang menentukan adalah bunyi."
+      },
+      {
+        "q": "She bought ___ umbrella yesterday.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "no article"
+        ],
+        "answer": 1,
+        "explain": "Umbrella berbunyi awal vokal a, jadi an umbrella. The baru dipakai bila payungnya sudah disebut atau jelas yang mana."
+      },
+      {
+        "q": "I need ___ pen. Any pen will do.",
+        "options": [
+          "the",
+          "a",
+          "an",
+          "no article"
+        ],
+        "answer": 1,
+        "explain": "A untuk benda tunggal yang belum tertentu, pen mana saja. The berarti pena tertentu yang sudah diketahui kedua pihak."
+      },
+      {
+        "q": "I saw a cat. ___ cat was black.",
+        "options": [
+          "A",
+          "An",
+          "The",
+          "No article"
+        ],
+        "answer": 2,
+        "explain": "Benda yang disebut kedua kalinya memakai the karena sudah tertentu. A pada penyebutan pertama, the pada penyebutan berikutnya."
+      },
+      {
+        "q": "___ earth moves around the sun.",
+        "options": [
+          "A",
+          "An",
+          "The",
+          "No article"
+        ],
+        "answer": 2,
+        "explain": "Benda yang hanya ada satu memakai the, seperti the earth, the sun, dan the moon. A earth terdengar seolah ada banyak bumi."
+      },
+      {
+        "q": "She is ___ tallest girl in the class.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "no article"
+        ],
+        "answer": 2,
+        "explain": "Superlative selalu memakai the karena hanya satu yang paling. A tallest salah karena yang paling tinggi hanya satu orang."
+      },
+      {
+        "q": "Read ___ first page of the book.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "no article"
+        ],
+        "answer": 2,
+        "explain": "Bilangan urut first, second, third memakai the. A first page tidak baku karena halaman pertama hanya satu."
+      },
+      {
+        "q": "They sailed across ___ Pacific Ocean.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "no article"
+        ],
+        "answer": 2,
+        "explain": "Nama samudra dan laut memakai the. Bandingkan nama danau tunggal yang umumnya tanpa the."
+      },
+      {
+        "q": "___ Nile is the longest river in Africa.",
+        "options": [
+          "A",
+          "An",
+          "The",
+          "No article"
+        ],
+        "answer": 2,
+        "explain": "Nama sungai memakai the, seperti the Nile dan the Amazon. Nama kota dan negara tunggal umumnya tanpa the."
+      },
+      {
+        "q": "She moved to ___ United States.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "no article"
+        ],
+        "answer": 2,
+        "explain": "Negara berbentuk jamak atau gabungan memakai the, seperti the United States dan the Philippines. Indonesia dan Japan tanpa the."
+      },
+      {
+        "q": "He plays ___ guitar very well.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "no article"
+        ],
+        "answer": 2,
+        "explain": "Alat musik memakai the sesudah play, seperti play the piano. Bandingkan olahraga: play football tanpa the."
+      },
+      {
+        "q": "We reached ___ same conclusion.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "no article"
+        ],
+        "answer": 2,
+        "explain": "Same selalu memakai the di depannya. A same adalah kesalahan yang sering muncul karena terbawa pola a + kata benda."
+      },
+      {
+        "q": "___ dogs are loyal animals.",
+        "options": [
+          "The",
+          "A",
+          "An",
+          "No article"
+        ],
+        "answer": 3,
+        "explain": "Pernyataan umum tentang jamak memakai tanpa artikel. The dogs berarti anjing tertentu yang sudah jelas, bukan anjing pada umumnya."
+      },
+      {
+        "q": "___ honesty is the best policy.",
+        "options": [
+          "The",
+          "A",
+          "An",
+          "No article"
+        ],
+        "answer": 3,
+        "explain": "Kata benda abstrak umum seperti honesty, love, dan knowledge tanpa artikel. The honesty hanya bila kejujuran tertentu yang dimaksud."
+      },
+      {
+        "q": "She speaks ___ French fluently.",
+        "options": [
+          "the",
+          "a",
+          "an",
+          "no article"
+        ],
+        "answer": 3,
+        "explain": "Nama bahasa tanpa artikel: speak French, speak English. The French berarti orang Prancis, maknanya berubah."
+      },
+      {
+        "q": "___ rice is eaten every day here.",
+        "options": [
+          "The",
+          "A",
+          "An",
+          "No article"
+        ],
+        "answer": 3,
+        "explain": "Bahan makanan umum yang tidak terhitung memakai tanpa artikel. The rice berarti nasi tertentu, misalnya yang di piring itu."
+      },
+      {
+        "q": "___ Mount Bromo is in East Java.",
+        "options": [
+          "The",
+          "A",
+          "An",
+          "No article"
+        ],
+        "answer": 3,
+        "explain": "Nama gunung tunggal tanpa the. Bandingkan pegunungan jamak seperti the Alps yang memakai the."
+      },
+      {
+        "q": "___ knowledge is power.",
+        "options": [
+          "The",
+          "A",
+          "An",
+          "No article"
+        ],
+        "answer": 3,
+        "explain": "Knowledge sebagai konsep umum tanpa artikel. The knowledge of history baru memakai the karena dibatasi frasa sesudahnya."
+      },
+      {
+        "q": "He lives in ___ Surabaya.",
+        "options": [
+          "the",
+          "a",
+          "an",
+          "no article"
+        ],
+        "answer": 3,
+        "explain": "Nama kota tanpa artikel. The hanya untuk kota dengan nama khusus jamak, yang jarang."
+      },
+      {
+        "q": "___ breakfast is ready.",
+        "options": [
+          "The",
+          "A",
+          "An",
+          "No article"
+        ],
+        "answer": 3,
+        "explain": "Nama waktu makan umum tanpa artikel: have breakfast, eat lunch. The breakfast berarti sarapan tertentu yang sedang dibicarakan."
+      },
+      {
+        "q": "___ music helps me relax.",
+        "options": [
+          "The",
+          "A",
+          "An",
+          "No article"
+        ],
+        "answer": 3,
+        "explain": "Music sebagai konsep umum tanpa artikel. The music in this film memakai the karena musik tertentu."
+      },
+      {
+        "q": "She is ___ doctor at the hospital.",
+        "options": [
+          "an",
+          "a",
+          "the",
+          "no article"
+        ],
+        "answer": 1,
+        "explain": "Profesi tunggal memakai a atau an: a doctor, an engineer. Tanpa artikel salah untuk profesi tunggal."
+      },
+      {
+        "q": "He has ___ MBA from a famous university.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "no article"
+        ],
+        "answer": 1,
+        "explain": "MBA dibaca em-bi-e, bunyi awal vokal, jadi an MBA. Singkatan dinilai dari bunyi huruf pertamanya."
+      },
+      {
+        "q": "It took ___ hour and a half.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "no article"
+        ],
+        "answer": 1,
+        "explain": "An hour karena h tidak dibaca. Pasangannya a half, jadi frasa lengkapnya an hour and a half."
+      },
+      {
+        "q": "She waited at ___ hotel; the hotel was near the station.",
+        "options": [
+          "an",
+          "the",
+          "a",
+          "no article"
+        ],
+        "answer": 2,
+        "explain": "Penyebutan pertama benda belum tertentu memakai a hotel, lalu the hotel. Urutan a lalu the adalah pola dasar artikel."
+      },
+      {
+        "q": "___ information in this report is useful.",
+        "options": [
+          "A",
+          "An",
+          "The",
+          "No article"
+        ],
+        "answer": 2,
+        "explain": "Information tidak terhitung, tetapi di sini tertentu karena dibatasi in this report, jadi the. A information selalu salah."
+      },
+      {
+        "q": "He drives 60 kilometers ___ hour.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "no article"
+        ],
+        "answer": 1,
+        "explain": "An hour dalam ungkapan per satuan: 60 kilometers an hour berarti per jam. A day dan a week memakai a karena bunyi awal konsonan."
+      },
+      {
+        "q": "She earns five million rupiah ___ month.",
+        "options": [
+          "an",
+          "a",
+          "the",
+          "no article"
+        ],
+        "answer": 1,
+        "explain": "A month berarti per bulan. An hanya sebelum bunyi vokal, month berbunyi awal konsonan."
+      },
+      {
+        "q": "What ___ beautiful day!",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "no article"
+        ],
+        "answer": 0,
+        "explain": "Seruan What a + kata benda tunggal terhitung. What beautiful day tanpa a terdengar tidak lengkap."
+      },
+      {
+        "q": "He is such ___ kind man.",
+        "options": [
+          "an",
+          "a",
+          "the",
+          "no article"
+        ],
+        "answer": 1,
+        "explain": "Such a + kata sifat + kata benda tunggal. Such kind man tanpa a adalah kesalahan umum."
+      },
+      {
+        "q": "It was quite ___ surprise.",
+        "options": [
+          "an",
+          "a",
+          "the",
+          "no article"
+        ],
+        "answer": 1,
+        "explain": "Quite a + kata benda tunggal. Quite surprise tanpa artikel tidak baku."
+      },
+      {
+        "q": "Half ___ hour is enough.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "no article"
+        ],
+        "answer": 1,
+        "explain": "Half an hour adalah frasa tetap karena hour berbunyi vokal. Half a hour salah bunyi."
+      },
+      {
+        "q": "___ rich should help the poor.",
+        "options": [
+          "A",
+          "An",
+          "The",
+          "No article"
+        ],
+        "answer": 2,
+        "explain": "The + kata sifat berarti kelompok orang: the rich, the poor, the young. A rich tidak bisa berarti orang kaya pada umumnya."
+      },
+      {
+        "q": "Children go to ___ school by bus.",
+        "options": [
+          "the",
+          "a",
+          "an",
+          "no article"
+        ],
+        "answer": 3,
+        "explain": "Go to school berarti pergi belajar sebagai murid, tanpa the. Go to the school berarti pergi ke gedungnya untuk urusan lain."
+      },
+      {
+        "q": "She went to ___ hospital to visit her mother.",
+        "options": [
+          "a",
+          "an",
+          "no article",
+          "the"
+        ],
+        "answer": 3,
+        "explain": "Mengunjungi orang di rumah sakit memakai the hospital. Be in hospital tanpa the berarti menjadi pasien, terutama dalam bahasa Inggris Britania."
+      },
+      {
+        "q": "He is in ___ prison for theft.",
+        "options": [
+          "the",
+          "a",
+          "an",
+          "no article"
+        ],
+        "answer": 3,
+        "explain": "In prison tanpa the berarti dipenjara sebagai narapidana. Go to the prison berarti mengunjungi gedung penjaranya."
+      },
+      {
+        "q": "They travel to work by ___ bus.",
+        "options": [
+          "the",
+          "a",
+          "an",
+          "no article"
+        ],
+        "answer": 3,
+        "explain": "Alat transportasi sesudah by tanpa artikel: by bus, by train, by car. On the bus baru memakai the."
+      },
+      {
+        "q": "We usually sleep at ___ night.",
+        "options": [
+          "the",
+          "a",
+          "an",
+          "no article"
+        ],
+        "answer": 3,
+        "explain": "At night adalah frasa tetap tanpa the. Bandingkan in the morning dan in the afternoon yang memakai the."
+      },
+      {
+        "q": "She studies in ___ morning.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "no article"
+        ],
+        "answer": 2,
+        "explain": "In the morning, in the afternoon, in the evening memakai the. Hanya at night yang pengecualian tanpa the."
+      },
+      {
+        "q": "He plays ___ football every Sunday.",
+        "options": [
+          "the",
+          "a",
+          "an",
+          "no article"
+        ],
+        "answer": 3,
+        "explain": "Olahraga tanpa artikel: play football, play tennis. Bandingkan alat musik play the guitar yang memakai the."
+      },
+      {
+        "q": "___ mathematics is my favorite subject.",
+        "options": [
+          "The",
+          "A",
+          "An",
+          "No article"
+        ],
+        "answer": 3,
+        "explain": "Nama mata pelajaran tanpa artikel: mathematics, history, biology. The mathematics of music baru tertentu karena dibatasi."
+      },
+      {
+        "q": "We have ___ dinner at seven every day.",
+        "options": [
+          "the",
+          "a",
+          "an",
+          "no article"
+        ],
+        "answer": 3,
+        "explain": "Have dinner untuk rutinitas makan malam tanpa artikel. The dinner berarti makan malam tertentu yang sudah dibicarakan sebelumnya."
+      },
+      {
+        "q": "___ Alps are in Europe.",
+        "options": [
+          "A",
+          "An",
+          "The",
+          "No article"
+        ],
+        "answer": 2,
+        "explain": "Pegunungan berbentuk jamak memakai the Alps. Gunung tunggal seperti Mount Bromo tanpa the."
+      },
+      {
+        "q": "He crossed ___ Sahara Desert.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "no article"
+        ],
+        "answer": 2,
+        "explain": "Nama gurun memakai the Sahara. Ini pola nama geografis khusus seperti sungai dan samudra."
+      },
+      {
+        "q": "This is ___ only solution to the problem.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "no article"
+        ],
+        "answer": 2,
+        "explain": "Only yang berarti satu-satunya yang tertentu memakai the only solution. A solution berarti salah satu solusi, berlawanan dengan makna only di sini."
+      },
+      {
+        "q": "I bought ___ bread and ___ milk.",
+        "options": [
+          "a, a",
+          "the, the",
+          "no article, no article",
+          "an, an"
+        ],
+        "answer": 2,
+        "explain": "Bread dan milk tidak terhitung dan belum tertentu, jadi tanpa artikel. A bread salah; yang benar a loaf of bread."
+      },
+      {
+        "q": "She received ___ honorary degree from the university.",
+        "options": [
+          "an",
+          "a",
+          "the",
+          "no article"
+        ],
+        "answer": 0,
+        "explain": "Honorary diawali bunyi vokal karena h tidak dibunyikan. Pengecoh terdekat akan mengubah rujukan menjadi umum, tertentu, atau bunyi awal yang salah, sehingga maknanya tidak sesuai konteks."
+      },
+      {
+        "q": "He is ___ heir to the family business.",
+        "options": [
+          "a",
+          "the",
+          "an",
+          "no article"
+        ],
+        "answer": 2,
+        "explain": "Heir dibaca diawali bunyi vokal. Pengecoh terdekat akan mengubah rujukan menjadi umum, tertentu, atau bunyi awal yang salah, sehingga maknanya tidak sesuai konteks."
+      },
+      {
+        "q": "The doctor ordered ___ X-ray of his ankle.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "no article"
+        ],
+        "answer": 1,
+        "explain": "X-ray diawali bunyi eks yang mulai dengan vokal. Pengecoh terdekat akan mengubah rujukan menjadi umum, tertentu, atau bunyi awal yang salah, sehingga maknanya tidak sesuai konteks."
+      },
+      {
+        "q": "It was ___ one-sided discussion.",
+        "options": [
+          "an",
+          "the",
+          "no article",
+          "a"
+        ],
+        "answer": 3,
+        "explain": "One-sided diawali bunyi w, yaitu konsonan. Pengecoh terdekat akan mengubah rujukan menjadi umum, tertentu, atau bunyi awal yang salah, sehingga maknanya tidak sesuai konteks."
+      },
+      {
+        "q": "She gave ___ eulogy at the ceremony.",
+        "options": [
+          "an",
+          "a",
+          "the",
+          "no article"
+        ],
+        "answer": 1,
+        "explain": "Eulogy diawali bunyi yu, bunyi konsonan y. Pengecoh terdekat akan mengubah rujukan menjadi umum, tertentu, atau bunyi awal yang salah, sehingga maknanya tidak sesuai konteks."
+      },
+      {
+        "q": "He bought ___ European car last month.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "no article"
+        ],
+        "answer": 0,
+        "explain": "European diawali bunyi yu, bukan vokal murni. Pengecoh terdekat akan mengubah rujukan menjadi umum, tertentu, atau bunyi awal yang salah, sehingga maknanya tidak sesuai konteks."
+      },
+      {
+        "q": "We need ___ architect for the new building.",
+        "options": [
+          "a",
+          "the",
+          "no article",
+          "an"
+        ],
+        "answer": 3,
+        "explain": "Architect diawali bunyi vokal dan disebut pertama kali. Pengecoh terdekat akan mengubah rujukan menjadi umum, tertentu, atau bunyi awal yang salah, sehingga maknanya tidak sesuai konteks."
+      },
+      {
+        "q": "She is ___ FBI agent.",
+        "options": [
+          "a",
+          "the",
+          "an",
+          "no article"
+        ],
+        "answer": 2,
+        "explain": "FBI dibaca ef-bi-ai, diawali bunyi vokal e. Pengecoh terdekat akan mengubah rujukan menjadi umum, tertentu, atau bunyi awal yang salah, sehingga maknanya tidak sesuai konteks."
+      },
+      {
+        "q": "He earned ___ MA in linguistics.",
+        "options": [
+          "an",
+          "a",
+          "the",
+          "no article"
+        ],
+        "answer": 0,
+        "explain": "MA dibaca em-ei, diawali bunyi vokal. Pengecoh terdekat akan mengubah rujukan menjadi umum, tertentu, atau bunyi awal yang salah, sehingga maknanya tidak sesuai konteks."
+      },
+      {
+        "q": "She wants ___ job in a bank.",
+        "options": [
+          "an",
+          "the",
+          "a",
+          "no article"
+        ],
+        "answer": 2,
+        "explain": "Job tunggal yang belum tertentu memakai a. Pengecoh terdekat akan mengubah rujukan menjadi umum, tertentu, atau bunyi awal yang salah, sehingga maknanya tidak sesuai konteks."
+      },
+      {
+        "q": "Please pass me ___ salt on the table.",
+        "options": [
+          "a",
+          "the",
+          "an",
+          "no article"
+        ],
+        "answer": 1,
+        "explain": "Garam di atas meja adalah benda tertentu yang diketahui bersama. Pengecoh terdekat akan mengubah rujukan menjadi umum, tertentu, atau bunyi awal yang salah, sehingga maknanya tidak sesuai konteks."
+      },
+      {
+        "q": "___ Amazon rainforest covers a huge area.",
+        "options": [
+          "A",
+          "An",
+          "No article",
+          "The"
+        ],
+        "answer": 3,
+        "explain": "Kawasan geografis Amazon rainforest memakai the. Pengecoh terdekat akan mengubah rujukan menjadi umum, tertentu, atau bunyi awal yang salah, sehingga maknanya tidak sesuai konteks."
+      },
+      {
+        "q": "They visited ___ Netherlands in spring.",
+        "options": [
+          "a",
+          "the",
+          "an",
+          "no article"
+        ],
+        "answer": 1,
+        "explain": "Netherlands adalah nama negara berbentuk jamak dan memakai the. Pengecoh terdekat akan mengubah rujukan menjadi umum, tertentu, atau bunyi awal yang salah, sehingga maknanya tidak sesuai konteks."
+      },
+      {
+        "q": "She crossed ___ Atlantic Ocean by ship.",
+        "options": [
+          "the",
+          "a",
+          "an",
+          "no article"
+        ],
+        "answer": 0,
+        "explain": "Nama samudra memakai the. Pengecoh terdekat akan mengubah rujukan menjadi umum, tertentu, atau bunyi awal yang salah, sehingga maknanya tidak sesuai konteks."
+      },
+      {
+        "q": "___ Sahara is the largest hot desert.",
+        "options": [
+          "A",
+          "An",
+          "No article",
+          "The"
+        ],
+        "answer": 3,
+        "explain": "Nama gurun Sahara memakai the. Pengecoh terdekat akan mengubah rujukan menjadi umum, tertentu, atau bunyi awal yang salah, sehingga maknanya tidak sesuai konteks."
+      },
+      {
+        "q": "He climbed ___ Kilimanjaro last year.",
+        "options": [
+          "the",
+          "a",
+          "no article",
+          "an"
+        ],
+        "answer": 2,
+        "explain": "Nama gunung tunggal Kilimanjaro tidak memakai article. Pengecoh terdekat akan mengubah rujukan menjadi umum, tertentu, atau bunyi awal yang salah, sehingga maknanya tidak sesuai konteks."
+      },
+      {
+        "q": "___ Himalayas stretch across Asia.",
+        "options": [
+          "The",
+          "A",
+          "An",
+          "No article"
+        ],
+        "answer": 0,
+        "explain": "Rangkaian pegunungan Himalayas memakai the karena namanya jamak. Pengecoh terdekat akan mengubah rujukan menjadi umum, tertentu, atau bunyi awal yang salah, sehingga maknanya tidak sesuai konteks."
+      },
+      {
+        "q": "She swam in ___ Lake Toba.",
+        "options": [
+          "the",
+          "a",
+          "no article",
+          "an"
+        ],
+        "answer": 2,
+        "explain": "Lake Toba sebagai nama danau tidak memakai article. Pengecoh terdekat akan mengubah rujukan menjadi umum, tertentu, atau bunyi awal yang salah, sehingga maknanya tidak sesuai konteks."
+      },
+      {
+        "q": "___ Mississippi River is very long.",
+        "options": [
+          "A",
+          "The",
+          "An",
+          "No article"
+        ],
+        "answer": 1,
+        "explain": "Nama sungai memakai the. Pengecoh terdekat akan mengubah rujukan menjadi umum, tertentu, atau bunyi awal yang salah, sehingga maknanya tidak sesuai konteks."
+      },
+      {
+        "q": "He lives on ___ Bali island.",
+        "options": [
+          "the",
+          "a",
+          "an",
+          "no article"
+        ],
+        "answer": 3,
+        "explain": "Nama pulau tunggal Bali tidak memakai article. Pengecoh terdekat akan mengubah rujukan menjadi umum, tertentu, atau bunyi awal yang salah, sehingga maknanya tidak sesuai konteks."
+      },
+      {
+        "q": "They travelled to ___ Maldives for their honeymoon.",
+        "options": [
+          "a",
+          "the",
+          "an",
+          "no article"
+        ],
+        "answer": 1,
+        "explain": "Maldives adalah kelompok pulau dan memakai the. Pengecoh terdekat akan mengubah rujukan menjadi umum, tertentu, atau bunyi awal yang salah, sehingga maknanya tidak sesuai konteks."
+      },
+      {
+        "q": "She reads ___ Jakarta Post every morning.",
+        "options": [
+          "the",
+          "a",
+          "an",
+          "no article"
+        ],
+        "answer": 0,
+        "explain": "Nama surat kabar Jakarta Post memakai the. Pengecoh terdekat akan mengubah rujukan menjadi umum, tertentu, atau bunyi awal yang salah, sehingga maknanya tidak sesuai konteks."
+      },
+      {
+        "q": "___ unemployed need support from the government.",
+        "options": [
+          "A",
+          "An",
+          "No article",
+          "The"
+        ],
+        "answer": 3,
+        "explain": "The + unemployed berarti kelompok orang yang menganggur. Pengecoh terdekat akan mengubah rujukan menjadi umum, tertentu, atau bunyi awal yang salah, sehingga maknanya tidak sesuai konteks."
+      },
+      {
+        "q": "He is ___ only child in his family.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "no article"
+        ],
+        "answer": 2,
+        "explain": "Only menunjukkan satu-satunya, sehingga memakai the. Pengecoh terdekat akan mengubah rujukan menjadi umum, tertentu, atau bunyi awal yang salah, sehingga maknanya tidak sesuai konteks."
+      },
+      {
+        "q": "This is ___ most interesting book I have read.",
+        "options": [
+          "the",
+          "a",
+          "an",
+          "no article"
+        ],
+        "answer": 0,
+        "explain": "Superlative most interesting memakai the. Pengecoh terdekat akan mengubah rujukan menjadi umum, tertentu, atau bunyi awal yang salah, sehingga maknanya tidak sesuai konteks."
+      },
+      {
+        "q": "She was ___ second person to arrive.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "no article"
+        ],
+        "answer": 2,
+        "explain": "Bilangan tingkat second memakai the karena urutannya tertentu. Pengecoh terdekat akan mengubah rujukan menjadi umum, tertentu, atau bunyi awal yang salah, sehingga maknanya tidak sesuai konteks."
+      },
+      {
+        "q": "We gave him ___ same advice.",
+        "options": [
+          "a",
+          "the",
+          "an",
+          "no article"
+        ],
+        "answer": 1,
+        "explain": "Same didahului the karena menunjukkan hal yang identik. Pengecoh terdekat akan mengubah rujukan menjadi umum, tertentu, atau bunyi awal yang salah, sehingga maknanya tidak sesuai konteks."
+      },
+      {
+        "q": "___ water in this bottle is cold.",
+        "options": [
+          "A",
+          "An",
+          "No article",
+          "The"
+        ],
+        "answer": 3,
+        "explain": "Air dalam botol ini tertentu, jadi the water. Pengecoh terdekat akan mengubah rujukan menjadi umum, tertentu, atau bunyi awal yang salah, sehingga maknanya tidak sesuai konteks."
+      },
+      {
+        "q": "___ water is essential for life.",
+        "options": [
+          "The",
+          "No article",
+          "A",
+          "An"
+        ],
+        "answer": 1,
+        "explain": "Pernyataan umum tentang air memakai no article. Pengecoh terdekat akan mengubah rujukan menjadi umum, tertentu, atau bunyi awal yang salah, sehingga maknanya tidak sesuai konteks."
+      },
+      {
+        "q": "___ cats can see well in the dark.",
+        "options": [
+          "No article",
+          "The",
+          "A",
+          "An"
+        ],
+        "answer": 0,
+        "explain": "Cats jamak dalam pernyataan umum tidak memakai article. Pengecoh terdekat akan mengubah rujukan menjadi umum, tertentu, atau bunyi awal yang salah, sehingga maknanya tidak sesuai konteks."
+      },
+      {
+        "q": "___ cats in this shelter are vaccinated.",
+        "options": [
+          "A",
+          "An",
+          "No article",
+          "The"
+        ],
+        "answer": 3,
+        "explain": "Cats dibatasi in this shelter, jadi kelompoknya tertentu. Pengecoh terdekat akan mengubah rujukan menjadi umum, tertentu, atau bunyi awal yang salah, sehingga maknanya tidak sesuai konteks."
+      },
+      {
+        "q": "She studies ___ biology at university.",
+        "options": [
+          "the",
+          "a",
+          "no article",
+          "an"
+        ],
+        "answer": 2,
+        "explain": "Nama mata pelajaran biology tidak memakai article. Pengecoh terdekat akan mengubah rujukan menjadi umum, tertentu, atau bunyi awal yang salah, sehingga maknanya tidak sesuai konteks."
+      },
+      {
+        "q": "He plays ___ chess with his grandfather.",
+        "options": [
+          "no article",
+          "the",
+          "a",
+          "an"
+        ],
+        "answer": 0,
+        "explain": "Nama permainan chess tidak memakai article. Pengecoh terdekat akan mengubah rujukan menjadi umum, tertentu, atau bunyi awal yang salah, sehingga maknanya tidak sesuai konteks."
+      },
+      {
+        "q": "They play ___ violin in the orchestra.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "no article"
+        ],
+        "answer": 2,
+        "explain": "Alat musik violin dalam pola play memakai the. Pengecoh terdekat akan mengubah rujukan menjadi umum, tertentu, atau bunyi awal yang salah, sehingga maknanya tidak sesuai konteks."
+      },
+      {
+        "q": "We had ___ lunch at a small cafe.",
+        "options": [
+          "the",
+          "no article",
+          "a",
+          "an"
+        ],
+        "answer": 1,
+        "explain": "Nama waktu makan lunch dalam rutinitas umum tanpa article. Pengecoh terdekat akan mengubah rujukan menjadi umum, tertentu, atau bunyi awal yang salah, sehingga maknanya tidak sesuai konteks."
+      },
+      {
+        "q": "She went to ___ bed early last night.",
+        "options": [
+          "the",
+          "a",
+          "an",
+          "no article"
+        ],
+        "answer": 3,
+        "explain": "Go to bed berarti pergi tidur, jadi bed tanpa article. Pengecoh terdekat akan mengubah rujukan menjadi umum, tertentu, atau bunyi awal yang salah, sehingga maknanya tidak sesuai konteks."
+      },
+      {
+        "q": "He stayed at ___ home all day.",
+        "options": [
+          "the",
+          "no article",
+          "a",
+          "an"
+        ],
+        "answer": 1,
+        "explain": "At home adalah ungkapan tetap tanpa article. Pengecoh terdekat akan mengubah rujukan menjadi umum, tertentu, atau bunyi awal yang salah, sehingga maknanya tidak sesuai konteks."
+      },
+      {
+        "q": "She is at ___ work now.",
+        "options": [
+          "no article",
+          "the",
+          "a",
+          "an"
+        ],
+        "answer": 0,
+        "explain": "At work berarti sedang bekerja dan tanpa article. Pengecoh terdekat akan mengubah rujukan menjadi umum, tertentu, atau bunyi awal yang salah, sehingga maknanya tidak sesuai konteks."
+      },
+      {
+        "q": "They go to ___ church every Sunday.",
+        "options": [
+          "the",
+          "a",
+          "an",
+          "no article"
+        ],
+        "answer": 3,
+        "explain": "Go to church berarti beribadah, sehingga tanpa article. Pengecoh terdekat akan mengubah rujukan menjadi umum, tertentu, atau bunyi awal yang salah, sehingga maknanya tidak sesuai konteks."
+      },
+      {
+        "q": "He was taken to ___ prison after the trial.",
+        "options": [
+          "the",
+          "a",
+          "no article",
+          "an"
+        ],
+        "answer": 2,
+        "explain": "To prison berarti masuk penjara sebagai hukuman, tanpa article. Pengecoh terdekat akan mengubah rujukan menjadi umum, tertentu, atau bunyi awal yang salah, sehingga maknanya tidak sesuai konteks."
+      },
+      {
+        "q": "She travels by ___ train every week.",
+        "options": [
+          "no article",
+          "the",
+          "a",
+          "an"
+        ],
+        "answer": 0,
+        "explain": "By train adalah pola transportasi tanpa article. Pengecoh terdekat akan mengubah rujukan menjadi umum, tertentu, atau bunyi awal yang salah, sehingga maknanya tidak sesuai konteks."
+      },
+      {
+        "q": "We met at ___ noon yesterday.",
+        "options": [
+          "the",
+          "a",
+          "no article",
+          "an"
+        ],
+        "answer": 2,
+        "explain": "At noon adalah ungkapan waktu tetap tanpa article. Pengecoh terdekat akan mengubah rujukan menjadi umum, tertentu, atau bunyi awal yang salah, sehingga maknanya tidak sesuai konteks."
+      },
+      {
+        "q": "He studies in ___ evening.",
+        "options": [
+          "a",
+          "the",
+          "an",
+          "no article"
+        ],
+        "answer": 1,
+        "explain": "In the evening adalah pola tetap dengan the. Pengecoh terdekat akan mengubah rujukan menjadi umum, tertentu, atau bunyi awal yang salah, sehingga maknanya tidak sesuai konteks."
+      },
+      {
+        "q": "The bus comes twice ___ day.",
+        "options": [
+          "an",
+          "the",
+          "no article",
+          "a"
+        ],
+        "answer": 3,
+        "explain": "A day berarti per hari dalam ungkapan frekuensi. Pengecoh terdekat akan mengubah rujukan menjadi umum, tertentu, atau bunyi awal yang salah, sehingga maknanya tidak sesuai konteks."
+      },
+      {
+        "q": "She earns ten dollars ___ hour.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "no article"
+        ],
+        "answer": 1,
+        "explain": "An hour berarti per jam dan hour diawali bunyi vokal. Pengecoh terdekat akan mengubah rujukan menjadi umum, tertentu, atau bunyi awal yang salah, sehingga maknanya tidak sesuai konteks."
+      },
+      {
+        "q": "What ___ lovely morning!",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "no article"
+        ],
+        "answer": 0,
+        "explain": "Seruan what a + kata sifat + kata benda tunggal memakai a. Pengecoh terdekat akan mengubah rujukan menjadi umum, tertentu, atau bunyi awal yang salah, sehingga maknanya tidak sesuai konteks."
+      },
+      {
+        "q": "He is such ___ honest man.",
+        "options": [
+          "a",
+          "the",
+          "no article",
+          "an"
+        ],
+        "answer": 3,
+        "explain": "Such an dipakai sebelum kata sifat berawal bunyi vokal. Pengecoh terdekat akan mengubah rujukan menjadi umum, tertentu, atau bunyi awal yang salah, sehingga maknanya tidak sesuai konteks."
+      },
+      {
+        "q": "It was quite ___ difficult task.",
+        "options": [
+          "an",
+          "the",
+          "a",
+          "no article"
+        ],
+        "answer": 2,
+        "explain": "Quite a + kata sifat + kata benda tunggal memakai a. Pengecoh terdekat akan mengubah rujukan menjadi umum, tertentu, atau bunyi awal yang salah, sehingga maknanya tidak sesuai konteks."
+      },
+      {
+        "q": "Half ___ class was absent.",
+        "options": [
+          "the",
+          "a",
+          "an",
+          "no article"
+        ],
+        "answer": 0,
+        "explain": "Half the class berarti separuh dari kelas tertentu. Pengecoh terdekat akan mengubah rujukan menjadi umum, tertentu, atau bunyi awal yang salah, sehingga maknanya tidak sesuai konteks."
+      },
+      {
+        "q": "___ more you practice, the better you get.",
+        "options": [
+          "A",
+          "An",
+          "The",
+          "No article"
+        ],
+        "answer": 2,
+        "explain": "Pola semakin memakai the more dan the better. Pengecoh terdekat akan mengubah rujukan menjadi umum, tertentu, atau bunyi awal yang salah, sehingga maknanya tidak sesuai konteks."
+      }
+    ]
+  }
+}

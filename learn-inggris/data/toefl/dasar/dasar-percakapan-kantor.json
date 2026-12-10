@@ -1,0 +1,1036 @@
+{
+  "id": "dasar-percakapan-kantor",
+  "section": "Percakapan",
+  "title": "Percakapan: Dialog Kantor",
+  "subtitle": "Rapat, laporan, karyawan baru, dan usulan kerja",
+  "minutes": 15,
+  "lesson": {
+    "intro": "Dialog kantor melatih menangkap perubahan jadwal, alasan, tanggung jawab, dan syarat persetujuan dalam percakapan kerja.",
+    "points": [
+      {
+        "h": "Ikuti perubahan rencana",
+        "body": "Jadwal lama dan jadwal baru sering sama-sama disebut; tandai kata but, instead, dan now.",
+        "example": "Planned for ten, but now it starts at one."
+      },
+      {
+        "h": "Bedakan sebab dan akibat",
+        "body": "Ruangan besar dan pesanan makan siang adalah akibat, sedangkan penerbangan terlambat adalah sebab.",
+        "example": "His flight is delayed, so book a larger room."
+      },
+      {
+        "h": "Catat siapa mengerjakan apa",
+        "body": "Dalam dialog tugas, cocokkan nama atau peran dengan tindakannya.",
+        "example": "I will send the invitation. Please order lunch."
+      },
+      {
+        "h": "Perhatikan syarat persetujuan",
+        "body": "Persetujuan sering bersyarat dengan if dan batas waktu percobaan.",
+        "example": "Try it for a month. If reports are on time, continue."
+      },
+      {
+        "h": "Tangkap yang sudah dicoba",
+        "body": "Langkah yang sudah dilakukan dibedakan dari langkah berikutnya yang direncanakan.",
+        "example": "I restarted it twice. I will call a technician."
+      }
+    ],
+    "tips": [
+      "Tandai hari, jam, dan angka karena pengecoh sering mengambil jadwal lama.",
+      "Tanya dalam hati: ini sebab, akibat, atau syarat?",
+      "Jawaban harus sesuai peran pembicara, bukan sekadar kata yang terdengar."
+    ],
+    "comparisons": [
+      {
+        "title": "Jadwal lama vs jadwal baru",
+        "left": "planned for ten",
+        "right": "moved to one",
+        "note": "Planned menunjukkan rencana awal; moved menunjukkan keputusan akhir."
+      },
+      {
+        "title": "Sudah dilakukan vs akan dilakukan",
+        "left": "I already emailed them twice.",
+        "right": "I will phone them this afternoon.",
+        "note": "Already menandai tindakan selesai; will menandai rencana berikutnya."
+      },
+      {
+        "title": "Aturan normal vs pengecualian",
+        "left": "Smart casual is fine.",
+        "right": "Formal on client days.",
+        "note": "Pengecualian tidak menggantikan aturan umum untuk semua hari."
+      },
+      {
+        "title": "Usulan vs persetujuan bersyarat",
+        "left": "Work from home on Fridays.",
+        "right": "Try it for one month first.",
+        "note": "Persetujuan percobaan belum berarti pengaturan permanen."
+      }
+    ]
+  },
+  "test": {
+    "kind": "listening",
+    "instructions": "Dengarkan dialog kantornya, lalu langsung jawab berdasarkan bukti dalam percakapan.",
+    "audios": [
+      {
+        "title": "Rapat Dipindah",
+        "transcript": "Woman: The client meeting was planned for ten, but Mr. Hart just called. His flight is delayed, so he cannot arrive before noon. Man: Should we move the meeting to one o'clock, then? Woman: Yes, and please book the larger meeting room, because two managers from the finance team will also join. Man: I will send an updated invitation to everyone. Should I order lunch for the client? Woman: Please order sandwiches for six people. Mr. Hart said he will go straight from the airport to our office, so he will not have time to eat."
+      },
+      {
+        "title": "Laporan Penjualan",
+        "transcript": "Man: Have you finished the sales report for March? Woman: Almost. I have the numbers from Jakarta and Surabaya, but Bandung has not sent theirs yet. Man: The director needs the report tomorrow morning. Can you call Bandung today? Woman: I already emailed them twice. I will phone their manager this afternoon. Man: If their numbers arrive late, send the report with a note explaining the missing data and when it will follow. Woman: All right. I will also add a chart comparing March with February, so the director can see the growth clearly."
+      },
+      {
+        "title": "Karyawan Baru",
+        "transcript": "Woman: Welcome to the team, Daniel. This is your desk, and your computer password is in this envelope. Man: Thank you. Who should I ask if I have questions about my first project? Woman: Ask Sarah, the senior designer sitting next to you. She will guide you this week. Man: When is our weekly team meeting? Woman: Every Monday at nine in room three. Please bring a short update on your work. Man: I will prepare one. Is there a dress code here? Woman: Smart casual is fine, except on client days, when we wear formal clothes."
+      },
+      {
+        "title": "Printer Rusak",
+        "transcript": "Man: The printer on the second floor is not working again. It stops in the middle of every page. Woman: Did you check the paper tray? Man: Yes, it is full, and I also restarted the printer twice. Woman: Then we need a technician. I will call the service company this morning. Man: In the meantime, can I use the printer in the marketing room? Woman: Of course, but please tell the marketing team first. They are printing brochures today, so the machine may be busy until lunch and your pages might wait a little."
+      },
+      {
+        "title": "Usulan Kerja dari Rumah",
+        "transcript": "Woman: I would like to propose working from home every Friday. Man: What is the reason for your proposal? Woman: My commute takes two hours, and I can finish reports faster at home without interruptions. Man: How will the team contact you if a client calls? Woman: I will stay online from nine to five and join meetings by video. Man: Let us try it for one month. If your reports arrive on time, we can continue the arrangement. Woman: Thank you. I will send a summary of my work every Friday evening."
+      },
+      {
+        "title": "Anggaran Departemen",
+        "transcript": "Woman: We need to review the department budget before Friday. Our travel costs are twenty percent higher than planned, but office supplies are under budget. Man: The extra travel came from the two client visits in April. Should we cancel the training in June to save money? Woman: No, the training is important for the new software. Instead, we can reduce hotel costs by booking earlier and limit taxi claims. Man: I can also ask vendors for a discount on printing. That contract renews next month. Woman: Good. Please prepare a revised plan showing savings of at least five percent, and send it to me on Thursday morning."
+      },
+      {
+        "title": "Wawancara Kerja",
+        "transcript": "Man: Thank you for coming today, Ms. Lee. Could you tell me about your experience in customer service? Woman: I worked for three years at a hotel, where I handled guest complaints and trained new staff members. Man: This position also requires writing weekly reports in English. How comfortable are you with that task? Woman: I wrote daily reports at the hotel, so I am quite confident. I can also use spreadsheets to track requests. Man: We need someone who can start next Monday. Would that be possible for you? Woman: Yes, I have already finished my previous contract. May I ask when you will decide? Man: We will email all candidates by Friday afternoon."
+      },
+      {
+        "title": "Pelatihan Perangkat Lunak Baru",
+        "transcript": "Woman: The new software training starts next Tuesday for all administration staff. It will run for three mornings, from nine until twelve. Man: Do we need to bring our own laptops, or will computers be provided in the training room? Woman: Computers are provided, but please bring your employee card so the trainer can record attendance. Man: I have a client call on Wednesday morning. Can I join another group for that session? Woman: Yes, there is an afternoon group on Wednesday. I will move your name there, but you must attend the other two mornings with your team. Man: Thank you. Will there be a test at the end? Woman: Only a short practice exercise, not a formal exam."
+      },
+      {
+        "title": "Perjalanan Dinas ke Singapura",
+        "transcript": "Man: Your business trip to Singapore is approved for May twelfth to May fourteenth. The company will pay for your flight and hotel. Woman: Thank you. Should I book the tickets myself, or will the travel desk arrange everything? Man: The travel desk will book them, but please send them your passport copy today. They need it for the reservation. Woman: I will send it this afternoon. What about meals and local transport during the trip? Man: Keep all receipts. You can claim up to fifty dollars per day for meals, and taxi costs are covered separately. Woman: Understood. I will also prepare a short report after I return."
+      },
+      {
+        "title": "Keluhan Pelanggan",
+        "transcript": "Woman: A customer just complained that his package arrived three days late and the box was damaged. Man: Did he ask for a refund, or does he want a replacement product? Woman: He prefers a replacement, but only if it can arrive before Friday because it is a gift for his daughter. Man: We have stock in the warehouse. I will ask them to send a new one today with express delivery at no extra cost. Woman: Please also call the customer to apologize and explain the delay. He said nobody answered his emails yesterday. Man: I will call him now and send a confirmation email after our conversation."
+      },
+      {
+        "title": "Jadwal Shift Akhir Pekan",
+        "transcript": "Man: We need to change the weekend shift schedule because two employees are on leave next month. Woman: I can work on Saturday mornings, but I cannot work Sunday evenings because of my family commitments. Man: That helps. If you take Saturday, I will ask Budi to cover Sunday evening and give him Monday morning off. Woman: Will we receive extra pay for weekend shifts, as we did last year? Man: Yes, the weekend allowance stays the same. I will publish the new schedule on the notice board tomorrow. Woman: Please also send it by email so everyone can check their shifts at home."
+      },
+      {
+        "title": "Proyek Desain Ulang Situs Web",
+        "transcript": "Woman: The director has approved our new project to redesign the company website. We start next week and must finish by August. Man: Who will lead the design team, and who will write the new product descriptions? Woman: You will lead design, while Maya writes the content. I will check the budget and report progress every Friday. Man: We need new photos of the factory. Can we hire a photographer, or should we use old images? Woman: Hire a photographer, but get three price offers first. The old images are too dark for the homepage. Man: All right. I will arrange the first team meeting for Monday at ten."
+      },
+      {
+        "title": "Permohonan Cuti",
+        "transcript": "Man: I would like to request five days of leave in July to visit my parents in another city. Woman: Have you checked whether anyone else in your team is away during that same week? Man: Yes, Sari returns the week before, so she can cover my urgent emails while I am gone. Woman: Then I can approve it. Please submit the form through the online system and finish the monthly summary before you leave. Man: I will complete the summary by Wednesday. Should I also train Sari on the client database? Woman: That would be helpful. Spend one hour with her on Thursday so she knows the common problems."
+      },
+      {
+        "title": "Memesan Ruang Rapat",
+        "transcript": "Woman: I tried to book meeting room B for Thursday afternoon, but it is already reserved by the marketing team. Man: How many people will attend your meeting? Room C is free, but it only seats eight people. Woman: We expect twelve people, including two guests from outside. We also need a projector for the presentation. Man: Then use the training hall on the third floor. It seats twenty and already has a projector and a whiteboard. Woman: Is food allowed there? We planned to serve coffee and light snacks during the break. Man: Coffee is allowed, but please book cleaning service afterwards so the hall is ready for Friday classes."
+      },
+      {
+        "title": "Keamanan Data dan Kata Sandi",
+        "transcript": "Man: Starting next week, all employees must use two-step verification when they log in to company email. Woman: Is that because of the suspicious messages several staff received last month? Man: Yes. Some messages pretended to be from the director and asked for passwords. Nobody should ever share a password by email. Woman: What should we do if we receive a message like that again? Man: Do not click any links. Forward the message to the IT team and delete it from your inbox. Woman: Will IT hold a short session to show us how to set up the verification on our phones? Man: Yes, on Monday afternoon in room two. Bring your phone and employee card."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Why is the client meeting moved?",
+        "options": [
+          "Mr. Hart's flight is delayed.",
+          "The room is too small.",
+          "Lunch is not ready.",
+          "The finance team is busy."
+        ],
+        "answer": 0,
+        "explain": "Rapat dipindah karena penerbangan Mr. Hart terlambat dan ia tidak bisa tiba sebelum tengah hari. Ruangan besar dan makan siang adalah akibat perubahan, bukan penyebabnya.",
+        "audio": 0
+      },
+      {
+        "q": "What time will the meeting start now?",
+        "options": [
+          "At ten.",
+          "At noon.",
+          "At one o'clock.",
+          "After lunch at two."
+        ],
+        "answer": 2,
+        "explain": "Waktu baru yang disepakati adalah pukul satu siang. Pukul sepuluh adalah jadwal lama dan tengah hari adalah perkiraan kedatangan paling awal klien.",
+        "audio": 0
+      },
+      {
+        "q": "Why do they need the larger meeting room?",
+        "options": [
+          "The client brings luggage.",
+          "Two finance managers will join.",
+          "Lunch needs more space.",
+          "The small room is broken."
+        ],
+        "answer": 1,
+        "explain": "Ruangan lebih besar diperlukan karena dua manajer keuangan ikut bergabung. Makan siang dipesan, tetapi bukan alasan memilih ruangan besar.",
+        "audio": 0
+      },
+      {
+        "q": "What will the man do next?",
+        "options": [
+          "Call Mr. Hart's airline.",
+          "Cook lunch.",
+          "Meet the client at the airport.",
+          "Send an updated invitation."
+        ],
+        "answer": 3,
+        "explain": "Laki-laki akan mengirim undangan terbaru kepada semua peserta dan memesan sandwich. Ia tidak pergi ke bandara atau menelepon maskapai.",
+        "audio": 0
+      },
+      {
+        "q": "Why will Mr. Hart not have time to eat?",
+        "options": [
+          "He has another meeting.",
+          "He does not like sandwiches.",
+          "He goes straight from the airport to the office.",
+          "His flight serves lunch."
+        ],
+        "answer": 2,
+        "explain": "Ia langsung dari bandara ke kantor sehingga tidak sempat makan, karena itu sandwich dipesan untuk enam orang. Alasan lain tidak disebutkan.",
+        "audio": 0
+      },
+      {
+        "q": "What is the woman working on?",
+        "options": [
+          "A March sales report.",
+          "A client presentation.",
+          "A travel plan.",
+          "A new product design."
+        ],
+        "answer": 0,
+        "explain": "Ia sedang menyelesaikan laporan penjualan bulan Maret. Presentasi klien dan desain produk tidak menjadi tugas dalam dialog ini.",
+        "audio": 1
+      },
+      {
+        "q": "Which city's numbers are missing?",
+        "options": [
+          "Jakarta.",
+          "Surabaya.",
+          "Semarang.",
+          "Bandung."
+        ],
+        "answer": 3,
+        "explain": "Data Jakarta dan Surabaya sudah ada, sedangkan Bandung belum mengirim. Membedakan kota yang sudah dan belum mengirim adalah kunci soal.",
+        "audio": 1
+      },
+      {
+        "q": "When does the director need the report?",
+        "options": [
+          "This afternoon.",
+          "Tomorrow morning.",
+          "Next Monday.",
+          "At the end of March."
+        ],
+        "answer": 1,
+        "explain": "Direktur membutuhkan laporan besok pagi, sehingga data Bandung harus dikejar hari ini. Sore ini adalah waktu menelepon manajer Bandung.",
+        "audio": 1
+      },
+      {
+        "q": "What will the woman do this afternoon?",
+        "options": [
+          "Email Bandung again.",
+          "Meet the director.",
+          "Make a chart only.",
+          "Phone the Bandung manager."
+        ],
+        "answer": 3,
+        "explain": "Ia sudah mengirim email dua kali, jadi langkah berikutnya menelepon manajer Bandung sore ini. Grafik memang akan dibuat, tetapi bukan tindakan sore yang ditanyakan.",
+        "audio": 1
+      },
+      {
+        "q": "Why will she add a chart?",
+        "options": [
+          "To hide the missing data.",
+          "To compare March with February.",
+          "To replace the report.",
+          "To show employee names."
+        ],
+        "answer": 1,
+        "explain": "Grafik membandingkan Maret dengan Februari agar pertumbuhan terlihat jelas oleh direktur. Grafik bukan untuk menyembunyikan data yang hilang; data hilang dijelaskan dengan catatan.",
+        "audio": 1
+      },
+      {
+        "q": "Where is Daniel's computer password?",
+        "options": [
+          "In an envelope.",
+          "On his desk.",
+          "With Sarah.",
+          "In room three."
+        ],
+        "answer": 0,
+        "explain": "Kata sandi komputer berada di dalam amplop yang diberikan saat penyambutan. Meja adalah tempat kerjanya dan Sarah adalah pembimbing proyek.",
+        "audio": 2
+      },
+      {
+        "q": "Who will guide Daniel this week?",
+        "options": [
+          "The director.",
+          "The client.",
+          "Sarah, the senior designer.",
+          "The woman speaking."
+        ],
+        "answer": 2,
+        "explain": "Sarah, desainer senior di sebelahnya, akan membimbing Daniel minggu ini. Perempuan pembicara menyambut dan memberi informasi awal.",
+        "audio": 2
+      },
+      {
+        "q": "When is the weekly team meeting?",
+        "options": [
+          "Friday evening.",
+          "Monday at nine.",
+          "Every morning.",
+          "Thursday at three."
+        ],
+        "answer": 1,
+        "explain": "Rapat tim mingguan setiap Senin pukul sembilan di ruang tiga. Hari dan jam lain tidak disebutkan untuk rapat tersebut.",
+        "audio": 2
+      },
+      {
+        "q": "What should Daniel bring to the meeting?",
+        "options": [
+          "A formal suit.",
+          "His password.",
+          "Lunch for the team.",
+          "A short work update."
+        ],
+        "answer": 3,
+        "explain": "Ia diminta membawa pembaruan singkat tentang pekerjaannya. Pakaian formal hanya untuk hari klien, bukan barang bawaan rapat.",
+        "audio": 2
+      },
+      {
+        "q": "What is the normal dress code?",
+        "options": [
+          "Formal clothes every day.",
+          "Uniform.",
+          "Smart casual.",
+          "Anything is allowed."
+        ],
+        "answer": 2,
+        "explain": "Aturan normalnya smart casual, kecuali hari bertemu klien memakai pakaian formal. Jadi formal bukan aturan setiap hari.",
+        "audio": 2
+      },
+      {
+        "q": "What is wrong with the printer?",
+        "options": [
+          "It stops in the middle of pages.",
+          "It has no paper.",
+          "It prints too slowly.",
+          "It is out of ink."
+        ],
+        "answer": 0,
+        "explain": "Printer berhenti di tengah setiap halaman. Baki kertas justru penuh, jadi kekurangan kertas bukan masalahnya.",
+        "audio": 3
+      },
+      {
+        "q": "What has the man already tried?",
+        "options": [
+          "Checking the tray and restarting it twice.",
+          "Calling a technician.",
+          "Buying a new printer.",
+          "Asking marketing for help."
+        ],
+        "answer": 0,
+        "explain": "Ia sudah memeriksa baki kertas dan menyalakan ulang printer dua kali. Teknisi baru akan dipanggil perempuan pembicara.",
+        "audio": 3
+      },
+      {
+        "q": "Who will call the service company?",
+        "options": [
+          "The man.",
+          "The marketing team.",
+          "The technician.",
+          "The woman."
+        ],
+        "answer": 3,
+        "explain": "Perempuan berkata ia akan menelepon perusahaan layanan pagi ini. Laki-laki hanya melaporkan kerusakan dan mencari printer pengganti sementara.",
+        "audio": 3
+      },
+      {
+        "q": "Which printer can the man use meanwhile?",
+        "options": [
+          "A printer at home.",
+          "The one in the marketing room.",
+          "The director's printer.",
+          "No printer at all."
+        ],
+        "answer": 1,
+        "explain": "Ia boleh memakai printer ruang pemasaran untuk sementara. Syaratnya memberi tahu tim pemasaran terlebih dahulu.",
+        "audio": 3
+      },
+      {
+        "q": "Why may that printer be busy until lunch?",
+        "options": [
+          "It is also broken.",
+          "A technician is using it.",
+          "Marketing is printing brochures.",
+          "It has no paper."
+        ],
+        "answer": 2,
+        "explain": "Tim pemasaran mencetak brosur hari itu sehingga printer mungkin sibuk sampai makan siang. Printer tersebut tidak dikatakan rusak.",
+        "audio": 3
+      },
+      {
+        "q": "What does the woman propose?",
+        "options": [
+          "Changing her job.",
+          "Working only in the morning.",
+          "Working from home every Friday.",
+          "Moving to another office."
+        ],
+        "answer": 2,
+        "explain": "Usulannya adalah bekerja dari rumah setiap Jumat. Ia tidak meminta pindah pekerjaan atau hanya bekerja pagi.",
+        "audio": 4
+      },
+      {
+        "q": "Why does she want this arrangement?",
+        "options": [
+          "Her computer is broken.",
+          "Her commute is long and home is quieter.",
+          "Clients never call on Friday.",
+          "The office closes on Friday."
+        ],
+        "answer": 1,
+        "explain": "Perjalanan dua jam dan gangguan lebih sedikit di rumah membuatnya menyelesaikan laporan lebih cepat. Kantor tidak dikatakan tutup hari Jumat.",
+        "audio": 4
+      },
+      {
+        "q": "How can the team contact her at home?",
+        "options": [
+          "Only by letter.",
+          "They must wait until Monday.",
+          "Through the client.",
+          "She stays online and joins video meetings."
+        ],
+        "answer": 3,
+        "explain": "Ia akan tetap online pukul sembilan sampai lima dan ikut rapat video. Jadi bekerja dari rumah tidak berarti tidak bisa dihubungi.",
+        "audio": 4
+      },
+      {
+        "q": "How long is the trial period?",
+        "options": [
+          "One month.",
+          "One week.",
+          "Three months.",
+          "Forever."
+        ],
+        "answer": 0,
+        "explain": "Atasan menyetujui percobaan selama satu bulan. Kelanjutannya bergantung pada ketepatan waktu laporan.",
+        "audio": 4
+      },
+      {
+        "q": "What must she send every Friday evening?",
+        "options": [
+          "A sales report.",
+          "A summary of her work.",
+          "A video recording.",
+          "A client list."
+        ],
+        "answer": 1,
+        "explain": "Ia akan mengirim ringkasan pekerjaannya setiap Jumat malam sebagai bukti hasil kerja. Laporan penjualan adalah contoh pekerjaan, bukan kiriman wajib yang disebut.",
+        "audio": 4
+      },
+      {
+        "q": "What are the speakers mainly discussing?",
+        "options": [
+          "Hiring new office staff.",
+          "Revising the department budget to save money.",
+          "Cancelling all client visits.",
+          "Buying more office supplies."
+        ],
+        "answer": 1,
+        "explain": "Pembicaraan berpusat pada peninjauan anggaran dan cara menghemat, misalnya memesan hotel lebih awal dan membatasi klaim taksi. Kunjungan klien hanya penyebab biaya perjalanan naik, bukan dibatalkan semuanya.",
+        "audio": 5
+      },
+      {
+        "q": "How much higher are travel costs than planned?",
+        "options": [
+          "Twenty percent.",
+          "Five percent.",
+          "Fifty percent.",
+          "Ten percent."
+        ],
+        "answer": 0,
+        "explain": "Perempuan menyebut biaya perjalanan dua puluh persen lebih tinggi dari rencana. Lima persen adalah target penghematan rencana revisi, bukan kenaikan biaya perjalanan.",
+        "audio": 5
+      },
+      {
+        "q": "Why does the woman refuse to cancel the June training?",
+        "options": [
+          "The trainer has already been paid.",
+          "It is a holiday for the staff.",
+          "Clients will attend the training.",
+          "It is important for the new software."
+        ],
+        "answer": 3,
+        "explain": "Pelatihan dipertahankan karena penting untuk perangkat lunak baru. Penghematan dicari dari hotel, taksi, dan diskon cetak, bukan dari membatalkan pelatihan itu.",
+        "audio": 5
+      },
+      {
+        "q": "What is the woman's attitude toward saving money?",
+        "options": [
+          "She wants to stop all training.",
+          "She thinks the budget has no problems.",
+          "She prefers cutting waste rather than important activities.",
+          "She wants to increase travel spending."
+        ],
+        "answer": 2,
+        "explain": "Sikapnya terlihat dari penolakan membatalkan pelatihan penting sambil mengusulkan pemesanan hotel lebih awal dan pembatasan taksi. Jadi ia hemat pada pemborosan, bukan memotong kegiatan penting.",
+        "audio": 5
+      },
+      {
+        "q": "What will the man do next?",
+        "options": [
+          "Cancel the June training.",
+          "Prepare a revised plan with at least five percent savings by Thursday morning.",
+          "Book a hotel for April.",
+          "Ask the director for a larger budget."
+        ],
+        "answer": 1,
+        "explain": "Laki-laki diminta menyiapkan rencana revisi dengan penghematan minimal lima persen dan mengirimnya Kamis pagi. April adalah waktu kunjungan klien yang sudah lewat.",
+        "audio": 5
+      },
+      {
+        "q": "What is the main purpose of this conversation?",
+        "options": [
+          "To train a hotel employee.",
+          "To complain about a weekly report.",
+          "To interview a candidate for a position.",
+          "To end a previous contract."
+        ],
+        "answer": 2,
+        "explain": "Laki-laki menanyakan pengalaman layanan pelanggan, kemampuan laporan, dan kesiapan mulai Senin, ciri wawancara kerja. Pengalaman hotel adalah latar kandidat, bukan tujuan percakapan.",
+        "audio": 6
+      },
+      {
+        "q": "What experience does Ms. Lee describe?",
+        "options": [
+          "Writing software for three years.",
+          "Working at a hotel, handling complaints, and training staff.",
+          "Managing a travel desk.",
+          "Teaching English to new employees."
+        ],
+        "answer": 1,
+        "explain": "Ia bekerja tiga tahun di hotel menangani keluhan tamu dan melatih staf baru. Laporan harian dan spreadsheet adalah kemampuan pendukung, bukan pekerjaan utamanya.",
+        "audio": 6
+      },
+      {
+        "q": "Besides customer service, what does the position require?",
+        "options": [
+          "Writing weekly reports in English.",
+          "Driving clients to the airport.",
+          "Designing the company website.",
+          "Working every Sunday evening."
+        ],
+        "answer": 0,
+        "explain": "Posisi itu juga menuntut laporan mingguan berbahasa Inggris. Pengecoh terdekat, spreadsheet, hanya alat yang ia bisa pakai untuk melacak permintaan.",
+        "audio": 6
+      },
+      {
+        "q": "Why can Ms. Lee start next Monday?",
+        "options": [
+          "Her hotel will send her on leave.",
+          "She lives next to the office.",
+          "The company will train her first.",
+          "She has already finished her previous contract."
+        ],
+        "answer": 3,
+        "explain": "Ia bisa mulai Senin depan karena kontrak sebelumnya sudah selesai. Keyakinannya menulis laporan menjawab syarat lain, bukan alasan ketersediaan waktunya.",
+        "audio": 6
+      },
+      {
+        "q": "What will the company do next?",
+        "options": [
+          "Email all candidates by Friday afternoon.",
+          "Call Ms. Lee on Monday morning.",
+          "Send her a hotel report.",
+          "Ask her to train the staff immediately."
+        ],
+        "answer": 2,
+        "explain": "Keputusan akan dikirim lewat email kepada semua kandidat paling lambat Jumat sore. Senin adalah tanggal mulai yang ditanyakan, bukan tanggal pengumuman.",
+        "audio": 6
+      },
+      {
+        "q": "What is the main topic of the conversation?",
+        "options": [
+          "A client call on Wednesday.",
+          "Buying laptops for administration staff.",
+          "Recording attendance with employee cards.",
+          "The schedule and rules of new software training."
+        ],
+        "answer": 3,
+        "explain": "Topik utamanya pelatihan perangkat lunak baru: mulai Selasa, tiga pagi, komputer disediakan, dan ada latihan singkat. Panggilan klien hanya alasan satu peserta pindah sesi.",
+        "audio": 7
+      },
+      {
+        "q": "When does the training take place?",
+        "options": [
+          "Every afternoon for a month.",
+          "Only on Wednesday afternoon.",
+          "For three mornings from nine until twelve, starting next Tuesday.",
+          "On Friday from nine until five."
+        ],
+        "answer": 2,
+        "explain": "Pelatihan berjalan tiga pagi pukul sembilan sampai dua belas mulai Selasa depan. Rabu sore hanya sesi pengganti untuk laki-laki pada satu hari.",
+        "audio": 7
+      },
+      {
+        "q": "Why must participants bring an employee card?",
+        "options": [
+          "To enter the client meeting.",
+          "So the trainer can record attendance.",
+          "To borrow a laptop for home.",
+          "To pay for the training."
+        ],
+        "answer": 1,
+        "explain": "Kartu karyawan dibawa agar pelatih dapat mencatat kehadiran. Komputer sudah disediakan di ruang pelatihan, jadi kartu bukan untuk meminjam laptop.",
+        "audio": 7
+      },
+      {
+        "q": "Why does the man ask to join another group on Wednesday?",
+        "options": [
+          "He has a client call that morning.",
+          "He does not have an employee card.",
+          "He wants to avoid the practice exercise.",
+          "He leads the administration team."
+        ],
+        "answer": 0,
+        "explain": "Ia meminta pindah karena ada panggilan klien Rabu pagi. Ia tetap wajib ikut dua pagi lain bersama timnya, jadi bukan menghindari pelatihan.",
+        "audio": 7
+      },
+      {
+        "q": "What will the woman do for the man?",
+        "options": [
+          "Cancel his client call.",
+          "Give him a formal exam.",
+          "Provide his own laptop.",
+          "Move his name to the Wednesday afternoon group."
+        ],
+        "answer": 3,
+        "explain": "Perempuan akan memindahkan namanya ke kelompok Rabu sore. Latihan singkat di akhir bukan ujian formal dan bukan tindakan khusus untuk laki-laki.",
+        "audio": 7
+      },
+      {
+        "q": "What are the speakers mainly discussing?",
+        "options": [
+          "Arrangements for an approved business trip to Singapore.",
+          "A holiday in Singapore with family.",
+          "Moving the office to Singapore.",
+          "A report about last year's travel costs."
+        ],
+        "answer": 0,
+        "explain": "Mereka membahas perjalanan dinas yang disetujui: tanggal, pemesanan oleh meja perjalanan, paspor, dan klaim biaya. Laporan baru dibuat setelah ia kembali.",
+        "audio": 8
+      },
+      {
+        "q": "When is the business trip?",
+        "options": [
+          "May second to May fourth.",
+          "June twelfth to June fourteenth.",
+          "April twelfth to April fourteenth.",
+          "May twelfth to May fourteenth."
+        ],
+        "answer": 3,
+        "explain": "Tanggal yang disebut adalah dua belas sampai empat belas Mei. Bulan dan tanggal pengecoh mirip bunyinya, jadi keduanya harus cocok.",
+        "audio": 8
+      },
+      {
+        "q": "Why must the woman send a passport copy today?",
+        "options": [
+          "The hotel needs it for meals.",
+          "The director wants to check her age.",
+          "The travel desk needs it for the reservation.",
+          "She must apply for a new passport."
+        ],
+        "answer": 2,
+        "explain": "Salinan paspor diperlukan meja perjalanan untuk reservasi tiket dan hotel. Ia mengirimnya sore ini, bukan mengajukan paspor baru.",
+        "audio": 8
+      },
+      {
+        "q": "What can be inferred about meal costs during the trip?",
+        "options": [
+          "She can claim up to fifty dollars per day if she keeps receipts.",
+          "Meals are unlimited and need no receipts.",
+          "Taxi costs count inside the meal limit.",
+          "The company will not pay for any meals."
+        ],
+        "answer": 1,
+        "explain": "Ia boleh mengklaim makan sampai lima puluh dolar per hari dan harus menyimpan kuitansi. Biaya taksi ditanggung terpisah, bukan masuk batas makan.",
+        "audio": 8
+      },
+      {
+        "q": "What will the woman do this afternoon?",
+        "options": [
+          "Book her own flight and hotel.",
+          "Prepare the return report.",
+          "Send her passport copy to the travel desk.",
+          "Claim her meal expenses."
+        ],
+        "answer": 2,
+        "explain": "Sore ini ia mengirim salinan paspor agar reservasi bisa dibuat. Laporan disiapkan sesudah pulang dan pemesanan dilakukan meja perjalanan.",
+        "audio": 8
+      },
+      {
+        "q": "What is the main problem discussed?",
+        "options": [
+          "A warehouse has no stock.",
+          "A customer's package arrived late and damaged.",
+          "An employee lost a gift.",
+          "The office email system is broken."
+        ],
+        "answer": 1,
+        "explain": "Masalah utamanya paket pelanggan terlambat tiga hari dan kotaknya rusak. Email yang tidak dijawab memperburuk keluhan, tetapi bukan kerusakan sistem email.",
+        "audio": 9
+      },
+      {
+        "q": "What does the customer prefer?",
+        "options": [
+          "A full refund in cash.",
+          "A cheaper product.",
+          "A replacement that arrives before Friday.",
+          "An apology letter only."
+        ],
+        "answer": 2,
+        "explain": "Pelanggan memilih produk pengganti asal tiba sebelum Jumat karena untuk hadiah putrinya. Pengembalian uang justru pilihan yang tidak ia ambil.",
+        "audio": 9
+      },
+      {
+        "q": "Why will the replacement be sent by express delivery today?",
+        "options": [
+          "The warehouse closes on Friday.",
+          "Express delivery is always free.",
+          "The customer paid extra for it.",
+          "It must reach the customer before Friday."
+        ],
+        "answer": 3,
+        "explain": "Pengiriman kilat hari ini dipilih agar pengganti tiba sebelum Jumat sesuai syarat pelanggan. Biaya ekstra justru ditiadakan perusahaan, bukan dibayar pelanggan.",
+        "audio": 9
+      },
+      {
+        "q": "What else made the customer dissatisfied?",
+        "options": [
+          "Nobody answered his emails yesterday.",
+          "The replacement was the wrong color.",
+          "He had to visit the warehouse.",
+          "The gift was too expensive."
+        ],
+        "answer": 0,
+        "explain": "Selain paket terlambat dan rusak, emailnya kemarin tidak dijawab siapa pun. Karena itu laki-laki perlu menelepon untuk meminta maaf dan menjelaskan.",
+        "audio": 9
+      },
+      {
+        "q": "What will the man do next?",
+        "options": [
+          "Wait for the customer to email again.",
+          "Call the customer now, then send a confirmation email.",
+          "Ask the warehouse to repair the box.",
+          "Offer the customer a refund instead."
+        ],
+        "answer": 1,
+        "explain": "Langkah berikutnya menelepon pelanggan sekarang untuk meminta maaf, lalu mengirim email konfirmasi. Pengganti dikirim gudang, bukan kotak lama diperbaiki.",
+        "audio": 9
+      },
+      {
+        "q": "Why must the weekend shift schedule change?",
+        "options": [
+          "The office will close on weekends.",
+          "Weekend pay has been cancelled.",
+          "Two employees are on leave next month.",
+          "Customers asked for longer hours."
+        ],
+        "answer": 2,
+        "explain": "Jadwal berubah karena dua karyawan cuti bulan depan sehingga akhir pekan perlu penutup lain. Tunjangan akhir pekan justru tetap sama.",
+        "audio": 10
+      },
+      {
+        "q": "Which shift can the woman work?",
+        "options": [
+          "Sunday evenings only.",
+          "Monday mornings only.",
+          "Every weekend shift.",
+          "Saturday mornings."
+        ],
+        "answer": 3,
+        "explain": "Ia bisa Sabtu pagi tetapi tidak bisa Minggu malam karena komitmen keluarga. Jadi ketersediaannya terbatas, bukan semua shift akhir pekan.",
+        "audio": 10
+      },
+      {
+        "q": "Why will Budi get Monday morning off?",
+        "options": [
+          "As compensation for covering Sunday evening.",
+          "Because he is on leave next month.",
+          "Because he works Saturday morning.",
+          "Because the office opens late on Mondays."
+        ],
+        "answer": 0,
+        "explain": "Budi diberi Senin pagi libur sebagai imbalan menutup Minggu malam. Yang cuti bulan depan adalah dua karyawan lain penyebab perubahan jadwal.",
+        "audio": 10
+      },
+      {
+        "q": "What can be inferred about weekend pay?",
+        "options": [
+          "It will be doubled next month.",
+          "The weekend allowance stays the same as last year.",
+          "It has been removed to save money.",
+          "Only Budi will receive it."
+        ],
+        "answer": 1,
+        "explain": "Laki-laki menegaskan tunjangan akhir pekan tetap sama seperti tahun lalu. Perubahan hanya pada siapa bertugas, bukan besar tunjangannya.",
+        "audio": 10
+      },
+      {
+        "q": "What will the man do tomorrow?",
+        "options": [
+          "Ask Budi to work Saturday.",
+          "Cancel the weekend shifts.",
+          "Publish the new schedule on the notice board.",
+          "Send employees on leave."
+        ],
+        "answer": 2,
+        "explain": "Besok ia memasang jadwal baru di papan pengumuman, dan perempuan juga meminta dikirim lewat email. Budi diminta menutup Minggu malam, bukan Sabtu.",
+        "audio": 10
+      },
+      {
+        "q": "What is the main topic of the conversation?",
+        "options": [
+          "Hiring a factory photographer.",
+          "Writing product descriptions only.",
+          "Reporting the budget every Friday.",
+          "Starting a project to redesign the company website."
+        ],
+        "answer": 3,
+        "explain": "Topik utamanya proyek desain ulang situs web yang disetujui direktur dan harus selesai Agustus. Fotografer dan deskripsi produk adalah bagian pendukung proyek.",
+        "audio": 11
+      },
+      {
+        "q": "When must the project be finished?",
+        "options": [
+          "By August.",
+          "Next week.",
+          "Every Friday.",
+          "On Monday at ten."
+        ],
+        "answer": 0,
+        "explain": "Proyek mulai minggu depan dan harus selesai paling lambat Agustus. Senin pukul sepuluh adalah rapat tim pertama, bukan tenggat proyek.",
+        "audio": 11
+      },
+      {
+        "q": "Who will write the new product descriptions?",
+        "options": [
+          "The man.",
+          "Maya.",
+          "The director.",
+          "The photographer."
+        ],
+        "answer": 1,
+        "explain": "Maya menulis konten termasuk deskripsi produk, sedangkan laki-laki memimpin desain. Perempuan pembicara memeriksa anggaran dan melaporkan kemajuan.",
+        "audio": 11
+      },
+      {
+        "q": "Why do they need a photographer instead of old images?",
+        "options": [
+          "The factory has moved.",
+          "The old images belong to clients.",
+          "The old images are too dark for the homepage.",
+          "A photographer is cheaper than design work."
+        ],
+        "answer": 2,
+        "explain": "Foto lama terlalu gelap untuk halaman utama sehingga perlu fotografer baru. Syaratnya meminta tiga penawaran harga terlebih dahulu.",
+        "audio": 11
+      },
+      {
+        "q": "What will the man do next?",
+        "options": [
+          "Write all the product descriptions.",
+          "Approve the project budget.",
+          "Hire the first photographer he finds.",
+          "Arrange the first team meeting for Monday at ten."
+        ],
+        "answer": 3,
+        "explain": "Ia akan mengatur rapat tim pertama Senin pukul sepuluh. Fotografer tidak langsung dipilih karena harus ada tiga penawaran harga dulu.",
+        "audio": 11
+      },
+      {
+        "q": "What is the man mainly requesting?",
+        "options": [
+          "Five days of leave in July.",
+          "A transfer to another city.",
+          "Training on the client database.",
+          "Help with the monthly summary."
+        ],
+        "answer": 0,
+        "explain": "Ia meminta cuti lima hari pada Juli untuk mengunjungi orang tua di kota lain. Pelatihan Sari dan ringkasan bulanan adalah persiapan sebelum cuti.",
+        "audio": 12
+      },
+      {
+        "q": "Why does he want to travel in July?",
+        "options": [
+          "To attend a client meeting.",
+          "To visit his parents in another city.",
+          "To train Sari at another office.",
+          "To submit a form online."
+        ],
+        "answer": 1,
+        "explain": "Tujuan perjalanannya mengunjungi orang tua. Kota lain adalah tempat orang tuanya, bukan kantor tujuan pindah kerja.",
+        "audio": 12
+      },
+      {
+        "q": "Why can his leave be approved?",
+        "options": [
+          "Nobody needs to cover his work.",
+          "The monthly summary is already finished.",
+          "Sari returns the week before and can cover urgent emails.",
+          "His parents will come to his office."
+        ],
+        "answer": 2,
+        "explain": "Cuti bisa disetujui karena Sari kembali seminggu sebelumnya dan dapat menutup email mendesak. Ringkasan bulanan masih harus ia selesaikan sebelum pergi.",
+        "audio": 12
+      },
+      {
+        "q": "What conditions does the woman set before he leaves?",
+        "options": [
+          "Train the whole team and cancel his trip.",
+          "Work during his leave every day.",
+          "Pay Sari for covering his emails.",
+          "Submit the online form and finish the monthly summary."
+        ],
+        "answer": 3,
+        "explain": "Syaratnya mengajukan formulir lewat sistem online dan menyelesaikan ringkasan bulanan sebelum berangkat. Ia tidak diminta bekerja selama cuti.",
+        "audio": 12
+      },
+      {
+        "q": "What will the man do on Thursday?",
+        "options": [
+          "Spend one hour training Sari on the client database.",
+          "Complete the monthly summary.",
+          "Start his five days of leave.",
+          "Visit his parents."
+        ],
+        "answer": 0,
+        "explain": "Kamis ia melatih Sari selama satu jam soal basis data klien dan masalah umum. Ringkasan bulanan ditargetkan selesai Rabu, sehari sebelumnya.",
+        "audio": 12
+      },
+      {
+        "q": "What are the speakers mainly trying to do?",
+        "options": [
+          "Reserve room B for marketing.",
+          "Book cleaning service for Friday.",
+          "Find a suitable room for a Thursday meeting.",
+          "Buy a projector for the office."
+        ],
+        "answer": 2,
+        "explain": "Mereka mencari ruangan yang cocok untuk rapat Kamis karena ruang B sudah dipesan pemasaran. Layanan kebersihan hanya kebutuhan sesudah rapat.",
+        "audio": 13
+      },
+      {
+        "q": "How many people are expected at the meeting?",
+        "options": [
+          "Eight people.",
+          "Twelve people, including two outside guests.",
+          "Twenty people.",
+          "Two people from marketing."
+        ],
+        "answer": 1,
+        "explain": "Peserta diperkirakan dua belas orang termasuk dua tamu luar. Delapan adalah kapasitas ruang C dan dua puluh kapasitas aula pelatihan.",
+        "audio": 13
+      },
+      {
+        "q": "Why is room C not suitable?",
+        "options": [
+          "It only seats eight people.",
+          "It has no whiteboard.",
+          "Marketing reserved it.",
+          "Food is not allowed there."
+        ],
+        "answer": 0,
+        "explain": "Ruang C bebas tetapi hanya menampung delapan orang, kurang untuk dua belas peserta. Yang sudah dipesan pemasaran adalah ruang B.",
+        "audio": 13
+      },
+      {
+        "q": "Why is the training hall a good choice?",
+        "options": [
+          "It is next to the marketing room.",
+          "It is free every Thursday.",
+          "Coffee is served there automatically.",
+          "It seats twenty and has a projector and whiteboard."
+        ],
+        "answer": 3,
+        "explain": "Aula pelatihan menampung dua puluh orang serta sudah punya proyektor dan papan tulis. Kopi boleh dibawa, tetapi tidak dikatakan disediakan otomatis.",
+        "audio": 13
+      },
+      {
+        "q": "What must be booked after the meeting?",
+        "options": [
+          "Room B for Friday.",
+          "A projector for the hall.",
+          "Cleaning service so the hall is ready for Friday classes.",
+          "Lunch for twenty people."
+        ],
+        "answer": 2,
+        "explain": "Sesudah rapat perlu layanan kebersihan agar aula siap untuk kelas Jumat. Camilan ringan direncanakan peserta, bukan makan siang dua puluh orang.",
+        "audio": 13
+      },
+      {
+        "q": "What is the main topic of the conversation?",
+        "options": [
+          "A session in room two.",
+          "Messages from the director.",
+          "Using phones at work.",
+          "New two-step verification for company email."
+        ],
+        "answer": 3,
+        "explain": "Topik utamanya kewajiban verifikasi dua langkah untuk email perusahaan mulai minggu depan. Sesi Senin adalah cara mempelajari pengaturannya.",
+        "audio": 14
+      },
+      {
+        "q": "Why is the new security step being introduced?",
+        "options": [
+          "Employees forgot their employee cards.",
+          "Phones were lost last month.",
+          "Suspicious messages pretended to be from the director and asked for passwords.",
+          "The director changed the email system."
+        ],
+        "answer": 2,
+        "explain": "Langkah ini muncul karena pesan mencurigakan menyamar sebagai direktur dan meminta kata sandi. Kartu karyawan hanya dibawa ke sesi pelatihan.",
+        "audio": 14
+      },
+      {
+        "q": "What should employees do with a suspicious message?",
+        "options": [
+          "Reply and ask for proof.",
+          "Do not click links, forward it to IT, and delete it.",
+          "Share it with all coworkers.",
+          "Send their password to check it."
+        ],
+        "answer": 1,
+        "explain": "Tindakan benar adalah tidak mengklik tautan, meneruskan pesan ke tim IT, lalu menghapusnya. Membalas atau mengirim kata sandi justru berbahaya.",
+        "audio": 14
+      },
+      {
+        "q": "What rule does the man emphasize?",
+        "options": [
+          "Never share a password by email.",
+          "Change phones every month.",
+          "Always click links from the director.",
+          "Use the same password everywhere."
+        ],
+        "answer": 0,
+        "explain": "Ia menegaskan tidak seorang pun boleh membagikan kata sandi lewat email. Pesan yang mengaku dari direktur pun harus dicurigai bila meminta kata sandi.",
+        "audio": 14
+      },
+      {
+        "q": "What will happen on Monday afternoon?",
+        "options": [
+          "IT will delete all employee email.",
+          "Employees will receive new phones.",
+          "The director will send passwords.",
+          "IT will show staff how to set up verification in room two."
+        ],
+        "answer": 3,
+        "explain": "Senin sore tim IT mengadakan sesi di ruang dua untuk menunjukkan pengaturan verifikasi di ponsel. Peserta membawa ponsel dan kartu karyawan.",
+        "audio": 14
+      }
+    ]
+  }
+}
