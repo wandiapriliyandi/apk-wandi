@@ -1,5 +1,5 @@
 {
-  "version": "1.8.9",
-  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/novelku/NovelKu-v1.8.9.apk",
-  "notes": "Jelajah kini menampilkan novel dalam urutan acak baru setiap aplikasi dibuka. Kategori Miliarder & CEO dihapus; novel-novelnya tetap ada dengan genre lainnya."
+  "version": "1.8.10",
+  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/novelku/NovelKu-v1.8.10.apk",
+  "notes": "Perbaikan pencatatan klik iklan: klik kini diantrekan di perangkat dan dikirim sampai berhasil, tidak hilang lagi saat aplikasi berpindah ke browser. Jenis klik buka/tutup dibedakan."
 }
