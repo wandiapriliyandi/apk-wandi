@@ -1,1 +1,2070 @@
-{"id":"toeic-part6","lesson":{"comparisons":[{"left":"a free consultation","note":"Free adalah kata sifat yang menerangkan kata benda consultation, sedangkan freely adalah kata keterangan yang menerangkan kata kerja. Posisi rumpang menentukan bentuk yang benar.","right":"consult freely","title":"Kata sifat vs kata keterangan"},{"left":"because the office will move","note":"Because memberi alasan, sedangkan although memperkenalkan keadaan yang berlawanan dengan dugaan. Periksa apakah kalimat berikutnya merupakan akibat yang wajar atau hal yang mengejutkan.","right":"although the office will move","title":"Sebab vs pertentangan"},{"left":"reply by Thursday","note":"By menunjukkan batas akhir suatu tindakan, sedangkan between dipakai untuk rentang di antara dua titik dan biasanya berpasangan dengan and.","right":"between 6:30 and 10:00","title":"Batas waktu by vs rentang between"}],"intro":"Pada Part 6, Anda membaca teks bisnis singkat yang memiliki beberapa rumpang. Setiap rumpang dapat menguji bentuk kata, preposisi, kata penghubung, kosakata, atau satu kalimat utuh. Kunci utamanya adalah membaca konteks sebelum dan sesudah rumpang, bukan hanya kalimat yang memuat rumpang itu. Perhatikan jenis teksnya, hubungan logika antarkalimat, dan kolokasi atau pasangan kata yang lazim dalam bahasa Inggris bisnis.","points":[{"body":"Luangkan waktu singkat untuk memahami tujuan teks, misalnya memberi pengumuman, menawarkan produk, atau meminta tindakan. Pemahaman global ini membantu terutama pada soal kalimat utuh dan kata penghubung, karena pilihan yang benar harus mendukung alur dan tujuan teks.","example":"Sebuah email tentang perubahan jadwal biasanya dilanjutkan kalimat permintaan konfirmasi, bukan kalimat tentang menu kafetaria.","h":"Baca teks secara utuh terlebih dahulu"},{"body":"Lihat posisi rumpang dalam kalimat. Di depan kata benda biasanya dibutuhkan kata sifat, sesudah kata kerja dapat dibutuhkan kata keterangan, dan sesudah kata sifat seperti be dibutuhkan kata sifat atau kata kerja bentuk ketiga. Pengecoh sering berasal dari akar kata yang sama tetapi jenis katanya berbeda.","example":"The room is ___ on Friday. Pilihan yang tepat adalah available, bukan availability atau availably.","h":"Tentukan jenis kata yang dibutuhkan"},{"body":"Banyak ungkapan bisnis memakai pasangan kata yang tetap, seperti experience in, by public transportation, within two weeks, dan between 6:30 and 10:00. Jika beberapa preposisi terasa mungkin dalam bahasa Indonesia, pilih yang membentuk ungkapan baku dalam bahasa Inggris.","example":"Delivery can be made within two weeks of payment, bukan among atau throughout two weeks.","h":"Perhatikan preposisi dan kolokasi"},{"body":"Kata penghubung menunjukkan hubungan sebab, akibat, pertentangan, waktu, atau syarat. Tanyakan apakah kalimat kedua menjelaskan alasan, hasil, pengecualian, atau urutan waktu dari kalimat pertama sebelum memilih because, although, so that, during, atau whereas.","example":"Heavy items go on lower shelves, whereas lighter items may go on upper shelves. Whereas menandai pertentangan dua keadaan.","h":"Uji hubungan logika antarkalimat"},{"body":"Kalimat sisipan harus menyambung topik kalimat sebelum dan sesudahnya. Perhatikan kata ganti, pengulangan kata kunci, urutan waktu, dan tindakan yang diminta. Pilihan yang gramatikal tetapi membahas topik lain hampir selalu salah.","example":"Sesudah kalimat tentang pendaftaran konferensi, kalimat tentang jadwal sesi di situs web lebih cocok daripada kalimat tentang perpustakaan.","h":"Untuk kalimat utuh, cari benang merahnya"}],"tips":["Jangan terpaku pada satu rumpang sulit; tandai, lanjutkan ke rumpang berikutnya, lalu kembali bila waktu masih ada.","Coret pilihan yang jenis katanya jelas tidak sesuai dengan posisi rumpang sebelum membandingkan makna pilihan yang tersisa.","Pada soal kalimat utuh, baca kalimat tepat sebelum dan sesudah rumpang untuk menemukan hubungan topik yang harus dijembatani."]},"minutes":25,"section":"TOEIC Reading","subtitle":"Melengkapi rumpang dalam teks bisnis seperti email, memo, iklan, dan pengumuman.","test":{"instructions":"Baca setiap teks, lalu pilih kata, frasa, atau kalimat terbaik untuk setiap rumpang bernomor. Ada 8 teks dan 24 soal; setiap teks memiliki 3 rumpang.","kind":"reading","passages":[{"text":"Dear Team, We are pleased to announce that our branch office will move to a larger building on Jalan Merdeka next month. The new location offers wider meeting rooms and (1) ___ parking space for visitors. All departments should pack their documents before Friday, 12 June, so the moving company can transport them over the weekend. (2) ___ the move, the telephone system may be unavailable for several hours. Employees who need a new access card should contact the administration desk (3) ___ Monday morning. Thank you for your cooperation during this important transition for our growing company.","title":"Email: Relokasi Kantor Cabang"},{"text":"To: All Sales Staff. From: Human Resources Department. Subject: Product Training Next Week. We will hold a training session for the new product line on Tuesday morning in the main conference room. All sales representatives are required to attend because the products will be launched to customers later this month. The session will be led by Ms. Carter, who has extensive experience (1) ___ retail marketing. Participants will receive a printed manual and will have an opportunity to ask questions (2) ___ the presentation. Please confirm your attendance by replying to this memo (3) ___ Thursday afternoon. Lunch will be provided for everyone who registers in advance.","title":"Memo: Pelatihan Produk Baru"},{"text":"Looking for a convenient place to exercise near your office? FitPoint Gym, located in the Central Business District, offers modern equipment, professional trainers, and flexible membership plans for busy professionals. New members who join this month will receive a (1) ___ consultation with a personal trainer. Our facilities are open every day from 6 a.m. to 10 p.m., (2) ___ you can work out before or after your working hours. (3) ___ Our friendly staff will be happy to show you around the facility. Visit our website today to claim this special offer before it expires at the end of the month.","title":"Iklan: Pusat Kebugaran FitPoint"},{"text":"Announcement: New Accounting Software. Starting next Monday, the Finance Department will begin using AccuSoft to process invoices and expense reports. The new system is expected to reduce processing time (1) ___ up to thirty percent and to make monthly reports more accurate. Employees must submit all pending reports in the old system before Friday so that no data is (2) ___ during the transfer to the new platform. (3) ___ A short online tutorial is also available on the company intranet for anyone who needs additional guidance before the system goes live. Thank you for your patience during this important change.","title":"Pengumuman: Perangkat Lunak Akuntansi Baru"},{"text":"Dear Mr. Thompson, Thank you for your quotation dated 3 May regarding office chairs for our new headquarters. We are interested in ordering two hundred chairs, provided that you can offer a better price for such a large quantity. In addition, we would like to know whether delivery can be made (1) ___ two weeks of payment. Our previous supplier charged extra fees for transportation, so please confirm that your quoted price (2) ___ all delivery costs. (3) ___ We look forward to receiving your revised quotation at your earliest convenience. We appreciate your prompt attention to this request.","title":"Surat: Permintaan Penawaran Kursi Kantor"},{"text":"Dear Ms. Lee, Thank you for choosing the Grand Orchid Hotel for your upcoming business trip to Jakarta. We have received your request to change your reservation from 10 July to 12 July, and we are pleased to confirm that a deluxe room is (1) ___ on the new date at the same rate. Breakfast will be served in the restaurant on the ground floor (2) ___ 6:30 and 10:00 each morning. (3) ___ Please do not hesitate to contact us if you need airport transportation or any other assistance during your stay with us. We sincerely appreciate your understanding and your patience.","title":"Email: Konfirmasi Perubahan Reservasi Hotel"},{"text":"To: All Warehouse Staff. From: Operations Manager. Subject: Safety Procedures. Recent inspections have shown that some boxes are being stacked too high in several aisles, creating a risk of falling items. To prevent accidents, all employees must follow the safety procedures (1) ___ at all times, even during busy delivery periods. Heavy items should be stored on lower shelves, (2) ___ lighter items may be placed on upper shelves. (3) ___ Please also keep all aisles clear so that forklifts can pass safely. Supervisors will conduct weekly checks to ensure that these rules are being followed in every section of the warehouse.","title":"Memo: Keselamatan di Gudang"},{"text":"Announcement: Annual Marketing Conference. Registration is now open for this year's Annual Marketing Conference, which will be held at the City Convention Center on 18 and 19 September. The event will feature speakers from leading companies who will share practical strategies for reaching customers in the digital age. Participants who register before 1 September will receive an early bird discount and (1) ___ access to all workshop materials. The venue is conveniently located near the central station, making it easy for attendees to travel (2) ___ public transportation. (3) ___ Seats are limited, so we encourage you to register as soon as possible.","title":"Pengumuman: Konferensi Pemasaran Tahunan"}],"questions":[{"answer":1,"explain":"Rumpang berada di depan kata benda parking space, sehingga dibutuhkan kata sifat, yaitu abundant yang berarti berlimpah atau luas. Abundantly adalah kata keterangan dan abundance adalah kata benda, sehingga keduanya tidak dapat menerangkan parking space secara langsung.","options":["abundantly","abundant","abundance","abound"],"passage":0,"q":"Pilih kata/frasa terbaik untuk rumpang (1)."},{"answer":3,"explain":"Kalimat itu menyatakan sistem telepon mungkin tidak tersedia pada masa perpindahan, sehingga kata penunjuk waktu during yang berarti selama adalah pilihan yang tepat. Despite menandai pertentangan dan harus diikuti frasa yang berlawanan makna, sedangkan because tidak dapat langsung diikuti frasa benda the move dalam struktur ini.","options":["Despite","Unless","Because","During"],"passage":0,"q":"Pilih kata/frasa terbaik untuk rumpang (2)."},{"answer":0,"explain":"By Monday morning berarti paling lambat Senin pagi, sesuai dengan konteks karyawan yang harus menghubungi meja administrasi sebelum kartu akses baru diterbitkan. Between membutuhkan dua titik waktu yang dihubungkan and, sedangkan among dan beside tidak menunjukkan batas waktu.","options":["by","among","beside","between"],"passage":0,"q":"Pilih kata/frasa terbaik untuk rumpang (3)."},{"answer":2,"explain":"Ungkapan baku untuk pengalaman dalam suatu bidang adalah experience in, misalnya experience in retail marketing. Preposisi at biasanya menunjukkan tempat atau titik tertentu, sehingga tidak membentuk kolokasi yang tepat dengan bidang pemasaran ritel.","options":["at","for","in","on"],"passage":1,"q":"Pilih kata/frasa terbaik untuk rumpang (1)."},{"answer":0,"explain":"Peserta diberi kesempatan bertanya sesudah presentasi selesai, sehingga after adalah penunjuk urutan waktu yang logis. Despite berarti meskipun dan membutuhkan pertentangan makna, sedangkan without dan against membuat hubungan dengan the presentation tidak masuk akal.","options":["after","without","despite","against"],"passage":1,"q":"Pilih kata/frasa terbaik untuk rumpang (2)."},{"answer":3,"explain":"Frasa baku untuk batas waktu adalah no later than Thursday afternoon, yang berarti paling lambat Kamis sore. No later saja tidak lengkap karena membutuhkan than sebelum keterangan waktunya, dan dua pilihan lain susunan katanya tidak gramatikal.","options":["at the latest time","later than no","no later","no later than"],"passage":1,"q":"Pilih kata/frasa terbaik untuk rumpang (3)."},{"answer":1,"explain":"Rumpang menerangkan kata benda consultation, sehingga dibutuhkan kata sifat free yang berarti gratis dalam konteks tawaran untuk anggota baru. Freely adalah kata keterangan dan freedom adalah kata benda, sehingga keduanya tidak sesuai dengan posisi sebelum consultation.","options":["freely","free","freedom","freeing"],"passage":2,"q":"Pilih kata/frasa terbaik untuk rumpang (1)."},{"answer":2,"explain":"Jam buka yang panjang memungkinkan anggota berolahraga sebelum atau sesudah jam kerja, sehingga hubungan tujuan atau hasil ditandai oleh so that. Although menunjukkan pertentangan dan unless menunjukkan syarat negatif, keduanya bertentangan dengan maksud promosi dalam iklan.","options":["because","although","so that","unless"],"passage":2,"q":"Pilih kata/frasa terbaik untuk rumpang (2)."},{"answer":0,"explain":"Kalimat tentang diskon keanggotaan tahunan melanjutkan tawaran promosi dan menjadi alasan kalimat berikutnya mengajak pembaca mengklaim special offer. Pilihan terdekat tentang kolam renang masih bertema fasilitas, tetapi isinya negatif dan tidak menyambung ajakan memanfaatkan penawaran.","options":["We also offer a twenty percent discount on annual memberships.","Our swimming pool will be closed for repairs until next year.","Please bring your passport to the airport check-in counter.","The restaurant serves dinner only on weekends."],"passage":2,"q":"Pilih kalimat terbaik untuk rumpang (3)."},{"answer":3,"explain":"Untuk menyatakan besarnya pengurangan digunakan pola reduce by up to thirty percent, yang berarti berkurang hingga tiga puluh persen. Preposisi to akan menunjukkan tujuan atau batas akhir suatu nilai, bukan jumlah pengurangannya.","options":["to","at","for","by"],"passage":3,"q":"Pilih kata/frasa terbaik untuk rumpang (1)."},{"answer":1,"explain":"Struktur pasif is followed by kata kerja bentuk ketiga, sehingga no data is lost berarti tidak ada data yang hilang selama pemindahan. Lose adalah bentuk dasar dan losing adalah bentuk ing, sedangkan loss adalah kata benda.","options":["lose","lost","losing","loss"],"passage":3,"q":"Pilih kata/frasa terbaik untuk rumpang (2)."},{"answer":2,"explain":"Kalimat tentang sesi pelatihan menyambung pengumuman sistem baru dan diperkuat kalimat berikutnya tentang tutorial daring bagi yang membutuhkan panduan. Pilihan tentang kafetaria sama-sama berupa pengumuman kantor, tetapi topiknya tidak berhubungan dengan peralihan perangkat lunak.","options":["The cafeteria will serve a new menu starting next week.","Please return all library books before the end of the month.","Training sessions will be held on Tuesday and Wednesday afternoon.","Our office building was constructed more than twenty years ago."],"passage":3,"q":"Pilih kalimat terbaik untuk rumpang (3)."},{"answer":0,"explain":"Within two weeks of payment berarti dalam waktu dua minggu sejak pembayaran, sesuai pertanyaan tentang kecepatan pengiriman. Between membutuhkan dua batas yang jelas, sedangkan throughout berarti sepanjang suatu periode dan tidak cocok dengan batas pengiriman ini.","options":["within","among","between","throughout"],"passage":4,"q":"Pilih kata/frasa terbaik untuk rumpang (1)."},{"answer":3,"explain":"Subjek your quoted price adalah tunggal, sehingga kata kerja yang tepat adalah includes, yang berarti harga penawaran mencakup semua biaya pengiriman. Include dipakai untuk subjek jamak atau I dan you, sedangkan including dan included tidak dapat menjadi kata kerja utama kalimat ini.","options":["include","including","included","includes"],"passage":4,"q":"Pilih kata/frasa terbaik untuk rumpang (2)."},{"answer":1,"explain":"Kalimat tentang hubungan bisnis jangka panjang menutup negosiasi harga dan pengiriman secara wajar sebelum penulis menantikan penawaran revisi. Pilihan tentang warna kursi masih berkaitan dengan produk, tetapi tidak menyambung pembahasan syarat pembelian dalam surat ini.","options":["Our company cafeteria is open from Monday to Friday.","If the terms are acceptable, we hope to establish a long-term business relationship.","The chairs in our meeting room are available in three colors.","Please remember to lock the office door before leaving."],"passage":4,"q":"Pilih kalimat terbaik untuk rumpang (3)."},{"answer":2,"explain":"Sesudah kata kerja be dalam a deluxe room is dibutuhkan kata sifat available yang berarti tersedia pada tanggal baru. Availability adalah kata benda, sedangkan avail adalah kata kerja, sehingga keduanya tidak melengkapi struktur is dengan benar.","options":["availability","availably","available","avail"],"passage":5,"q":"Pilih kata/frasa terbaik untuk rumpang (1)."},{"answer":0,"explain":"Dua titik waktu 6:30 dan 10:00 yang dihubungkan and membutuhkan between untuk menunjukkan rentang jam sarapan. During biasanya diikuti kata benda periode seperti during breakfast, bukan dua jam yang dipisahkan and.","options":["between","among","through","during"],"passage":5,"q":"Pilih kata/frasa terbaik untuk rumpang (2)."},{"answer":3,"explain":"Kalimat penyambutan itu menutup konfirmasi reservasi secara sopan dan mengalir ke tawaran bantuan berikutnya. Pilihan tentang gym masih berkaitan dengan hotel, tetapi memperkenalkan fasilitas baru yang tidak berhubungan dengan konfirmasi dan penutup email.","options":["The hotel gym is located on the second floor of the building.","Our chef trained at a famous cooking school in Europe.","Parking fees at the airport have increased this year.","We look forward to welcoming you to our hotel."],"passage":5,"q":"Pilih kalimat terbaik untuk rumpang (3)."},{"answer":1,"explain":"Rumpang menerangkan cara karyawan mengikuti prosedur, sehingga dibutuhkan kata keterangan carefully sesudah frasa follow the safety procedures. Careful adalah kata sifat yang menerangkan kata benda, sedangkan care adalah kata benda atau kata kerja.","options":["careful","carefully","care","caring"],"passage":6,"q":"Pilih kata/frasa terbaik untuk rumpang (1)."},{"answer":2,"explain":"Kalimat itu mempertentangkan penempatan barang berat di rak bawah dengan barang ringan di rak atas, sehingga whereas yang berarti sedangkan adalah penghubung yang tepat. Because akan menjadikan penempatan barang ringan sebagai alasan, yang tidak logis dalam aturan keselamatan ini.","options":["because","unless","whereas","despite"],"passage":6,"q":"Pilih kata/frasa terbaik untuk rumpang (2)."},{"answer":0,"explain":"Kalimat tentang melaporkan rak yang rusak melanjutkan aturan keselamatan dan memberi tindakan konkret sebelum kalimat tentang pemeriksaan mingguan pengawas. Pilihan tentang truk pengiriman masih bertema gudang, tetapi tidak berhubungan dengan pencegahan kecelakaan yang dibahas.","options":["Anyone who notices a damaged shelf should report it immediately.","The warehouse cafeteria will extend its opening hours next month.","Our delivery trucks are serviced by an outside company.","New uniforms will be distributed to drivers in January."],"passage":6,"q":"Pilih kalimat terbaik untuk rumpang (3)."},{"answer":3,"explain":"Rumpang berada di depan kata benda access, sehingga dibutuhkan kata sifat exclusive yang berarti akses khusus ke materi lokakarya. Exclusively adalah kata keterangan dan exclusion adalah kata benda, sehingga keduanya tidak dapat menerangkan access secara langsung.","options":["exclusively","exclusion","exclude","exclusive"],"passage":7,"q":"Pilih kata/frasa terbaik untuk rumpang (1)."},{"answer":1,"explain":"Ungkapan baku untuk bepergian menggunakan sarana transportasi adalah travel by public transportation. With dapat menunjukkan alat atau pendamping dalam konteks lain, tetapi tidak membentuk kolokasi transportasi yang lazim dalam kalimat ini.","options":["with","by","at","for"],"passage":7,"q":"Pilih kata/frasa terbaik untuk rumpang (2)."},{"answer":2,"explain":"Kalimat tentang jadwal sesi di situs web memberi informasi lanjutan yang relevan bagi calon peserta sebelum peringatan bahwa kursi terbatas. Pilihan tentang kafetaria masih menyebut lokasi acara, tetapi tidak membantu pembaca mengambil keputusan untuk mendaftar.","options":["The convention center cafeteria seats two hundred guests.","Our company was founded by two engineers in 1998.","A detailed schedule of sessions is available on our website.","Please keep your passport with you at all times."],"passage":7,"q":"Pilih kalimat terbaik untuk rumpang (3)."}]},"title":"Part 6: Text Completion"}
+{
+ "id": "toeic-part6",
+ "lesson": {
+  "comparisons": [
+   {
+    "left": "a free consultation",
+    "note": "Free adalah kata sifat yang menerangkan kata benda consultation, sedangkan freely adalah kata keterangan yang menerangkan kata kerja. Posisi rumpang menentukan bentuk yang benar.",
+    "right": "consult freely",
+    "title": "Kata sifat vs kata keterangan"
+   },
+   {
+    "left": "because the office will move",
+    "note": "Because memberi alasan, sedangkan although memperkenalkan keadaan yang berlawanan dengan dugaan. Periksa apakah kalimat berikutnya merupakan akibat yang wajar atau hal yang mengejutkan.",
+    "right": "although the office will move",
+    "title": "Sebab vs pertentangan"
+   },
+   {
+    "left": "reply by Thursday",
+    "note": "By menunjukkan batas akhir suatu tindakan, sedangkan between dipakai untuk rentang di antara dua titik dan biasanya berpasangan dengan and.",
+    "right": "between 6:30 and 10:00",
+    "title": "Batas waktu by vs rentang between"
+   }
+  ],
+  "intro": "Pada Part 6, Anda membaca teks bisnis singkat yang memiliki beberapa rumpang. Setiap rumpang dapat menguji bentuk kata, preposisi, kata penghubung, kosakata, atau satu kalimat utuh. Kunci utamanya adalah membaca konteks sebelum dan sesudah rumpang, bukan hanya kalimat yang memuat rumpang itu. Perhatikan jenis teksnya, hubungan logika antarkalimat, dan kolokasi atau pasangan kata yang lazim dalam bahasa Inggris bisnis.",
+  "points": [
+   {
+    "body": "Luangkan waktu singkat untuk memahami tujuan teks, misalnya memberi pengumuman, menawarkan produk, atau meminta tindakan. Pemahaman global ini membantu terutama pada soal kalimat utuh dan kata penghubung, karena pilihan yang benar harus mendukung alur dan tujuan teks.",
+    "example": "Sebuah email tentang perubahan jadwal biasanya dilanjutkan kalimat permintaan konfirmasi, bukan kalimat tentang menu kafetaria.",
+    "h": "Baca teks secara utuh terlebih dahulu"
+   },
+   {
+    "body": "Lihat posisi rumpang dalam kalimat. Di depan kata benda biasanya dibutuhkan kata sifat, sesudah kata kerja dapat dibutuhkan kata keterangan, dan sesudah kata sifat seperti be dibutuhkan kata sifat atau kata kerja bentuk ketiga. Pengecoh sering berasal dari akar kata yang sama tetapi jenis katanya berbeda.",
+    "example": "The room is ___ on Friday. Pilihan yang tepat adalah available, bukan availability atau availably.",
+    "h": "Tentukan jenis kata yang dibutuhkan"
+   },
+   {
+    "body": "Banyak ungkapan bisnis memakai pasangan kata yang tetap, seperti experience in, by public transportation, within two weeks, dan between 6:30 and 10:00. Jika beberapa preposisi terasa mungkin dalam bahasa Indonesia, pilih yang membentuk ungkapan baku dalam bahasa Inggris.",
+    "example": "Delivery can be made within two weeks of payment, bukan among atau throughout two weeks.",
+    "h": "Perhatikan preposisi dan kolokasi"
+   },
+   {
+    "body": "Kata penghubung menunjukkan hubungan sebab, akibat, pertentangan, waktu, atau syarat. Tanyakan apakah kalimat kedua menjelaskan alasan, hasil, pengecualian, atau urutan waktu dari kalimat pertama sebelum memilih because, although, so that, during, atau whereas.",
+    "example": "Heavy items go on lower shelves, whereas lighter items may go on upper shelves. Whereas menandai pertentangan dua keadaan.",
+    "h": "Uji hubungan logika antarkalimat"
+   },
+   {
+    "body": "Kalimat sisipan harus menyambung topik kalimat sebelum dan sesudahnya. Perhatikan kata ganti, pengulangan kata kunci, urutan waktu, dan tindakan yang diminta. Pilihan yang gramatikal tetapi membahas topik lain hampir selalu salah.",
+    "example": "Sesudah kalimat tentang pendaftaran konferensi, kalimat tentang jadwal sesi di situs web lebih cocok daripada kalimat tentang perpustakaan.",
+    "h": "Untuk kalimat utuh, cari benang merahnya"
+   }
+  ],
+  "tips": [
+   "Jangan terpaku pada satu rumpang sulit; tandai, lanjutkan ke rumpang berikutnya, lalu kembali bila waktu masih ada.",
+   "Coret pilihan yang jenis katanya jelas tidak sesuai dengan posisi rumpang sebelum membandingkan makna pilihan yang tersisa.",
+   "Pada soal kalimat utuh, baca kalimat tepat sebelum dan sesudah rumpang untuk menemukan hubungan topik yang harus dijembatani."
+  ]
+ },
+ "minutes": 25,
+ "section": "TOEIC Reading",
+ "subtitle": "Melengkapi rumpang dalam teks bisnis seperti email, memo, iklan, dan pengumuman.",
+ "test": {
+  "instructions": "Baca setiap teks, lalu pilih kata, frasa, atau kalimat terbaik untuk setiap rumpang bernomor. Ada 50 teks dan 150 soal; setiap teks memiliki 3 rumpang.",
+  "kind": "reading",
+  "passages": [
+   {
+    "text": "Dear Team, We are pleased to announce that our branch office will move to a larger building on Jalan Merdeka next month. The new location offers wider meeting rooms and (1) ___ parking space for visitors. All departments should pack their documents before Friday, 12 June, so the moving company can transport them over the weekend. (2) ___ the move, the telephone system may be unavailable for several hours. Employees who need a new access card should contact the administration desk (3) ___ Monday morning. Thank you for your cooperation during this important transition for our growing company.",
+    "title": "Email: Relokasi Kantor Cabang"
+   },
+   {
+    "text": "To: All Sales Staff. From: Human Resources Department. Subject: Product Training Next Week. We will hold a training session for the new product line on Tuesday morning in the main conference room. All sales representatives are required to attend because the products will be launched to customers later this month. The session will be led by Ms. Carter, who has extensive experience (1) ___ retail marketing. Participants will receive a printed manual and will have an opportunity to ask questions (2) ___ the presentation. Please confirm your attendance by replying to this memo (3) ___ Thursday afternoon. Lunch will be provided for everyone who registers in advance.",
+    "title": "Memo: Pelatihan Produk Baru"
+   },
+   {
+    "text": "Looking for a convenient place to exercise near your office? FitPoint Gym, located in the Central Business District, offers modern equipment, professional trainers, and flexible membership plans for busy professionals. New members who join this month will receive a (1) ___ consultation with a personal trainer. Our facilities are open every day from 6 a.m. to 10 p.m., (2) ___ you can work out before or after your working hours. (3) ___ Our friendly staff will be happy to show you around the facility. Visit our website today to claim this special offer before it expires at the end of the month.",
+    "title": "Iklan: Pusat Kebugaran FitPoint"
+   },
+   {
+    "text": "Announcement: New Accounting Software. Starting next Monday, the Finance Department will begin using AccuSoft to process invoices and expense reports. The new system is expected to reduce processing time (1) ___ up to thirty percent and to make monthly reports more accurate. Employees must submit all pending reports in the old system before Friday so that no data is (2) ___ during the transfer to the new platform. (3) ___ A short online tutorial is also available on the company intranet for anyone who needs additional guidance before the system goes live. Thank you for your patience during this important change.",
+    "title": "Pengumuman: Perangkat Lunak Akuntansi Baru"
+   },
+   {
+    "text": "Dear Mr. Thompson, Thank you for your quotation dated 3 May regarding office chairs for our new headquarters. We are interested in ordering two hundred chairs, provided that you can offer a better price for such a large quantity. In addition, we would like to know whether delivery can be made (1) ___ two weeks of payment. Our previous supplier charged extra fees for transportation, so please confirm that your quoted price (2) ___ all delivery costs. (3) ___ We look forward to receiving your revised quotation at your earliest convenience. We appreciate your prompt attention to this request.",
+    "title": "Surat: Permintaan Penawaran Kursi Kantor"
+   },
+   {
+    "text": "Dear Ms. Lee, Thank you for choosing the Grand Orchid Hotel for your upcoming business trip to Jakarta. We have received your request to change your reservation from 10 July to 12 July, and we are pleased to confirm that a deluxe room is (1) ___ on the new date at the same rate. Breakfast will be served in the restaurant on the ground floor (2) ___ 6:30 and 10:00 each morning. (3) ___ Please do not hesitate to contact us if you need airport transportation or any other assistance during your stay with us. We sincerely appreciate your understanding and your patience.",
+    "title": "Email: Konfirmasi Perubahan Reservasi Hotel"
+   },
+   {
+    "text": "To: All Warehouse Staff. From: Operations Manager. Subject: Safety Procedures. Recent inspections have shown that some boxes are being stacked too high in several aisles, creating a risk of falling items. To prevent accidents, all employees must follow the safety procedures (1) ___ at all times, even during busy delivery periods. Heavy items should be stored on lower shelves, (2) ___ lighter items may be placed on upper shelves. (3) ___ Please also keep all aisles clear so that forklifts can pass safely. Supervisors will conduct weekly checks to ensure that these rules are being followed in every section of the warehouse.",
+    "title": "Memo: Keselamatan di Gudang"
+   },
+   {
+    "text": "Announcement: Annual Marketing Conference. Registration is now open for this year's Annual Marketing Conference, which will be held at the City Convention Center on 18 and 19 September. The event will feature speakers from leading companies who will share practical strategies for reaching customers in the digital age. Participants who register before 1 September will receive an early bird discount and (1) ___ access to all workshop materials. The venue is conveniently located near the central station, making it easy for attendees to travel (2) ___ public transportation. (3) ___ Seats are limited, so we encourage you to register as soon as possible.",
+    "title": "Pengumuman: Konferensi Pemasaran Tahunan"
+   },
+   {
+    "text": "Dear Mr. Alvarez, Thank you for providing cleaning services to our office over the past two years. We are pleased with the quality of your work and would like to (1) ___ our contract for another twelve months. The new agreement will begin on 1 April and will cover all three floors of our building, including the meeting rooms and the reception area. (2) ___ your company can offer a small discount for the longer term, we are ready to sign the documents this week. (3) ___ Please send the revised contract to our office at your earliest convenience.",
+    "title": "Email: Perpanjangan Kontrak Layanan Kebersihan"
+   },
+   {
+    "text": "To: All Employees. From: Human Resources Department. Subject: Flexible Working Hours. Starting next month, employees may begin work at any time between 7:30 and 9:30 in the morning, provided that they complete eight working hours each day. This policy is intended to help staff members who travel long distances or take their children to school. Team leaders must ensure that at least one person from each department is (1) ___ in the office during core hours. Employees who wish to change their schedule should discuss the matter (2) ___ their supervisor first. (3) ___ We believe this change will improve both productivity and job satisfaction.",
+    "title": "Memo: Jadwal Kerja Fleksibel"
+   },
+   {
+    "text": "Do you want to speak English more confidently at work? BrightTalk Language Center offers practical business English courses for professionals at every level. Our small classes ensure that every student receives personal attention from experienced instructors. You will practice presentations, meetings, and negotiations through realistic role plays. New students who register this week will get a free placement test and a (1) ___ discount on their first course. Classes are held in the evening and on weekends, (2) ___ busy employees can study without interrupting their work. (3) ___ Contact us today to reserve your seat, as places in each class are strictly limited.",
+    "title": "Iklan: Kursus Bahasa Inggris Bisnis"
+   },
+   {
+    "text": "Announcement: Meeting Room Renovation. The main meeting room on the second floor will be closed for renovation from Monday, 5 May, until Friday, 16 May. During this period, all scheduled meetings will be moved to the smaller conference room on the third floor. The renovation will include new lighting, soundproof walls, and a larger screen for presentations. We apologize for any (1) ___ this temporary change may cause. Employees are asked to book the third floor room in advance, (2) ___ it can only accommodate twenty people at a time. (3) ___ Thank you for your understanding while we improve our facilities.",
+    "title": "Pengumuman: Renovasi Ruang Rapat"
+   },
+   {
+    "text": "Dear Ms. Park, We sincerely apologize for the delay in delivering your order of office supplies, which was scheduled to arrive last Friday. The shipment was held at the port because of severe weather conditions in the region. Our logistics team is now working to (1) ___ the delivery as quickly as possible. We expect the goods to reach your warehouse by Wednesday afternoon at the latest. (2) ___ the delay causes any problem for your business, please let us know immediately. (3) ___ We value your business and appreciate your patience during this unexpected situation.",
+    "title": "Email: Pengiriman Barang Terlambat"
+   },
+   {
+    "text": "To: All Staff. From: Building Management. Subject: New Parking Policy. Beginning next Monday, the basement parking area will be reserved for employees who have registered their vehicles with the security office. Visitors should use the outdoor parking lot next to the main entrance. Each registered employee will receive a parking sticker that must be displayed (1) ___ the windshield of the vehicle. Vehicles without a valid sticker may be asked to move by security guards. (2) ___ the limited number of spaces, employees are encouraged to share rides with colleagues. (3) ___ Thank you for helping us keep the parking area safe and orderly.",
+    "title": "Memo: Kebijakan Parkir Baru"
+   },
+   {
+    "text": "Planning a business lunch or a company celebration? Sari Rasa Catering provides delicious Indonesian and Western dishes for offices of all sizes. Our professional team will deliver the food on time and set up an attractive buffet at your location. We offer a wide (1) ___ of menus, including vegetarian options for guests with special dietary needs. Orders placed at least three days in advance will receive free delivery within the city. (2) ___ you need lunch for ten people or a banquet for five hundred, we can prepare a package that fits your budget. (3) ___ Call us today for a free quotation.",
+    "title": "Iklan: Layanan Catering Kantor"
+   },
+   {
+    "text": "Announcement: Summer Internship Program. Our company is now accepting applications for its summer internship program, which will run from June to August. The program is open to university students who are interested in marketing, finance, or information technology. Interns will work closely with experienced mentors and will join real projects in their chosen departments. Applicants should submit a resume and a short essay explaining why they are (1) ___ in joining the program. Applications must be received (2) ___ 30 April, and selected candidates will be notified by email in May. (3) ___ We look forward to welcoming talented students to our team.",
+    "title": "Pengumuman: Program Magang Musim Panas"
+   },
+   {
+    "text": "Dear Mr. Chen, We would like to invite you to a presentation of our latest accounting software at our headquarters next Thursday. During the session, our product specialists will demonstrate how the software can simplify invoicing and reduce manual data entry. You will also have a chance to ask questions and to try the program yourself. (1) ___ the presentation, a light lunch will be served in the company cafeteria. Please let us know (2) ___ you can attend so that we can prepare the materials in advance. (3) ___ We hope you will be able to join us for this informative event.",
+    "title": "Email: Undangan Presentasi Produk"
+   },
+   {
+    "text": "To: All Departments. From: Facilities Manager. Subject: Saving Electricity. Our electricity costs have increased significantly during the past three months. To reduce expenses, all employees are asked to switch off lights and computers when leaving the office in the evening. Air conditioners should be set (1) ___ 24 degrees Celsius and turned off during lunch breaks when rooms are empty. (2) ___ these simple steps, we can lower our monthly bills and help protect the environment. Department heads will receive a monthly report on energy use in their areas. (3) ___ Thank you for your cooperation in this important effort.",
+    "title": "Memo: Penghematan Listrik"
+   },
+   {
+    "text": "Looking for a comfortable apartment near your workplace? Sky Residence offers modern one and two bedroom units only ten minutes from the central business district. Each unit comes with a fully equipped kitchen, high speed internet, and access to a fitness center and swimming pool. Residents can also enjoy a rooftop garden with a beautiful view of the city. Monthly rent starts (1) ___ only five million rupiah, including maintenance fees. (2) ___ its convenient location, Sky Residence is an ideal choice for young professionals. (3) ___ Visit our sales office this weekend to see the show unit and learn about our special promotion.",
+    "title": "Iklan: Apartemen Dekat Kawasan Bisnis"
+   },
+   {
+    "text": "Announcement: New Customer Service Hours. Starting on 1 July, our customer service center will operate from 8 a.m. to 8 p.m. every day, including weekends. This change is made in response to requests from customers who need assistance outside regular office hours. Customers can contact us by telephone, email, or live chat on our website. Our trained staff will be ready to help you with questions (1) ___ your account, billing, or technical problems. (2) ___ the new schedule, response times are expected to become much faster. (3) ___ We appreciate your continued trust in our company and our services.",
+    "title": "Pengumuman: Perubahan Jam Layanan Pelanggan"
+   },
+   {
+    "text": "Dear Sir or Madam, I am writing to complain about the office printer that we purchased from your company last month. Although the printer worked well during the first week, it now frequently stops in the middle of printing and produces pages with faded text. Our technicians have checked the machine, but the problem continues to occur. We would appreciate it if you could send a technician to inspect the printer or (1) ___ it with a new unit. (2) ___ this matter is resolved quickly, our daily work will be seriously affected. (3) ___ I look forward to your prompt response to this complaint.",
+    "title": "Surat: Keluhan Kualitas Produk"
+   },
+   {
+    "text": "To: All Employees. From: Safety Officer. Subject: Fire Safety Training. A fire safety training session will be held in the main hall next Wednesday at ten in the morning. All employees are required to attend, as the training covers evacuation procedures and the correct use of fire extinguishers. Participants will practice leaving the building through the emergency exits in an orderly manner. Please wear comfortable shoes (1) ___ the evacuation drill. (2) ___ the session, attendance will be recorded by each department head. (3) ___ Your safety is our highest priority, and we appreciate your full cooperation.",
+    "title": "Memo: Pelatihan Keselamatan Kebakaran"
+   },
+   {
+    "text": "Dear Ms. Wijaya, Thank you for ordering fifty copies of our latest business management book for your training program. We are pleased to confirm that your order has been processed and the books will be shipped tomorrow morning. Delivery to your office in Surabaya is expected to take two working days. An invoice is attached to this email, and payment should be made (1) ___ fourteen days after the books arrive. (2) ___ you need additional copies later, we will be happy to offer the same discounted price. (3) ___ We appreciate your business and hope the books will be useful for your participants.",
+    "title": "Email: Konfirmasi Pesanan Buku"
+   },
+   {
+    "text": "Announcement: Employee Innovation Contest. Do you have an idea to improve our products or make our work more efficient? Submit your proposal to the annual Employee Innovation Contest and win a cash prize of ten million rupiah. Proposals may be submitted individually or in teams of up to four people. Each proposal should explain the problem, the proposed solution, and the expected benefits for the company. The judging panel will evaluate entries (1) ___ their creativity, feasibility, and potential impact. All proposals must be submitted through the company intranet (2) ___ the end of this month. (3) ___ We encourage every employee to share fresh ideas with us.",
+    "title": "Pengumuman: Lomba Inovasi Karyawan"
+   },
+   {
+    "text": "Traveling to Jakarta for business? The Merdeka Business Hotel offers comfortable rooms, fast internet access, and a convenient location near the main office towers. Guests can start the day with a complimentary breakfast and use our business center at any hour. Our meeting rooms are equipped with modern presentation facilities for conferences of up to one hundred participants. Book directly through our website and receive a (1) ___ rate that includes free airport transfer. (2) ___ you stay for one night or a whole week, our staff will make sure your visit is productive and relaxing. (3) ___ Reserve your room today and experience the difference.",
+    "title": "Iklan: Hotel Bisnis di Pusat Kota"
+   },
+   {
+    "text": "To: All Staff. From: Information Technology Department. Subject: Password Update. To protect company data from unauthorized access, all employees must change their computer passwords before the end of this week. New passwords must contain at least ten characters, including numbers and symbols. Please do not share your password with anyone, even with colleagues in the same department. If you forget your new password, contact the IT help desk to have it (1) ___ safely. (2) ___ this update, the system will automatically log out users after fifteen minutes of inactivity. (3) ___ Thank you for helping us keep our information secure.",
+    "title": "Memo: Pembaruan Sistem Keamanan Data"
+   },
+   {
+    "text": "Dear Mr. Santoso, I am writing from Nusantara Foods to introduce our range of packaged snacks, which are currently sold in supermarkets across Java. We are looking for a reliable distribution partner in Sumatra and believe your company would be an ideal partner because of its wide network. We can offer competitive wholesale prices and marketing support for the first six months. Our products have a long shelf life and are (1) ___ among young consumers. (2) ___ you are interested, we would be glad to send product samples and a detailed price list. (3) ___ We look forward to the possibility of working together.",
+    "title": "Email: Penawaran Kerjasama Distribusi"
+   },
+   {
+    "text": "Announcement: Temporary Library Closure. The company library on the first floor will be closed from 10 to 14 June for inventory checking and shelf rearrangement. During the closure, employees who need reference materials may use the online database available through the intranet. Books that are due during this period may be returned (1) ___ penalty on the first day the library reopens. We apologize for any inconvenience and appreciate your understanding. The library will reopen with a wider collection and a more comfortable reading area. (2) ___ you have suggestions for new titles, please send them to the librarian. (3) ___ Thank you for your cooperation.",
+    "title": "Pengumuman: Penutupan Sementara Perpustakaan"
+   },
+   {
+    "text": "Are you tired of missing deadlines and losing track of important tasks? TaskFlow is a simple application that helps teams organize projects, assign responsibilities, and monitor progress in real time. Managers can see at a glance which tasks are completed and which ones need attention. The application works on computers and mobile phones, so your team can stay (1) ___ wherever they are. Sign up today and enjoy a free trial for thirty days, with no credit card required. (2) ___ small startups or large corporations, TaskFlow can be adjusted to fit your needs. (3) ___ Join thousands of satisfied teams around the world.",
+    "title": "Iklan: Aplikasi Manajemen Tugas"
+   },
+   {
+    "text": "To: Department Heads. From: General Manager. Subject: Visit from Overseas Clients. A delegation from our partner company in Singapore will visit our factory next Tuesday. The guests will tour the production area in the morning and join a business meeting in the afternoon. Please make sure your departments are tidy and that all safety signs are clearly (1) ___. Department heads should be ready to explain their operations briefly if the guests ask questions. Lunch will be served in the executive dining room (2) ___ the factory tour. (3) ___ Let us work together to give our guests a warm welcome.",
+    "title": "Memo: Kunjungan Klien Asing"
+   },
+   {
+    "text": "Dear Ms. Rahmawati, We hope you are well. This email is a friendly reminder that invoice number 2451 for consulting services, issued on 1 May, has not yet been paid. According to our agreement, payment was due within fourteen days after the invoice date. We understand that delays can happen, but we would appreciate it if you could process the payment (1) ___ this week. (2) ___ you have already sent the payment, please disregard this reminder and accept our thanks. (3) ___ Please contact our finance department if you need another copy of the invoice.",
+    "title": "Email: Pembayaran Faktur Terlambat"
+   },
+   {
+    "text": "Announcement: Free Computer Course for Employees. The company will offer a free basic computer course for employees who want to improve their digital skills. The course will cover word processing, spreadsheets, and presentation software. Classes will be held every Saturday morning for six weeks in the training room on the second floor. Participants who complete the course will receive a certificate from the training department. Seats are limited to thirty participants, so registration will be handled on a (1) ___ basis. Interested employees should register with the Human Resources Department (2) ___ Friday, 20 June. (3) ___ Do not miss this valuable opportunity to develop your skills.",
+    "title": "Pengumuman: Kursus Komputer Gratis"
+   },
+   {
+    "text": "Need to send an important document quickly and safely? ExpressPost offers same day delivery within the city and next day delivery to major cities across Indonesia. Every package is tracked electronically, so you can check its location at any time through our website. Our couriers are trained to handle confidential documents with great (1) ___. Businesses that send more than one hundred packages a month will receive a special corporate discount. (2) ___ the distance, we guarantee that your documents will arrive on time or your money will be refunded. (3) ___ Call our hotline now to schedule a pickup at your office.",
+    "title": "Iklan: Layanan Pengiriman Dokumen"
+   },
+   {
+    "text": "To: All Managers. From: Human Resources Department. Subject: Annual Performance Reviews. The annual performance review period will begin next Monday and continue for three weeks. Managers are asked to schedule individual meetings with each member of their team during this period. Please review each employee's achievements and discuss areas that need improvement in a constructive manner. Completed review forms must be submitted to the Human Resources Department (1) ___ the end of the review period. Employees will have an opportunity to share their own views (2) ___ the meetings. (3) ___ Thank you for conducting these reviews fairly and thoughtfully.",
+    "title": "Memo: Evaluasi Kinerja Tahunan"
+   },
+   {
+    "text": "Dear Mr. Tanaka, Thank you for your email introducing your company's new line of office furniture. We are particularly interested in your ergonomic chairs and adjustable desks, which seem suitable for our new headquarters. Before placing a large order, we would like to examine the quality of the products ourselves. Could you please send us one sample of each model (1) ___ our office in Jakarta? We will gladly cover the shipping cost. (2) ___ the samples meet our expectations, we plan to order three hundred chairs and one hundred desks. (3) ___ We look forward to your reply.",
+    "title": "Email: Permintaan Sampel Produk"
+   },
+   {
+    "text": "Announcement: Blood Donation Drive. In cooperation with the Indonesian Red Cross, our company will hold a blood donation drive in the main hall on Thursday, 25 June, from nine in the morning until three in the afternoon. All healthy employees aged seventeen to sixty are invited to participate. Donors are advised to eat a good breakfast and drink plenty of water (1) ___ donating blood. Each donor will receive a free health check and a small souvenir from the organizers. (2) ___ your blood type, your donation can help save lives in our community. (3) ___ Let us show our care for others through this meaningful activity.",
+    "title": "Pengumuman: Donor Darah di Kantor"
+   },
+   {
+    "text": "Protect your employees and your business with SehatPlus corporate health insurance. Our plans cover hospital treatment, outpatient care, and annual medical checkups at more than five hundred hospitals across Indonesia. Companies can choose a plan that fits their budget and the needs of their workforce. Claims can be submitted easily through our mobile application, and most claims are processed (1) ___ five working days. (2) ___ a healthy team is a productive team, investing in employee health is investing in your company's future. (3) ___ Contact our consultants today for a free presentation at your office.",
+    "title": "Iklan: Asuransi Kesehatan Karyawan"
+   },
+   {
+    "text": "To: All Employees. From: Office Administration. Subject: Use of the Rest Room. The new rest room on the third floor is now open for employees who need a short break during working hours. The room is equipped with comfortable sofas, a small library, and a coffee machine. Please keep the room clean and tidy so that everyone can enjoy it. Food with a strong smell should not be brought into the room out of (1) ___ for other users. Employees are asked to limit their breaks to twenty minutes (2) ___ the room remains available for others. (3) ___ Thank you for your understanding and cooperation.",
+    "title": "Memo: Penggunaan Ruang Istirahat"
+   },
+   {
+    "text": "Dear Ms. Chen, Thank you for applying for the position of marketing manager at our company. We were impressed by your experience and would like to invite you to an interview at our head office next Tuesday at ten in the morning. The interview will last approximately one hour and will be conducted by the head of the marketing department. Please bring copies of your certificates and identification card (1) ___ you. (2) ___ the scheduled time is not convenient, please contact us to arrange another appointment. (3) ___ We look forward to meeting you in person next week.",
+    "title": "Email: Jadwal Wawancara Kerja"
+   },
+   {
+    "text": "Announcement: International Trade Exhibition. Our company will participate in the International Trade Exhibition at the Jakarta Convention Center from 12 to 15 August. We will display our newest products and meet potential buyers from many countries. Employees who wish to visit the exhibition may register through the marketing department. Admission is free for registered visitors, but seats for the opening ceremony are (1) ___. The exhibition is a valuable opportunity to learn about market trends and competitor products. (2) ___ the large number of visitors expected, early registration is strongly recommended. (3) ___ We hope many of you will take advantage of this opportunity.",
+    "title": "Pengumuman: Pameran Dagang Internasional"
+   },
+   {
+    "text": "Have you always wanted to take beautiful photographs? Join our beginner photography course and learn how to use your camera with confidence. In six practical sessions, you will study composition, lighting, and basic editing techniques. Our instructors are professional photographers with many years of teaching experience. Participants do not need expensive equipment, as any digital camera will be (1) ___ for the exercises. Classes are held on Saturday afternoons, making them convenient for people who work during the week. (2) ___ the end of the course, you will have a portfolio of your best photographs. (3) ___ Register now, as each class accepts only fifteen students.",
+    "title": "Iklan: Kursus Fotografi untuk Pemula"
+   },
+   {
+    "text": "To: All Staff. From: Human Resources Department. Subject: New Employee Uniforms. The company will introduce new uniforms for all customer service staff beginning next month. The new design is more comfortable and presents a more professional image to our clients. Each employee will receive three sets of uniforms free of charge. Please visit the administration office to have your measurements (1) ___ before Friday. Old uniforms should be returned to the administration office (2) ___ the new ones are distributed. (3) ___ Thank you for helping us maintain a professional appearance at work.",
+    "title": "Memo: Pergantian Seragam Karyawan"
+   },
+   {
+    "text": "Dear Mr. Kim, Thank you very much for visiting our factory yesterday and for taking the time to observe our production process. We were delighted to show you our new machinery and to discuss possible cooperation between our companies. As promised, I have attached our latest product catalog and price list to this email. Our prices are valid (1) ___ the end of this year. (2) ___ you need any further information, please do not hesitate to contact me. (3) ___ We sincerely hope that this visit marks the beginning of a long and successful business relationship.",
+    "title": "Email: Terima Kasih atas Kunjungan"
+   },
+   {
+    "text": "Announcement: Scholarship Program for Employees' Children. Our company is pleased to offer scholarships for the children of employees who will enter university this year. Ten scholarships will be awarded based on academic achievement and financial need. Each scholarship covers tuition fees for one academic year and may be renewed if the student maintains good grades. Application forms are available at the Human Resources Department and must be submitted (1) ___ all required documents. The selection committee will announce the recipients (2) ___ the end of July. (3) ___ We believe education is an important investment in the future of our families.",
+    "title": "Pengumuman: Beasiswa untuk Anak Karyawan"
+   },
+   {
+    "text": "Do your employees complain about back pain after sitting all day? ErgoComfort office chairs are designed to support the natural curve of the spine and reduce fatigue during long working hours. The height and armrests can be adjusted easily to fit users of different body sizes. Our chairs are made of durable materials and come with a five year warranty. Companies that order more than fifty chairs will receive free delivery and installation. (1) ___ comfort, a good chair can also improve concentration and productivity at work. (2) ___ our showroom this week and try the chairs yourself. (3) ___ Your employees will thank you for the difference.",
+    "title": "Iklan: Perabot Kantor Ergonomis"
+   },
+   {
+    "text": "To: All Department Heads. From: General Manager. Subject: Quarterly Review Meeting. The quarterly review meeting will be held in the boardroom on Monday, 7 July, starting at nine in the morning. Each department head is expected to present the results achieved during the past three months and the plans for the coming quarter. Please prepare a short presentation and send the slides to my secretary (1) ___ Friday afternoon. The meeting is expected to last about three hours, with a short break in the middle. (2) ___ the meeting, lunch will be provided in the executive dining room. (3) ___ Your punctual attendance is greatly appreciated.",
+    "title": "Memo: Rapat Evaluasi Triwulan"
+   },
+   {
+    "text": "Dear Ms. Lopez, We are pleased to inform you that the product samples you requested were shipped yesterday by air courier. The package contains five bottles of our new herbal shampoo and a detailed information sheet about the ingredients. You should receive the package (1) ___ three working days. We would be grateful if you could test the products and share your feedback with our marketing team. (2) ___ your feedback, we will decide whether to launch the product in your country next year. (3) ___ Thank you for your interest in our products and your valuable cooperation.",
+    "title": "Email: Konfirmasi Pengiriman Sampel"
+   },
+   {
+    "text": "Announcement: Employee Shuttle Service. Starting next Monday, the company will provide a free shuttle bus service for employees who live in the eastern part of the city. The bus will depart from the central station at 7:15 every morning and return from the office at 5:30 in the evening. Employees who wish to use this service should register with the administration office so that we can plan the route (1) ___. The service is intended to reduce transportation costs and help employees arrive on time. (2) ___ the number of passengers increases, a second bus will be added to the route. (3) ___ We hope this service will make your daily commute easier.",
+    "title": "Pengumuman: Layanan Antar Jemput Karyawan"
+   },
+   {
+    "text": "Does your company need a fresh visual identity? PixelWorks Studio creates logos, brochures, websites, and packaging designs that help businesses stand out from their competitors. Our designers work closely with clients to understand their brand and target market before starting any project. We guarantee high quality results delivered (1) ___ schedule and within your budget. (2) ___ you are a new startup or an established company, we have a design package that suits your needs. (3) ___ Contact us today for a free consultation and discover how good design can grow your business.",
+    "title": "Iklan: Studio Desain Grafis"
+   },
+   {
+    "text": "To: All Tenants. From: Building Management. Subject: Elevator Maintenance. Please be informed that Elevator B will be out of service on Saturday, 19 July, from eight in the morning until four in the afternoon for routine maintenance. During this period, tenants are asked to use Elevator A or the stairs. We apologize for any inconvenience this may cause, especially for those working on the upper floors. Maintenance is necessary to ensure that the elevators operate (1) ___ and reliably for everyone. (2) ___ the work is completed earlier than scheduled, Elevator B will be reopened immediately. (3) ___ Thank you for your patience and understanding.",
+    "title": "Memo: Pemeliharaan Lift Gedung"
+   }
+  ],
+  "questions": [
+   {
+    "answer": 1,
+    "explain": "Rumpang berada di depan kata benda parking space, sehingga dibutuhkan kata sifat, yaitu abundant yang berarti berlimpah atau luas. Abundantly adalah kata keterangan dan abundance adalah kata benda, sehingga keduanya tidak dapat menerangkan parking space secara langsung.",
+    "options": [
+     "abundantly",
+     "abundant",
+     "abundance",
+     "abound"
+    ],
+    "passage": 0,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (1)."
+   },
+   {
+    "answer": 3,
+    "explain": "Kalimat itu menyatakan sistem telepon mungkin tidak tersedia pada masa perpindahan, sehingga kata penunjuk waktu during yang berarti selama adalah pilihan yang tepat. Despite menandai pertentangan dan harus diikuti frasa yang berlawanan makna, sedangkan because tidak dapat langsung diikuti frasa benda the move dalam struktur ini.",
+    "options": [
+     "Despite",
+     "Unless",
+     "Because",
+     "During"
+    ],
+    "passage": 0,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (2)."
+   },
+   {
+    "answer": 0,
+    "explain": "By Monday morning berarti paling lambat Senin pagi, sesuai dengan konteks karyawan yang harus menghubungi meja administrasi sebelum kartu akses baru diterbitkan. Between membutuhkan dua titik waktu yang dihubungkan and, sedangkan among dan beside tidak menunjukkan batas waktu.",
+    "options": [
+     "by",
+     "among",
+     "beside",
+     "between"
+    ],
+    "passage": 0,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (3)."
+   },
+   {
+    "answer": 2,
+    "explain": "Ungkapan baku untuk pengalaman dalam suatu bidang adalah experience in, misalnya experience in retail marketing. Preposisi at biasanya menunjukkan tempat atau titik tertentu, sehingga tidak membentuk kolokasi yang tepat dengan bidang pemasaran ritel.",
+    "options": [
+     "at",
+     "for",
+     "in",
+     "on"
+    ],
+    "passage": 1,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (1)."
+   },
+   {
+    "answer": 0,
+    "explain": "Peserta diberi kesempatan bertanya sesudah presentasi selesai, sehingga after adalah penunjuk urutan waktu yang logis. Despite berarti meskipun dan membutuhkan pertentangan makna, sedangkan without dan against membuat hubungan dengan the presentation tidak masuk akal.",
+    "options": [
+     "after",
+     "without",
+     "despite",
+     "against"
+    ],
+    "passage": 1,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (2)."
+   },
+   {
+    "answer": 3,
+    "explain": "Frasa baku untuk batas waktu adalah no later than Thursday afternoon, yang berarti paling lambat Kamis sore. No later saja tidak lengkap karena membutuhkan than sebelum keterangan waktunya, dan dua pilihan lain susunan katanya tidak gramatikal.",
+    "options": [
+     "at the latest time",
+     "later than no",
+     "no later",
+     "no later than"
+    ],
+    "passage": 1,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (3)."
+   },
+   {
+    "answer": 1,
+    "explain": "Rumpang menerangkan kata benda consultation, sehingga dibutuhkan kata sifat free yang berarti gratis dalam konteks tawaran untuk anggota baru. Freely adalah kata keterangan dan freedom adalah kata benda, sehingga keduanya tidak sesuai dengan posisi sebelum consultation.",
+    "options": [
+     "freely",
+     "free",
+     "freedom",
+     "freeing"
+    ],
+    "passage": 2,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (1)."
+   },
+   {
+    "answer": 2,
+    "explain": "Jam buka yang panjang memungkinkan anggota berolahraga sebelum atau sesudah jam kerja, sehingga hubungan tujuan atau hasil ditandai oleh so that. Although menunjukkan pertentangan dan unless menunjukkan syarat negatif, keduanya bertentangan dengan maksud promosi dalam iklan.",
+    "options": [
+     "because",
+     "although",
+     "so that",
+     "unless"
+    ],
+    "passage": 2,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (2)."
+   },
+   {
+    "answer": 0,
+    "explain": "Kalimat tentang diskon keanggotaan tahunan melanjutkan tawaran promosi dan menjadi alasan kalimat berikutnya mengajak pembaca mengklaim special offer. Pilihan terdekat tentang kolam renang masih bertema fasilitas, tetapi isinya negatif dan tidak menyambung ajakan memanfaatkan penawaran.",
+    "options": [
+     "We also offer a twenty percent discount on annual memberships.",
+     "Our swimming pool will be closed for repairs until next year.",
+     "Please bring your passport to the airport check-in counter.",
+     "The restaurant serves dinner only on weekends."
+    ],
+    "passage": 2,
+    "q": "Pilih kalimat terbaik untuk rumpang (3)."
+   },
+   {
+    "answer": 3,
+    "explain": "Untuk menyatakan besarnya pengurangan digunakan pola reduce by up to thirty percent, yang berarti berkurang hingga tiga puluh persen. Preposisi to akan menunjukkan tujuan atau batas akhir suatu nilai, bukan jumlah pengurangannya.",
+    "options": [
+     "to",
+     "at",
+     "for",
+     "by"
+    ],
+    "passage": 3,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (1)."
+   },
+   {
+    "answer": 1,
+    "explain": "Struktur pasif is followed by kata kerja bentuk ketiga, sehingga no data is lost berarti tidak ada data yang hilang selama pemindahan. Lose adalah bentuk dasar dan losing adalah bentuk ing, sedangkan loss adalah kata benda.",
+    "options": [
+     "lose",
+     "lost",
+     "losing",
+     "loss"
+    ],
+    "passage": 3,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (2)."
+   },
+   {
+    "answer": 2,
+    "explain": "Kalimat tentang sesi pelatihan menyambung pengumuman sistem baru dan diperkuat kalimat berikutnya tentang tutorial daring bagi yang membutuhkan panduan. Pilihan tentang kafetaria sama-sama berupa pengumuman kantor, tetapi topiknya tidak berhubungan dengan peralihan perangkat lunak.",
+    "options": [
+     "The cafeteria will serve a new menu starting next week.",
+     "Please return all library books before the end of the month.",
+     "Training sessions will be held on Tuesday and Wednesday afternoon.",
+     "Our office building was constructed more than twenty years ago."
+    ],
+    "passage": 3,
+    "q": "Pilih kalimat terbaik untuk rumpang (3)."
+   },
+   {
+    "answer": 0,
+    "explain": "Within two weeks of payment berarti dalam waktu dua minggu sejak pembayaran, sesuai pertanyaan tentang kecepatan pengiriman. Between membutuhkan dua batas yang jelas, sedangkan throughout berarti sepanjang suatu periode dan tidak cocok dengan batas pengiriman ini.",
+    "options": [
+     "within",
+     "among",
+     "between",
+     "throughout"
+    ],
+    "passage": 4,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (1)."
+   },
+   {
+    "answer": 3,
+    "explain": "Subjek your quoted price adalah tunggal, sehingga kata kerja yang tepat adalah includes, yang berarti harga penawaran mencakup semua biaya pengiriman. Include dipakai untuk subjek jamak atau I dan you, sedangkan including dan included tidak dapat menjadi kata kerja utama kalimat ini.",
+    "options": [
+     "include",
+     "including",
+     "included",
+     "includes"
+    ],
+    "passage": 4,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (2)."
+   },
+   {
+    "answer": 1,
+    "explain": "Kalimat tentang hubungan bisnis jangka panjang menutup negosiasi harga dan pengiriman secara wajar sebelum penulis menantikan penawaran revisi. Pilihan tentang warna kursi masih berkaitan dengan produk, tetapi tidak menyambung pembahasan syarat pembelian dalam surat ini.",
+    "options": [
+     "Our company cafeteria is open from Monday to Friday.",
+     "If the terms are acceptable, we hope to establish a long-term business relationship.",
+     "The chairs in our meeting room are available in three colors.",
+     "Please remember to lock the office door before leaving."
+    ],
+    "passage": 4,
+    "q": "Pilih kalimat terbaik untuk rumpang (3)."
+   },
+   {
+    "answer": 2,
+    "explain": "Sesudah kata kerja be dalam a deluxe room is dibutuhkan kata sifat available yang berarti tersedia pada tanggal baru. Availability adalah kata benda, sedangkan avail adalah kata kerja, sehingga keduanya tidak melengkapi struktur is dengan benar.",
+    "options": [
+     "availability",
+     "availably",
+     "available",
+     "avail"
+    ],
+    "passage": 5,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (1)."
+   },
+   {
+    "answer": 0,
+    "explain": "Dua titik waktu 6:30 dan 10:00 yang dihubungkan and membutuhkan between untuk menunjukkan rentang jam sarapan. During biasanya diikuti kata benda periode seperti during breakfast, bukan dua jam yang dipisahkan and.",
+    "options": [
+     "between",
+     "among",
+     "through",
+     "during"
+    ],
+    "passage": 5,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (2)."
+   },
+   {
+    "answer": 3,
+    "explain": "Kalimat penyambutan itu menutup konfirmasi reservasi secara sopan dan mengalir ke tawaran bantuan berikutnya. Pilihan tentang gym masih berkaitan dengan hotel, tetapi memperkenalkan fasilitas baru yang tidak berhubungan dengan konfirmasi dan penutup email.",
+    "options": [
+     "The hotel gym is located on the second floor of the building.",
+     "Our chef trained at a famous cooking school in Europe.",
+     "Parking fees at the airport have increased this year.",
+     "We look forward to welcoming you to our hotel."
+    ],
+    "passage": 5,
+    "q": "Pilih kalimat terbaik untuk rumpang (3)."
+   },
+   {
+    "answer": 1,
+    "explain": "Rumpang menerangkan cara karyawan mengikuti prosedur, sehingga dibutuhkan kata keterangan carefully sesudah frasa follow the safety procedures. Careful adalah kata sifat yang menerangkan kata benda, sedangkan care adalah kata benda atau kata kerja.",
+    "options": [
+     "careful",
+     "carefully",
+     "care",
+     "caring"
+    ],
+    "passage": 6,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (1)."
+   },
+   {
+    "answer": 2,
+    "explain": "Kalimat itu mempertentangkan penempatan barang berat di rak bawah dengan barang ringan di rak atas, sehingga whereas yang berarti sedangkan adalah penghubung yang tepat. Because akan menjadikan penempatan barang ringan sebagai alasan, yang tidak logis dalam aturan keselamatan ini.",
+    "options": [
+     "because",
+     "unless",
+     "whereas",
+     "despite"
+    ],
+    "passage": 6,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (2)."
+   },
+   {
+    "answer": 0,
+    "explain": "Kalimat tentang melaporkan rak yang rusak melanjutkan aturan keselamatan dan memberi tindakan konkret sebelum kalimat tentang pemeriksaan mingguan pengawas. Pilihan tentang truk pengiriman masih bertema gudang, tetapi tidak berhubungan dengan pencegahan kecelakaan yang dibahas.",
+    "options": [
+     "Anyone who notices a damaged shelf should report it immediately.",
+     "The warehouse cafeteria will extend its opening hours next month.",
+     "Our delivery trucks are serviced by an outside company.",
+     "New uniforms will be distributed to drivers in January."
+    ],
+    "passage": 6,
+    "q": "Pilih kalimat terbaik untuk rumpang (3)."
+   },
+   {
+    "answer": 3,
+    "explain": "Rumpang berada di depan kata benda access, sehingga dibutuhkan kata sifat exclusive yang berarti akses khusus ke materi lokakarya. Exclusively adalah kata keterangan dan exclusion adalah kata benda, sehingga keduanya tidak dapat menerangkan access secara langsung.",
+    "options": [
+     "exclusively",
+     "exclusion",
+     "exclude",
+     "exclusive"
+    ],
+    "passage": 7,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (1)."
+   },
+   {
+    "answer": 1,
+    "explain": "Ungkapan baku untuk bepergian menggunakan sarana transportasi adalah travel by public transportation. With dapat menunjukkan alat atau pendamping dalam konteks lain, tetapi tidak membentuk kolokasi transportasi yang lazim dalam kalimat ini.",
+    "options": [
+     "with",
+     "by",
+     "at",
+     "for"
+    ],
+    "passage": 7,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (2)."
+   },
+   {
+    "answer": 2,
+    "explain": "Kalimat tentang jadwal sesi di situs web memberi informasi lanjutan yang relevan bagi calon peserta sebelum peringatan bahwa kursi terbatas. Pilihan tentang kafetaria masih menyebut lokasi acara, tetapi tidak membantu pembaca mengambil keputusan untuk mendaftar.",
+    "options": [
+     "The convention center cafeteria seats two hundred guests.",
+     "Our company was founded by two engineers in 1998.",
+     "A detailed schedule of sessions is available on our website.",
+     "Please keep your passport with you at all times."
+    ],
+    "passage": 7,
+    "q": "Pilih kalimat terbaik untuk rumpang (3)."
+   },
+   {
+    "answer": 0,
+    "explain": "Sesudah would like to dibutuhkan kata kerja bentuk dasar, yaitu renew yang berarti memperpanjang kontrak. Renewal adalah kata benda dan renewed adalah bentuk lampau, sedangkan renewing adalah bentuk ing, sehingga ketiganya tidak dapat mengikuti to dalam struktur ini.",
+    "options": [
+     "renew",
+     "renewal",
+     "renewed",
+     "renewing"
+    ],
+    "passage": 8,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (1)."
+   },
+   {
+    "answer": 2,
+    "explain": "Kesiapan menandatangani dokumen bergantung pada syarat adanya diskon, sehingga kata penghubung syarat If yang berarti jika adalah pilihan tepat. Unless berarti kecuali jika dan membalik makna syaratnya, sedangkan although menandai pertentangan yang tidak ada dalam kalimat ini.",
+    "options": [
+     "Although",
+     "Because",
+     "If",
+     "Unless"
+    ],
+    "passage": 8,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (2)."
+   },
+   {
+    "answer": 1,
+    "explain": "Kalimat tentang harapan agar tim kebersihan yang sama tetap bekerja menyambung pujian atas kualitas layanan dan mendahului permintaan kontrak revisi secara wajar. Pilihan tentang area parkir masih menyebut gedung kantor, tetapi tidak berhubungan dengan perpanjangan kontrak yang dibahas.",
+    "options": [
+     "The cafeteria on the ground floor opens at seven each morning.",
+     "We also hope the same cleaning team will continue to work with us.",
+     "Our office building has a large parking area for visitors.",
+     "Please remember to switch off the lights before leaving."
+    ],
+    "passage": 8,
+    "q": "Pilih kalimat terbaik untuk rumpang (3)."
+   },
+   {
+    "answer": 3,
+    "explain": "Sesudah kata kerja be dalam is dibutuhkan kata sifat present yang berarti hadir di kantor selama jam inti. Presence adalah kata benda dan presently adalah kata keterangan, sedangkan presenting adalah bentuk ing yang berarti menyajikan, sehingga tidak cocok dengan konteks kehadiran.",
+    "options": [
+     "presence",
+     "presently",
+     "presenting",
+     "present"
+    ],
+    "passage": 9,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (1)."
+   },
+   {
+    "answer": 0,
+    "explain": "Ungkapan baku discuss something with someone berarti membahas sesuatu dengan seseorang, sehingga preposisi yang tepat adalah with. Discuss tidak diikuti to seperti talk to, karena discuss adalah kata kerja transitif yang langsung diikuti objek pembahasannya.",
+    "options": [
+     "with",
+     "at",
+     "for",
+     "to"
+    ],
+    "passage": 9,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (2)."
+   },
+   {
+    "answer": 2,
+    "explain": "Kalimat tentang formulir permintaan jadwal memberi langkah praktis sesudah instruksi berdiskusi dengan atasan dan sebelum kalimat penutup tentang manfaat kebijakan. Pilihan tentang piknik perusahaan sama-sama urusan karyawan, tetapi tidak membantu pembaca mengikuti prosedur jadwal fleksibel.",
+    "options": [
+     "Our company picnic will be held at the city park this year.",
+     "The office will be painted during the holiday season.",
+     "A short form for requesting a new schedule is available on the intranet.",
+     "Please submit your travel receipts before the end of the month."
+    ],
+    "passage": 9,
+    "q": "Pilih kalimat terbaik untuk rumpang (3)."
+   },
+   {
+    "answer": 1,
+    "explain": "Rumpang berada di depan kata benda discount, sehingga dibutuhkan kata sifat generous yang berarti besar atau murah hati. Generously adalah kata keterangan dan generosity adalah kata benda, sedangkan generate adalah kata kerja yang berarti menghasilkan.",
+    "options": [
+     "generously",
+     "generous",
+     "generosity",
+     "generate"
+    ],
+    "passage": 10,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (1)."
+   },
+   {
+    "answer": 3,
+    "explain": "Jadwal malam dan akhir pekan bertujuan agar karyawan sibuk dapat belajar tanpa mengganggu pekerjaan, sehingga hubungan tujuan ditandai so that. Although menunjukkan pertentangan dan unless menunjukkan syarat negatif, keduanya tidak sesuai dengan maksud promosi kursus ini.",
+    "options": [
+     "unless",
+     "whereas",
+     "although",
+     "so that"
+    ],
+    "passage": 10,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (2)."
+   },
+   {
+    "answer": 0,
+    "explain": "Kalimat tentang lokasi dekat stasiun pusat memperkuat daya tarik kursus bagi profesional sebelum ajakan menghubungi pusat kursus. Pilihan tentang perpustakaan masih bertema belajar, tetapi tidak berhubungan dengan keunggulan kursus yang sedang ditawarkan.",
+    "options": [
+     "Our center is conveniently located only five minutes from the central station.",
+     "Our restaurant serves traditional dishes every Sunday evening.",
+     "Please bring your passport when you travel abroad next month.",
+     "The library will close early on public holidays this year."
+    ],
+    "passage": 10,
+    "q": "Pilih kalimat terbaik untuk rumpang (3)."
+   },
+   {
+    "answer": 2,
+    "explain": "Sesudah any dibutuhkan kata benda, yaitu inconvenience yang berarti ketidaknyamanan akibat perubahan sementara. Inconvenient adalah kata sifat dan inconveniently adalah kata keterangan, sedangkan convenience berarti kenyamanan sehingga maknanya berlawanan dengan permintaan maaf.",
+    "options": [
+     "inconvenient",
+     "inconveniently",
+     "inconvenience",
+     "convenience"
+    ],
+    "passage": 11,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (1)."
+   },
+   {
+    "answer": 1,
+    "explain": "Kapasitas ruangan yang hanya dua puluh orang adalah alasan pemesanan harus dilakukan lebih awal, sehingga because yang berarti karena adalah penghubung yang tepat. Although menandai pertentangan, sedangkan despite harus diikuti frasa benda, bukan klausa lengkap seperti ini.",
+    "options": [
+     "despite",
+     "because",
+     "unless",
+     "although"
+    ],
+    "passage": 11,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (2)."
+   },
+   {
+    "answer": 3,
+    "explain": "Kalimat tentang tanggal pembukaan kembali menutup informasi renovasi secara logis sesudah permintaan pemesanan ruangan pengganti. Pilihan tentang kartu identitas masih berupa aturan kantor, tetapi tidak berhubungan dengan jadwal renovasi ruang rapat.",
+    "options": [
+     "The cafeteria menu changes every week on Monday.",
+     "Our company was founded more than thirty years ago.",
+     "Please keep your identification card with you at all times.",
+     "The renovated room is expected to reopen on Monday, 19 May."
+    ],
+    "passage": 11,
+    "q": "Pilih kalimat terbaik untuk rumpang (3)."
+   },
+   {
+    "answer": 0,
+    "explain": "Sesudah to dibutuhkan kata kerja bentuk dasar expedite yang berarti mempercepat pengiriman. Expedition adalah kata benda yang berarti perjalanan jauh, sedangkan expedited dan expediting adalah bentuk lampau dan bentuk ing yang tidak dapat mengikuti to.",
+    "options": [
+     "expedite",
+     "expedition",
+     "expedited",
+     "expediting"
+    ],
+    "passage": 12,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (1)."
+   },
+   {
+    "answer": 2,
+    "explain": "Kalimat itu menawarkan bantuan apabila keterlambatan menimbulkan masalah, sehingga If yang berarti apabila adalah pilihan tepat. Unless berarti kecuali jika dan membalik makna, sedangkan because of harus diikuti frasa benda, bukan klausa lengkap the delay causes.",
+    "options": [
+     "Although",
+     "Because of",
+     "If",
+     "Unless"
+    ],
+    "passage": 12,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (2)."
+   },
+   {
+    "answer": 1,
+    "explain": "Kalimat tentang pembebasan biaya pengiriman sebagai kompensasi menyambung permintaan maaf dan tawaran bantuan secara wajar. Pilihan tentang lokasi gudang masih berkaitan dengan pengiriman, tetapi tidak memberi penyelesaian atas keterlambatan yang dialami pelanggan.",
+    "options": [
+     "The annual sales meeting will be held next month.",
+     "As compensation, we will waive the delivery fee for this order.",
+     "Our warehouse is located near the airport outside the city.",
+     "Please confirm the color of the chairs you ordered."
+    ],
+    "passage": 12,
+    "q": "Pilih kalimat terbaik untuk rumpang (3)."
+   },
+   {
+    "answer": 3,
+    "explain": "Stiker parkir ditempel pada permukaan kaca depan kendaraan, sehingga preposisi yang tepat adalah on. In menunjukkan di dalam suatu ruang dan under berarti di bawah, sedangkan at menunjukkan titik lokasi secara umum, bukan permukaan tempat stiker ditempel.",
+    "options": [
+     "in",
+     "at",
+     "under",
+     "on"
+    ],
+    "passage": 13,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (1)."
+   },
+   {
+    "answer": 0,
+    "explain": "Jumlah tempat parkir yang terbatas adalah alasan karyawan dianjurkan berbagi kendaraan, sehingga Due to yang berarti karena atau akibat adalah pilihan tepat. Despite dan in spite menandai pertentangan, sedangkan instead of berarti sebagai pengganti dan tidak menunjukkan sebab.",
+    "options": [
+     "Due to",
+     "Instead of",
+     "In spite",
+     "Despite"
+    ],
+    "passage": 13,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (2)."
+   },
+   {
+    "answer": 2,
+    "explain": "Kalimat tentang formulir pendaftaran memberi informasi praktis yang dibutuhkan karyawan untuk memperoleh stiker parkir. Pilihan tentang menu kafetaria sama-sama pengumuman internal, tetapi tidak membantu pembaca mengikuti kebijakan parkir baru.",
+    "options": [
+     "Our annual sports day will take place in September.",
+     "The company cafeteria will offer a new menu next week.",
+     "Registration forms are available at the security office on the ground floor.",
+     "Please turn off your computer before leaving the office."
+    ],
+    "passage": 13,
+    "q": "Pilih kalimat terbaik untuk rumpang (3)."
+   },
+   {
+    "answer": 1,
+    "explain": "Sesudah kata sifat wide dibutuhkan kata benda variety dalam ungkapan a wide variety of yang berarti beragam pilihan menu. Various adalah kata sifat yang tidak dapat mengikuti wide dalam pola ini, sedangkan vary adalah kata kerja.",
+    "options": [
+     "various",
+     "variety",
+     "vary",
+     "variedly"
+    ],
+    "passage": 14,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (1)."
+   },
+   {
+    "answer": 3,
+    "explain": "Struktur whether ... or ... dipakai untuk dua kemungkinan, yaitu makan siang untuk sepuluh orang atau perjamuan untuk lima ratus orang. Although menandai pertentangan dan unless syarat negatif, keduanya tidak membentuk pola pilihan seperti kalimat ini.",
+    "options": [
+     "Unless",
+     "Because",
+     "Although",
+     "Whether"
+    ],
+    "passage": 14,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (2)."
+   },
+   {
+    "answer": 0,
+    "explain": "Kalimat tentang koki berpengalaman dan bahan segar memperkuat keunggulan layanan catering sebelum ajakan meminta penawaran. Pilihan tentang kolam renang hotel masih bertema layanan, tetapi tidak berhubungan dengan kualitas makanan yang ditawarkan.",
+    "options": [
+     "Our experienced chefs use only fresh ingredients from local markets.",
+     "Our office will move to a new building next year.",
+     "Please arrive at the airport two hours before departure.",
+     "The hotel swimming pool is open until nine in the evening."
+    ],
+    "passage": 14,
+    "q": "Pilih kalimat terbaik untuk rumpang (3)."
+   },
+   {
+    "answer": 2,
+    "explain": "Pola be interested in berarti berminat pada sesuatu, sehingga kata sifat interested adalah pilihan tepat untuk menjelaskan alasan pelamar. Interesting berarti menarik dan dipakai untuk benda atau kegiatan, bukan perasaan orang yang berminat.",
+    "options": [
+     "interesting",
+     "interest",
+     "interested",
+     "interests"
+    ],
+    "passage": 15,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (1)."
+   },
+   {
+    "answer": 1,
+    "explain": "By 30 April berarti paling lambat tanggal 30 April, sesuai batas akhir pengiriman lamaran. Until menunjukkan kegiatan yang berlangsung terus sampai suatu waktu, sedangkan since menunjukkan titik awal dan during menunjukkan selama suatu periode.",
+    "options": [
+     "since",
+     "by",
+     "during",
+     "until"
+    ],
+    "passage": 15,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (2)."
+   },
+   {
+    "answer": 3,
+    "explain": "Kalimat tentang informasi lanjutan di halaman karier memberi arahan berguna bagi calon pelamar sebelum kalimat penutup. Pilihan tentang perpustakaan kantor masih menyebut fasilitas perusahaan, tetapi tidak membantu mahasiswa yang ingin mendaftar magang.",
+    "options": [
+     "Our cafeteria serves lunch from eleven until two.",
+     "The office library contains books about company history.",
+     "Please submit your expense report before Friday afternoon.",
+     "More information about the program is available on our careers page."
+    ],
+    "passage": 15,
+    "q": "Pilih kalimat terbaik untuk rumpang (3)."
+   },
+   {
+    "answer": 0,
+    "explain": "Di awal kalimat sebelum frasa benda the presentation dibutuhkan kata depan following yang berarti setelah presentasi. Follow adalah kata kerja bentuk dasar dan follows untuk subjek tunggal, sedangkan followed adalah bentuk lampau yang tidak membentuk frasa keterangan waktu ini.",
+    "options": [
+     "Following",
+     "Follow",
+     "Followed",
+     "Follows"
+    ],
+    "passage": 16,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (1)."
+   },
+   {
+    "answer": 2,
+    "explain": "Kata whether berarti apakah dan tepat untuk menanyakan kepastian kehadiran yang jawabannya ya atau tidak. What dan which menanyakan benda atau pilihan tertentu, sedangkan whom menanyakan orang sebagai objek, sehingga tidak sesuai dengan klausa you can attend.",
+    "options": [
+     "which",
+     "whom",
+     "whether",
+     "what"
+    ],
+    "passage": 16,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (2)."
+   },
+   {
+    "answer": 1,
+    "explain": "Kalimat tentang agenda terlampir memberi informasi tambahan yang relevan bagi undangan presentasi. Pilihan tentang gedung kantor pusat masih menyebut lokasi acara, tetapi tidak membantu penerima mempersiapkan diri menghadiri presentasi.",
+    "options": [
+     "The cafeteria will be closed during the public holiday.",
+     "A detailed agenda is attached to this email for your reference.",
+     "Our headquarters building has twenty floors and two elevators.",
+     "Please bring your passport to the immigration office."
+    ],
+    "passage": 16,
+    "q": "Pilih kalimat terbaik untuk rumpang (3)."
+   },
+   {
+    "answer": 3,
+    "explain": "Suhu diatur pada titik tertentu dengan pola set at 24 degrees, sehingga preposisi yang tepat adalah at. To menunjukkan arah atau tujuan dan in menunjukkan di dalam ruang, sedangkan on menunjukkan permukaan, ketiganya tidak membentuk ungkapan pengaturan suhu.",
+    "options": [
+     "to",
+     "in",
+     "on",
+     "at"
+    ],
+    "passage": 17,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (1)."
+   },
+   {
+    "answer": 0,
+    "explain": "Struktur by diikuti kata kerja bentuk ing menunjukkan cara mencapai hasil, yaitu dengan mengambil langkah sederhana ini kita dapat menurunkan tagihan. Take adalah bentuk dasar dan took bentuk lampau, sehingga keduanya tidak dapat mengikuti by dalam pola cara ini.",
+    "options": [
+     "By taking",
+     "Taken",
+     "Took",
+     "Take"
+    ],
+    "passage": 17,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (2)."
+   },
+   {
+    "answer": 2,
+    "explain": "Kalimat tentang penghargaan bagi departemen paling hemat memberi motivasi yang menyambung laporan pemakaian energi bulanan. Pilihan tentang pemesanan ruang rapat sama-sama urusan fasilitas, tetapi tidak berhubungan dengan upaya penghematan listrik.",
+    "options": [
+     "The company newsletter is published every two months.",
+     "Our office building was renovated two years ago.",
+     "The department that saves the most energy will receive a special award.",
+     "Please book meeting rooms through the online system."
+    ],
+    "passage": 17,
+    "q": "Pilih kalimat terbaik untuk rumpang (3)."
+   },
+   {
+    "answer": 1,
+    "explain": "Ungkapan baku untuk harga awal adalah starts at, yang berarti mulai dari harga tertentu. From dapat menunjukkan asal atau titik awal waktu, tetapi dalam iklan harga pola starts at adalah kolokasi yang lazim dan tepat.",
+    "options": [
+     "from",
+     "at",
+     "with",
+     "by"
+    ],
+    "passage": 18,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (1)."
+   },
+   {
+    "answer": 3,
+    "explain": "Lokasi yang strategis adalah alasan apartemen ini ideal bagi profesional muda, sehingga Because of yang berarti karena adalah pilihan tepat. Despite menandai pertentangan dan instead of berarti sebagai pengganti, sedangkan in addition membutuhkan tambahan informasi, bukan alasan.",
+    "options": [
+     "Instead of",
+     "In addition",
+     "Despite",
+     "Because of"
+    ],
+    "passage": 18,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (2)."
+   },
+   {
+    "answer": 0,
+    "explain": "Kalimat tentang jumlah unit yang terbatas menciptakan rasa urgensi sebelum ajakan mengunjungi kantor penjualan. Pilihan tentang diskon restoran masih berupa promosi, tetapi tidak berhubungan dengan ketersediaan apartemen yang diiklankan.",
+    "options": [
+     "Only a limited number of units are still available for rent.",
+     "The library reading room closes at eight in the evening.",
+     "Please keep your ticket until the end of the journey.",
+     "Our restaurant offers a discount for large groups."
+    ],
+    "passage": 18,
+    "q": "Pilih kalimat terbaik untuk rumpang (3)."
+   },
+   {
+    "answer": 2,
+    "explain": "Kata depan regarding berarti mengenai dan tepat sebelum frasa benda your account untuk menunjukkan topik pertanyaan. Regard adalah kata kerja atau kata benda, sedangkan regarded adalah bentuk lampau, sehingga tidak dapat berfungsi sebagai kata depan dalam kalimat ini.",
+    "options": [
+     "regard",
+     "regarded",
+     "regarding",
+     "regards"
+    ],
+    "passage": 19,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (1)."
+   },
+   {
+    "answer": 1,
+    "explain": "Frasa with the new schedule berarti dengan jadwal baru dan menunjukkan keadaan yang membuat waktu respons lebih cepat. Despite dan although menandai pertentangan, sedangkan unless adalah kata penghubung syarat yang membutuhkan klausa lengkap.",
+    "options": [
+     "Unless",
+     "With",
+     "Although",
+     "Despite"
+    ],
+    "passage": 19,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (2)."
+   },
+   {
+    "answer": 3,
+    "explain": "Kalimat tentang daftar pertanyaan yang sering diajukan memberi saluran bantuan tambahan yang sejalan dengan pengumuman layanan pelanggan. Pilihan tentang area parkir masih urusan perusahaan, tetapi tidak membantu pelanggan yang membutuhkan bantuan.",
+    "options": [
+     "The company picnic was attended by two hundred employees.",
+     "Our office parking area will be expanded next year.",
+     "Please submit your application before the deadline.",
+     "A list of frequently asked questions is also available on our website."
+    ],
+    "passage": 19,
+    "q": "Pilih kalimat terbaik untuk rumpang (3)."
+   },
+   {
+    "answer": 0,
+    "explain": "Sesudah could dibutuhkan kata kerja bentuk dasar replace yang berarti mengganti printer dengan unit baru. Replacement adalah kata benda dan replaced adalah bentuk lampau, sedangkan replacing adalah bentuk ing, sehingga tidak sesuai sesudah kata kerja bantu could.",
+    "options": [
+     "replace",
+     "replacement",
+     "replaced",
+     "replacing"
+    ],
+    "passage": 20,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (1)."
+   },
+   {
+    "answer": 2,
+    "explain": "Kalimat itu memperingatkan akibat buruk apabila masalah tidak segera diselesaikan, sehingga Unless yang berarti kecuali jika atau jika tidak adalah pilihan tepat. If tanpa negasi akan membalik makna, karena penyelesaian cepat justru mencegah gangguan pekerjaan.",
+    "options": [
+     "Although",
+     "Whereas",
+     "Unless",
+     "If"
+    ],
+    "passage": 20,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (2)."
+   },
+   {
+    "answer": 1,
+    "explain": "Kalimat tentang salinan tanda terima yang dilampirkan mendukung keluhan pembelian secara konkret sebelum penutup surat. Pilihan tentang lokasi kantor masih memberi informasi perusahaan, tetapi tidak memperkuat bukti keluhan kualitas produk.",
+    "options": [
+     "The meeting room can accommodate thirty people comfortably.",
+     "A copy of the purchase receipt is enclosed with this letter.",
+     "Our office is located on the fifth floor of the building.",
+     "Please remember to renew your membership next month."
+    ],
+    "passage": 20,
+    "q": "Pilih kalimat terbaik untuk rumpang (3)."
+   },
+   {
+    "answer": 3,
+    "explain": "During diikuti frasa benda the evacuation drill dan berarti selama latihan evakuasi, sehingga tepat untuk anjuran memakai sepatu nyaman. While membutuhkan klausa lengkap dengan subjek dan kata kerja, sedangkan since dan until menunjukkan batas waktu yang tidak sesuai konteks.",
+    "options": [
+     "while",
+     "since",
+     "until",
+     "during"
+    ],
+    "passage": 21,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (1)."
+   },
+   {
+    "answer": 0,
+    "explain": "Kehadiran dicatat sesudah sesi selesai, sehingga After yang berarti setelah menunjukkan urutan waktu yang logis. Despite menandai pertentangan dan unless syarat negatif, sedangkan because of harus diikuti frasa benda penyebab, bukan penanda urutan kegiatan.",
+    "options": [
+     "After",
+     "Unless",
+     "Because of",
+     "Despite"
+    ],
+    "passage": 21,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (2)."
+   },
+   {
+    "answer": 2,
+    "explain": "Kalimat tentang kewajiban memberi tahu atasan bila tidak dapat hadir menyambung sifat wajib pelatihan keselamatan. Pilihan tentang layar proyektor masih menyebut ruang pelatihan, tetapi tidak berhubungan dengan kewajiban kehadiran karyawan.",
+    "options": [
+     "Our company will launch a new product next quarter.",
+     "The main hall is equipped with a large projector screen.",
+     "Employees who cannot attend must inform their supervisors in advance.",
+     "Please submit your travel expenses by the end of the week."
+    ],
+    "passage": 21,
+    "q": "Pilih kalimat terbaik untuk rumpang (3)."
+   },
+   {
+    "answer": 1,
+    "explain": "Within fourteen days berarti dalam waktu empat belas hari, sesuai batas pembayaran sesudah buku tiba. Between membutuhkan dua titik batas yang jelas, sedangkan throughout berarti sepanjang suatu periode dan tidak menunjukkan batas akhir pembayaran.",
+    "options": [
+     "between",
+     "within",
+     "under",
+     "throughout"
+    ],
+    "passage": 22,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (1)."
+   },
+   {
+    "answer": 3,
+    "explain": "Penawaran harga diskon yang sama berlaku apabila pelanggan membutuhkan salinan tambahan, sehingga If yang berarti jika adalah pilihan tepat. Unless membalik syaratnya, sedangkan despite harus diikuti frasa benda, bukan klausa lengkap you need.",
+    "options": [
+     "Although",
+     "Despite",
+     "Unless",
+     "If"
+    ],
+    "passage": 22,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (2)."
+   },
+   {
+    "answer": 0,
+    "explain": "Kalimat tentang menghubungi penerbit bila buku rusak memberi jaminan layanan yang menyambung konfirmasi pengiriman. Pilihan tentang ruang pelatihan masih berkaitan dengan program pelanggan, tetapi tidak berhubungan dengan pesanan buku yang dikonfirmasi.",
+    "options": [
+     "Please contact us if any of the books arrive in damaged condition.",
+     "Please bring your identification card to the front desk.",
+     "Our publishing office moved to a new building last year.",
+     "The training room is equipped with modern audio facilities."
+    ],
+    "passage": 22,
+    "q": "Pilih kalimat terbaik untuk rumpang (3)."
+   },
+   {
+    "answer": 2,
+    "explain": "Ungkapan baku based on berarti berdasarkan dan tepat untuk kriteria penilaian kreativitas, kelayakan, dan dampak. Base on adalah bentuk dasar yang tidak membentuk frasa keterangan ini, sedangkan basing on membutuhkan subjek yang melakukan penilaian secara aktif.",
+    "options": [
+     "base on",
+     "basing on",
+     "based on",
+     "bases on"
+    ],
+    "passage": 23,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (1)."
+   },
+   {
+    "answer": 1,
+    "explain": "By the end of this month berarti paling lambat akhir bulan ini, sesuai batas pengiriman proposal. Since menunjukkan titik awal waktu sedangkan throughout berarti sepanjang suatu periode, sedangkan until menekankan kegiatan yang berlangsung terus sampai batas itu.",
+    "options": [
+     "since",
+     "by",
+     "throughout",
+     "until"
+    ],
+    "passage": 23,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (2)."
+   },
+   {
+    "answer": 3,
+    "explain": "Kalimat tentang pemenang tahun lalu yang menghemat biaya memberi contoh nyata manfaat lomba inovasi. Pilihan tentang sistem keamanan masih pengumuman kantor, tetapi tidak memotivasi karyawan untuk mengirimkan gagasan baru.",
+    "options": [
+     "Our office building has a new security system installed.",
+     "The company cafeteria serves breakfast starting at seven.",
+     "Please park your vehicle in the designated area only.",
+     "Last year, the winning idea helped the company save significant operating costs."
+    ],
+    "passage": 23,
+    "q": "Pilih kalimat terbaik untuk rumpang (3)."
+   },
+   {
+    "answer": 0,
+    "explain": "Rumpang berada di depan kata benda rate, sehingga dibutuhkan kata sifat special yang berarti tarif khusus. Specially adalah kata keterangan dan specialty adalah kata benda, sedangkan specialize adalah kata kerja yang berarti mengkhususkan diri.",
+    "options": [
+     "special",
+     "specially",
+     "specialty",
+     "specialize"
+    ],
+    "passage": 24,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (1)."
+   },
+   {
+    "answer": 2,
+    "explain": "Struktur whether ... or ... mencakup dua kemungkinan lama menginap, yaitu satu malam atau seminggu penuh. Although menandai pertentangan dan unless syarat negatif, keduanya tidak membentuk pola pilihan lama tinggal seperti kalimat ini.",
+    "options": [
+     "Unless",
+     "Whereas",
+     "Whether",
+     "Although"
+    ],
+    "passage": 24,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (2)."
+   },
+   {
+    "answer": 1,
+    "explain": "Kalimat tentang tarif perusahaan untuk pemesanan rutin memperkuat tawaran hotel bisnis sebelum ajakan reservasi. Pilihan tentang koki restoran masih bertema hotel, tetapi tidak berhubungan dengan kebutuhan tamu bisnis yang menjadi sasaran iklan.",
+    "options": [
+     "The city museum is open every day except Monday.",
+     "Corporate rates are also available for companies that book regularly.",
+     "Please keep your boarding pass until you leave the airport.",
+     "Our restaurant chef trained in several European countries."
+    ],
+    "passage": 24,
+    "q": "Pilih kalimat terbaik untuk rumpang (3)."
+   },
+   {
+    "answer": 3,
+    "explain": "Pola have it reset berarti membuat kata sandi diatur ulang oleh pihak lain, sehingga dibutuhkan kata kerja bentuk ketiga reset. Resets adalah bentuk untuk subjek tunggal dan resetting adalah bentuk ing, sedangkan resetter bukan kata yang lazim dalam konteks ini.",
+    "options": [
+     "resets",
+     "resetting",
+     "resetter",
+     "reset"
+    ],
+    "passage": 25,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (1)."
+   },
+   {
+    "answer": 0,
+    "explain": "Di awal kalimat sebelum frasa benda this update dibutuhkan kata depan following yang berarti setelah pembaruan ini. Follow adalah kata kerja dasar dan follows untuk subjek tunggal, sedangkan followed adalah bentuk lampau yang tidak membentuk frasa waktu ini.",
+    "options": [
+     "Following",
+     "Followed",
+     "Follows",
+     "Follow"
+    ],
+    "passage": 25,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (2)."
+   },
+   {
+    "answer": 2,
+    "explain": "Kalimat tentang panduan membuat kata sandi kuat memberi bantuan praktis yang langsung mendukung instruksi pembaruan keamanan. Pilihan tentang lokasi kantor IT masih menyebut departemen yang sama, tetapi tidak membantu karyawan membuat kata sandi baru.",
+    "options": [
+     "Our company newsletter will be published next Monday.",
+     "The IT department office is located on the fourth floor.",
+     "A short guide to creating strong passwords is attached to this memo.",
+     "Please submit your leave request two weeks in advance."
+    ],
+    "passage": 25,
+    "q": "Pilih kalimat terbaik untuk rumpang (3)."
+   },
+   {
+    "answer": 1,
+    "explain": "Sesudah kata kerja be dalam are dibutuhkan kata sifat popular yang berarti digemari di kalangan konsumen muda. Popularity adalah kata benda dan popularly kata keterangan, sedangkan popularize adalah kata kerja yang berarti mempopulerkan.",
+    "options": [
+     "popularity",
+     "popular",
+     "popularly",
+     "popularize"
+    ],
+    "passage": 26,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (1)."
+   },
+   {
+    "answer": 3,
+    "explain": "Pengiriman contoh produk bergantung pada minat penerima, sehingga If yang berarti jika adalah penghubung syarat yang tepat. Unless membalik maknanya, sedangkan despite harus diikuti frasa benda, bukan klausa lengkap you are interested.",
+    "options": [
+     "Despite",
+     "Because of",
+     "Unless",
+     "If"
+    ],
+    "passage": 26,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (2)."
+   },
+   {
+    "answer": 0,
+    "explain": "Kalimat tentang kunjungan manajer penjualan menawarkan langkah tindak lanjut konkret dalam penawaran kerjasama distribusi. Pilihan tentang jumlah pekerja pabrik masih memberi informasi perusahaan, tetapi tidak menggerakkan pembicaraan kerjasama ke tahap berikutnya.",
+    "options": [
+     "Our sales manager will visit Medan next month and could meet you in person.",
+     "The supermarket near our office closes at ten.",
+     "Our factory employs more than five hundred workers.",
+     "Please confirm your hotel reservation before Friday."
+    ],
+    "passage": 26,
+    "q": "Pilih kalimat terbaik untuk rumpang (3)."
+   },
+   {
+    "answer": 2,
+    "explain": "Buku dapat dikembalikan tanpa denda, sehingga without yang berarti tanpa adalah pilihan tepat sebelum kata benda penalty. Within berarti di dalam batas waktu dan beside berarti di samping, keduanya tidak menunjukkan ketiadaan denda dalam kalimat ini.",
+    "options": [
+     "within",
+     "beside",
+     "without",
+     "among"
+    ],
+    "passage": 27,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (1)."
+   },
+   {
+    "answer": 1,
+    "explain": "Saran judul baru hanya perlu dikirim apabila karyawan memilikinya, sehingga If yang berarti jika adalah pilihan tepat. Unless membalik syaratnya, sedangkan because of harus diikuti frasa benda penyebab, bukan klausa lengkap you have suggestions.",
+    "options": [
+     "Whereas",
+     "If",
+     "Because of",
+     "Unless"
+    ],
+    "passage": 27,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (2)."
+   },
+   {
+    "answer": 3,
+    "explain": "Kalimat tentang daftar buku baru di papan pengumuman menyambung pembukaan kembali perpustakaan dengan koleksi yang lebih luas. Pilihan tentang menu kafetaria sama-sama pengumuman internal, tetapi tidak berhubungan dengan layanan perpustakaan.",
+    "options": [
+     "The cafeteria will serve a special menu on Friday.",
+     "Our office building has a large garden behind it.",
+     "Please wear your identification badge at all times.",
+     "A list of newly arrived books will be posted on the notice board."
+    ],
+    "passage": 27,
+    "q": "Pilih kalimat terbaik untuk rumpang (3)."
+   },
+   {
+    "answer": 0,
+    "explain": "Sesudah stay dibutuhkan kata sifat connected yang berarti tetap terhubung di mana pun anggota tim berada. Connect adalah kata kerja dasar dan connection kata benda, sedangkan connecting adalah bentuk ing yang tidak melengkapi pola stay dengan tepat.",
+    "options": [
+     "connected",
+     "connect",
+     "connection",
+     "connecting"
+    ],
+    "passage": 28,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (1)."
+   },
+   {
+    "answer": 2,
+    "explain": "Struktur whether ... or ... mencakup dua jenis perusahaan, yaitu startup kecil atau korporasi besar. Although menandai pertentangan dan unless syarat negatif, sedangkan despite harus diikuti frasa benda, bukan pola pilihan seperti ini.",
+    "options": [
+     "Unless",
+     "Despite",
+     "Whether",
+     "Although"
+    ],
+    "passage": 28,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (2)."
+   },
+   {
+    "answer": 1,
+    "explain": "Kalimat tentang tim dukungan yang tersedia sepanjang hari memperkuat kepercayaan calon pengguna sebelum ajakan bergabung. Pilihan tentang ruang rapat masih bertema kantor, tetapi tidak berhubungan dengan keunggulan aplikasi manajemen tugas.",
+    "options": [
+     "Our company picnic will be held at the beach this year.",
+     "Our support team is available twenty four hours a day to help you.",
+     "Please bring your laptop to the training session tomorrow.",
+     "The office meeting room seats twenty people comfortably."
+    ],
+    "passage": 28,
+    "q": "Pilih kalimat terbaik untuk rumpang (3)."
+   },
+   {
+    "answer": 3,
+    "explain": "Sesudah are clearly dibutuhkan kata sifat visible yang berarti terlihat jelas untuk rambu keselamatan. Visibility adalah kata benda dan visibly kata keterangan, sedangkan vision berarti penglihatan atau visi, sehingga tidak menerangkan keadaan rambu.",
+    "options": [
+     "visibility",
+     "visibly",
+     "vision",
+     "visible"
+    ],
+    "passage": 29,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (1)."
+   },
+   {
+    "answer": 0,
+    "explain": "Makan siang disajikan sesudah tur pabrik pada pagi hari dan sebelum rapat sore, sehingga after menunjukkan urutan yang logis. Before akan menempatkan makan siang sebelum tur, yang bertentangan dengan susunan acara kunjungan yang dijelaskan.",
+    "options": [
+     "after",
+     "during",
+     "until",
+     "before"
+    ],
+    "passage": 29,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (2)."
+   },
+   {
+    "answer": 2,
+    "explain": "Kalimat tentang jadwal kunjungan terlampir memberi informasi yang dibutuhkan kepala departemen untuk bersiap. Pilihan tentang sejarah pabrik masih berkaitan dengan lokasi kunjungan, tetapi tidak membantu persiapan menyambut tamu asing.",
+    "options": [
+     "The company bus leaves the office at six every evening.",
+     "Our factory was established more than twenty years ago.",
+     "A detailed schedule of the visit is attached to this memo.",
+     "Please submit your monthly report by Friday afternoon."
+    ],
+    "passage": 29,
+    "q": "Pilih kalimat terbaik untuk rumpang (3)."
+   },
+   {
+    "answer": 1,
+    "explain": "Frasa sometime this week berarti pada suatu waktu minggu ini, sesuai permintaan memproses pembayaran dalam minggu berjalan. Sometimes berarti kadang kadang dan menunjukkan frekuensi, sedangkan some time berarti sejumlah waktu, keduanya tidak tepat di sini.",
+    "options": [
+     "sometimes",
+     "sometime",
+     "some time",
+     "some times"
+    ],
+    "passage": 30,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (1)."
+   },
+   {
+    "answer": 3,
+    "explain": "Permintaan mengabaikan pengingat berlaku apabila pembayaran sudah dikirim, sehingga If yang berarti jika adalah pilihan tepat. Unless membalik syaratnya, sedangkan despite harus diikuti frasa benda, bukan klausa lengkap you have already sent.",
+    "options": [
+     "Despite",
+     "Whereas",
+     "Unless",
+     "If"
+    ],
+    "passage": 30,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (2)."
+   },
+   {
+    "answer": 0,
+    "explain": "Kalimat tentang menghargai kemitraan melembutkan nada pengingat pembayaran dan menjaga hubungan bisnis. Pilihan tentang proyektor ruang rapat masih urusan kantor, tetapi tidak berhubungan dengan faktur yang belum dibayar.",
+    "options": [
+     "We value our partnership and hope to continue working with you.",
+     "The meeting room projector was repaired yesterday.",
+     "Our office will be closed during the national holiday.",
+     "Please bring your passport when traveling abroad."
+    ],
+    "passage": 30,
+    "q": "Pilih kalimat terbaik untuk rumpang (3)."
+   },
+   {
+    "answer": 2,
+    "explain": "Ungkapan baku first come, first served berarti siapa cepat dia dapat, sesuai pendaftaran dengan kursi terbatas. Bentuk came dan serve mengubah pola ungkapan tetap ini, sedangkan coming dan serving tidak membentuk idiom yang lazim dalam pengumuman.",
+    "options": [
+     "first coming, first serving",
+     "first came, first served",
+     "first come, first served",
+     "first come, first serve"
+    ],
+    "passage": 31,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (1)."
+   },
+   {
+    "answer": 1,
+    "explain": "By Friday berarti paling lambat hari Jumat, sesuai batas akhir pendaftaran kursus. Since menunjukkan titik awal dan during menunjukkan selama suatu periode, sedangkan among berarti di antara banyak orang dan tidak menunjukkan batas waktu.",
+    "options": [
+     "during",
+     "by",
+     "among",
+     "since"
+    ],
+    "passage": 31,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (2)."
+   },
+   {
+    "answer": 3,
+    "explain": "Kalimat tentang materi dan konsumsi gratis memperkuat daya tarik kursus sebelum ajakan tidak melewatkan kesempatan. Pilihan tentang renovasi ruang pelatihan masih menyebut tempat kursus, tetapi tidak memberi manfaat tambahan bagi peserta.",
+    "options": [
+     "The company sports team won a match last weekend.",
+     "Our training room was renovated at the beginning of this year.",
+     "Please keep the office kitchen clean after use.",
+     "All learning materials and refreshments will be provided free of charge."
+    ],
+    "passage": 31,
+    "q": "Pilih kalimat terbaik untuk rumpang (3)."
+   },
+   {
+    "answer": 0,
+    "explain": "Sesudah with great dibutuhkan kata benda care dalam ungkapan with great care yang berarti dengan sangat hati hati. Careful adalah kata sifat dan carefully kata keterangan, sedangkan careless adalah kata sifat yang berarti ceroboh, bukan kata benda yang dibutuhkan.",
+    "options": [
+     "care",
+     "careful",
+     "carefully",
+     "careless"
+    ],
+    "passage": 32,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (1)."
+   },
+   {
+    "answer": 2,
+    "explain": "Jaminan tiba tepat waktu berlaku tanpa memandang jarak, sehingga Regardless of yang berarti terlepas dari adalah pilihan tepat. Because of menunjukkan sebab dan instead of berarti sebagai pengganti, keduanya tidak menyatakan pengabaian jarak seperti kalimat ini.",
+    "options": [
+     "Instead of",
+     "In addition to",
+     "Regardless of",
+     "Because of"
+    ],
+    "passage": 32,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (2)."
+   },
+   {
+    "answer": 1,
+    "explain": "Kalimat tentang layanan penjemputan setiap hari memperkuat kemudahan layanan sebelum ajakan menelepon hotline. Pilihan tentang lokasi gedung kantor masih memberi informasi tempat, tetapi tidak berhubungan dengan keunggulan pengiriman dokumen.",
+    "options": [
+     "The restaurant next door serves delicious fried rice.",
+     "Pickup service is available every day, including Sundays and holidays.",
+     "Please write your name clearly on the application form.",
+     "Our office building is located near the central station."
+    ],
+    "passage": 32,
+    "q": "Pilih kalimat terbaik untuk rumpang (3)."
+   },
+   {
+    "answer": 3,
+    "explain": "By the end of the review period berarti paling lambat akhir masa evaluasi, sesuai batas penyerahan formulir. Since menunjukkan titik awal dan during menunjukkan selama periode, sedangkan among berarti di antara banyak pihak dan tidak menunjukkan batas waktu.",
+    "options": [
+     "since",
+     "during",
+     "among",
+     "by"
+    ],
+    "passage": 33,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (1)."
+   },
+   {
+    "answer": 0,
+    "explain": "During diikuti frasa benda the meetings dan berarti selama pertemuan, saat karyawan dapat menyampaikan pandangan. While membutuhkan klausa lengkap dengan subjek dan kata kerja, sedangkan since dan until menunjukkan batas waktu yang tidak sesuai konteks.",
+    "options": [
+     "during",
+     "since",
+     "until",
+     "while"
+    ],
+    "passage": 33,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (2)."
+   },
+   {
+    "answer": 2,
+    "explain": "Kalimat tentang pelatihan memberi umpan balik mendukung manajer sebelum masa evaluasi dimulai. Pilihan tentang pemesanan ruang rapat masih berkaitan dengan pertemuan, tetapi tidak membantu manajer menjalankan evaluasi kinerja dengan baik.",
+    "options": [
+     "The company anniversary celebration is planned for December.",
+     "Our office cafeteria will extend its opening hours next month.",
+     "A training session on giving effective feedback will be held this Friday.",
+     "Please reserve the meeting room through the online system."
+    ],
+    "passage": 33,
+    "q": "Pilih kalimat terbaik untuk rumpang (3)."
+   },
+   {
+    "answer": 1,
+    "explain": "Kata kerja send diikuti tujuan tempat dengan preposisi to, yaitu mengirim sampel ke kantor di Jakarta. At menunjukkan titik lokasi secara umum dan with menunjukkan alat atau pendamping, sedangkan for menunjukkan penerima manfaat, bukan arah pengiriman.",
+    "options": [
+     "at",
+     "to",
+     "for",
+     "with"
+    ],
+    "passage": 34,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (1)."
+   },
+   {
+    "answer": 3,
+    "explain": "Rencana pemesanan besar bergantung pada syarat sampel memenuhi harapan, sehingga If yang berarti jika adalah pilihan tepat. Unless membalik syaratnya, sedangkan whereas membandingkan dua keadaan, bukan menyatakan syarat pemesanan.",
+    "options": [
+     "Whereas",
+     "Because",
+     "Unless",
+     "If"
+    ],
+    "passage": 34,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (2)."
+   },
+   {
+    "answer": 0,
+    "explain": "Kalimat tentang informasi garansi dan layanan purna jual melengkapi permintaan sampel sebelum pembelian besar. Pilihan tentang lobi gedung masih menyebut kantor pusat, tetapi tidak berhubungan dengan pertimbangan membeli furnitur baru.",
+    "options": [
+     "Please also include information about warranty and after sales service.",
+     "The cafeteria menu includes several healthy options.",
+     "Our headquarters building has a spacious lobby for visitors.",
+     "Please remember to lock the meeting room after use."
+    ],
+    "passage": 34,
+    "q": "Pilih kalimat terbaik untuk rumpang (3)."
+   },
+   {
+    "answer": 2,
+    "explain": "Anjuran sarapan dan minum air dilakukan sebelum mendonor agar tubuh siap, sehingga before adalah penunjuk urutan yang logis. After akan menempatkan persiapan sesudah donor, yang bertentangan dengan maksud anjuran kesehatan dalam pengumuman ini.",
+    "options": [
+     "after",
+     "during",
+     "before",
+     "until"
+    ],
+    "passage": 35,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (1)."
+   },
+   {
+    "answer": 1,
+    "explain": "Manfaat donor berlaku apa pun golongan darah pendonor, sehingga Regardless of yang berarti terlepas dari adalah pilihan tepat. Because of menunjukkan sebab dan instead of berarti sebagai pengganti, sedangkan in spite membutuhkan of dan menandai pertentangan.",
+    "options": [
+     "Instead of",
+     "Regardless of",
+     "In spite",
+     "Because of"
+    ],
+    "passage": 35,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (2)."
+   },
+   {
+    "answer": 3,
+    "explain": "Kalimat tentang pendaftaran kepada staf klinik memberi langkah praktis bagi karyawan yang ingin mendonor. Pilihan tentang kapasitas aula masih menyebut tempat kegiatan, tetapi tidak membantu calon pendonor mengikuti prosedur donor darah.",
+    "options": [
+     "The company bus schedule will change next month.",
+     "Our main hall can accommodate five hundred people.",
+     "Please submit your leave application two weeks early.",
+     "Employees who wish to donate should register with the clinic staff in advance."
+    ],
+    "passage": 35,
+    "q": "Pilih kalimat terbaik untuk rumpang (3)."
+   },
+   {
+    "answer": 0,
+    "explain": "Within five working days berarti dalam waktu lima hari kerja, sesuai kecepatan pemrosesan klaim yang dijanjikan. Between membutuhkan dua batas jelas, sedangkan throughout berarti sepanjang suatu periode dan tidak menunjukkan batas penyelesaian klaim.",
+    "options": [
+     "within",
+     "between",
+     "among",
+     "beyond"
+    ],
+    "passage": 36,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (1)."
+   },
+   {
+    "answer": 2,
+    "explain": "Tim yang sehat adalah alasan investasi kesehatan karyawan penting, sehingga Because yang berarti karena adalah penghubung sebab yang tepat. Although menandai pertentangan dan unless syarat negatif, sedangkan despite harus diikuti frasa benda, bukan klausa lengkap.",
+    "options": [
+     "Unless",
+     "Despite",
+     "Because",
+     "Although"
+    ],
+    "passage": 36,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (2) pada teks \"Iklan: Asuransi Kesehatan Karyawan\"."
+   },
+   {
+    "answer": 1,
+    "explain": "Kalimat tentang diskon khusus perusahaan besar memperkuat tawaran asuransi sebelum ajakan menghubungi konsultan. Pilihan tentang kartu asuransi masih bertema kesehatan, tetapi ditujukan untuk pasien, bukan perusahaan calon pelanggan iklan ini.",
+    "options": [
+     "The hospital cafeteria serves healthy food every day.",
+     "Special discounts are available for companies with more than one hundred employees.",
+     "Please bring your insurance card when visiting the hospital.",
+     "Our office is open from Monday to Friday every week."
+    ],
+    "passage": 36,
+    "q": "Pilih kalimat terbaik untuk rumpang (3)."
+   },
+   {
+    "answer": 3,
+    "explain": "Ungkapan out of consideration for berarti demi mempertimbangkan orang lain, sehingga dibutuhkan kata benda consideration. Consider adalah kata kerja dan considerate kata sifat, sedangkan considerably adalah kata keterangan yang berarti jauh atau sangat.",
+    "options": [
+     "consider",
+     "considerate",
+     "considerably",
+     "consideration"
+    ],
+    "passage": 37,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (1)."
+   },
+   {
+    "answer": 0,
+    "explain": "Batasan waktu istirahat bertujuan agar ruangan tetap tersedia bagi karyawan lain, sehingga hubungan tujuan ditandai so that. Although menunjukkan pertentangan sedangkan despite harus diikuti frasa benda, keduanya tidak menyatakan tujuan aturan ini.",
+    "options": [
+     "so that",
+     "unless",
+     "despite",
+     "although"
+    ],
+    "passage": 37,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (2)."
+   },
+   {
+    "answer": 2,
+    "explain": "Kalimat tentang saran perbaikan ruang istirahat menutup memo secara terbuka sesudah aturan penggunaan disampaikan. Pilihan tentang lift gedung masih menyebut fasilitas kantor, tetapi tidak berhubungan dengan pengelolaan ruang istirahat baru.",
+    "options": [
+     "The company cafeteria offers a discount every Friday.",
+     "Our office building has three elevators and two staircases.",
+     "Suggestions for improving the rest room can be sent to the administration office.",
+     "Please submit your monthly report before the deadline."
+    ],
+    "passage": 37,
+    "q": "Pilih kalimat terbaik untuk rumpang (3)."
+   },
+   {
+    "answer": 1,
+    "explain": "Ungkapan bring something with you berarti membawa sesuatu bersama Anda, sehingga preposisi yang tepat adalah with. To menunjukkan arah tujuan dan by menunjukkan cara atau pelaku, sedangkan for menunjukkan penerima manfaat, bukan benda yang dibawa pelamar.",
+    "options": [
+     "to",
+     "with",
+     "for",
+     "by"
+    ],
+    "passage": 38,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (1)."
+   },
+   {
+    "answer": 3,
+    "explain": "Penjadwalan ulang ditawarkan apabila waktu yang ditentukan tidak cocok, sehingga If yang berarti jika adalah pilihan tepat. Unless membalik syaratnya, sedangkan despite harus diikuti frasa benda, bukan klausa lengkap the scheduled time is.",
+    "options": [
+     "Despite",
+     "Because",
+     "Unless",
+     "If"
+    ],
+    "passage": 38,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (2)."
+   },
+   {
+    "answer": 0,
+    "explain": "Kalimat tentang lokasi kantor memberi informasi praktis yang dibutuhkan pelamar untuk datang wawancara. Pilihan tentang kampanye pemasaran masih berkaitan dengan jabatan yang dilamar, tetapi tidak membantu pelamar menemukan tempat wawancara.",
+    "options": [
+     "Our office is located on the eighth floor of the Merdeka Tower.",
+     "The cafeteria on the ground floor opens at seven.",
+     "Our marketing department launched a new campaign last month.",
+     "Please wear a helmet when entering the construction area."
+    ],
+    "passage": 38,
+    "q": "Pilih kalimat terbaik untuk rumpang (3)."
+   },
+   {
+    "answer": 2,
+    "explain": "Sesudah kata kerja be dalam are dibutuhkan kata sifat limited yang berarti terbatas untuk kursi upacara pembukaan. Limit adalah kata kerja atau benda dan limitation kata benda, sedangkan limiting adalah bentuk ing yang tidak melengkapi struktur ini.",
+    "options": [
+     "limit",
+     "limiting",
+     "limited",
+     "limitation"
+    ],
+    "passage": 39,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (1)."
+   },
+   {
+    "answer": 1,
+    "explain": "Banyaknya pengunjung yang diperkirakan adalah alasan pendaftaran awal dianjurkan, sehingga Due to yang berarti karena adalah pilihan tepat. Despite menandai pertentangan dan in addition menambahkan informasi, sedangkan instead of berarti sebagai pengganti dan tidak menunjukkan sebab.",
+    "options": [
+     "Instead of",
+     "Due to",
+     "In addition",
+     "Despite"
+    ],
+    "passage": 39,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (2)."
+   },
+   {
+    "answer": 3,
+    "explain": "Kalimat tentang bus antar jemput memberi kemudahan praktis bagi karyawan yang ingin mengunjungi pameran. Pilihan tentang kafetaria pusat konvensi masih menyebut lokasi pameran, tetapi tidak membantu karyawan merencanakan kunjungan mereka.",
+    "options": [
+     "The convention center cafeteria seats three hundred guests.",
+     "Our marketing department has twenty five employees in total.",
+     "Please keep your passport in a safe place while traveling.",
+     "A shuttle bus will run between our office and the convention center."
+    ],
+    "passage": 39,
+    "q": "Pilih kalimat terbaik untuk rumpang (3)."
+   },
+   {
+    "answer": 0,
+    "explain": "Sesudah will be dibutuhkan kata sifat sufficient yang berarti cukup untuk latihan, sehingga kamera digital apa pun dapat dipakai. Sufficiency adalah kata benda dan sufficiently kata keterangan, sedangkan suffice adalah kata kerja yang tidak melengkapi be dalam pola ini.",
+    "options": [
+     "sufficient",
+     "sufficiency",
+     "sufficiently",
+     "suffice"
+    ],
+    "passage": 40,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (1)."
+   },
+   {
+    "answer": 2,
+    "explain": "By the end of the course berarti pada akhir kursus sebagai batas waktu pencapaian portofolio. Since menunjukkan titik awal dan during menunjukkan selama periode, sedangkan among berarti di antara banyak pihak dan tidak menunjukkan batas waktu.",
+    "options": [
+     "During",
+     "Among",
+     "By",
+     "Since"
+    ],
+    "passage": 40,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (2) pada teks \"Iklan: Kursus Fotografi untuk Pemula\"."
+   },
+   {
+    "answer": 1,
+    "explain": "Kalimat tentang sertifikat kelulusan menambah manfaat kursus sebelum ajakan mendaftar dengan kelas terbatas. Pilihan tentang koleksi buku fotografi masih bertema sama, tetapi tidak berhubungan dengan hasil yang diperoleh peserta kursus.",
+    "options": [
+     "The library has a large collection of photography books.",
+     "A certificate will be awarded to every participant who completes the course.",
+     "Please bring your passport to the airport check in counter.",
+     "Our studio is located near the city art museum."
+    ],
+    "passage": 40,
+    "q": "Pilih kalimat terbaik untuk rumpang (3)."
+   },
+   {
+    "answer": 3,
+    "explain": "Pola have your measurements taken berarti ukuran badan diukur oleh pihak lain, sehingga dibutuhkan kata kerja bentuk ketiga taken. Take adalah bentuk dasar dan taking bentuk ing, sedangkan takes untuk subjek tunggal, ketiganya tidak membentuk pola pasif ini.",
+    "options": [
+     "take",
+     "taking",
+     "takes",
+     "taken"
+    ],
+    "passage": 41,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (1)."
+   },
+   {
+    "answer": 0,
+    "explain": "Seragam lama dikembalikan sesudah seragam baru dibagikan agar karyawan tetap memiliki pakaian kerja, sehingga after menunjukkan urutan logis. Before akan meminta pengembalian sebelum pengganti diterima, yang bertentangan dengan maksud pergantian seragam.",
+    "options": [
+     "after",
+     "until",
+     "since",
+     "before"
+    ],
+    "passage": 41,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (2)."
+   },
+   {
+    "answer": 2,
+    "explain": "Kalimat tentang penukaran ukuran seragam memberi solusi praktis sesudah pembagian seragam baru. Pilihan tentang jam buka layanan pelanggan masih menyebut bagian yang sama, tetapi tidak berhubungan dengan pergantian seragam karyawan.",
+    "options": [
+     "The company picnic will be held at the city park.",
+     "Our customer service office opens at eight every morning.",
+     "Employees who need a different size may exchange their uniforms within one week.",
+     "Please submit your travel claim before the end of the month."
+    ],
+    "passage": 41,
+    "q": "Pilih kalimat terbaik untuk rumpang (3)."
+   },
+   {
+    "answer": 1,
+    "explain": "Harga berlaku terus sampai akhir tahun, sehingga until yang menunjukkan keberlakuan sampai suatu batas adalah pilihan tepat. By menunjukkan batas akhir tindakan yang harus selesai, sedangkan since menunjukkan titik awal dan during selama suatu periode.",
+    "options": [
+     "by",
+     "until",
+     "since",
+     "during"
+    ],
+    "passage": 42,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (1)."
+   },
+   {
+    "answer": 3,
+    "explain": "Tawaran bantuan berlaku apabila penerima membutuhkan informasi lanjutan, sehingga If yang berarti jika adalah pilihan tepat. Unless membalik syaratnya, sedangkan in spite of harus diikuti frasa benda, bukan klausa lengkap you need any further information.",
+    "options": [
+     "Although",
+     "In spite of",
+     "Unless",
+     "If"
+    ],
+    "passage": 42,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (2)."
+   },
+   {
+    "answer": 0,
+    "explain": "Kalimat tentang panggilan video dengan tim teknik menawarkan tindak lanjut konkret sesudah kunjungan pabrik. Pilihan tentang renovasi area produksi masih berkaitan dengan pabrik, tetapi tidak menggerakkan kerjasama bisnis yang sedang dibahas.",
+    "options": [
+     "I would also be glad to arrange a video call with our engineering team.",
+     "The production area was renovated two years ago.",
+     "Our factory cafeteria serves lunch for five hundred workers.",
+     "Please remember to renew your passport before traveling."
+    ],
+    "passage": 42,
+    "q": "Pilih kalimat terbaik untuk rumpang (3)."
+   },
+   {
+    "answer": 2,
+    "explain": "Formulir diserahkan bersama semua dokumen yang diperlukan, sehingga with yang berarti bersama atau disertai adalah pilihan tepat. By menunjukkan cara atau pelaku dan for menunjukkan tujuan, sedangkan at menunjukkan titik lokasi, ketiganya tidak menyatakan kelengkapan lampiran.",
+    "options": [
+     "by",
+     "for",
+     "with",
+     "at"
+    ],
+    "passage": 43,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (1)."
+   },
+   {
+    "answer": 1,
+    "explain": "By the end of July berarti paling lambat akhir Juli, sesuai batas pengumuman penerima beasiswa. Since menunjukkan titik awal sedangkan throughout berarti sepanjang suatu periode, sedangkan among berarti di antara banyak pihak dan tidak menunjukkan batas waktu.",
+    "options": [
+     "throughout",
+     "by",
+     "among",
+     "since"
+    ],
+    "passage": 43,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (2)."
+   },
+   {
+    "answer": 3,
+    "explain": "Kalimat tentang anjuran melamar sedini mungkin mendorong karyawan memanfaatkan program beasiswa. Pilihan tentang perpustakaan kantor masih bertema pendidikan, tetapi tidak berhubungan dengan prosedur pengajuan beasiswa anak karyawan.",
+    "options": [
+     "The company cafeteria will close early on Friday.",
+     "Our office library contains many books about education.",
+     "Please keep your identification card with you at all times.",
+     "Interested employees are encouraged to apply as early as possible."
+    ],
+    "passage": 43,
+    "q": "Pilih kalimat terbaik untuk rumpang (3)."
+   },
+   {
+    "answer": 0,
+    "explain": "Kalimat itu menambahkan manfaat konsentrasi selain kenyamanan, sehingga In addition to yang berarti selain adalah pilihan tepat. Because of menunjukkan sebab dan instead of berarti sebagai pengganti, sedangkan regardless of berarti terlepas dari dan tidak menambahkan manfaat.",
+    "options": [
+     "In addition to",
+     "Because of",
+     "Instead of",
+     "Regardless of"
+    ],
+    "passage": 44,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (1)."
+   },
+   {
+    "answer": 2,
+    "explain": "Di awal kalimat ajakan dibutuhkan kata kerja bentuk dasar Visit yang berarti kunjungilah ruang pamer kami. Visiting adalah bentuk ing dan visited bentuk lampau, sedangkan visits untuk subjek tunggal, ketiganya tidak membentuk kalimat perintah.",
+    "options": [
+     "Visited",
+     "Visits",
+     "Visit",
+     "Visiting"
+    ],
+    "passage": 44,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (2)."
+   },
+   {
+    "answer": 1,
+    "explain": "Kalimat tentang diskon khusus pesanan sebelum akhir bulan memperkuat ajakan membeli kursi ergonomis. Pilihan tentang jumlah pekerja pabrik masih memberi informasi perusahaan, tetapi tidak berhubungan dengan tawaran perabot kantor.",
+    "options": [
+     "The meeting room on the second floor seats forty people.",
+     "A special discount is available for orders placed before the end of the month.",
+     "Please submit your application form to the front desk.",
+     "Our factory employs more than three hundred workers."
+    ],
+    "passage": 44,
+    "q": "Pilih kalimat terbaik untuk rumpang (3)."
+   },
+   {
+    "answer": 3,
+    "explain": "By Friday afternoon berarti paling lambat Jumat sore, sesuai batas pengiriman slide presentasi. Since menunjukkan titik awal sedangkan throughout berarti sepanjang suatu periode, sedangkan among berarti di antara banyak pihak dan tidak menunjukkan batas waktu.",
+    "options": [
+     "since",
+     "throughout",
+     "among",
+     "by"
+    ],
+    "passage": 45,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (1)."
+   },
+   {
+    "answer": 0,
+    "explain": "Makan siang disediakan sesudah rapat selesai, sehingga After yang berarti setelah menunjukkan urutan waktu yang logis. Despite menandai pertentangan dan unless syarat negatif, sedangkan although menandai pertentangan, bukan penanda urutan.",
+    "options": [
+     "After",
+     "Unless",
+     "Although",
+     "Despite"
+    ],
+    "passage": 45,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (2)."
+   },
+   {
+    "answer": 2,
+    "explain": "Kalimat tentang memberi tahu sekretaris bila tidak dapat hadir menyambung sifat wajib rapat evaluasi triwulan. Pilihan tentang renovasi ruang rapat masih menyebut tempat pertemuan, tetapi tidak berhubungan dengan kehadiran kepala departemen.",
+    "options": [
+     "Please park your vehicle in the visitor area only.",
+     "Our boardroom was renovated at the beginning of this year.",
+     "Please inform my secretary in advance if you cannot attend the meeting.",
+     "The company cafeteria serves breakfast from seven o'clock."
+    ],
+    "passage": 45,
+    "q": "Pilih kalimat terbaik untuk rumpang (3)."
+   },
+   {
+    "answer": 1,
+    "explain": "Within three working days berarti dalam waktu tiga hari kerja, sesuai perkiraan tibanya paket sampel. Between membutuhkan dua batas jelas, sedangkan throughout berarti sepanjang suatu periode dan tidak menunjukkan batas penerimaan paket.",
+    "options": [
+     "between",
+     "within",
+     "over",
+     "throughout"
+    ],
+    "passage": 46,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (1)."
+   },
+   {
+    "answer": 3,
+    "explain": "Ungkapan baku based on berarti berdasarkan dan tepat untuk keputusan yang diambil dari umpan balik penerima. Base on adalah bentuk dasar yang tidak membentuk frasa keterangan ini, sedangkan basing on membutuhkan subjek aktif yang melakukan penilaian.",
+    "options": [
+     "Basing on",
+     "Bases on",
+     "Base on",
+     "Based on"
+    ],
+    "passage": 46,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (2)."
+   },
+   {
+    "answer": 0,
+    "explain": "Kalimat tentang label pengembalian prabayar memberi kemudahan praktis terkait sampel yang dikirim. Pilihan tentang lokasi pabrik sampo masih berkaitan dengan produk, tetapi tidak berhubungan dengan pengiriman sampel kepada penerima.",
+    "options": [
+     "A prepaid return label is included in case you wish to send back the samples.",
+     "The shampoo factory is located outside the city center.",
+     "Our marketing team consists of twelve experienced staff members.",
+     "Please confirm your hotel reservation before Friday afternoon."
+    ],
+    "passage": 46,
+    "q": "Pilih kalimat terbaik untuk rumpang (3)."
+   },
+   {
+    "answer": 2,
+    "explain": "Rumpang menerangkan cara merencanakan rute, sehingga dibutuhkan kata keterangan efficiently sesudah kata kerja plan. Efficient adalah kata sifat yang menerangkan kata benda dan efficiency adalah kata benda, sehingga keduanya tidak dapat menerangkan kata kerja plan.",
+    "options": [
+     "efficient",
+     "efficiency",
+     "efficiently",
+     "efficiencies"
+    ],
+    "passage": 47,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (1)."
+   },
+   {
+    "answer": 1,
+    "explain": "Penambahan bus kedua bergantung pada syarat jumlah penumpang meningkat, sehingga If yang berarti jika adalah pilihan tepat. Unless membalik syaratnya, sedangkan in spite of harus diikuti frasa benda, bukan klausa lengkap the number increases.",
+    "options": [
+     "Whereas",
+     "If",
+     "In spite of",
+     "Unless"
+    ],
+    "passage": 47,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (2)."
+   },
+   {
+    "answer": 3,
+    "explain": "Kalimat tentang peta rute di papan pengumuman memberi informasi praktis bagi calon pengguna bus antar jemput. Pilihan tentang area parkir masih bertema transportasi, tetapi tidak membantu karyawan memahami rute layanan baru.",
+    "options": [
+     "The company cafeteria serves lunch until two o'clock.",
+     "Our office building has a large parking area for visitors.",
+     "Please submit your expense report before the deadline.",
+     "A detailed route map is available on the company notice board."
+    ],
+    "passage": 47,
+    "q": "Pilih kalimat terbaik untuk rumpang (3)."
+   },
+   {
+    "answer": 0,
+    "explain": "Ungkapan baku on schedule berarti sesuai jadwal, sehingga preposisi yang tepat adalah on. In schedule dan at schedule tidak lazim, sedangkan by schedule tidak membentuk ungkapan ketepatan waktu seperti yang dimaksud iklan studio desain ini.",
+    "options": [
+     "on",
+     "in",
+     "at",
+     "by"
+    ],
+    "passage": 48,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (1)."
+   },
+   {
+    "answer": 2,
+    "explain": "Struktur whether ... or ... mencakup dua jenis klien, yaitu startup baru atau perusahaan mapan. Whereas membandingkan dua keadaan dan unless syarat negatif, sedangkan despite harus diikuti frasa benda, bukan pola pilihan seperti kalimat ini.",
+    "options": [
+     "Unless",
+     "Despite",
+     "Whether",
+     "Whereas"
+    ],
+    "passage": 48,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (2)."
+   },
+   {
+    "answer": 1,
+    "explain": "Kalimat tentang portofolio untuk berbagai industri membuktikan pengalaman studio sebelum ajakan konsultasi gratis. Pilihan tentang lokasi studio masih memberi informasi tempat, tetapi tidak menunjukkan kualitas hasil desain yang ditawarkan.",
+    "options": [
+     "Our company picnic will be held next month at the beach.",
+     "Our portfolio includes work for restaurants, hotels, and technology companies.",
+     "Please bring your identification card when visiting our office.",
+     "The design studio is located on the third floor."
+    ],
+    "passage": 48,
+    "q": "Pilih kalimat terbaik untuk rumpang (3)."
+   },
+   {
+    "answer": 3,
+    "explain": "Rumpang menerangkan cara lift beroperasi bersama reliably, sehingga dibutuhkan kata keterangan safely. Safe adalah kata sifat dan safety kata benda, sedangkan safer adalah bentuk perbandingan kata sifat, ketiganya tidak sejajar dengan kata keterangan reliably.",
+    "options": [
+     "safe",
+     "safety",
+     "safer",
+     "safely"
+    ],
+    "passage": 49,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (1)."
+   },
+   {
+    "answer": 0,
+    "explain": "Pembukaan kembali lebih awal bergantung pada syarat pekerjaan selesai lebih cepat, sehingga If yang berarti jika adalah pilihan tepat. Unless membalik syaratnya, sedangkan until menunjukkan batas waktu yang membalik urutan kejadian.",
+    "options": [
+     "If",
+     "Although",
+     "Until",
+     "Unless"
+    ],
+    "passage": 49,
+    "q": "Pilih kata/frasa terbaik untuk rumpang (2)."
+   },
+   {
+    "answer": 2,
+    "explain": "Kalimat tentang staf keamanan yang membantu penyewa memberi dukungan praktis selama pemeliharaan lift. Pilihan tentang pembayaran sewa masih urusan pengelolaan gedung, tetapi tidak berhubungan dengan gangguan lift yang diumumkan.",
+    "options": [
+     "The parking area will be cleaned every Sunday morning.",
+     "Our building cafeteria is located on the ground floor.",
+     "Security staff will be available to assist tenants during the maintenance period.",
+     "Please submit your rental payment before the fifth of each month."
+    ],
+    "passage": 49,
+    "q": "Pilih kalimat terbaik untuk rumpang (3)."
+   }
+  ]
+ },
+ "title": "Part 6: Text Completion"
+}

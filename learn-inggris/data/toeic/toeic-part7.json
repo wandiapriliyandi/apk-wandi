@@ -1,470 +1,2070 @@
 {
-  "id": "toeic-part7",
-  "section": "TOEIC Reading",
-  "title": "Part 7: Reading Comprehension",
-  "subtitle": "Baca teks bisnis singkat lalu jawab soal tujuan, detail, inferensi, dan kosakata.",
-  "minutes": 35,
-  "lesson": {
-    "intro": "Part 7 menguji kemampuan memahami teks bisnis sehari-hari seperti email, iklan, pengumuman, memo, artikel, dan ketentuan acara. Kuncinya bukan menerjemahkan setiap kata, melainkan menemukan tujuan teks, memindai detail yang ditanyakan, lalu menyimpulkan hanya dari bukti yang tertulis. Kerjakan soal per teks secara berurutan agar konteksnya tidak tercampur.",
-    "points": [
-      {
-        "h": "Tentukan jenis dan tujuan teks dulu",
-        "body": "Baca judul, subjek email, dan kalimat pertama untuk mengetahui siapa menulis kepada siapa dan untuk apa. Tujuan teks biasanya dinyatakan di awal atau akhir, misalnya mengumumkan perubahan, menawarkan produk, atau meminta tindakan.",
-        "example": "Subject: Update on Your Order. Kalimat pertama sesudah sapaan biasanya langsung menyebut masalah atau kabar utamanya."
-      },
-      {
-        "h": "Pindai detail dengan kata kunci",
-        "body": "Untuk soal detail, ambil kata kunci dari soal seperti tanggal, nama, harga, atau syarat, lalu cari kata yang sama atau sinonimnya di teks. Baca kalimat di sekitar kata kunci itu dengan teliti, bukan seluruh teks dari awal.",
-        "example": "Soal menanyakan refund sebelum 1 November. Cari kata refund dan tanggalnya, lalu baca kalimat lengkapnya."
-      },
-      {
-        "h": "Inferensi harus punya bukti",
-        "body": "Soal inferensi meminta kesimpulan yang tidak tertulis persis, tetapi tetap harus didukung bukti teks. Tolak opsi yang masuk akal secara umum namun tidak disinggung, dan tolak opsi yang terlalu mutlak seperti always atau never bila teks hanya menyebut sebagian.",
-        "example": "Jika nomor telepon tetap sama dan layanan tidak terganggu, dapat disimpulkan klien hampir tidak merasakan dampak perpindahan."
-      },
-      {
-        "h": "Kosakata dinilai dari konteks",
-        "body": "Makna kata dalam soal kosakata ditentukan kalimat tempat kata itu berada. Ganti kata tersebut dengan tiap opsi dan pilih yang membuat kalimat tetap masuk akal, bukan makna kamus pertama yang terlintas.",
-        "example": "A trial day berarti hari percobaan untuk mencoba layanan, bukan proses pengadilan."
-      },
-      {
-        "h": "Waspadai soal NOT dan pengecoh mirip",
-        "body": "Soal NOT atau true menguji ketelitian membandingkan semua opsi dengan teks. Pengecoh sering memakai kata yang sama dengan teks tetapi mengubah pelaku, tanggal, jumlah, atau syaratnya, jadi periksa siapa melakukan apa dan kapan.",
-        "example": "Struk belanja untuk parkir gratis pengunjung tidak sama dengan syarat izin parkir karyawan."
-      }
+ "id": "toeic-part7",
+ "section": "TOEIC Reading",
+ "title": "Part 7: Reading Comprehension",
+ "subtitle": "Baca teks bisnis singkat lalu jawab soal tujuan, detail, inferensi, dan kosakata.",
+ "minutes": 35,
+ "lesson": {
+  "intro": "Part 7 menguji kemampuan memahami teks bisnis sehari-hari seperti email, iklan, pengumuman, memo, artikel, dan ketentuan acara. Kuncinya bukan menerjemahkan setiap kata, melainkan menemukan tujuan teks, memindai detail yang ditanyakan, lalu menyimpulkan hanya dari bukti yang tertulis. Kerjakan soal per teks secara berurutan agar konteksnya tidak tercampur.",
+  "points": [
+   {
+    "h": "Tentukan jenis dan tujuan teks dulu",
+    "body": "Baca judul, subjek email, dan kalimat pertama untuk mengetahui siapa menulis kepada siapa dan untuk apa. Tujuan teks biasanya dinyatakan di awal atau akhir, misalnya mengumumkan perubahan, menawarkan produk, atau meminta tindakan.",
+    "example": "Subject: Update on Your Order. Kalimat pertama sesudah sapaan biasanya langsung menyebut masalah atau kabar utamanya."
+   },
+   {
+    "h": "Pindai detail dengan kata kunci",
+    "body": "Untuk soal detail, ambil kata kunci dari soal seperti tanggal, nama, harga, atau syarat, lalu cari kata yang sama atau sinonimnya di teks. Baca kalimat di sekitar kata kunci itu dengan teliti, bukan seluruh teks dari awal.",
+    "example": "Soal menanyakan refund sebelum 1 November. Cari kata refund dan tanggalnya, lalu baca kalimat lengkapnya."
+   },
+   {
+    "h": "Inferensi harus punya bukti",
+    "body": "Soal inferensi meminta kesimpulan yang tidak tertulis persis, tetapi tetap harus didukung bukti teks. Tolak opsi yang masuk akal secara umum namun tidak disinggung, dan tolak opsi yang terlalu mutlak seperti always atau never bila teks hanya menyebut sebagian.",
+    "example": "Jika nomor telepon tetap sama dan layanan tidak terganggu, dapat disimpulkan klien hampir tidak merasakan dampak perpindahan."
+   },
+   {
+    "h": "Kosakata dinilai dari konteks",
+    "body": "Makna kata dalam soal kosakata ditentukan kalimat tempat kata itu berada. Ganti kata tersebut dengan tiap opsi dan pilih yang membuat kalimat tetap masuk akal, bukan makna kamus pertama yang terlintas.",
+    "example": "A trial day berarti hari percobaan untuk mencoba layanan, bukan proses pengadilan."
+   },
+   {
+    "h": "Waspadai soal NOT dan pengecoh mirip",
+    "body": "Soal NOT atau true menguji ketelitian membandingkan semua opsi dengan teks. Pengecoh sering memakai kata yang sama dengan teks tetapi mengubah pelaku, tanggal, jumlah, atau syaratnya, jadi periksa siapa melakukan apa dan kapan.",
+    "example": "Struk belanja untuk parkir gratis pengunjung tidak sama dengan syarat izin parkir karyawan."
+   }
+  ],
+  "tips": [
+   "Baca soal sebelum membaca teks secara rinci, lalu tandai kata kunci seperti nama, tanggal, dan angka.",
+   "Jangan menghabiskan waktu pada satu soal sulit; tandai, lanjutkan ke soal berikutnya, dan kembali bila waktu masih ada.",
+   "Untuk tiap jawaban, tunjuk satu kalimat bukti di teks; bila tidak ada buktinya, opsi itu hampir pasti pengecoh."
+  ],
+  "comparisons": [
+   {
+    "title": "Tujuan teks vs detail",
+    "left": "Tujuan menjawab mengapa teks ditulis dan biasanya ada di judul atau paragraf awal.",
+    "right": "Detail menjawab fakta tertentu seperti kapan, di mana, dan berapa.",
+    "note": "Soal main purpose tidak dijawab dengan satu detail kecil, dan soal detail tidak dijawab dengan gagasan umum."
+   },
+   {
+    "title": "Inferensi vs tebakan",
+    "left": "Inferensi adalah kesimpulan logis dari bukti tertulis di teks.",
+    "right": "Tebakan memakai pengetahuan luar yang tidak disinggung teks.",
+    "note": "Opsi yang benar selalu dapat ditunjuk buktinya, walau kalimatnya tidak sama persis."
+   },
+   {
+    "title": "Tertulis vs tidak tertulis pada soal NOT",
+    "left": "Tiga opsi sesuai dengan isi teks.",
+    "right": "Satu opsi bertentangan atau tidak pernah disebut.",
+    "note": "Periksa keempat opsi satu per satu; jangan berhenti pada opsi pertama yang terasa benar."
+   }
+  ]
+ },
+ "test": {
+  "kind": "reading",
+  "instructions": "Baca setiap teks, lalu jawab tiga soal yang mengikutinya. Pilih satu jawaban terbaik berdasarkan isi teks. Ada 50 teks dan 150 soal; kerjakan dalam waktu 35 menit.",
+  "passages": [
+   {
+    "title": "Email: Office Relocation Notice",
+    "text": "Subject: Our Office Moves to Harbor Tower on March 3\n\nDear Team,\n\nI am pleased to announce that our Surabaya office will move from Jalan Kenanga to the eighth floor of Harbor Tower on Monday, March 3. The new location gives us larger meeting rooms, a brighter training area, and direct access to the city bus terminal. Our telephone numbers and email addresses will remain the same, so clients should notice no interruption in service.\n\nPacking will begin on Friday, February 28, at 3 p.m. Please label every box with your name and department, and place personal items in the blue crates provided by Facilities. Computers and monitors will be moved by our information technology team, so do not disconnect them yourselves. Any documents containing client information must be locked in the gray cabinets before you leave.\n\nThe old office will close at 5 p.m. on February 28 and reopen at Harbor Tower at 8 a.m. on March 3. Parking permits for the new building can be collected from the reception desk starting February 24. If you have questions about the move, please contact Dimas Prasetyo in Facilities before February 21.\n\nThank you for your cooperation during this transition.\n\nBest regards,\nLaras Wulandari\nOperations Manager"
+   },
+   {
+    "title": "Advertisement: BrightDesk Coworking Space",
+    "text": "Work Where Your Ideas Can Grow\n\nBrightDesk Coworking Space in central Yogyakarta offers flexible work areas for freelancers, small teams, and growing companies. Choose a shared desk for a day, a private office for a month, or a meeting room for up to twelve people. Every plan includes fast wireless Internet, unlimited coffee and tea, printing credits, and access to quiet phone booths.\n\nMembers can enter the building at any hour with a personal access card. Our front desk team is available from 7 a.m. to 9 p.m. to receive packages, welcome guests, and help with room bookings. A small kitchen, prayer room, and bicycle parking area are located on the ground floor for your convenience.\n\nNew members who join before April 15 will receive their first week free when they choose a monthly plan. Student discounts of twenty percent are available with a valid student card. Visit us for a free tour any weekday morning, or book a trial day through our website. BrightDesk is only a five minute walk from Tugu Station, making your daily trip simple and pleasant."
+   },
+   {
+    "title": "Announcement: New Parking Rules at Green Valley Mall",
+    "text": "Announcement to All Tenants and Visitors\n\nStarting June 1, Green Valley Mall will introduce a new parking system to reduce congestion at the main entrance. Cars entering before 10 a.m. on weekdays must use Gate B on the east side of the building. Gate A will be reserved for delivery vehicles and public buses during the morning rush. After 10 a.m., both gates will open to all vehicles as usual.\n\nMonthly parking permits for mall employees will now be issued through the tenant service office on the third floor. Employees should bring their staff identification card and vehicle registration when applying. Permits issued under the old system will remain valid until June 30, after which they must be replaced.\n\nVisitors who spend at least two hundred thousand rupiah in one day may receive two hours of free parking. To claim this benefit, present your shopping receipts at the information desk before leaving. Lost parking tickets will be charged a flat fee, so please keep your ticket in a safe place. We appreciate your understanding as we improve traffic flow around the mall."
+   },
+   {
+    "title": "Article: A Small Bakery Finds a Bigger Kitchen",
+    "text": "When Sari Hartono opened her bakery in a narrow shophouse five years ago, she baked every loaf herself before sunrise. Today, Roti Sari employs fourteen people and supplies bread and cakes to thirty cafes across the city. This month, the business moved its production kitchen to a larger building near the wholesale market, while the original shop remains open for retail customers.\n\nThe new kitchen allows the team to prepare larger orders without crowding the small shop. It also includes a separate room for decorating cakes and a cold storage area for butter, milk, and fruit. According to Sari, the location near the market means fresh ingredients can be delivered early each morning, reducing transportation costs.\n\nDespite the expansion, Sari says she does not plan to open many branches. Instead, she wants to train her staff well and keep quality consistent. Weekend baking classes for children, which began last year, will continue at the original shop. For Sari, growth is welcome, but only when it does not change the friendly character that customers value."
+   },
+   {
+    "title": "Memo: Updated Travel Expense Policy",
+    "text": "MEMORANDUM\nTo: All Department Heads\nFrom: Finance Division\nDate: September 8\nSubject: Updated Travel Expense Policy\n\nEffective October 1, employees traveling for company business must book airline tickets and hotel rooms through the approved travel desk. Bookings made through other channels will not be reimbursed unless the travel desk confirms in writing that it cannot provide a suitable option. This change will help the company negotiate better rates and track travel spending more accurately.\n\nDaily meal allowances remain unchanged. However, receipts are now required for every meal expense above fifty thousand rupiah, whereas previously receipts were needed only above one hundred thousand rupiah. Taxi fares must be supported by an electronic receipt showing the date, route, and amount paid.\n\nEmployees should submit expense reports within seven working days after returning from a trip. Reports submitted more than thirty days late may be rejected unless the employee provides a written explanation approved by a department head. Questions about the new policy should be directed to Ratna Dewi in the Finance Division before the effective date."
+   },
+   {
+    "title": "Schedule and Terms: Customer Service Training",
+    "text": "Customer Service Skills Workshop\nSchedule and Participation Terms\n\nThis two day workshop will be held at the Melati Hotel on November 12 and 13. Registration opens at 8 a.m. on the first day, and the opening session begins at 8:30 a.m. Participants will learn how to handle complaints calmly, explain product information clearly, and follow up with customers after a problem has been solved. Group practice sessions are scheduled for both afternoons.\n\nThe registration fee covers training materials, lunch on both days, and a certificate of completion. It does not include hotel accommodation or transportation to the venue. Participants who need a room may book directly with the hotel at a special workshop rate until October 30, subject to availability.\n\nCancellations received before November 1 will receive a full refund. Cancellations received between November 1 and November 8 will receive a fifty percent refund. No refund will be given for cancellations after November 8, but a registered participant may send a substitute from the same company at no extra charge. Please notify the organizer by email if a substitute will attend."
+   },
+   {
+    "title": "Email: Delayed Delivery of Office Chairs",
+    "text": "Subject: Update on Your Order Number 4817\n\nDear Mr. Nugroho,\n\nThank you for ordering forty office chairs from Aruna Furniture for your new branch. We are writing to inform you that delivery, originally scheduled for May 14, must be postponed until May 21. A shipment of chair frames from our supplier was delayed by heavy rain that closed the main road to our warehouse for two days.\n\nWe understand that your branch opening is planned for May 23, and we sincerely apologize for any inconvenience this delay may cause. To help you prepare, we can lend you twenty chairs from our showroom at no charge. These chairs can be delivered on May 15 and collected when your ordered chairs arrive.\n\nIf you would like to accept this offer, please reply to this email by May 12 so that we can arrange transportation. The remaining balance for your order will not be due until the complete delivery has been received and inspected. Thank you for your patience and for choosing Aruna Furniture."
+   },
+   {
+    "title": "Advertisement: StockFlow Inventory Software",
+    "text": "Stop Counting Stock by Hand\n\nStockFlow is inventory software designed for small and medium sized retailers who want accurate records without complicated systems. When a product is sold, StockFlow updates your inventory automatically and warns you when supplies run low. You can check stock levels from your phone, whether you are at the store, at home, or visiting a supplier.\n\nThe basic plan supports one store and up to five hundred products. The business plan, our most popular option, supports three stores, unlimited products, and reports that show which items sell fastest each month. Both plans include free online training for your staff and customer support in Indonesian and English.\n\nTry StockFlow free for thirty days. No credit card is required to start the trial, and you may cancel at any time before the trial ends without being charged. Companies that subscribe for a full year before December 31 will receive two additional months at no cost. Visit our website to watch a short demonstration and choose the plan that fits your store."
+   },
+   {
+    "title": "Announcement: Community Center Evening Classes",
+    "text": "Riverside Community Center Announces Evening Classes\n\nThe Riverside Community Center will offer a new series of evening classes beginning February 3. Courses include basic computer skills, conversational English, sewing for beginners, and healthy cooking on a budget. Each class meets once a week for eight weeks, from 7 p.m. to 8:30 p.m., and is limited to twenty participants to allow time for individual questions.\n\nRegistration is open to residents aged sixteen and older. The fee for each course is one hundred fifty thousand rupiah, which includes all learning materials. Residents who receive government assistance may apply for a fee waiver by bringing supporting documents to the center office. Payment must be completed at least three days before the first class meeting.\n\nClasses will be held in the main building, except for healthy cooking, which will use the kitchen in the annex behind the library. Participants should arrive fifteen minutes early on the first evening to collect their class cards. For a full schedule and registration form, visit the center office or call the number listed on our notice board."
+   },
+   {
+    "title": "Article: City Buses Win Back Morning Riders",
+    "text": "Morning ridership on the city bus network has risen for the third month in a row, according to figures released by the transportation office on Monday. Officials credit the increase to more frequent buses on five busy routes and a new application that shows arrival times in real time. Riders interviewed at Central Station said shorter waits made the bus a practical choice for reaching work on time.\n\nThe transportation office also noted that buses are now cleaner and that drivers have completed additional training in passenger assistance. However, some riders complained that evening services still end too early for people who finish work after 9 p.m. In response, the office said it is studying whether two routes can operate until 11 p.m. beginning next year.\n\nLocal business groups welcomed the trend, saying reliable public transportation helps employees arrive punctually and reduces traffic near office districts. The office plans to publish monthly ridership figures so residents can follow whether the improvement continues. A survey of passenger satisfaction will be conducted in October."
+   },
+   {
+    "title": "Email: Hotel Rooms for a Company Retreat",
+    "text": "Subject: Confirmation for 24 Rooms, June 12 to 14\n\nDear Ms. Laras,\n\nThank you for choosing the Palm Garden Hotel for your company's annual retreat. We are pleased to confirm twenty-four deluxe rooms for two nights, from June 12 to June 14. Each room includes breakfast for two guests, wireless Internet, and access to the swimming pool. We have also reserved the Orchid Meeting Room from 9 a.m. to 5 p.m. on June 13 at no additional charge.\n\nThe special group rate is Rp850,000 per room per night, including tax. To secure the reservation, please transfer a deposit of fifty percent by May 20. If we do not receive the deposit by that date, the rooms and meeting room will be released for other guests. The remaining balance can be paid at check-in by bank transfer or credit card.\n\nPlease send us the final list of guest names by June 5 so that we can prepare room keys in advance. Name changes after June 5 will be accepted only if rooms of the same type remain available. Parking is available for six cars, and additional vehicles may use the public parking area across the street for Rp20,000 per day.\n\nWe look forward to welcoming your team.\n\nWarm regards,\nRina Mahesa\nReservations Manager"
+   },
+   {
+    "title": "Advertisement: CleanPro Office Cleaning",
+    "text": "A cleaner office, without interrupting your workday.\n\nCleanPro provides professional evening cleaning for offices, clinics, showrooms, and small warehouses in the Jakarta and Depok areas. Our trained teams arrive after 6 p.m., when most employees have gone home, and follow a written checklist prepared with each client. Standard service includes emptying bins, cleaning desks and meeting rooms, washing floors, and disinfecting bathrooms and pantry areas.\n\nWe bring our own equipment and environmentally friendly cleaning supplies, so your staff do not need to store chemicals or vacuum cleaners. For security, every CleanPro employee wears a photo identification card, and a supervisor checks each site once a week. Clients receive a short report after every visit through our mobile application.\n\nChoose cleaning two, three, or five evenings per week. Monthly contracts start at Rp2,400,000, with no charge for the first assessment visit. New clients who sign a six-month agreement before August 31 will receive twenty percent off the first month. Window cleaning above the second floor and carpet shampooing are available for an additional fee.\n\nCall 021-555-0148 or visit cleanpro.example to arrange a free assessment. Let your team arrive to a fresh office every morning."
+   },
+   {
+    "title": "Memo: Returning Remote Work Equipment",
+    "text": "To: All Employees\nFrom: Human Resources Department\nDate: September 8\nSubject: Return of Company Equipment by September 30\n\nAs our hybrid work schedule changes next month, employees who will work mainly from the head office must return company equipment that is no longer needed at home. Please return spare laptops, monitors, keyboards, and headsets to the IT room on the third floor between September 22 and September 30. The IT team will check each item and give you a receipt.\n\nBefore returning a laptop, back up your work files to the company drive and sign out of all personal accounts. Do not delete project folders, because the IT team may need to transfer them to a replacement computer. If an item is damaged, report the problem when you return it. Employees will not be charged for normal wear, but repair costs may apply when damage results from careless handling.\n\nEmployees with written approval to continue working from home three or more days a week may keep their current equipment. Managers must send the names of these employees to Human Resources by September 15. Anyone who misses the return deadline without approval should contact Human Resources immediately to avoid having the equipment recorded as missing."
+   },
+   {
+    "title": "Article: Coffee Roaster Reaches Overseas Buyers",
+    "text": "When Dimas Prasetyo opened a small coffee roasting business in Bandung in 2019, he sold most of his beans to nearby cafes. Today, his company, Arus Kopi, sends roasted coffee to buyers in Malaysia, Singapore, and Japan. The turning point came when the company began recording where each batch of beans was grown, how it was processed, and when it was roasted.\n\nOverseas buyers said this information helped them explain the coffee to their own customers. Arus Kopi now works with 140 farming families in West Java and pays higher prices for ripe cherries that are picked selectively. At its new facility, workers test moisture levels and remove damaged beans before roasting. These steps have reduced rejected shipments from eight percent to less than two percent.\n\nGrowth has also created forty-two jobs in roasting, packaging, quality control, and delivery. However, Dimas says shipping remains a challenge because small export orders can be expensive. To solve this problem, Arus Kopi sometimes shares container space with two other food producers. The company plans to open a training room next year where farmers can learn drying and storage methods that protect bean quality."
+   },
+   {
+    "title": "Schedule: Product Launch Training",
+    "text": "Nusantara Electronics will launch its new AirClean purifier in October. Sales and service staff are invited to attend training at the company's training center in Bekasi. Each session is limited to thirty participants, and employees may register for only one session.\n\nSession A: Monday, September 29, 9 a.m. to 12 noon. Product features and target customers. Recommended for sales staff.\nSession B: Monday, September 29, 1 p.m. to 4 p.m. Installation and basic maintenance. Recommended for service technicians.\nSession C: Tuesday, September 30, 9 a.m. to 12 noon. Handling customer questions and comparing AirClean with competing models. Recommended for sales staff and call center employees.\nSession D: Tuesday, September 30, 1 p.m. to 4 p.m. Advanced repair and warranty procedures. Recommended for experienced service technicians only.\n\nRegistration closes on September 24. To register, complete the online form and obtain approval from your supervisor. Participants should bring their employee identification cards and arrive fifteen minutes early. Lunch will be provided for employees who attend both a morning and an afternoon session on the same day. Training materials will be sent by email one day before each session. Employees who cannot attend should inform the training coordinator so that their seats can be offered to colleagues on the waiting list."
+   },
+   {
+    "title": "Review: Planora Keeps Small Teams Organized",
+    "text": "Planora is a project management application designed for teams that find large corporate software too complicated. During our two-week test, setting up a project took less than ten minutes. Tasks can be shown as a list, a calendar, or simple columns labeled To Do, Doing, and Done. Team members receive reminders before deadlines, and managers can see overdue work without opening every project.\n\nThe application's strongest feature is its clear mobile design. Users can add comments, attach photographs, and mark tasks complete while traveling. Planora also works offline and updates the shared project when an Internet connection returns. For a small design studio or retail team, these features may be more useful than complex charts.\n\nThere are limits. The free plan allows only three active projects, and the reporting tools cannot compare costs across departments. Customer support replied to our questions within one working day, although help is available only by email. Paid plans start at Rp59,000 per user per month.\n\nPlanora will not replace detailed accounting or factory planning systems. However, for small teams that mainly need deadlines, responsibilities, and progress to be visible, it is a practical and reasonably priced choice."
+   },
+   {
+    "title": "Email: Invitation to a Job Interview",
+    "text": "Subject: Interview for Marketing Coordinator Position\n\nDear Ms. Putri Ayu,\n\nThank you for applying for the position of Marketing Coordinator at Cakra Media. We were impressed by your experience managing social media campaigns for retail brands, and we would like to invite you to an interview on Thursday, July 17, at 10 a.m. The interview will take place at our office on the fifth floor of Menara Cakra, Jalan Sudirman 88, Jakarta.\n\nYou will meet the marketing manager and a representative from Human Resources. The meeting is expected to last about forty-five minutes and will include a short discussion of a campaign you have managed. Please bring your identification card, an updated resume, and one example of your previous work. You do not need to prepare a presentation.\n\nPlease reply to this email by July 14 to confirm that you can attend. If the time is not convenient, tell us two alternative times on July 17 or July 18. Please arrive fifteen minutes early and register at the reception desk. If you are offered the position, the expected starting date is August 4.\n\nWe look forward to meeting you.\n\nSincerely,\nBimo Aditama\nHuman Resources Officer"
+   },
+   {
+    "title": "Advertisement: ErgoFlex Office Chairs",
+    "text": "Sit comfortably through the whole workday with the ErgoFlex Pro office chair. Its adjustable backrest supports the lower back, while the seat height and armrests can be changed to fit different users. The breathable mesh back helps keep employees cool, and the five-wheel base moves smoothly on carpet or hard floors.\n\nFor a limited time, ErgoFlex Pro chairs are available for Rp1,899,000 each, reduced from Rp2,499,000. Companies that order ten or more chairs receive an additional ten percent discount and free delivery within the city. Smaller orders can be delivered for Rp75,000. Every chair includes a five-year warranty on the frame and moving parts. Damage to the fabric caused by stains, cuts, or improper cleaning is not covered.\n\nNot sure whether the chair suits your office? Business customers may test one chair for thirty days. If it does not meet your needs, we will collect it and refund the purchase price, provided the chair is returned in good condition.\n\nVisit our showroom on Jalan Asia Afrika or order through ergoflex.example before September 15. Assembly is simple, but our team can assemble orders of ten or more chairs at your office at no extra charge."
+   },
+   {
+    "title": "Memo: Stronger Passwords and Sign-In Checks",
+    "text": "To: All Staff\nFrom: Information Security Team\nDate: November 3\nSubject: Password Changes Required by November 17\n\nTo protect company and customer information, all employees must change their network passwords by November 17. New passwords must contain at least twelve characters and include uppercase and lowercase letters, a number, and a symbol. Do not reuse a password from a personal email or social media account, and never share your password with a colleague, even if that person says the request is urgent.\n\nBeginning November 18, signing in from a new device will also require a code from the company authentication application. Employees who have not installed the application should visit the IT help desk before November 14. Managers will receive a list of team members who have not completed the change.\n\nPasswords will expire after ninety days. The system will send reminders seven days and one day before expiration. If you receive a message asking for your password by email or chat, do not reply. Forward the message to the Information Security Team so that it can be investigated. These steps may add a few seconds to sign-in, but they make stolen passwords much less useful to criminals."
+   },
+   {
+    "title": "Article: Warehouse Workers Learn New Skills",
+    "text": "At the Sinar Logistik warehouse in Cikarang, barcode scanners and small mobile robots now move many boxes that workers once carried by hand. Since the system was installed in January, picking errors have fallen by sixty percent, and orders leave the warehouse an average of two hours earlier. Managers say the technology was necessary because online orders have doubled in three years.\n\nThe change has not simply removed jobs. Of the 120 warehouse employees, thirty-five have been retrained as robot operators, inventory checkers, or maintenance assistants. Others now focus on packing fragile goods and solving delivery problems that machines cannot judge well. Workers receive two weeks of paid training and a certificate when they pass the final test.\n\nSome employees were worried at first, especially those who had done the same task for many years. Supervisor Lilis Hartati says practice sessions and a buddy system helped them gain confidence. The company still hires temporary workers during major sales events, but it plans to automate another section next year. Its goal is to handle more orders without lowering accuracy or making employees lift the heaviest boxes."
+   },
+   {
+    "title": "Schedule: Business Conference Agenda",
+    "text": "The East Java Business Forum will be held at the Grand Sapphire Hotel in Malang on October 9. Registration opens at 8 a.m. in the main lobby. Participants should collect their name badges and conference bags before the first session.\n\n9:00 to 9:30 Opening remarks by the chair of the regional chamber of commerce.\n9:30 to 10:30 Panel discussion: Finding customers beyond your home city. Speakers from retail, tourism, and food production will share practical examples.\n10:30 to 11:00 Coffee break and business matching. Participants who requested meetings in advance should go to Tables 1 to 12.\n11:00 to 12:30 Workshop: Using sales data to plan stock. Please bring a laptop or tablet. Sample data will be provided.\n12:30 to 1:30 Lunch in the Sapphire Restaurant. Vegetarian meals are available at the counter marked with a green sign.\n1:30 to 3:00 Presentations by four local start-up companies, followed by questions from investors.\n3:15 to 4:30 Closing session: Government support programs for small exporters. Officers will explain application requirements and deadlines.\n\nSimultaneous translation into English will be available during the panel discussion and closing session. Participants who need translation headsets should request them at registration and leave an identification card as a deposit. Certificates will be emailed within three working days after the forum."
+   },
+   {
+    "title": "Review: A Quiet Restaurant for Business Lunches",
+    "text": "Saffron Table, a small restaurant near the Sudirman business district, is not the cheapest place for lunch, but it understands what office workers need. Tables are spaced far enough apart for private conversation, and the staff do not rush guests who are discussing a contract. During our visit, orders arrived within fifteen minutes, even though the dining room was almost full.\n\nThe weekday set lunch costs Rp95,000 and includes soup, a main course, iced tea, and fruit. Grilled chicken with lemon rice was tender and not overly spicy, while the mushroom pasta suited our vegetarian colleague. Portions were satisfying without making an afternoon meeting feel uncomfortable. The menu also marks dishes that contain nuts or shellfish, a helpful detail for business guests with allergies.\n\nThere are a few drawbacks. Parking is limited to eight cars, so groups should reserve or use public transportation. The restaurant does not offer a separate private room, and it closes between 3 p.m. and 6 p.m. However, reservations can be made online, and bills can be divided for individual guests.\n\nFor a calm, efficient lunch where conversation matters as much as food, Saffron Table is a strong choice."
+   },
+   {
+    "title": "Email: Reminder about an Outstanding Invoice",
+    "text": "Subject: Friendly Reminder: Invoice 2481 Due September 25\n\nDear Mr. Hartono,\n\nI hope you are well. This email is a friendly reminder that invoice 2481 for website maintenance services provided in August is due on September 25. The total amount is Rp7,500,000. A copy of the invoice is attached for your convenience.\n\nPayment can be made by bank transfer to the account listed on the invoice. Please include the invoice number in the transfer note so that we can match your payment quickly. If you have already made the payment, please disregard this message and accept our thanks. If your finance team needs a signed receipt or a tax document before processing payment, let us know and we will send it within one working day.\n\nWe value our partnership with your company and want to avoid any interruption to your monthly maintenance service. Under our agreement, services may be paused if payment is more than fourteen days late, although we will contact you again before taking that step.\n\nThank you for your attention. Please reply to this email if you have any questions about the invoice.\n\nBest regards,\nDewi Lestari\nFinance Administrator, Nusa Digital"
+   },
+   {
+    "title": "Advertisement: Accounting Help for Small Businesses",
+    "text": "Running a small business is hard enough without spending every weekend on receipts. AngkaRapi provides accounting and tax support for shops, cafes, online sellers, and service companies with up to fifty employees.\n\nOur team records daily sales and expenses, prepares monthly profit reports, and reminds you before tax deadlines. You can send photographs of receipts through our secure application, and we will organize them by category. At the end of each month, you receive a clear report showing income, costs, unpaid customer invoices, and cash available. A thirty-minute online meeting is included so that you can ask questions in plain language.\n\nBasic service starts at Rp750,000 per month. Payroll calculation, inventory reports, and help during a tax audit are available in higher plans. There is no long-term contract for the basic plan, and you may cancel with thirty days' notice. New clients receive a free review of their previous three months of records when they subscribe before December 15.\n\nStop guessing whether your business is making money. Visit angkarapi.example or message our team to schedule a free consultation."
+   },
+   {
+    "title": "Memo: Saving Energy in the Office",
+    "text": "To: All Departments\nFrom: Facilities Management\nDate: April 7\nSubject: New Energy-Saving Practices Starting April 14\n\nOur electricity use rose by eighteen percent during the first quarter, mainly because meeting rooms were cooled for hours while empty and many computers remained on overnight. Starting April 14, please follow these practices to reduce waste without making the office uncomfortable.\n\nSet air conditioners to 24 degrees Celsius and turn them off when a meeting room will be empty for more than thirty minutes. The last person leaving a department area in the evening should check that lights, printers, and shared screens are switched off. Personal computers should be set to sleep after fifteen minutes of inactivity, although employees who run long data processes may ask IT for an exception.\n\nFacilities Management will publish each floor's electricity use every month. Departments that reduce use by at least ten percent compared with the same month last year will be recognized in the company newsletter. Please report broken sensors, leaking taps, or rooms that remain too hot or cold through the facilities application rather than adjusting central controls yourselves.\n\nThank you for helping us lower costs and reduce our environmental impact."
+   },
+   {
+    "title": "Article: Market Sellers Accept Digital Payments",
+    "text": "At the Pasar Senen traditional market, many vegetable and clothing sellers now display small printed codes beside their goods. Customers scan the code with a banking or electronic wallet application, enter the amount, and show the confirmation screen. For sellers, the system reduces the need to prepare small change and makes daily income easier to record.\n\nSiti Rahma, who sells spices, said she was nervous when a bank officer first offered training. She worried that a failed connection would delay buyers during the busy morning. After two months, however, she accepts about forty digital payments a day. Her daughter helps her check the transaction history each evening, and the records recently helped Siti obtain a small loan for a new display shelf.\n\nNot every customer has changed. Older shoppers often prefer cash, and some sellers keep both options. Market managers have installed a stronger Internet connection near the main entrances, but signals remain weak in a few inner aisles. A local cooperative also teaches sellers how to recognize fake payment confirmations.\n\nThe change is gradual, yet it shows how small traders can use new tools without abandoning the personal service that keeps customers returning."
+   },
+   {
+    "title": "Schedule: Elevator Maintenance in Menara Artha",
+    "text": "Building Management wishes to inform all tenants that the passenger elevators in Menara Artha will undergo scheduled maintenance and safety inspection during the last week of May. Work will be carried out one elevator at a time so that at least two elevators remain in service.\n\nElevator 1: Monday, May 26, 9 p.m. to Tuesday, May 27, 4 a.m.\nElevator 2: Tuesday, May 27, 9 p.m. to Wednesday, May 28, 4 a.m.\nElevator 3: Wednesday, May 28, 9 p.m. to Thursday, May 29, 4 a.m.\n\nDuring these hours, tenants may experience longer waiting times, especially after evening events. The freight elevator will remain available for deliveries, but it must be reserved through the building application at least two hours in advance. Large deliveries should be scheduled before 8 p.m. whenever possible.\n\nSecurity staff will be present in the lobby throughout the maintenance period. In an emergency, please use the stairwell and contact the security desk at extension 100. Do not attempt to use an elevator marked with a red maintenance sign.\n\nWe apologize for any inconvenience and appreciate your cooperation while we complete these safety checks."
+   },
+   {
+    "title": "Review: Headphones for Focused Work",
+    "text": "The Sonara Quiet headphones are made for people who work in noisy homes or open offices. Their soft ear cushions remain comfortable during a three-hour writing session, and the headband does not press too tightly. With noise cancellation switched on, the sound of a nearby fan and distant conversation becomes much less noticeable, although sudden loud noises can still be heard.\n\nCall quality is a strength. In our test, colleagues said voices sounded clear even when a motorcycle passed outside. The headphones connect to two devices at once, so users can listen to music on a laptop and answer a call from a phone without reconnecting. Battery life reached twenty-eight hours with noise cancellation on, and a ten-minute charge provided about three hours of listening.\n\nThe design folds flat for travel, but the carrying case is bulky. Touch controls on the right ear cup sometimes changed the volume when we adjusted the headphones. At Rp1,450,000, the Sonara Quiet costs more than basic models, yet its comfort, battery life, and call quality justify the price for frequent users. People who mainly want deep bass for music may prefer another model."
+   },
+   {
+    "title": "Email: Response to a Damaged Product Complaint",
+    "text": "Subject: Replacement for Your Damaged Blender, Order 7319\n\nDear Mrs. Anggraini,\n\nThank you for contacting us about the blender you received on June 2. We are sorry that the glass jar arrived cracked and that you were unable to use the product. This is not the standard of service we aim to provide.\n\nWe have arranged for a replacement blender to be sent to your address today. You should receive it within two working days, and the courier will provide a tracking number by text message. Please place the damaged blender in its original box if possible. The courier will collect it when delivering the replacement, so you do not need to pay return shipping.\n\nWe have also added a voucher worth Rp100,000 to your account as an apology for the inconvenience. The voucher can be used for any product on our website until December 31.\n\nIf the replacement arrives damaged or if you would prefer a full refund instead, please reply to this email within seven days. We have shared your photographs with our packaging team so that they can improve protection for glass items.\n\nThank you for giving us the chance to correct this problem.\n\nSincerely,\nMaya Kusuma\nCustomer Care Manager"
+   },
+   {
+    "title": "Advertisement: Corporate Fitness Memberships",
+    "text": "Healthy employees have more energy, miss fewer workdays, and often work better together. FitHub offers corporate memberships that make regular exercise easy for companies of every size.\n\nEmployees can use cardio and weight equipment, join yoga, cycling, and strength classes, and book a fitness assessment with a trainer. Our three clubs are located near major office areas and open from 5:30 a.m. to 10 p.m. every day. Members may use any club, which is helpful for staff who travel between branches.\n\nCompanies with ten to twenty-nine members pay Rp299,000 per employee per month. For thirty or more members, the price falls to Rp249,000, and the company receives a quarterly report showing overall participation, without revealing individual health information. A free trial week is available for companies considering a contract of at least six months.\n\nPersonal training, physiotherapy, and guest passes are not included in the corporate membership but can be purchased separately. Locker rental and towel service are included.\n\nContact our corporate team at fit@fithub.example to arrange a tour. Start with a trial week and see how many employees return for a second visit."
+   },
+   {
+    "title": "Memo: First-Week Schedule for New Employees",
+    "text": "To: New Employees Joining on October 6\nFrom: Human Resources\nDate: October 1\nSubject: Your First Week at Terra Consulting\n\nWelcome to Terra Consulting. Please arrive at the reception desk at 8:30 a.m. on Monday, October 6, and bring your identification card and bank account details for payroll registration. You will receive a laptop, an access card, and an email account during the morning orientation.\n\nOn Tuesday, department managers will introduce current projects and explain how teams share documents. Wednesday is reserved for training on client confidentiality, workplace safety, and our expense system. On Thursday, each new employee will meet an assigned buddy, an experienced colleague who can answer practical questions during the first three months. Friday morning will be spent with your direct supervisor to agree on goals for your first month.\n\nPlease complete the online personal information form before October 6 so that payroll can be processed without delay. If you have a food allergy or need an accessible workstation, inform Human Resources by October 3. Dress is smart casual, but client meetings may require more formal clothing. Your supervisor will tell you in advance when this is necessary.\n\nWe are pleased to have you join the company and look forward to meeting you."
+   },
+   {
+    "title": "Article: Port Expansion Promises Faster Exports",
+    "text": "The expansion of Tanjung Perak port's container terminal is expected to reduce waiting time for export ships when it opens next year. New cranes will load containers more quickly, and a larger storage yard will separate import and export containers that are currently mixed during busy periods. Port officials say average ship waiting time could fall from eighteen hours to ten.\n\nLocal manufacturers welcome the change. A furniture exporter in Gresik said delays at the port sometimes forced his company to pay extra storage fees or miss a buyer's delivery deadline. Faster loading could make Indonesian products more competitive, especially for goods that must reach overseas stores before a selling season.\n\nThe project also includes a new gate with electronic booking for trucks. Drivers will reserve an arrival time instead of lining up for hours on nearby roads. Residents hope this will reduce traffic and air pollution around the port. However, small trucking companies worry that they may struggle to use the booking system. The port authority plans free training and a help desk during the first six months.\n\nOfficials caution that cranes alone will not solve every delay. Customs documents and warehouse schedules must also be ready on time."
+   },
+   {
+    "title": "Schedule: Trade Fair Booth Setup",
+    "text": "Exhibitors at the Nusantara Home Living Fair may set up their booths at the Jakarta Convention Center according to the following schedule.\n\nLarge booths in Hall A: Thursday, November 13, 8 a.m. to 8 p.m.\nStandard booths in Hall A: Thursday, November 13, 12 noon to 8 p.m.\nBooths in Hall B: Friday, November 14, 7 a.m. to 3 p.m.\n\nAll exhibitors must collect their badges from the registration desk before entering the halls. Delivery vehicles may use Gate 4 only. Drivers must show a delivery pass, which can be downloaded from the exhibitor portal after booth fees have been paid. Vehicles may remain in the loading area for a maximum of forty-five minutes.\n\nElectrical connections will be tested at 4 p.m. on November 14. Exhibitors who need additional power for cooking demonstrations or large displays must submit a request by November 7. Open flames are not permitted in either hall. Empty boxes must be removed before the fair opens to visitors at 9 a.m. on November 15, and aisles must remain clear at all times.\n\nA help desk will operate near the Hall A entrance during setup hours. Security staff may ask exhibitors to move displays that block emergency exits."
+   },
+   {
+    "title": "Review: A Practical Budget Hotel near the Airport",
+    "text": "Travelers who need one night near Soekarno-Hatta Airport will find the Transit Inn simple but well organized. Check-in took less than five minutes, and the front desk confirmed our wake-up call and shuttle reservation without being asked twice. Rooms are small, yet the bed was firm, the shower had strong water pressure, and blackout curtains blocked the morning light.\n\nThe free shuttle leaves every hour from 4 a.m. to 11 p.m. and reached the terminal in twelve minutes during our stay. Breakfast begins at 4:30 a.m., earlier than at many hotels, and includes rice, eggs, toast, fruit, and coffee. Guests leaving before breakfast can request a packed meal the night before.\n\nWeaknesses are clear. There is no swimming pool or gym, the television has few international channels, and airplane noise can be heard on the upper floors. The restaurant menu is limited, although several food stalls are a short walk away.\n\nAt Rp420,000 per night, Transit Inn is not a holiday resort. It is, however, a reliable choice for passengers who value sleep, an early breakfast, and a predictable ride to the airport."
+   },
+   {
+    "title": "Email: Proposal for a Distribution Partnership",
+    "text": "Subject: Proposal to Distribute SehatSnack Products in East Java\n\nDear Mr. Wijaya,\n\nMy name is Nadia Rahma, and I manage business development at SehatSnack, a producer of baked cassava chips and fruit bars in Yogyakarta. Our products are currently sold in 320 stores in Central Java, and we are looking for a distribution partner to introduce them in East Java beginning in January.\n\nWe believe your company's network of convenience stores and school cooperatives would be a strong match. SehatSnack can provide an initial stock of 5,000 packages on consignment, promotional displays, and training for your sales team. In return, we would like your company to visit at least eighty stores during the first month and share weekly sales data so that we can plan production.\n\nOur wholesale prices allow retailers a margin of twenty-five percent. Damaged or expired products will be replaced if they are reported within thirty days. We propose a three-month trial period, after which both companies can review sales and decide whether to sign a longer agreement.\n\nI would be glad to send samples and a detailed price list, or to meet at your office next week. Please let me know a convenient time.\n\nKind regards,\nNadia Rahma"
+   },
+   {
+    "title": "Advertisement: Solar Panels for Warehouses",
+    "text": "Warehouse roofs receive sunlight all day. Why not use that space to lower your electricity bill?\n\nSunGrid installs solar panel systems designed for warehouses, factories, and cold storage facilities. Our engineers first study your roof condition and electricity use, then recommend a system size based on your operating hours. A typical 100-kilowatt system can supply a large share of daytime power for lighting, fans, and office equipment, although actual savings depend on weather and energy use.\n\nInstallation usually takes three to five weeks and can be scheduled to avoid your busiest delivery periods. Panels carry a twelve-year product warranty, and our monitoring application alerts you if output falls unexpectedly. SunGrid also handles permits and connection to the electricity network.\n\nBusinesses may purchase a system directly or choose a five-year rental plan with maintenance included. A free roof assessment is available until October 31 for facilities within fifty kilometers of our Surabaya and Semarang offices.\n\nContact SunGrid today to find out whether your roof can start paying for itself."
+   },
+   {
+    "title": "Memo: Annual Stock Count and Warehouse Closure",
+    "text": "To: Sales, Customer Service, and Warehouse Teams\nFrom: Operations Manager\nDate: December 10\nSubject: Stock Count on December 28 and 29\n\nOur annual stock count will take place on December 28 and 29. The warehouse will be closed to regular deliveries and customer pickups on both days so that teams can count every product accurately. Emergency orders for hospitals may be released only with approval from the Operations Manager.\n\nSales staff should inform customers by December 18 that orders placed after 3 p.m. on December 27 will be delivered beginning January 2. Customer Service should use the approved message in the shared folder when answering questions about delays. Please do not promise earlier delivery.\n\nWarehouse employees will work in pairs. One person counts and calls out the quantity, while the second records it and checks the product code. Damaged, expired, or unlabeled items must be moved to the marked inspection area and reported to a supervisor. Do not throw away any item during the count, even if it appears unusable, because inventory records must be adjusted first.\n\nLunch and transportation allowances will be provided. The final count meeting will be held at 4 p.m. on December 29."
+   },
+   {
+    "title": "Article: Bookstore Events Build a Loyal Community",
+    "text": "When large online discounts began attracting readers, the owners of Lentera Books in Yogyakarta feared their small store would disappear. Instead of trying to match every online price, they turned the shop into a place where readers meet. Every Friday evening, a local writer reads from a new book and answers questions. On Sunday mornings, children gather on floor cushions for storytelling while parents browse nearby shelves.\n\nThe events do not always produce immediate sales, but they bring people into the store regularly. Manager Ratna Sari says membership has grown to 4,800 people. Members receive a ten percent discount and early notice of limited editions. The store also hosts school visits and a monthly discussion for readers who prefer translated novels.\n\nLentera still faces high rent and rising paper costs. It has responded by selling notebooks, reading lamps, and locally made bookmarks, which now provide about one quarter of revenue. An online catalog allows customers to reserve books for pickup, combining convenience with personal advice from staff.\n\nRatna believes readers return because they feel known. \"A website can recommend a title,\" she says, \"but our staff remember what your daughter enjoyed last month.\""
+   },
+   {
+    "title": "Schedule: Employee Shuttle Changes",
+    "text": "Beginning Monday, March 10, the employee shuttle service between the head office and the Cikarang plant will follow a new schedule. The change responds to employee requests for an earlier arrival at the plant and less waiting time after the evening shift.\n\nFrom Head Office to Plant:\n6:00 a.m., 6:40 a.m., 7:20 a.m., 12:30 p.m., and 4:30 p.m.\n\nFrom Plant to Head Office:\n7:00 a.m., 1:15 p.m., 5:15 p.m., 5:45 p.m., and 9:10 p.m.\n\nThe 6:00 a.m. shuttle is new and will arrive at the plant at approximately 6:50 a.m., allowing employees to attend the 7:00 a.m. safety briefing. The former 8:00 a.m. departure from the head office has been canceled because average ridership was only three passengers.\n\nEmployees must show their identification cards when boarding. Seats are available on a first-come basis, except that employees with medical approval may reserve a seat through Human Resources. If a shuttle is delayed by more than fifteen minutes, the transport coordinator will send a message to registered passengers.\n\nPlease direct questions or suggestions to the Facilities Department by March 17 so that the first week of the new schedule can be reviewed."
+   },
+   {
+    "title": "Review: Same-Day Delivery Service Tested",
+    "text": "KirimCepat promises to deliver packages within the same city on the same day if orders are placed before 2 p.m. We tested the service with documents, a boxed electronic device, and a fragile cake stand. All three items arrived before 6 p.m., and the application showed each courier's location accurately.\n\nPrices depend on distance and package size. Our document delivery cost Rp18,000, while the cake stand cost Rp42,000 because it required a car rather than a motorcycle. Customers can add insurance for valuable goods and request a photograph when the package is handed over. Business accounts receive monthly invoices and a discount after one hundred deliveries in a month.\n\nThe service was less impressive during heavy rain. One additional test package, ordered at 1:30 p.m., arrived at 7:20 p.m., although the company sent two delay messages and refunded the delivery fee. Customer support answered chat messages quickly but could not give an exact arrival time.\n\nKirimCepat is a useful option for urgent local deliveries, especially for businesses that need proof of delivery. Customers with strict deadlines should still order early and allow extra time during bad weather."
+   },
+   {
+    "title": "Email: Software Subscription Renewal",
+    "text": "Subject: Your DesignPro Subscription Renews on August 1\n\nDear Ms. Chen,\n\nYour company's DesignPro Team subscription will renew automatically on August 1 for another twelve months. The renewal price is Rp4,800,000 for ten user accounts, the same price you paid last year. The credit card ending in 4821 will be charged unless you update your payment method or cancel before July 31.\n\nDuring the past year, your team used DesignPro to create 214 projects and shared files with clients through secure links. The renewed plan includes the new version history feature, which allows administrators to restore deleted designs for up to ninety days. Storage will also increase from 500 gigabytes to one terabyte at no additional cost.\n\nIf your team has grown, you may add users at Rp480,000 per person per year. If some accounts are no longer needed, please remove them before July 31 so that they are not included in the renewal charge. A detailed invoice will be emailed after payment.\n\nTo make changes, sign in to the administrator page or reply to this email. Thank you for continuing to use DesignPro.\n\nBest regards,\nThe DesignPro Billing Team"
+   },
+   {
+    "title": "Advertisement: Translation Services for Exporters",
+    "text": "Selling to overseas customers requires more than a good product. Your catalog, website, packaging, and contracts must be clear and accurate in the customer's language.\n\nBahasaBridge provides professional translation between Indonesian, English, Mandarin, and Japanese. Our translators specialize in business documents, including product manuals, safety instructions, company profiles, and tender proposals. Every project is translated by a native speaker of the target language and checked by a second editor for numbers, names, and technical terms.\n\nStandard documents are returned within three working days. Urgent service is available for documents of up to ten pages, with delivery the next working day. Prices are calculated by the number of words in the source document, and clients receive a fixed quotation before work begins. There are no hidden charges for formatting simple tables.\n\nFor companies entering a new market, we also offer a cultural review. We point out phrases, images, or product names that might confuse customers or create an unintended meaning.\n\nSend your document through bahasabridge.example for a free quotation. Clear language helps customers trust your business before they ever meet you."
+   },
+   {
+    "title": "Memo: Meeting Room Booking Rules",
+    "text": "To: All Employees\nFrom: Office Administration\nDate: February 12\nSubject: Fair Use of Meeting Rooms\n\nMeeting rooms are often booked for two hours but used for only thirty minutes, while other teams cannot find space for client calls. To make rooms available more fairly, the following rules begin on February 17.\n\nBook only the time you reasonably need, and cancel the reservation as soon as a meeting is postponed. If nobody arrives within fifteen minutes of the starting time, the room will be released for others. Recurring weekly bookings must be renewed every month so that unused reservations do not block the calendar.\n\nChoose a room that fits your group. The two large rooms with video equipment should be reserved for meetings of eight or more people or for client presentations. Small internal discussions should use the focus rooms on the second floor. Food is permitted only in the pantry and in Room 3, which has an easy-to-clean floor.\n\nPlease leave rooms tidy, turn off screens, and report equipment problems through the administration application. Managers are asked to remind their teams that a booked room is a shared resource, not private property."
+   },
+   {
+    "title": "Article: Factories Turn Waste into Resources",
+    "text": "Several factories in the Bekasi industrial area have begun treating waste as a resource rather than a problem to hide. A packaging plant sends clean plastic offcuts to a company that melts them into construction boards. A food producer gives leftover cooking oil to a biodiesel maker. Even wooden pallets that once were burned are now repaired and sold to smaller warehouses.\n\nThe change began when disposal fees rose and buyers started asking suppliers about environmental practices. Managers discovered that separating materials at the source was cheaper than paying workers to sort mixed waste later. Clear labels, color-coded bins, and short training sessions helped employees adjust.\n\nResults are encouraging. The packaging plant reduced waste sent to landfill by forty-five percent in one year and earned enough from selling offcuts to pay for new sorting equipment. However, contaminated materials remain difficult to recycle, and some buyers still choose the cheapest supplier without asking environmental questions.\n\nLocal officials hope to create a shared directory so that one factory's leftover material can quickly find another company that needs it. The goal is not only cleaner production, but also lower costs through cooperation."
+   },
+   {
+    "title": "Schedule: Customer Service Certificate Course",
+    "text": "The Professional Skills Institute will offer a six-week Customer Service Certificate course for employees who handle complaints, reservations, and after-sales support. Classes meet at the institute's campus in Depok and online through live video sessions.\n\nWeek 1, May 5: Understanding customer needs and professional communication.\nWeek 2, May 12: Listening skills and asking helpful questions.\nWeek 3, May 19: Handling complaints and difficult conversations.\nWeek 4, May 26: Writing clear emails and chat responses.\nWeek 5, June 2: Service recovery, refunds, and follow-up.\nWeek 6, June 9: Final role-play assessment and career planning.\n\nEach class runs from 6:30 p.m. to 9 p.m. Participants may attend in person or online, but the final assessment in Week 6 must be completed in person. Recordings are available for one week after each class for participants who miss a session because of work.\n\nThe course fee is Rp1,800,000 and includes materials and a certificate. Employers sending three or more employees receive a fifteen percent discount. Registration closes on April 28, and places are limited to twenty-five participants."
+   },
+   {
+    "title": "Review: A Cafe That Works for Laptop Users",
+    "text": "Kopi Sudut is one of the few cafes in the city center that genuinely welcomes people who need to work for a few hours. Every table along the wall has a power outlet, the wireless Internet remained stable during our visit, and staff did not pressure us to order again after ninety minutes. Large windows provide natural light without making laptop screens difficult to read.\n\nThe menu is suitable for a long stay. In addition to coffee, there are rice bowls, sandwiches, salads, and cakes. Prices are moderate, with most main dishes between Rp35,000 and Rp55,000. A quiet room at the back can be reserved for small meetings, although it has space for only six people and must be booked a day in advance.\n\nNoise is the main drawback. The espresso machine and conversations from the front counter can be distracting, especially at lunchtime. Music is pleasant but sometimes too loud for video calls. There is no printer, and parking is limited.\n\nFor writing, studying, or informal meetings, Kopi Sudut offers a comfortable balance of good coffee and practical facilities. For an important call, reserve the back room or come before the lunch crowd."
+   },
+   {
+    "title": "Email: Safety Notice for Electric Kettles",
+    "text": "Subject: Important Safety Check for AquaHeat Kettle Model AH-220\n\nDear Customer,\n\nOur quality team has found that a small number of AquaHeat electric kettles, model AH-220, may have a handle that becomes loose after repeated use. In rare cases, hot water could spill when the kettle is lifted. No serious injuries have been reported, but we are asking all owners of this model to stop using the kettle until it has been checked.\n\nPlease look at the label under the base. If your kettle was produced between January and March 2025, bring it to any AquaHeat service center for a free inspection. If the handle is affected, we will replace the kettle with a new model at no charge. Owners who cannot visit a service center may request a prepaid return label through our website.\n\nKettles produced after March 2025 use a different handle design and are not included in this notice. Please do not attempt to repair the handle yourself.\n\nWe sincerely apologize for the inconvenience. Customer safety is more important than convenience, and our service team is ready to help.\n\nSincerely,\nAquaHeat Customer Safety Team"
+   },
+   {
+    "title": "Advertisement: Catering for Company Events",
+    "text": "Planning a training day, product launch, or office celebration? Dapur Nusantara provides catering that arrives on time, looks professional, and suits a range of tastes.\n\nChoose from Indonesian, Western, and vegetarian menus. Popular packages include rice boxes for seminars, buffet service for company anniversaries, and coffee breaks with traditional snacks. Our kitchen can prepare meals for twenty to five hundred guests. Every order includes labeled dishes, serving utensils, and a coordinator who confirms the delivery time one day before the event.\n\nWe understand dietary needs. Halal ingredients are used in all menus, and vegetarian, low-salt, and nut-free options can be prepared when requested at the time of ordering. For buffet events, our staff set up the tables, refill dishes, and clear serving equipment afterward.\n\nPrices start at Rp45,000 per person for rice boxes and Rp120,000 per person for a full buffet. Delivery is free within fifteen kilometers for orders of at least fifty guests. Please order at least three days in advance; large events of more than two hundred guests should be booked two weeks ahead.\n\nContact Dapur Nusantara to receive a menu and a detailed quotation for your next event."
+   },
+   {
+    "title": "Memo: New Sales Commission Plan",
+    "text": "To: Sales Team\nFrom: Director of Sales\nDate: June 20\nSubject: Commission Plan Effective July 1\n\nBeginning July 1, the sales commission plan will reward both new customer acquisition and long-term customer retention. Under the current plan, commission is paid only on the first order from a new customer. Many representatives have said this discourages follow-up service after the sale.\n\nUnder the new plan, representatives will receive five percent commission on a new customer's first order and two percent on repeat orders during the following twelve months. Commission will be calculated after the customer has paid the invoice in full. If an order is canceled or returned, the related commission will be deducted from the next payment.\n\nTeam leaders will also receive a quarterly bonus when their whole team reaches its customer satisfaction target. This change is intended to encourage representatives to share leads and help colleagues rather than compete for individual orders.\n\nOrders confirmed before July 1 will remain under the old plan, even if delivery occurs later. The Finance Department will hold two question sessions on June 26. Please review the attached examples before attending."
+   },
+   {
+    "title": "Article: Mentoring Helps Women Grow Small Businesses",
+    "text": "A mentoring program in Semarang is helping women who run small food, fashion, and craft businesses move beyond selling only to neighbors. Each participant is paired with an experienced business owner for six months. They meet twice a month to review prices, packaging, bookkeeping, and plans for reaching new customers.\n\nParticipant Dewi Anggraini once priced her chili sauce by copying a competitor, without counting the cost of bottles and delivery. Her mentor helped her calculate every expense and raise the price slightly while improving the label. Sales did not fall. In fact, two minimarkets agreed to stock the sauce after seeing clearer ingredient and expiry information.\n\nThe program also brings participants together for workshops on digital marketing and loan applications. Organizers say confidence grows when women hear how others solved similar problems. Not every business expands quickly; some owners choose to stay small so they can care for family members. Mentors are trained to respect those choices.\n\nAfter three years, 180 women have completed the program. About two thirds report higher income, and many now employ at least one assistant. The organizers plan to add mentors from logistics and online retail next year."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What is the main purpose of the email?",
+    "options": [
+     "To invite clients to a new office opening",
+     "To request help with packing computers",
+     "To announce new telephone numbers",
+     "To inform staff about an office move"
     ],
-    "tips": [
-      "Baca soal sebelum membaca teks secara rinci, lalu tandai kata kunci seperti nama, tanggal, dan angka.",
-      "Jangan menghabiskan waktu pada satu soal sulit; tandai, lanjutkan ke soal berikutnya, dan kembali bila waktu masih ada.",
-      "Untuk tiap jawaban, tunjuk satu kalimat bukti di teks; bila tidak ada buktinya, opsi itu hampir pasti pengecoh."
+    "answer": 3,
+    "explain": "Email mengumumkan perpindahan kantor ke Harbor Tower pada 3 Maret dan menjelaskan persiapan yang harus dilakukan staf. Opsi undangan pembukaan kantor tidak disebut, sedangkan nomor telepon justru dinyatakan tetap sama.",
+    "passage": 0
+   },
+   {
+    "q": "What should employees do with documents containing client information?",
+    "options": [
+     "Place them in blue crates",
+     "Take them home before February 28",
+     "Lock them in the gray cabinets",
+     "Give them to the information technology team"
     ],
-    "comparisons": [
-      {
-        "title": "Tujuan teks vs detail",
-        "left": "Tujuan menjawab mengapa teks ditulis dan biasanya ada di judul atau paragraf awal.",
-        "right": "Detail menjawab fakta tertentu seperti kapan, di mana, dan berapa.",
-        "note": "Soal main purpose tidak dijawab dengan satu detail kecil, dan soal detail tidak dijawab dengan gagasan umum."
-      },
-      {
-        "title": "Inferensi vs tebakan",
-        "left": "Inferensi adalah kesimpulan logis dari bukti tertulis di teks.",
-        "right": "Tebakan memakai pengetahuan luar yang tidak disinggung teks.",
-        "note": "Opsi yang benar selalu dapat ditunjuk buktinya, walau kalimatnya tidak sama persis."
-      },
-      {
-        "title": "Tertulis vs tidak tertulis pada soal NOT",
-        "left": "Tiga opsi sesuai dengan isi teks.",
-        "right": "Satu opsi bertentangan atau tidak pernah disebut.",
-        "note": "Periksa keempat opsi satu per satu; jangan berhenti pada opsi pertama yang terasa benar."
-      }
-    ]
-  },
-  "test": {
-    "kind": "reading",
-    "instructions": "Baca setiap teks, lalu jawab tiga soal yang mengikutinya. Pilih satu jawaban terbaik berdasarkan isi teks. Ada 10 teks dan 30 soal; kerjakan dalam waktu 35 menit.",
-    "passages": [
-      {
-        "title": "Email: Office Relocation Notice",
-        "text": "Subject: Our Office Moves to Harbor Tower on March 3\n\nDear Team,\n\nI am pleased to announce that our Surabaya office will move from Jalan Kenanga to the eighth floor of Harbor Tower on Monday, March 3. The new location gives us larger meeting rooms, a brighter training area, and direct access to the city bus terminal. Our telephone numbers and email addresses will remain the same, so clients should notice no interruption in service.\n\nPacking will begin on Friday, February 28, at 3 p.m. Please label every box with your name and department, and place personal items in the blue crates provided by Facilities. Computers and monitors will be moved by our information technology team, so do not disconnect them yourselves. Any documents containing client information must be locked in the gray cabinets before you leave.\n\nThe old office will close at 5 p.m. on February 28 and reopen at Harbor Tower at 8 a.m. on March 3. Parking permits for the new building can be collected from the reception desk starting February 24. If you have questions about the move, please contact Dimas Prasetyo in Facilities before February 21.\n\nThank you for your cooperation during this transition.\n\nBest regards,\nLaras Wulandari\nOperations Manager"
-      },
-      {
-        "title": "Advertisement: BrightDesk Coworking Space",
-        "text": "Work Where Your Ideas Can Grow\n\nBrightDesk Coworking Space in central Yogyakarta offers flexible work areas for freelancers, small teams, and growing companies. Choose a shared desk for a day, a private office for a month, or a meeting room for up to twelve people. Every plan includes fast wireless Internet, unlimited coffee and tea, printing credits, and access to quiet phone booths.\n\nMembers can enter the building at any hour with a personal access card. Our front desk team is available from 7 a.m. to 9 p.m. to receive packages, welcome guests, and help with room bookings. A small kitchen, prayer room, and bicycle parking area are located on the ground floor for your convenience.\n\nNew members who join before April 15 will receive their first week free when they choose a monthly plan. Student discounts of twenty percent are available with a valid student card. Visit us for a free tour any weekday morning, or book a trial day through our website. BrightDesk is only a five minute walk from Tugu Station, making your daily trip simple and pleasant."
-      },
-      {
-        "title": "Announcement: New Parking Rules at Green Valley Mall",
-        "text": "Announcement to All Tenants and Visitors\n\nStarting June 1, Green Valley Mall will introduce a new parking system to reduce congestion at the main entrance. Cars entering before 10 a.m. on weekdays must use Gate B on the east side of the building. Gate A will be reserved for delivery vehicles and public buses during the morning rush. After 10 a.m., both gates will open to all vehicles as usual.\n\nMonthly parking permits for mall employees will now be issued through the tenant service office on the third floor. Employees should bring their staff identification card and vehicle registration when applying. Permits issued under the old system will remain valid until June 30, after which they must be replaced.\n\nVisitors who spend at least two hundred thousand rupiah in one day may receive two hours of free parking. To claim this benefit, present your shopping receipts at the information desk before leaving. Lost parking tickets will be charged a flat fee, so please keep your ticket in a safe place. We appreciate your understanding as we improve traffic flow around the mall."
-      },
-      {
-        "title": "Article: A Small Bakery Finds a Bigger Kitchen",
-        "text": "When Sari Hartono opened her bakery in a narrow shophouse five years ago, she baked every loaf herself before sunrise. Today, Roti Sari employs fourteen people and supplies bread and cakes to thirty cafes across the city. This month, the business moved its production kitchen to a larger building near the wholesale market, while the original shop remains open for retail customers.\n\nThe new kitchen allows the team to prepare larger orders without crowding the small shop. It also includes a separate room for decorating cakes and a cold storage area for butter, milk, and fruit. According to Sari, the location near the market means fresh ingredients can be delivered early each morning, reducing transportation costs.\n\nDespite the expansion, Sari says she does not plan to open many branches. Instead, she wants to train her staff well and keep quality consistent. Weekend baking classes for children, which began last year, will continue at the original shop. For Sari, growth is welcome, but only when it does not change the friendly character that customers value."
-      },
-      {
-        "title": "Memo: Updated Travel Expense Policy",
-        "text": "MEMORANDUM\nTo: All Department Heads\nFrom: Finance Division\nDate: September 8\nSubject: Updated Travel Expense Policy\n\nEffective October 1, employees traveling for company business must book airline tickets and hotel rooms through the approved travel desk. Bookings made through other channels will not be reimbursed unless the travel desk confirms in writing that it cannot provide a suitable option. This change will help the company negotiate better rates and track travel spending more accurately.\n\nDaily meal allowances remain unchanged. However, receipts are now required for every meal expense above fifty thousand rupiah, whereas previously receipts were needed only above one hundred thousand rupiah. Taxi fares must be supported by an electronic receipt showing the date, route, and amount paid.\n\nEmployees should submit expense reports within seven working days after returning from a trip. Reports submitted more than thirty days late may be rejected unless the employee provides a written explanation approved by a department head. Questions about the new policy should be directed to Ratna Dewi in the Finance Division before the effective date."
-      },
-      {
-        "title": "Schedule and Terms: Customer Service Training",
-        "text": "Customer Service Skills Workshop\nSchedule and Participation Terms\n\nThis two day workshop will be held at the Melati Hotel on November 12 and 13. Registration opens at 8 a.m. on the first day, and the opening session begins at 8:30 a.m. Participants will learn how to handle complaints calmly, explain product information clearly, and follow up with customers after a problem has been solved. Group practice sessions are scheduled for both afternoons.\n\nThe registration fee covers training materials, lunch on both days, and a certificate of completion. It does not include hotel accommodation or transportation to the venue. Participants who need a room may book directly with the hotel at a special workshop rate until October 30, subject to availability.\n\nCancellations received before November 1 will receive a full refund. Cancellations received between November 1 and November 8 will receive a fifty percent refund. No refund will be given for cancellations after November 8, but a registered participant may send a substitute from the same company at no extra charge. Please notify the organizer by email if a substitute will attend."
-      },
-      {
-        "title": "Email: Delayed Delivery of Office Chairs",
-        "text": "Subject: Update on Your Order Number 4817\n\nDear Mr. Nugroho,\n\nThank you for ordering forty office chairs from Aruna Furniture for your new branch. We are writing to inform you that delivery, originally scheduled for May 14, must be postponed until May 21. A shipment of chair frames from our supplier was delayed by heavy rain that closed the main road to our warehouse for two days.\n\nWe understand that your branch opening is planned for May 23, and we sincerely apologize for any inconvenience this delay may cause. To help you prepare, we can lend you twenty chairs from our showroom at no charge. These chairs can be delivered on May 15 and collected when your ordered chairs arrive.\n\nIf you would like to accept this offer, please reply to this email by May 12 so that we can arrange transportation. The remaining balance for your order will not be due until the complete delivery has been received and inspected. Thank you for your patience and for choosing Aruna Furniture."
-      },
-      {
-        "title": "Advertisement: StockFlow Inventory Software",
-        "text": "Stop Counting Stock by Hand\n\nStockFlow is inventory software designed for small and medium sized retailers who want accurate records without complicated systems. When a product is sold, StockFlow updates your inventory automatically and warns you when supplies run low. You can check stock levels from your phone, whether you are at the store, at home, or visiting a supplier.\n\nThe basic plan supports one store and up to five hundred products. The business plan, our most popular option, supports three stores, unlimited products, and reports that show which items sell fastest each month. Both plans include free online training for your staff and customer support in Indonesian and English.\n\nTry StockFlow free for thirty days. No credit card is required to start the trial, and you may cancel at any time before the trial ends without being charged. Companies that subscribe for a full year before December 31 will receive two additional months at no cost. Visit our website to watch a short demonstration and choose the plan that fits your store."
-      },
-      {
-        "title": "Announcement: Community Center Evening Classes",
-        "text": "Riverside Community Center Announces Evening Classes\n\nThe Riverside Community Center will offer a new series of evening classes beginning February 3. Courses include basic computer skills, conversational English, sewing for beginners, and healthy cooking on a budget. Each class meets once a week for eight weeks, from 7 p.m. to 8:30 p.m., and is limited to twenty participants to allow time for individual questions.\n\nRegistration is open to residents aged sixteen and older. The fee for each course is one hundred fifty thousand rupiah, which includes all learning materials. Residents who receive government assistance may apply for a fee waiver by bringing supporting documents to the center office. Payment must be completed at least three days before the first class meeting.\n\nClasses will be held in the main building, except for healthy cooking, which will use the kitchen in the annex behind the library. Participants should arrive fifteen minutes early on the first evening to collect their class cards. For a full schedule and registration form, visit the center office or call the number listed on our notice board."
-      },
-      {
-        "title": "Article: City Buses Win Back Morning Riders",
-        "text": "Morning ridership on the city bus network has risen for the third month in a row, according to figures released by the transportation office on Monday. Officials credit the increase to more frequent buses on five busy routes and a new application that shows arrival times in real time. Riders interviewed at Central Station said shorter waits made the bus a practical choice for reaching work on time.\n\nThe transportation office also noted that buses are now cleaner and that drivers have completed additional training in passenger assistance. However, some riders complained that evening services still end too early for people who finish work after 9 p.m. In response, the office said it is studying whether two routes can operate until 11 p.m. beginning next year.\n\nLocal business groups welcomed the trend, saying reliable public transportation helps employees arrive punctually and reduces traffic near office districts. The office plans to publish monthly ridership figures so residents can follow whether the improvement continues. A survey of passenger satisfaction will be conducted in October."
-      }
+    "answer": 2,
+    "explain": "Teks memerintahkan dokumen berisi informasi klien dikunci di lemari abu-abu sebelum staf pulang. Kotak biru hanya untuk barang pribadi, sehingga opsi itu adalah pengecoh terdekat yang salah.",
+    "passage": 0
+   },
+   {
+    "q": "It can be inferred that clients will probably",
+    "options": [
+     "experience little disruption from the move",
+     "need to visit the old office in March",
+     "receive new email addresses",
+     "collect parking permits at reception"
     ],
-    "questions": [
-      {
-        "q": "What is the main purpose of the email?",
-        "options": [
-          "To invite clients to a new office opening",
-          "To request help with packing computers",
-          "To announce new telephone numbers",
-          "To inform staff about an office move"
-        ],
-        "answer": 3,
-        "explain": "Email mengumumkan perpindahan kantor ke Harbor Tower pada 3 Maret dan menjelaskan persiapan yang harus dilakukan staf. Opsi undangan pembukaan kantor tidak disebut, sedangkan nomor telepon justru dinyatakan tetap sama.",
-        "passage": 0
-      },
-      {
-        "q": "What should employees do with documents containing client information?",
-        "options": [
-          "Place them in blue crates",
-          "Take them home before February 28",
-          "Lock them in the gray cabinets",
-          "Give them to the information technology team"
-        ],
-        "answer": 2,
-        "explain": "Teks memerintahkan dokumen berisi informasi klien dikunci di lemari abu-abu sebelum staf pulang. Kotak biru hanya untuk barang pribadi, sehingga opsi itu adalah pengecoh terdekat yang salah.",
-        "passage": 0
-      },
-      {
-        "q": "It can be inferred that clients will probably",
-        "options": [
-          "experience little disruption from the move",
-          "need to visit the old office in March",
-          "receive new email addresses",
-          "collect parking permits at reception"
-        ],
-        "answer": 0,
-        "explain": "Nomor telepon dan alamat email tetap sama, sehingga klien seharusnya tidak mengalami gangguan layanan. Izin parkir memang diambil di resepsionis, tetapi oleh karyawan, bukan klien.",
-        "passage": 0
-      },
-      {
-        "q": "Who is the advertisement mainly intended for?",
-        "options": [
-          "Hotel guests visiting Yogyakarta",
-          "Students looking for a library",
-          "Railway employees at Tugu Station",
-          "Freelancers and small business teams"
-        ],
-        "answer": 3,
-        "explain": "Iklan menyebut freelancer, tim kecil, dan perusahaan yang sedang tumbuh sebagai pengguna ruang kerja BrightDesk. Diskon mahasiswa memang ada, tetapi mahasiswa bukan sasaran utama iklan.",
-        "passage": 1
-      },
-      {
-        "q": "What is NOT included in every BrightDesk plan?",
-        "options": [
-          "Fast wireless Internet",
-          "A private office",
-          "Printing credits",
-          "Access to phone booths"
-        ],
-        "answer": 1,
-        "explain": "Semua paket mencakup Internet cepat, kredit cetak, dan bilik telepon, sedangkan kantor pribadi adalah salah satu pilihan jenis ruang. Jadi kantor pribadi tidak otomatis termasuk dalam setiap paket.",
-        "passage": 1
-      },
-      {
-        "q": "The word \"trial\" in the advertisement is closest in meaning to",
-        "options": [
-          "a test period",
-          "a legal process",
-          "a guided tour",
-          "a monthly payment"
-        ],
-        "answer": 0,
-        "explain": "Konteksnya adalah memesan hari percobaan melalui situs web untuk mencoba layanan sebelum berlangganan. Tur gratis disebut terpisah, sehingga opsi tur bukan makna kata trial di sini.",
-        "passage": 1
-      },
-      {
-        "q": "Why is the new parking system being introduced?",
-        "options": [
-          "To increase shopping receipts",
-          "To reserve Gate A for employees",
-          "To reduce congestion at the main entrance",
-          "To replace all monthly permits immediately"
-        ],
-        "answer": 2,
-        "explain": "Pengumuman menyatakan sistem baru bertujuan mengurangi kemacetan di pintu masuk utama. Izin lama juga masih berlaku sampai 30 Juni, jadi penggantian tidak terjadi segera.",
-        "passage": 2
-      },
-      {
-        "q": "What must mall employees bring when applying for a monthly permit?",
-        "options": [
-          "Shopping receipts and a parking ticket",
-          "A staff identification card and vehicle registration",
-          "A letter from a tenant and a photograph",
-          "Proof of spending and a staff card"
-        ],
-        "answer": 1,
-        "explain": "Karyawan harus membawa kartu identitas staf dan registrasi kendaraan ke kantor layanan penyewa. Struk belanja berkaitan dengan parkir gratis pengunjung, bukan permohonan izin karyawan.",
-        "passage": 2
-      },
-      {
-        "q": "What can be inferred about visitors who lose their parking ticket?",
-        "options": [
-          "They can park free for two hours",
-          "They must apply at the tenant service office",
-          "They will be directed to Gate B",
-          "They will have to pay a set charge"
-        ],
-        "answer": 3,
-        "explain": "Teks menyebut tiket hilang dikenai biaya tetap, sehingga pengunjung harus membayar sejumlah tertentu. Parkir gratis dua jam hanya untuk pengunjung yang menunjukkan struk belanja.",
-        "passage": 2
-      },
-      {
-        "q": "What is the article mainly about?",
-        "options": [
-          "The expansion of a growing bakery business",
-          "A new wholesale market in the city",
-          "Weekend cooking classes for children",
-          "How to decorate cakes professionally"
-        ],
-        "answer": 0,
-        "explain": "Artikel mengikuti perkembangan Roti Sari dari toko kecil hingga memiliki dapur produksi yang lebih besar. Kelas akhir pekan hanya disebut sebagai kegiatan yang tetap berlanjut, bukan topik utama.",
-        "passage": 3
-      },
-      {
-        "q": "Why does Sari value the new kitchen location?",
-        "options": [
-          "It is inside the original shop",
-          "It has room for retail customers",
-          "Fresh ingredients can arrive early and transport costs fall",
-          "It allows her to open many branches"
-        ],
-        "answer": 2,
-        "explain": "Dapur baru dekat pasar grosir sehingga bahan segar dapat diantar pagi hari dan biaya transportasi berkurang. Sari justru tidak berencana membuka banyak cabang, sehingga opsi cabang bertentangan dengan teks.",
-        "passage": 3
-      },
-      {
-        "q": "The word \"consistent\" is closest in meaning to",
-        "options": [
-          "expensive",
-          "steady in quality",
-          "available every day",
-          "popular with children"
-        ],
-        "answer": 1,
-        "explain": "Sari ingin melatih staf dan menjaga kualitas tetap konsisten setelah ekspansi, artinya mutu tidak berubah-ubah. Kata itu tidak berarti tersedia setiap hari, meskipun roti dijual di toko.",
-        "passage": 3
-      },
-      {
-        "q": "What is the main purpose of the memo?",
-        "options": [
-          "To change meal allowance amounts",
-          "To announce a new travel desk employee",
-          "To explain changes to travel expense rules",
-          "To cancel trips after October 1"
-        ],
-        "answer": 2,
-        "explain": "Memo menjelaskan kewajiban memesan melalui travel desk, syarat struk baru, dan batas pengajuan laporan mulai 1 Oktober. Jumlah tunjangan makan justru dinyatakan tidak berubah.",
-        "passage": 4
-      },
-      {
-        "q": "Under the new policy, when will a booking made outside the travel desk be reimbursed?",
-        "options": [
-          "When the travel desk confirms in writing it cannot provide a suitable option",
-          "When the employee pays by credit card",
-          "When the trip lasts more than seven days",
-          "When a department head books the ticket"
-        ],
-        "answer": 0,
-        "explain": "Penggantian hanya dilakukan bila travel desk mengonfirmasi secara tertulis tidak dapat menyediakan pilihan yang sesuai. Persetujuan kepala departemen berkaitan dengan laporan terlambat, bukan pemesanan di luar travel desk.",
-        "passage": 4
-      },
-      {
-        "q": "What is true about expense reports submitted more than thirty days late?",
-        "options": [
-          "They are always paid in full",
-          "They must include taxi receipts only",
-          "They are sent to Ratna Dewi automatically",
-          "They may be rejected without an approved written explanation"
-        ],
-        "answer": 3,
-        "explain": "Laporan yang terlambat lebih dari tiga puluh hari dapat ditolak kecuali ada penjelasan tertulis yang disetujui kepala departemen. Jadi laporan itu tidak selalu dibayar penuh.",
-        "passage": 4
-      },
-      {
-        "q": "What will participants learn at the workshop?",
-        "options": [
-          "How to book hotel rooms at a special rate",
-          "How to handle customer complaints and follow up after problems",
-          "How to prepare training materials",
-          "How to choose a substitute participant"
-        ],
-        "answer": 1,
-        "explain": "Lokakarya mengajarkan menangani keluhan dengan tenang, menjelaskan produk, dan menindaklanjuti pelanggan setelah masalah selesai. Tarif hotel dan peserta pengganti hanya ketentuan pendukung, bukan materi pelatihan.",
-        "passage": 5
-      },
-      {
-        "q": "What is NOT covered by the registration fee?",
-        "options": [
-          "Training materials",
-          "Lunch on both days",
-          "Hotel accommodation",
-          "A certificate of completion"
-        ],
-        "answer": 2,
-        "explain": "Biaya pendaftaran mencakup materi, makan siang dua hari, dan sertifikat, tetapi secara tegas tidak mencakup akomodasi hotel. Karena itu akomodasi adalah jawaban yang tidak termasuk.",
-        "passage": 5
-      },
-      {
-        "q": "A participant who cancels on November 5 will",
-        "options": [
-          "receive a full refund",
-          "receive no refund",
-          "be charged an extra fee",
-          "receive a fifty percent refund"
-        ],
-        "answer": 3,
-        "explain": "Pembatalan antara 1 dan 8 November menerima pengembalian lima puluh persen, dan 5 November berada dalam rentang itu. Pengembalian penuh hanya untuk pembatalan sebelum 1 November.",
-        "passage": 5
-      },
-      {
-        "q": "Why was the chair delivery postponed?",
-        "options": [
-          "A supplier shipment was delayed by road closure",
-          "The customer changed the delivery address",
-          "The showroom chairs were unavailable",
-          "The branch opening was moved to May 23"
-        ],
-        "answer": 0,
-        "explain": "Pengiriman rangka kursi dari pemasok tertunda karena hujan lebat menutup jalan utama ke gudang selama dua hari. Pembukaan cabang pada 23 Mei adalah jadwal pelanggan, bukan penyebab penundaan.",
-        "passage": 6
-      },
-      {
-        "q": "What does Aruna Furniture offer to do?",
-        "options": [
-          "Refund the full order immediately",
-          "Deliver all forty chairs on May 15",
-          "Lend twenty showroom chairs at no charge",
-          "Reduce the price of the ordered chairs"
-        ],
-        "answer": 2,
-        "explain": "Perusahaan menawarkan meminjamkan dua puluh kursi showroom tanpa biaya, diantar 15 Mei dan diambil saat pesanan tiba. Tanggal 15 Mei bukan pengiriman keempat puluh kursi pesanan.",
-        "passage": 6
-      },
-      {
-        "q": "It can be inferred that Mr. Nugroho",
-        "options": [
-          "has already paid the remaining balance",
-          "needs chairs before the branch opens",
-          "ordered chairs for a hotel",
-          "will cancel the order if he replies late"
-        ],
-        "answer": 1,
-        "explain": "Cabang dibuka 23 Mei dan kursi pinjaman ditawarkan untuk membantu persiapan, sehingga ia membutuhkan kursi sebelum pembukaan. Sisa pembayaran justru belum jatuh tempo sampai pengiriman lengkap diterima.",
-        "passage": 6
-      },
-      {
-        "q": "Who is StockFlow designed for?",
-        "options": [
-          "Large factories with many warehouses",
-          "Retailers who want accurate inventory records",
-          "Customers who shop by phone",
-          "Suppliers of office furniture"
-        ],
-        "answer": 1,
-        "explain": "Iklan menyebut StockFlow dirancang untuk pengecer kecil dan menengah yang ingin catatan stok akurat tanpa sistem rumit. Telepon hanya alat memeriksa stok, bukan sasaran produknya.",
-        "passage": 7
-      },
-      {
-        "q": "What does the business plan offer that the basic plan does not?",
-        "options": [
-          "Automatic inventory updates",
-          "Free online staff training",
-          "Support in Indonesian and English",
-          "Reports on the fastest selling items"
-        ],
-        "answer": 3,
-        "explain": "Paket bisnis mencakup laporan barang terlaris setiap bulan, selain dukungan tiga toko dan produk tanpa batas. Pelatihan gratis dan dukungan dua bahasa termasuk dalam kedua paket.",
-        "passage": 7
-      },
-      {
-        "q": "The word \"subscribe\" is closest in meaning to",
-        "options": [
-          "pay for a service over a period of time",
-          "watch a short demonstration",
-          "cancel before a trial ends",
-          "count products in a store"
-        ],
-        "answer": 0,
-        "explain": "Konteksnya adalah berlangganan StockFlow selama setahun untuk mendapat dua bulan tambahan. Menonton demonstrasi adalah langkah terpisah yang disarankan di akhir iklan.",
-        "passage": 7
-      },
-      {
-        "q": "What is the announcement mainly about?",
-        "options": [
-          "A new library building",
-          "Fee waivers for government workers",
-          "Evening courses at a community center",
-          "Jobs for cooking instructors"
-        ],
-        "answer": 2,
-        "explain": "Pengumuman memperkenalkan seri kelas malam mulai 3 Februari beserta jadwal, biaya, dan cara pendaftaran. Keringanan biaya hanya satu detail untuk warga penerima bantuan pemerintah.",
-        "passage": 8
-      },
-      {
-        "q": "Which class will NOT meet in the main building?",
-        "options": [
-          "Basic computer skills",
-          "Conversational English",
-          "Sewing for beginners",
-          "Healthy cooking"
-        ],
-        "answer": 3,
-        "explain": "Semua kelas di gedung utama kecuali memasak sehat yang memakai dapur di annex belakang perpustakaan. Jadi kelas memasak adalah pengecualian yang ditanyakan.",
-        "passage": 8
-      },
-      {
-        "q": "What must participants do before the first class?",
-        "options": [
-          "Complete payment at least three days earlier",
-          "Bring government assistance documents",
-          "Collect a certificate from the office",
-          "Arrive one hour early"
-        ],
-        "answer": 0,
-        "explain": "Pembayaran harus selesai paling lambat tiga hari sebelum pertemuan pertama. Dokumen bantuan hanya diperlukan warga yang mengajukan keringanan biaya, bukan semua peserta.",
-        "passage": 8
-      },
-      {
-        "q": "According to the article, why has morning ridership increased?",
-        "options": [
-          "Evening buses now run until 11 p.m.",
-          "Buses are more frequent and arrival times are shown in an application",
-          "Fares were reduced on five routes",
-          "Business groups paid for employee tickets"
-        ],
-        "answer": 1,
-        "explain": "Pejabat mengaitkan kenaikan dengan bus yang lebih sering di lima rute sibuk dan aplikasi waktu kedatangan real time. Layanan sampai 11 malam masih dikaji, belum berjalan.",
-        "passage": 9
-      },
-      {
-        "q": "What complaint did some riders make?",
-        "options": [
-          "Buses were not clean",
-          "Drivers needed more training",
-          "Evening services end too early",
-          "The application showed wrong times"
-        ],
-        "answer": 2,
-        "explain": "Sebagian penumpang mengeluh layanan malam berakhir terlalu awal bagi pekerja yang selesai setelah pukul 9 malam. Kebersihan dan pelatihan pengemudi justru disebut sebagai perbaikan.",
-        "passage": 9
-      },
-      {
-        "q": "What will the transportation office do in October?",
-        "options": [
-          "Publish its first ridership figures",
-          "Survey passenger satisfaction",
-          "Add five new morning routes",
-          "Stop evening bus services"
-        ],
-        "answer": 1,
-        "explain": "Survei kepuasan penumpang akan dilakukan pada bulan Oktober. Angka penumpang bulanan akan diterbitkan secara berkala, tetapi teks tidak menyebut penerbitan pertama pada Oktober.",
-        "passage": 9
-      }
-    ]
-  }
+    "answer": 0,
+    "explain": "Nomor telepon dan alamat email tetap sama, sehingga klien seharusnya tidak mengalami gangguan layanan. Izin parkir memang diambil di resepsionis, tetapi oleh karyawan, bukan klien.",
+    "passage": 0
+   },
+   {
+    "q": "Who is the advertisement mainly intended for?",
+    "options": [
+     "Hotel guests visiting Yogyakarta",
+     "Students looking for a library",
+     "Railway employees at Tugu Station",
+     "Freelancers and small business teams"
+    ],
+    "answer": 3,
+    "explain": "Iklan menyebut freelancer, tim kecil, dan perusahaan yang sedang tumbuh sebagai pengguna ruang kerja BrightDesk. Diskon mahasiswa memang ada, tetapi mahasiswa bukan sasaran utama iklan.",
+    "passage": 1
+   },
+   {
+    "q": "What is NOT included in every BrightDesk plan?",
+    "options": [
+     "Fast wireless Internet",
+     "A private office",
+     "Printing credits",
+     "Access to phone booths"
+    ],
+    "answer": 1,
+    "explain": "Semua paket mencakup Internet cepat, kredit cetak, dan bilik telepon, sedangkan kantor pribadi adalah salah satu pilihan jenis ruang. Jadi kantor pribadi tidak otomatis termasuk dalam setiap paket.",
+    "passage": 1
+   },
+   {
+    "q": "The word \"trial\" in the advertisement is closest in meaning to",
+    "options": [
+     "a test period",
+     "a legal process",
+     "a guided tour",
+     "a monthly payment"
+    ],
+    "answer": 0,
+    "explain": "Konteksnya adalah memesan hari percobaan melalui situs web untuk mencoba layanan sebelum berlangganan. Tur gratis disebut terpisah, sehingga opsi tur bukan makna kata trial di sini.",
+    "passage": 1
+   },
+   {
+    "q": "Why is the new parking system being introduced?",
+    "options": [
+     "To increase shopping receipts",
+     "To reserve Gate A for employees",
+     "To reduce congestion at the main entrance",
+     "To replace all monthly permits immediately"
+    ],
+    "answer": 2,
+    "explain": "Pengumuman menyatakan sistem baru bertujuan mengurangi kemacetan di pintu masuk utama. Izin lama juga masih berlaku sampai 30 Juni, jadi penggantian tidak terjadi segera.",
+    "passage": 2
+   },
+   {
+    "q": "What must mall employees bring when applying for a monthly permit?",
+    "options": [
+     "Shopping receipts and a parking ticket",
+     "A staff identification card and vehicle registration",
+     "A letter from a tenant and a photograph",
+     "Proof of spending and a staff card"
+    ],
+    "answer": 1,
+    "explain": "Karyawan harus membawa kartu identitas staf dan registrasi kendaraan ke kantor layanan penyewa. Struk belanja berkaitan dengan parkir gratis pengunjung, bukan permohonan izin karyawan.",
+    "passage": 2
+   },
+   {
+    "q": "What can be inferred about visitors who lose their parking ticket?",
+    "options": [
+     "They can park free for two hours",
+     "They must apply at the tenant service office",
+     "They will be directed to Gate B",
+     "They will have to pay a set charge"
+    ],
+    "answer": 3,
+    "explain": "Teks menyebut tiket hilang dikenai biaya tetap, sehingga pengunjung harus membayar sejumlah tertentu. Parkir gratis dua jam hanya untuk pengunjung yang menunjukkan struk belanja.",
+    "passage": 2
+   },
+   {
+    "q": "What is the article mainly about?",
+    "options": [
+     "The expansion of a growing bakery business",
+     "A new wholesale market in the city",
+     "Weekend cooking classes for children",
+     "How to decorate cakes professionally"
+    ],
+    "answer": 0,
+    "explain": "Artikel mengikuti perkembangan Roti Sari dari toko kecil hingga memiliki dapur produksi yang lebih besar. Kelas akhir pekan hanya disebut sebagai kegiatan yang tetap berlanjut, bukan topik utama.",
+    "passage": 3
+   },
+   {
+    "q": "Why does Sari value the new kitchen location?",
+    "options": [
+     "It is inside the original shop",
+     "It has room for retail customers",
+     "Fresh ingredients can arrive early and transport costs fall",
+     "It allows her to open many branches"
+    ],
+    "answer": 2,
+    "explain": "Dapur baru dekat pasar grosir sehingga bahan segar dapat diantar pagi hari dan biaya transportasi berkurang. Sari justru tidak berencana membuka banyak cabang, sehingga opsi cabang bertentangan dengan teks.",
+    "passage": 3
+   },
+   {
+    "q": "The word \"consistent\" is closest in meaning to",
+    "options": [
+     "expensive",
+     "steady in quality",
+     "available every day",
+     "popular with children"
+    ],
+    "answer": 1,
+    "explain": "Sari ingin melatih staf dan menjaga kualitas tetap konsisten setelah ekspansi, artinya mutu tidak berubah-ubah. Kata itu tidak berarti tersedia setiap hari, meskipun roti dijual di toko.",
+    "passage": 3
+   },
+   {
+    "q": "What is the main purpose of the memo?",
+    "options": [
+     "To change meal allowance amounts",
+     "To announce a new travel desk employee",
+     "To explain changes to travel expense rules",
+     "To cancel trips after October 1"
+    ],
+    "answer": 2,
+    "explain": "Memo menjelaskan kewajiban memesan melalui travel desk, syarat struk baru, dan batas pengajuan laporan mulai 1 Oktober. Jumlah tunjangan makan justru dinyatakan tidak berubah.",
+    "passage": 4
+   },
+   {
+    "q": "Under the new policy, when will a booking made outside the travel desk be reimbursed?",
+    "options": [
+     "When the travel desk confirms in writing it cannot provide a suitable option",
+     "When the employee pays by credit card",
+     "When the trip lasts more than seven days",
+     "When a department head books the ticket"
+    ],
+    "answer": 0,
+    "explain": "Penggantian hanya dilakukan bila travel desk mengonfirmasi secara tertulis tidak dapat menyediakan pilihan yang sesuai. Persetujuan kepala departemen berkaitan dengan laporan terlambat, bukan pemesanan di luar travel desk.",
+    "passage": 4
+   },
+   {
+    "q": "What is true about expense reports submitted more than thirty days late?",
+    "options": [
+     "They are always paid in full",
+     "They must include taxi receipts only",
+     "They are sent to Ratna Dewi automatically",
+     "They may be rejected without an approved written explanation"
+    ],
+    "answer": 3,
+    "explain": "Laporan yang terlambat lebih dari tiga puluh hari dapat ditolak kecuali ada penjelasan tertulis yang disetujui kepala departemen. Jadi laporan itu tidak selalu dibayar penuh.",
+    "passage": 4
+   },
+   {
+    "q": "What will participants learn at the workshop?",
+    "options": [
+     "How to book hotel rooms at a special rate",
+     "How to handle customer complaints and follow up after problems",
+     "How to prepare training materials",
+     "How to choose a substitute participant"
+    ],
+    "answer": 1,
+    "explain": "Lokakarya mengajarkan menangani keluhan dengan tenang, menjelaskan produk, dan menindaklanjuti pelanggan setelah masalah selesai. Tarif hotel dan peserta pengganti hanya ketentuan pendukung, bukan materi pelatihan.",
+    "passage": 5
+   },
+   {
+    "q": "What is NOT covered by the registration fee?",
+    "options": [
+     "Training materials",
+     "Lunch on both days",
+     "Hotel accommodation",
+     "A certificate of completion"
+    ],
+    "answer": 2,
+    "explain": "Biaya pendaftaran mencakup materi, makan siang dua hari, dan sertifikat, tetapi secara tegas tidak mencakup akomodasi hotel. Karena itu akomodasi adalah jawaban yang tidak termasuk.",
+    "passage": 5
+   },
+   {
+    "q": "A participant who cancels on November 5 will",
+    "options": [
+     "receive a full refund",
+     "receive no refund",
+     "be charged an extra fee",
+     "receive a fifty percent refund"
+    ],
+    "answer": 3,
+    "explain": "Pembatalan antara 1 dan 8 November menerima pengembalian lima puluh persen, dan 5 November berada dalam rentang itu. Pengembalian penuh hanya untuk pembatalan sebelum 1 November.",
+    "passage": 5
+   },
+   {
+    "q": "Why was the chair delivery postponed?",
+    "options": [
+     "A supplier shipment was delayed by road closure",
+     "The customer changed the delivery address",
+     "The showroom chairs were unavailable",
+     "The branch opening was moved to May 23"
+    ],
+    "answer": 0,
+    "explain": "Pengiriman rangka kursi dari pemasok tertunda karena hujan lebat menutup jalan utama ke gudang selama dua hari. Pembukaan cabang pada 23 Mei adalah jadwal pelanggan, bukan penyebab penundaan.",
+    "passage": 6
+   },
+   {
+    "q": "What does Aruna Furniture offer to do?",
+    "options": [
+     "Refund the full order immediately",
+     "Deliver all forty chairs on May 15",
+     "Lend twenty showroom chairs at no charge",
+     "Reduce the price of the ordered chairs"
+    ],
+    "answer": 2,
+    "explain": "Perusahaan menawarkan meminjamkan dua puluh kursi showroom tanpa biaya, diantar 15 Mei dan diambil saat pesanan tiba. Tanggal 15 Mei bukan pengiriman keempat puluh kursi pesanan.",
+    "passage": 6
+   },
+   {
+    "q": "It can be inferred that Mr. Nugroho",
+    "options": [
+     "has already paid the remaining balance",
+     "needs chairs before the branch opens",
+     "ordered chairs for a hotel",
+     "will cancel the order if he replies late"
+    ],
+    "answer": 1,
+    "explain": "Cabang dibuka 23 Mei dan kursi pinjaman ditawarkan untuk membantu persiapan, sehingga ia membutuhkan kursi sebelum pembukaan. Sisa pembayaran justru belum jatuh tempo sampai pengiriman lengkap diterima.",
+    "passage": 6
+   },
+   {
+    "q": "Who is StockFlow designed for?",
+    "options": [
+     "Large factories with many warehouses",
+     "Retailers who want accurate inventory records",
+     "Customers who shop by phone",
+     "Suppliers of office furniture"
+    ],
+    "answer": 1,
+    "explain": "Iklan menyebut StockFlow dirancang untuk pengecer kecil dan menengah yang ingin catatan stok akurat tanpa sistem rumit. Telepon hanya alat memeriksa stok, bukan sasaran produknya.",
+    "passage": 7
+   },
+   {
+    "q": "What does the business plan offer that the basic plan does not?",
+    "options": [
+     "Automatic inventory updates",
+     "Free online staff training",
+     "Support in Indonesian and English",
+     "Reports on the fastest selling items"
+    ],
+    "answer": 3,
+    "explain": "Paket bisnis mencakup laporan barang terlaris setiap bulan, selain dukungan tiga toko dan produk tanpa batas. Pelatihan gratis dan dukungan dua bahasa termasuk dalam kedua paket.",
+    "passage": 7
+   },
+   {
+    "q": "The word \"subscribe\" is closest in meaning to",
+    "options": [
+     "pay for a service over a period of time",
+     "watch a short demonstration",
+     "cancel before a trial ends",
+     "count products in a store"
+    ],
+    "answer": 0,
+    "explain": "Konteksnya adalah berlangganan StockFlow selama setahun untuk mendapat dua bulan tambahan. Menonton demonstrasi adalah langkah terpisah yang disarankan di akhir iklan.",
+    "passage": 7
+   },
+   {
+    "q": "What is the announcement mainly about?",
+    "options": [
+     "A new library building",
+     "Fee waivers for government workers",
+     "Evening courses at a community center",
+     "Jobs for cooking instructors"
+    ],
+    "answer": 2,
+    "explain": "Pengumuman memperkenalkan seri kelas malam mulai 3 Februari beserta jadwal, biaya, dan cara pendaftaran. Keringanan biaya hanya satu detail untuk warga penerima bantuan pemerintah.",
+    "passage": 8
+   },
+   {
+    "q": "Which class will NOT meet in the main building?",
+    "options": [
+     "Basic computer skills",
+     "Conversational English",
+     "Sewing for beginners",
+     "Healthy cooking"
+    ],
+    "answer": 3,
+    "explain": "Semua kelas di gedung utama kecuali memasak sehat yang memakai dapur di annex belakang perpustakaan. Jadi kelas memasak adalah pengecualian yang ditanyakan.",
+    "passage": 8
+   },
+   {
+    "q": "What must participants do before the first class?",
+    "options": [
+     "Complete payment at least three days earlier",
+     "Bring government assistance documents",
+     "Collect a certificate from the office",
+     "Arrive one hour early"
+    ],
+    "answer": 0,
+    "explain": "Pembayaran harus selesai paling lambat tiga hari sebelum pertemuan pertama. Dokumen bantuan hanya diperlukan warga yang mengajukan keringanan biaya, bukan semua peserta.",
+    "passage": 8
+   },
+   {
+    "q": "According to the article, why has morning ridership increased?",
+    "options": [
+     "Evening buses now run until 11 p.m.",
+     "Buses are more frequent and arrival times are shown in an application",
+     "Fares were reduced on five routes",
+     "Business groups paid for employee tickets"
+    ],
+    "answer": 1,
+    "explain": "Pejabat mengaitkan kenaikan dengan bus yang lebih sering di lima rute sibuk dan aplikasi waktu kedatangan real time. Layanan sampai 11 malam masih dikaji, belum berjalan.",
+    "passage": 9
+   },
+   {
+    "q": "What complaint did some riders make?",
+    "options": [
+     "Buses were not clean",
+     "Drivers needed more training",
+     "Evening services end too early",
+     "The application showed wrong times"
+    ],
+    "answer": 2,
+    "explain": "Sebagian penumpang mengeluh layanan malam berakhir terlalu awal bagi pekerja yang selesai setelah pukul 9 malam. Kebersihan dan pelatihan pengemudi justru disebut sebagai perbaikan.",
+    "passage": 9
+   },
+   {
+    "q": "What will the transportation office do in October?",
+    "options": [
+     "Publish its first ridership figures",
+     "Survey passenger satisfaction",
+     "Add five new morning routes",
+     "Stop evening bus services"
+    ],
+    "answer": 1,
+    "explain": "Survei kepuasan penumpang akan dilakukan pada bulan Oktober. Angka penumpang bulanan akan diterbitkan secara berkala, tetapi teks tidak menyebut penerbitan pertama pada Oktober.",
+    "passage": 9
+   },
+   {
+    "q": "What is the main purpose of the email?",
+    "options": [
+     "To confirm a group hotel reservation and explain its conditions",
+     "To offer a discount on a wedding package",
+     "To apologize for a problem during a previous stay",
+     "To invite Ms. Laras to inspect a new hotel"
+    ],
+    "answer": 0,
+    "explain": "Email mengonfirmasi 24 kamar untuk 12 sampai 14 Juni dan menjelaskan deposit, daftar nama, serta pembayaran. Pengecoh undangan inspeksi keliru karena tidak ada ajakan melihat hotel; isi email adalah konfirmasi pemesanan yang sudah dibuat.",
+    "passage": 10
+   },
+   {
+    "q": "What must Ms. Laras do by May 20?",
+    "options": [
+     "Send the final list of guest names",
+     "Pay for parking for six cars",
+     "Pay half of the total room cost as a deposit",
+     "Choose the menu for breakfast"
+    ],
+    "answer": 2,
+    "explain": "Teks menyatakan deposit lima puluh persen harus ditransfer paling lambat 20 Mei agar kamar tidak dilepas. Pengecoh daftar nama terdekat keliru karena batas daftar nama adalah 5 Juni, bukan 20 Mei.",
+    "passage": 10
+   },
+   {
+    "q": "The word \"released\" in the email is closest in meaning to",
+    "options": [
+     "cleaned before guests arrive",
+     "made available to others",
+     "moved to another floor",
+     "paid for in full"
+    ],
+    "answer": 1,
+    "explain": "Konteksnya, kamar dan ruang rapat akan dilepas untuk tamu lain bila deposit tidak diterima. Pengecoh dibersihkan keliru karena kata itu berkaitan dengan ketersediaan reservasi, bukan persiapan fisik kamar.",
+    "passage": 10
+   },
+   {
+    "q": "Who is the advertisement mainly intended for?",
+    "options": [
+     "Homeowners who want a one-time deep cleaning",
+     "Employees looking for evening work",
+     "Hotels that need laundry services",
+     "Businesses that need regular cleaning after working hours"
+    ],
+    "answer": 3,
+    "explain": "Iklan menawarkan pembersihan malam untuk kantor, klinik, showroom, dan gudang kecil dengan kontrak bulanan. Pengecoh pemilik rumah keliru karena layanan ditujukan kepada tempat usaha dan jadwalnya berulang, bukan pembersihan rumah sekali saja.",
+    "passage": 11
+   },
+   {
+    "q": "What is NOT included in the standard service?",
+    "options": [
+     "Emptying waste bins",
+     "Carpet shampooing",
+     "Disinfecting bathrooms",
+     "Cleaning meeting rooms"
+    ],
+    "answer": 1,
+    "explain": "Layanan standar mencakup membuang sampah, membersihkan meja dan ruang rapat, mengepel, serta mendisinfeksi kamar mandi dan pantry. Pengecoh terdekat adalah membersihkan ruang rapat, tetapi itu jelas termasuk; sampo karpet dikenai biaya tambahan.",
+    "passage": 11
+   },
+   {
+    "q": "It can be inferred that CleanPro tries to reassure clients about",
+    "options": [
+     "the speed of its daytime service",
+     "the low price of its cleaning chemicals",
+     "the size of its warehouse",
+     "the security and supervision of its cleaning teams"
+    ],
+    "answer": 3,
+    "explain": "Iklan menyebut kartu identitas foto, pemeriksaan supervisor mingguan, dan laporan aplikasi setelah kunjungan. Pengecoh harga bahan kimia keliru karena bahan disebut ramah lingkungan dan dibawa sendiri, tanpa klaim harga murah.",
+    "passage": 11
+   },
+   {
+    "q": "What is the main purpose of the memo?",
+    "options": [
+     "To explain how and when some employees should return company equipment",
+     "To announce that all employees must work from home",
+     "To offer employees the chance to buy old laptops",
+     "To introduce a new head of the IT department"
+    ],
+    "answer": 0,
+    "explain": "Memo meminta karyawan yang terutama bekerja di kantor mengembalikan peralatan cadangan pada 22 sampai 30 September ke ruang IT. Pengecoh semua bekerja dari rumah berlawanan dengan isi memo karena jadwal hybrid berubah dan sebagian karyawan tetap boleh menyimpan peralatan.",
+    "passage": 12
+   },
+   {
+    "q": "What should employees do before returning a laptop?",
+    "options": [
+     "Delete all project folders",
+     "Buy a replacement keyboard",
+     "Back up work files and sign out of personal accounts",
+     "Ask a manager to repair any damage"
+    ],
+    "answer": 2,
+    "explain": "Memo memerintahkan pencadangan berkas kerja ke drive perusahaan dan keluar dari akun pribadi. Pengecoh menghapus folder proyek keliru karena memo justru melarangnya agar IT dapat memindahkan folder bila perlu.",
+    "passage": 12
+   },
+   {
+    "q": "It can be inferred that employees who keep equipment after September 30",
+    "options": [
+     "must pay the full price of every item",
+     "will automatically lose their jobs",
+     "need written approval for regular remote work",
+     "do not need to inform their managers"
+    ],
+    "answer": 2,
+    "explain": "Pengecualian hanya berlaku bagi karyawan dengan persetujuan tertulis bekerja dari rumah tiga hari atau lebih per minggu, dan manajer mengirim namanya. Pengecoh membayar penuh keliru karena memo hanya menyebut kemungkinan biaya perbaikan akibat kelalaian.",
+    "passage": 12
+   },
+   {
+    "q": "What is the article mainly about?",
+    "options": [
+     "How a local coffee roaster expanded into overseas markets",
+     "Why coffee prices have fallen in West Java",
+     "How cafes choose music and furniture",
+     "A new government tax on exported food"
+    ],
+    "answer": 0,
+    "explain": "Artikel mengikuti Arus Kopi dari penjualan ke kafe dekat menjadi pengiriman ke Malaysia, Singapura, dan Jepang. Pengecoh pajak ekspor keliru karena biaya pengiriman memang tantangan, tetapi tidak ada pajak baru yang dibahas.",
+    "passage": 13
+   },
+   {
+    "q": "Why do overseas buyers value the company's records?",
+    "options": [
+     "The records guarantee the lowest price in Asia",
+     "The records replace the need for quality testing",
+     "The records allow buyers to roast beans themselves",
+     "The records help them explain the coffee to their customers"
+    ],
+    "answer": 3,
+    "explain": "Pembeli luar negeri mengatakan informasi asal, proses, dan waktu sangrai membantu menjelaskan kopi kepada pelanggan mereka. Pengecoh jaminan harga terendah keliru karena perusahaan justru membayar lebih untuk ceri matang pilihan.",
+    "passage": 13
+   },
+   {
+    "q": "The word \"selectively\" is closest in meaning to",
+    "options": [
+     "very quickly",
+     "with careful choice",
+     "in large containers",
+     "without payment"
+    ],
+    "answer": 1,
+    "explain": "Frasa picked selectively berarti hanya ceri matang yang dipilih dengan cermat, sejalan dengan harga lebih tinggi untuk kualitas. Pengecoh sangat cepat keliru karena konteksnya menekankan pemilihan mutu, bukan kecepatan panen.",
+    "passage": 13
+   },
+   {
+    "q": "When is the session on advanced repair held?",
+    "options": [
+     "On Monday morning, September 29",
+     "On Tuesday morning, September 30",
+     "On Wednesday afternoon, October 1",
+     "On Tuesday afternoon, September 30"
+    ],
+    "answer": 3,
+    "explain": "Jadwal mencantumkan Sesi D perbaikan lanjutan dan prosedur garansi pada Selasa 30 September pukul 13.00 sampai 16.00. Pengecoh Selasa pagi terdekat keliru karena sesi pagi membahas pertanyaan pelanggan dan perbandingan model.",
+    "passage": 14
+   },
+   {
+    "q": "Who should attend Session C?",
+    "options": [
+     "Experienced repair technicians only",
+     "Sales staff and call center employees",
+     "New warehouse drivers",
+     "Customers who have bought an AirClean"
+    ],
+    "answer": 1,
+    "explain": "Sesi C direkomendasikan untuk staf penjualan dan karyawan call center karena membahas pertanyaan pelanggan. Pengecoh teknisi berpengalaman keliru karena kelompok itu diarahkan ke Sesi D perbaikan lanjutan.",
+    "passage": 14
+   },
+   {
+    "q": "It can be inferred that employees who register late",
+    "options": [
+     "must pay for their own training materials",
+     "can attend all four sessions",
+     "may lose a seat because sessions are limited",
+     "will receive lunch at home"
+    ],
+    "answer": 2,
+    "explain": "Setiap sesi dibatasi tiga puluh peserta, pendaftaran ditutup 24 September, dan ada daftar tunggu untuk kursi kosong. Pengecoh menghadiri semua sesi keliru karena karyawan hanya boleh mendaftar satu sesi.",
+    "passage": 14
+   },
+   {
+    "q": "What is the reviewer's overall opinion of Planora?",
+    "options": [
+     "It is practical for small teams despite some limits",
+     "It is suitable only for large factories",
+     "It is too difficult for new users",
+     "It should replace accounting software"
+    ],
+    "answer": 0,
+    "explain": "Ulasan memuji kemudahan, tampilan mobile, dan mode offline, lalu menyimpulkan Planora praktis untuk tim kecil. Pengecoh menggantikan akuntansi keliru karena ulasan tegas menyatakan aplikasi tidak akan menggantikan sistem akuntansi rinci.",
+    "passage": 15
+   },
+   {
+    "q": "What feature does the reviewer praise most?",
+    "options": [
+     "Its clear mobile design",
+     "Its detailed cost reports",
+     "Its unlimited free projects",
+     "Its telephone support at all hours"
+    ],
+    "answer": 0,
+    "explain": "Ulasan menyebut fitur terkuat Planora adalah desain mobile yang jelas untuk komentar, foto, dan penyelesaian tugas saat bepergian. Pengecoh laporan biaya terdekat keliru karena alat laporan justru dinilai terbatas.",
+    "passage": 15
+   },
+   {
+    "q": "It can be inferred that Planora may not meet the needs of",
+    "options": [
+     "a design studio with three projects",
+     "a retail team that travels often",
+     "a company that must compare costs across many departments",
+     "a manager who checks overdue tasks"
+    ],
+    "answer": 2,
+    "explain": "Alat laporan Planora tidak dapat membandingkan biaya antar departemen dan paket gratis hanya tiga proyek aktif. Pengecoh studio desain tiga proyek keliru karena kebutuhan seperti itu sesuai dengan batas dan kekuatan aplikasi.",
+    "passage": 15
+   },
+   {
+    "q": "Why was the email sent to Ms. Putri Ayu?",
+    "options": [
+     "To offer her a job starting on August 4",
+     "To invite her to interview for a marketing position",
+     "To ask her to design a social media campaign",
+     "To confirm that she has accepted a position"
+    ],
+    "answer": 1,
+    "explain": "Email mengundang Putri Ayu wawancara Koordinator Pemasaran pada 17 Juli setelah lamaran dan pengalamannya dinilai baik. Pengecoh tawaran kerja keliru karena 4 Agustus hanya tanggal mulai bila ia ditawari posisi setelah wawancara.",
+    "passage": 16
+   },
+   {
+    "q": "What should Ms. Putri Ayu bring to the interview?",
+    "options": [
+     "A presentation and a laptop computer",
+     "Two reference letters and a medical certificate",
+     "A completed employment contract",
+     "Identification, a resume, and an example of previous work"
+    ],
+    "answer": 3,
+    "explain": "Email meminta kartu identitas, resume terbaru, dan satu contoh pekerjaan sebelumnya. Pengecoh presentasi terdekat keliru karena email secara eksplisit mengatakan ia tidak perlu menyiapkan presentasi.",
+    "passage": 16
+   },
+   {
+    "q": "It can be inferred that Ms. Putri Ayu",
+    "options": [
+     "already works for Cakra Media",
+     "has passed an initial review of her application",
+     "must start work before the interview",
+     "will meet only the marketing manager"
+    ],
+    "answer": 1,
+    "explain": "Undangan diberikan karena perusahaan terkesan dengan pengalaman kampanye media sosialnya, menunjukkan lamaran lolos peninjauan awal. Pengecoh hanya bertemu manajer pemasaran keliru karena perwakilan SDM juga hadir.",
+    "passage": 16
+   },
+   {
+    "q": "What special offer is made to companies ordering at least ten chairs?",
+    "options": [
+     "A ten-year warranty on the fabric",
+     "Free chairs for every employee",
+     "A thirty-day test of ten chairs",
+     "An extra discount and free city delivery"
+    ],
+    "answer": 3,
+    "explain": "Perusahaan yang memesan sepuluh kursi atau lebih mendapat diskon tambahan sepuluh persen dan pengiriman gratis dalam kota. Pengecoh uji tiga puluh hari keliru karena uji hanya untuk satu kursi bagi pelanggan bisnis.",
+    "passage": 17
+   },
+   {
+    "q": "What does the warranty NOT cover?",
+    "options": [
+     "Fabric damage from stains or cuts",
+     "The chair frame",
+     "The moving parts",
+     "Defects covered for five years"
+    ],
+    "answer": 0,
+    "explain": "Garansi lima tahun mencakup rangka dan bagian bergerak, tetapi kerusakan kain akibat noda, sayatan, atau pembersihan salah tidak ditanggung. Pengecoh rangka terdekat keliru karena rangka justru disebut termasuk garansi.",
+    "passage": 17
+   },
+   {
+    "q": "It can be inferred that the trial offer is intended to",
+    "options": [
+     "encourage customers to damage returned chairs",
+     "replace the need for a showroom",
+     "reduce the risk of buying a chair that does not suit the office",
+     "make assembly unnecessary for small orders"
+    ],
+    "answer": 2,
+    "explain": "Pelanggan bisnis dapat menguji satu kursi tiga puluh hari dan menerima pengembalian dana bila tidak sesuai, asalkan kondisi baik. Pengecoh menggantikan showroom keliru karena iklan tetap mengundang kunjungan showroom.",
+    "passage": 17
+   },
+   {
+    "q": "What is the main purpose of the memo?",
+    "options": [
+     "To sell a new authentication application",
+     "To allow colleagues to share passwords in emergencies",
+     "To require stronger passwords and an additional sign-in check",
+     "To cancel network access for all managers"
+    ],
+    "answer": 2,
+    "explain": "Memo mewajibkan kata sandi baru paling lambat 17 November dan kode aplikasi autentikasi untuk perangkat baru mulai 18 November. Pengecoh berbagi kata sandi berlawanan dengan larangan tegas, bahkan untuk permintaan mendesak.",
+    "passage": 18
+   },
+   {
+    "q": "What should an employee do after receiving a message that asks for a password?",
+    "options": [
+     "Forward it to the Information Security Team without replying",
+     "Send the password if the request sounds urgent",
+     "Change the password to a personal social media password",
+     "Ask a colleague to sign in instead"
+    ],
+    "answer": 0,
+    "explain": "Memo memerintahkan tidak membalas pesan yang meminta kata sandi dan meneruskannya ke Tim Keamanan Informasi untuk diselidiki. Pengecoh mengirim karena mendesak keliru karena urgensi justru disebut bukan alasan berbagi kata sandi.",
+    "passage": 18
+   },
+   {
+    "q": "The word \"expire\" in the memo is closest in meaning to",
+    "options": [
+     "become longer",
+     "be sent by email",
+     "protect customer information",
+     "stop being valid"
+    ],
+    "answer": 3,
+    "explain": "Kata sandi akan expire setelah sembilan puluh hari dan pengingat dikirim sebelum masa berlakunya habis. Pengecoh menjadi lebih panjang keliru karena konteksnya adalah berakhirnya masa berlaku, bukan jumlah karakter.",
+    "passage": 18
+   },
+   {
+    "q": "What is the article mainly about?",
+    "options": [
+     "Why online shopping has disappeared in Cikarang",
+     "How warehouse automation changed workers' tasks and training",
+     "How customers can repair delivery robots",
+     "A plan to close a logistics warehouse"
+    ],
+    "answer": 1,
+    "explain": "Artikel membahas pemindai dan robot di gudang, penurunan kesalahan, serta pelatihan ulang karyawan menjadi operator dan pemeriksa inventaris. Pengecoh penutupan gudang keliru karena perusahaan justru menangani pesanan lebih banyak dan berencana mengotomatisasi bagian lain.",
+    "passage": 19
+   },
+   {
+    "q": "What result followed the installation of the new system?",
+    "options": [
+     "Online orders decreased by sixty percent",
+     "All temporary workers were dismissed",
+     "Employees stopped packing fragile goods",
+     "Picking errors fell and orders left earlier"
+    ],
+    "answer": 3,
+    "explain": "Sejak sistem dipasang, kesalahan pengambilan turun enam puluh persen dan pesanan berangkat rata-rata dua jam lebih awal. Pengecoh pesanan online turun keliru karena pesanan justru berlipat dalam tiga tahun.",
+    "passage": 19
+   },
+   {
+    "q": "It can be inferred that the company believes some work",
+    "options": [
+     "should be done only by temporary workers",
+     "still requires human judgment",
+     "cannot be learned through training",
+     "is safer when boxes are heavier"
+    ],
+    "answer": 1,
+    "explain": "Karyawan tetap menangani barang rapuh dan masalah pengiriman yang tidak dapat dinilai mesin dengan baik. Pengecoh tidak dapat dipelajari keliru karena perusahaan memberi dua minggu pelatihan berbayar dan sertifikat.",
+    "passage": 19
+   },
+   {
+    "q": "What happens during the coffee break?",
+    "options": [
+     "Participants receive their certificates",
+     "Investors listen to start-up presentations",
+     "Prearranged business matching meetings take place",
+     "Officers explain export support programs"
+    ],
+    "answer": 2,
+    "explain": "Jadwal mencantumkan coffee break pukul 10.30 sampai 11.00 sekaligus business matching di Meja 1 sampai 12 bagi yang meminta pertemuan. Pengecoh sertifikat keliru karena sertifikat dikirim melalui email dalam tiga hari kerja sesudah forum.",
+    "passage": 20
+   },
+   {
+    "q": "What should participants bring to the late-morning workshop?",
+    "options": [
+     "A laptop or tablet",
+     "A product sample for investors",
+     "A translation headset deposit",
+     "A printed sales report from their company"
+    ],
+    "answer": 0,
+    "explain": "Lokakarya data penjualan pukul 11.00 meminta peserta membawa laptop atau tablet, sedangkan data contoh disediakan panitia. Pengecoh laporan penjualan cetak terdekat keliru karena peserta tidak diminta membawa data perusahaan sendiri.",
+    "passage": 20
+   },
+   {
+    "q": "It can be inferred that translation headsets",
+    "options": [
+     "must be returned because an identification card is held as a deposit",
+     "are available for every session without registration",
+     "can be kept as part of the conference bag",
+     "are needed only during lunch"
+    ],
+    "answer": 0,
+    "explain": "Headset diminta saat registrasi dengan kartu identitas sebagai deposit, sehingga peserta harus mengembalikannya untuk mengambil kartu. Pengecoh semua sesi keliru karena terjemahan hanya tersedia pada diskusi panel dan sesi penutup.",
+    "passage": 20
+   },
+   {
+    "q": "Why does the reviewer recommend Saffron Table for business lunches?",
+    "options": [
+     "It has the lowest prices in the district",
+     "It provides a large private dining room",
+     "It offers privacy, quick service, and a calm setting",
+     "It stays open all afternoon"
+    ],
+    "answer": 2,
+    "explain": "Ulasan memuji jarak meja untuk percakapan pribadi, staf yang tidak terburu-buru, dan pesanan tiba dalam lima belas menit. Pengecoh ruang privat besar keliru karena restoran justru tidak memiliki ruang privat terpisah.",
+    "passage": 21
+   },
+   {
+    "q": "What helpful information does the menu provide?",
+    "options": [
+     "How many calories each dish contains",
+     "Which dishes contain nuts or shellfish",
+     "The names of the restaurant's suppliers",
+     "Which tables are available for parking"
+    ],
+    "answer": 1,
+    "explain": "Menu menandai hidangan yang mengandung kacang atau kerang, berguna bagi tamu bisnis yang alergi. Pengecoh kalori terdekat sebagai informasi menu keliru karena ulasan tidak menyebut kalori sama sekali.",
+    "passage": 21
+   },
+   {
+    "q": "It can be inferred that a group arriving by car",
+    "options": [
+     "will receive free parking for eight hours",
+     "must divide the bill before eating",
+     "cannot make a reservation online",
+     "may have difficulty parking if the restaurant is busy"
+    ],
+    "answer": 3,
+    "explain": "Parkir hanya untuk delapan mobil sehingga kelompok disarankan reservasi atau memakai transportasi umum. Pengecoh reservasi online tidak bisa keliru karena ulasan menyebut reservasi dapat dibuat online.",
+    "passage": 21
+   },
+   {
+    "q": "What is the main purpose of the email?",
+    "options": [
+     "To cancel a website maintenance agreement",
+     "To remind a client that an invoice payment is due",
+     "To announce a new bank account",
+     "To request a meeting with the finance team"
+    ],
+    "answer": 1,
+    "explain": "Email mengingatkan faktur 2481 sebesar Rp7.500.000 untuk layanan Agustus jatuh tempo 25 September. Pengecoh pembatalan perjanjian keliru karena layanan hanya mungkin dijeda bila pembayaran terlambat lebih dari empat belas hari dan setelah kontak lagi.",
+    "passage": 22
+   },
+   {
+    "q": "Why should Mr. Hartono include the invoice number in the transfer note?",
+    "options": [
+     "So the bank will reduce the transfer fee",
+     "So the invoice total will change",
+     "So a tax document can be created automatically",
+     "So the payment can be matched quickly"
+    ],
+    "answer": 3,
+    "explain": "Penulis meminta nomor faktur pada catatan transfer agar pembayaran dapat dicocokkan dengan cepat. Pengecoh dokumen pajak terdekat keliru karena dokumen itu diminta terpisah dan dikirim dalam satu hari kerja.",
+    "passage": 22
+   },
+   {
+    "q": "It can be inferred that the writer",
+    "options": [
+     "wants to preserve a good business relationship",
+     "has already paused the client's service",
+     "believes the client refuses to pay",
+     "will charge interest from September 25"
+    ],
+    "answer": 0,
+    "explain": "Nada email ramah, penulis menghargai kemitraan, menawarkan dokumen, dan akan menghubungi lagi sebelum menjeda layanan. Pengecoh layanan sudah dijeda keliru karena penjedaaan baru mungkin terjadi setelah keterlambatan lebih dari empat belas hari.",
+    "passage": 22
+   },
+   {
+    "q": "Who is AngkaRapi mainly designed for?",
+    "options": [
+     "Large banks with international branches",
+     "Students preparing for accounting examinations",
+     "Small businesses that need accounting and tax support",
+     "Customers who want to buy shop equipment"
+    ],
+    "answer": 2,
+    "explain": "Iklan menyebut toko, kafe, penjual online, dan perusahaan jasa hingga lima puluh karyawan. Pengecoh siswa ujian akuntansi keliru karena layanan mengelola catatan dan pajak bisnis, bukan mengajar untuk ujian.",
+    "passage": 23
+   },
+   {
+    "q": "What does the monthly report show?",
+    "options": [
+     "Only the names of new customers",
+     "A list of products to discount",
+     "Income, costs, unpaid invoices, and available cash",
+     "The personal expenses of every employee"
+    ],
+    "answer": 2,
+    "explain": "Laporan bulanan menunjukkan pendapatan, biaya, faktur pelanggan belum dibayar, dan kas tersedia. Pengecoh daftar produk diskon terdekat sebagai laporan bisnis keliru karena iklan menekankan kondisi keuangan, bukan strategi promosi.",
+    "passage": 23
+   },
+   {
+    "q": "The word \"subscribe\" in the advertisement is closest in meaning to",
+    "options": [
+     "sign up for a paid service",
+     "send photographs of receipts",
+     "cancel a monthly plan",
+     "ask questions online"
+    ],
+    "answer": 0,
+    "explain": "Klien baru menerima tinjauan gratis bila berlangganan sebelum 15 Desember, artinya mendaftar layanan berbayar. Pengecoh mengirim foto struk keliru karena itu cara memakai aplikasi, bukan makna subscribe dalam konteks penawaran.",
+    "passage": 23
+   },
+   {
+    "q": "Why is the memo being sent?",
+    "options": [
+     "The office will move to a new building",
+     "Employees have asked for colder meeting rooms",
+     "A new newsletter editor has been appointed",
+     "Electricity use has increased and waste must be reduced"
+    ],
+    "answer": 3,
+    "explain": "Penggunaan listrik naik delapan belas persen karena ruang rapat kosong tetap didinginkan dan komputer menyala semalaman. Pengecoh ruangan lebih dingin keliru karena memo menetapkan suhu 24 derajat dan mematikan AC saat ruangan kosong lama.",
+    "passage": 24
+   },
+   {
+    "q": "What should the last person leaving a department area do?",
+    "options": [
+     "Turn every air conditioner to the lowest setting",
+     "Check that lights, printers, and shared screens are off",
+     "Publish the floor's electricity use",
+     "Repair broken sensors personally"
+    ],
+    "answer": 1,
+    "explain": "Orang terakhir harus memeriksa lampu, printer, dan layar bersama sudah mati. Pengecoh menerbitkan penggunaan listrik terdekat sebagai tugas fasilitas keliru karena publikasi bulanan dilakukan Facilities Management, bukan karyawan terakhir.",
+    "passage": 24
+   },
+   {
+    "q": "It can be inferred that the company",
+    "options": [
+     "plans to ban computers that run data processes",
+     "will punish departments in the newsletter",
+     "expects employees to adjust central controls",
+     "wants to save energy while keeping employees comfortable"
+    ],
+    "answer": 3,
+    "explain": "Memo bertujuan mengurangi pemborosan tanpa membuat kantor tidak nyaman dan memberi pengecualian IT untuk proses data panjang. Pengecoh melarang komputer proses data keliru karena pengecualian justru disediakan untuk kebutuhan itu.",
+    "passage": 24
+   },
+   {
+    "q": "What is the article mainly about?",
+    "options": [
+     "A plan to replace a market with a shopping mall",
+     "Traditional market sellers adopting digital payments",
+     "Why banks have stopped offering small loans",
+     "How to grow spices for export"
+    ],
+    "answer": 1,
+    "explain": "Artikel menggambarkan penjual Pasar Senen memakai kode pembayaran, manfaat pencatatan, pelatihan, dan hambatan sinyal. Pengecoh mengganti pasar keliru karena pasar tradisional tetap beroperasi dan penjual mempertahankan layanan pribadi.",
+    "passage": 25
+   },
+   {
+    "q": "How did digital payment records help Siti Rahma?",
+    "options": [
+     "They allowed her to stop selling spices",
+     "They repaired the market Internet connection",
+     "They helped her obtain a loan for a display shelf",
+     "They taught her daughter to use cash"
+    ],
+    "answer": 2,
+    "explain": "Riwayat transaksi yang diperiksa tiap malam membantu Siti memperoleh pinjaman kecil untuk rak pajang baru. Pengecoh memperbaiki internet terdekat keliru karena koneksi lebih kuat dipasang pengelola pasar, bukan hasil catatan Siti.",
+    "passage": 25
+   },
+   {
+    "q": "It can be inferred that cash",
+    "options": [
+     "is still important for some market customers",
+     "is no longer accepted anywhere in the market",
+     "is safer than every digital payment",
+     "must be recorded by a cooperative"
+    ],
+    "answer": 0,
+    "explain": "Pembeli yang lebih tua sering memilih tunai dan sebagian penjual menyediakan kedua pilihan. Pengecoh tunai tidak diterima lagi berlawanan dengan teks yang menyebut perubahan bertahap dan opsi tunai tetap ada.",
+    "passage": 25
+   },
+   {
+    "q": "Why will only one elevator be maintained at a time?",
+    "options": [
+     "So at least two elevators can remain in service",
+     "So tenants can use the stairwell all week",
+     "So deliveries can arrive after midnight",
+     "So security staff can leave the lobby"
+    ],
+    "answer": 0,
+    "explain": "Pekerjaan dilakukan satu lift pada satu waktu agar setidaknya dua lift tetap beroperasi. Pengecoh tangga sepanjang minggu keliru karena tangga hanya disebut untuk keadaan darurat, bukan pengganti utama.",
+    "passage": 26
+   },
+   {
+    "q": "What must tenants do to use the freight elevator?",
+    "options": [
+     "Pay a deposit at the security desk",
+     "Wait until after 4 a.m.",
+     "Reserve it at least two hours in advance",
+     "Remove the red maintenance sign"
+    ],
+    "answer": 2,
+    "explain": "Lift barang tetap tersedia tetapi harus dipesan melalui aplikasi gedung setidaknya dua jam sebelumnya. Pengecoh menunggu sesudah pukul empat keliru karena pemesanan awal, bukan waktu sesudah perawatan, adalah syaratnya.",
+    "passage": 26
+   },
+   {
+    "q": "It can be inferred that maintenance is scheduled at night",
+    "options": [
+     "because tenants requested longer waiting times",
+     "to reduce disruption during normal working hours",
+     "because safety inspections cannot be done in daylight",
+     "to prevent all deliveries to the building"
+    ],
+    "answer": 1,
+    "explain": "Perawatan berlangsung pukul 21.00 sampai 04.00 dan hanya satu lift berhenti, menunjukkan upaya mengurangi gangguan jam kerja. Pengecoh mencegah semua pengiriman keliru karena lift barang tetap tersedia dengan reservasi.",
+    "passage": 26
+   },
+   {
+    "q": "Who would probably benefit most from the Sonara Quiet headphones?",
+    "options": [
+     "People who want the strongest bass for music",
+     "People who need a very small carrying case",
+     "People who dislike wearing headphones for long periods",
+     "People who work and take calls in noisy places"
+    ],
+    "answer": 3,
+    "explain": "Ulasan menekankan peredam bising, kenyamanan tiga jam, dan kualitas panggilan jernih untuk rumah atau kantor terbuka yang bising. Pengecoh bass terkuat keliru karena pencinta bass dalam justru disarankan memilih model lain.",
+    "passage": 27
+   },
+   {
+    "q": "What problem did the reviewer notice?",
+    "options": [
+     "The battery lasted only three hours",
+     "Touch controls sometimes changed volume accidentally",
+     "Calls could not be heard clearly",
+     "The headphones could not fold for travel"
+    ],
+    "answer": 1,
+    "explain": "Kontrol sentuh di ear cup kanan kadang mengubah volume saat headphone disesuaikan. Pengecoh baterai tiga jam terdekat keliru karena tiga jam adalah hasil pengisian sepuluh menit, sedangkan baterai penuh mencapai dua puluh delapan jam.",
+    "passage": 27
+   },
+   {
+    "q": "The word \"bulky\" is closest in meaning to",
+    "options": [
+     "soft and comfortable",
+     "easy to fold flat",
+     "expensive but useful",
+     "large and awkward to carry"
+    ],
+    "answer": 3,
+    "explain": "Kotak pembawa disebut bulky meskipun headphone dapat dilipat rata, sehingga maksudnya besar dan kurang praktis dibawa. Pengecoh mudah dilipat keliru karena sifat itu milik headphone, sedangkan kotak adalah kelemahannya.",
+    "passage": 27
+   },
+   {
+    "q": "What is the main purpose of the email?",
+    "options": [
+     "To apologize and arrange a replacement for a damaged blender",
+     "To ask Mrs. Anggraini to buy a new blender",
+     "To explain how to repair a cracked glass jar",
+     "To announce a voucher for all website customers"
+    ],
+    "answer": 0,
+    "explain": "Email meminta maaf atas jar kaca retak, mengirim pengganti, mengatur pengambilan barang rusak, dan memberi voucher. Pengecoh membeli blender baru keliru karena pengganti dikirim sebagai penyelesaian keluhan, bukan penjualan baru.",
+    "passage": 28
+   },
+   {
+    "q": "What will the courier do?",
+    "options": [
+     "Charge Mrs. Anggraini for return shipping",
+     "Repair the glass jar at her home",
+     "Deliver the replacement and collect the damaged blender",
+     "Give her a cash refund immediately"
+    ],
+    "answer": 2,
+    "explain": "Kurir mengantar blender pengganti dan mengambil blender rusak saat pengiriman, tanpa biaya pengiriman balik. Pengecoh pengembalian tunai segera keliru karena refund penuh adalah pilihan melalui balasan email dalam tujuh hari.",
+    "passage": 28
+   },
+   {
+    "q": "It can be inferred that the company",
+    "options": [
+     "blames Mrs. Anggraini for the damage",
+     "will stop selling glass products",
+     "is using the complaint to improve its packaging",
+     "cannot track the replacement delivery"
+    ],
+    "answer": 2,
+    "explain": "Foto kerusakan dibagikan ke tim pengemasan agar perlindungan barang kaca diperbaiki. Pengecoh menyalahkan pelanggan keliru karena perusahaan meminta maaf dan mengakui layanan belum memenuhi standar.",
+    "passage": 28
+   },
+   {
+    "q": "What benefit does FitHub claim for employers?",
+    "options": [
+     "Employees may have more energy and miss fewer workdays",
+     "Employees will never need medical care",
+     "Companies can reduce office rent",
+     "Workers will finish every project early"
+    ],
+    "answer": 0,
+    "explain": "Iklan mengklaim karyawan sehat lebih berenergi, lebih jarang absen, dan sering bekerja sama lebih baik. Pengecoh tidak pernah perlu perawatan medis keliru karena klaimnya lebih terbatas dan tidak menjanjikan kesehatan sempurna.",
+    "passage": 29
+   },
+   {
+    "q": "What does a company with thirty members receive?",
+    "options": [
+     "Free personal training for every employee",
+     "A private club near its office",
+     "Individual health information about staff",
+     "A lower monthly price and a participation report"
+    ],
+    "answer": 3,
+    "explain": "Harga turun menjadi Rp249.000 per karyawan dan perusahaan menerima laporan partisipasi keseluruhan tiap kuartal. Pengecoh informasi kesehatan individu keliru karena iklan tegas mengatakan laporan tidak mengungkap informasi kesehatan pribadi.",
+    "passage": 29
+   },
+   {
+    "q": "It can be inferred that the trial week is intended to",
+    "options": [
+     "replace a six-month membership",
+     "let a company test employee interest before a longer contract",
+     "provide free physiotherapy to all staff",
+     "allow guests to use every club permanently"
+    ],
+    "answer": 1,
+    "explain": "Minggu uji gratis tersedia bagi perusahaan yang mempertimbangkan kontrak setidaknya enam bulan, dan iklan mengajak melihat berapa karyawan kembali. Pengecoh menggantikan kontrak keliru karena uji adalah tahap sebelum keputusan kontrak.",
+    "passage": 29
+   },
+   {
+    "q": "What should new employees bring on October 6?",
+    "options": [
+     "A laptop and an access card",
+     "A completed expense report",
+     "Formal clothing for a client meeting",
+     "Identification and bank account details"
+    ],
+    "answer": 3,
+    "explain": "Karyawan baru diminta membawa kartu identitas dan rincian rekening bank untuk pendaftaran gaji. Pengecoh laptop dan kartu akses terdekat keliru karena kedua benda itu justru diterima saat orientasi pagi.",
+    "passage": 30
+   },
+   {
+    "q": "What is the role of an assigned buddy?",
+    "options": [
+     "To decide the new employee's salary",
+     "To answer practical questions during the first three months",
+     "To approve every expense claim",
+     "To replace the direct supervisor"
+    ],
+    "answer": 1,
+    "explain": "Buddy adalah kolega berpengalaman yang menjawab pertanyaan praktis selama tiga bulan pertama. Pengecoh menggantikan supervisor keliru karena karyawan tetap bertemu supervisor langsung pada Jumat untuk menyepakati tujuan.",
+    "passage": 30
+   },
+   {
+    "q": "It can be inferred that completing the online form early",
+    "options": [
+     "allows employees to skip Wednesday training",
+     "guarantees a formal client meeting",
+     "helps the company process payroll on time",
+     "removes the need for an access card"
+    ],
+    "answer": 2,
+    "explain": "Formulir informasi pribadi harus selesai sebelum 6 Oktober agar gaji dapat diproses tanpa penundaan. Pengecoh melewati pelatihan keliru karena Rabu tetap khusus untuk kerahasiaan klien, keselamatan, dan sistem pengeluaran.",
+    "passage": 30
+   },
+   {
+    "q": "What is the main expected benefit of the port expansion?",
+    "options": [
+     "Shorter waiting and loading times for export ships",
+     "Lower prices for imported furniture",
+     "An end to customs documents",
+     "Free storage for every manufacturer"
+    ],
+    "answer": 0,
+    "explain": "Terminal baru dengan derek dan lapangan lebih besar diperkirakan menurunkan waktu tunggu kapal dari delapan belas menjadi sepuluh jam. Pengecoh akhir dokumen bea cukai keliru karena pejabat justru mengatakan dokumen harus siap tepat waktu.",
+    "passage": 31
+   },
+   {
+    "q": "Why do residents support electronic truck booking?",
+    "options": [
+     "It may reduce queues, traffic, and pollution near the port",
+     "It will allow trucks to enter without drivers",
+     "It will close nearby roads permanently",
+     "It will replace the new cranes"
+    ],
+    "answer": 0,
+    "explain": "Pengemudi memesan waktu kedatangan sehingga tidak antre berjam-jam di jalan sekitar, yang diharapkan mengurangi lalu lintas dan polusi. Pengecoh menutup jalan keliru karena tujuannya mengatur kedatangan truk, bukan menutup akses.",
+    "passage": 31
+   },
+   {
+    "q": "It can be inferred that small trucking companies",
+    "options": [
+     "oppose faster loading for exporters",
+     "already use electronic booking without problems",
+     "may need help adapting to the booking system",
+     "will receive new trucks from the port authority"
+    ],
+    "answer": 2,
+    "explain": "Perusahaan truk kecil khawatir kesulitan memakai sistem pemesanan, sehingga otoritas pelabuhan merencanakan pelatihan gratis dan help desk. Pengecoh menentang pemuatan cepat keliru karena kekhawatiran mereka adalah penggunaan sistem, bukan manfaat pelabuhan.",
+    "passage": 31
+   },
+   {
+    "q": "When may exhibitors in Hall B set up their booths?",
+    "options": [
+     "On Thursday morning, November 13",
+     "On Friday, November 14, from 7 a.m. to 3 p.m.",
+     "After visitors arrive on November 15",
+     "On Friday evening after 8 p.m."
+    ],
+    "answer": 1,
+    "explain": "Jadwal memberi stan Hall B waktu Jumat 14 November pukul 07.00 sampai 15.00. Pengecoh Kamis pagi terdekat keliru karena Kamis untuk stan besar dan standar di Hall A.",
+    "passage": 32
+   },
+   {
+    "q": "What must exhibitors do before entering the halls?",
+    "options": [
+     "Test the electrical connections",
+     "Remove all empty boxes",
+     "Download photographs of their booths",
+     "Collect their badges from the registration desk"
+    ],
+    "answer": 3,
+    "explain": "Semua peserta pameran wajib mengambil badge dari meja registrasi sebelum masuk hall. Pengecoh membuang kotak kosong keliru karena kewajiban itu berlaku sebelum pameran dibuka 15 November, bukan sebelum pertama masuk.",
+    "passage": 32
+   },
+   {
+    "q": "It can be inferred that the forty-five-minute vehicle limit is intended to",
+    "options": [
+     "prevent exhibitors from paying booth fees",
+     "keep the loading area moving for other exhibitors",
+     "make Gate 4 available to visitors",
+     "allow open flames in the halls"
+    ],
+    "answer": 1,
+    "explain": "Kendaraan pengiriman hanya boleh berada di area bongkar muat maksimal empat puluh lima menit, sehingga ruang bergantian untuk peserta lain. Pengecoh api terbuka keliru karena teks tegas melarang api terbuka di kedua hall.",
+    "passage": 32
+   },
+   {
+    "q": "What does the reviewer value most about Transit Inn?",
+    "options": [
+     "Its swimming pool and gym",
+     "Its large holiday rooms",
+     "Its wide international television selection",
+     "Its convenience for airport travelers"
+    ],
+    "answer": 3,
+    "explain": "Ulasan memuji check-in cepat, shuttle tiap jam, sarapan mulai 04.30, dan perjalanan dua belas menit ke terminal. Pengecoh kolam dan gym keliru karena keduanya disebut tidak tersedia.",
+    "passage": 33
+   },
+   {
+    "q": "What can guests leaving before breakfast do?",
+    "options": [
+     "Request a packed meal the night before",
+     "Use the shuttle after 11 p.m. for free",
+     "Eat at the restaurant at midnight",
+     "Receive a refund for the room"
+    ],
+    "answer": 0,
+    "explain": "Tamu yang berangkat sebelum sarapan dapat meminta makanan kemasan pada malam sebelumnya. Pengecoh shuttle sesudah 23.00 keliru karena shuttle gratis hanya beroperasi pukul 04.00 sampai 23.00.",
+    "passage": 33
+   },
+   {
+    "q": "The word \"predictable\" in the review is closest in meaning to",
+    "options": [
+     "surprising and luxurious",
+     "quiet on every floor",
+     "easy to rely on because it follows a regular pattern",
+     "close to many food stalls"
+    ],
+    "answer": 2,
+    "explain": "Perjalanan ke bandara disebut predictable karena shuttle berangkat tiap jam dan tiba dalam dua belas menit saat diuji. Pengecoh tenang di semua lantai keliru karena kebisingan pesawat terdengar di lantai atas.",
+    "passage": 33
+   },
+   {
+    "q": "What is the main purpose of the email?",
+    "options": [
+     "To complain about expired products in stores",
+     "To apply for a job in East Java",
+     "To propose a distribution partnership for snack products",
+     "To announce that SehatSnack has closed its factory"
+    ],
+    "answer": 2,
+    "explain": "Nadia mengusulkan kemitraan distribusi di Jawa Timur mulai Januari dengan stok konsinyasi, display promosi, dan pelatihan. Pengecoh melamar kerja keliru karena ia manajer pengembangan bisnis yang menawarkan kerja sama antarperusahaan.",
+    "passage": 34
+   },
+   {
+    "q": "What does SehatSnack ask the partner company to do?",
+    "options": [
+     "Visit at least eighty stores and share weekly sales data",
+     "Produce cassava chips in Yogyakarta",
+     "Pay for all initial stock immediately",
+     "Guarantee sales in 320 East Java stores"
+    ],
+    "answer": 0,
+    "explain": "Mitra diminta mengunjungi setidaknya delapan puluh toko pada bulan pertama dan membagikan data penjualan mingguan. Pengecoh membayar stok awal keliru karena 5.000 kemasan awal diberikan secara konsinyasi.",
+    "passage": 34
+   },
+   {
+    "q": "It can be inferred that the three-month trial",
+    "options": [
+     "requires retailers to accept expired products",
+     "will begin only after a one-year contract",
+     "is limited to school cooperatives",
+     "lets both companies judge sales before a longer agreement"
+    ],
+    "answer": 3,
+    "explain": "Masa uji tiga bulan diikuti peninjauan penjualan sebelum memutuskan perjanjian lebih panjang. Pengecoh kontrak satu tahun dulu berlawanan dengan urutan teks, karena uji justru mendahului keputusan jangka panjang.",
+    "passage": 34
+   },
+   {
+    "q": "Who is the advertisement mainly intended for?",
+    "options": [
+     "Homeowners who want garden lighting",
+     "Businesses with large roofs and daytime electricity use",
+     "Drivers who need vehicle charging at night",
+     "Farmers who sell solar panels"
+    ],
+    "answer": 1,
+    "explain": "Iklan menawarkan sistem untuk gudang, pabrik, dan penyimpanan dingin serta menilai atap dan pemakaian listrik. Pengecoh pemilik rumah keliru karena skala 100 kilowatt dan fasilitas bisnis menunjukkan sasaran perusahaan.",
+    "passage": 35
+   },
+   {
+    "q": "What does SunGrid do before recommending a system size?",
+    "options": [
+     "Installs panels for five weeks",
+     "Sells the building's extra electricity",
+     "Replaces all lighting and fans",
+     "Studies the roof condition and electricity use"
+    ],
+    "answer": 3,
+    "explain": "Insinyur mempelajari kondisi atap dan penggunaan listrik, lalu merekomendasikan ukuran berdasarkan jam operasi. Pengecoh memasang lima minggu terdekat keliru karena pemasangan terjadi sesudah rekomendasi dan biasanya tiga sampai lima minggu.",
+    "passage": 35
+   },
+   {
+    "q": "It can be inferred that savings from solar panels",
+    "options": [
+     "begin only after twelve years",
+     "are not guaranteed to be identical for every facility",
+     "do not depend on weather",
+     "require a warehouse to close during installation"
+    ],
+    "answer": 1,
+    "explain": "Iklan menyatakan penghematan sebenarnya bergantung pada cuaca dan pemakaian energi. Pengecoh tidak bergantung cuaca berlawanan langsung dengan teks, sedangkan pemasangan dapat dijadwalkan menghindari periode tersibuk.",
+    "passage": 35
+   },
+   {
+    "q": "Why will the warehouse close to regular deliveries?",
+    "options": [
+     "So customers can pick up orders faster",
+     "So damaged items can be thrown away",
+     "So employees can count all products accurately",
+     "So sales staff can take annual leave"
+    ],
+    "answer": 2,
+    "explain": "Gudang tutup untuk pengiriman dan pengambilan reguler pada 28 dan 29 Desember agar penghitungan stok tahunan akurat. Pengecoh membuang barang rusak keliru karena memo melarang membuang barang sebelum catatan inventaris disesuaikan.",
+    "passage": 36
+   },
+   {
+    "q": "What should sales staff tell customers?",
+    "options": [
+     "Orders after 3 p.m. on December 27 will be delivered from January 2",
+     "Emergency hospital orders need no approval",
+     "The warehouse will open for pickups on December 28",
+     "Earlier delivery can be promised by phone"
+    ],
+    "answer": 0,
+    "explain": "Staf penjualan harus memberi tahu pelanggan bahwa pesanan sesudah pukul 15.00 pada 27 Desember dikirim mulai 2 Januari. Pengecoh pengiriman lebih awal keliru karena memo tegas melarang menjanjikannya.",
+    "passage": 36
+   },
+   {
+    "q": "It can be inferred that working in pairs is intended to",
+    "options": [
+     "reduce counting and recording mistakes",
+     "allow one employee to leave early",
+     "separate hospital orders from other orders",
+     "avoid reporting damaged items"
+    ],
+    "answer": 0,
+    "explain": "Satu orang menghitung dan menyebut jumlah, sedangkan orang kedua mencatat serta memeriksa kode produk, sehingga kesalahan lebih mudah tertangkap. Pengecoh menghindari laporan barang rusak keliru karena barang rusak wajib dipindah dan dilaporkan.",
+    "passage": 36
+   },
+   {
+    "q": "How did Lentera Books respond to online competition?",
+    "options": [
+     "It matched every online discount",
+     "It stopped selling printed books",
+     "It created events and a community around reading",
+     "It moved into a large shopping mall"
+    ],
+    "answer": 2,
+    "explain": "Toko mengadakan pembacaan penulis, dongeng anak, kunjungan sekolah, dan diskusi bulanan untuk membangun komunitas. Pengecoh menyamai semua diskon online keliru karena teks mengatakan toko tidak berusaha menyamai setiap harga online.",
+    "passage": 37
+   },
+   {
+    "q": "What provides about one quarter of the store's revenue?",
+    "options": [
+     "Membership fees from 4,800 people",
+     "Notebooks, reading lamps, and local bookmarks",
+     "Rent paid by local writers",
+     "Online delivery charges"
+    ],
+    "answer": 1,
+    "explain": "Notebook, lampu baca, dan pembatas buku lokal kini menyumbang sekitar seperempat pendapatan. Pengecoh biaya keanggotaan terdekat keliru karena anggota menerima diskon dan pemberitahuan, tanpa disebut membayar biaya.",
+    "passage": 37
+   },
+   {
+    "q": "It can be inferred that personal service",
+    "options": [
+     "is less important than limited editions",
+     "prevents customers from reserving books online",
+     "has reduced membership in recent years",
+     "helps distinguish the bookstore from websites"
+    ],
+    "answer": 3,
+    "explain": "Ratna mengatakan staf mengingat buku yang disukai anak pelanggan, berbeda dari rekomendasi situs, dan keanggotaan tumbuh menjadi 4.800. Pengecoh mencegah reservasi online keliru karena katalog online justru memungkinkan reservasi untuk diambil.",
+    "passage": 37
+   },
+   {
+    "q": "Why was the 8:00 a.m. shuttle canceled?",
+    "options": [
+     "The plant safety briefing was canceled",
+     "Very few employees used it",
+     "Drivers requested a longer lunch break",
+     "The head office moved to Cikarang"
+    ],
+    "answer": 1,
+    "explain": "Keberangkatan pukul 08.00 dibatalkan karena rata-rata hanya tiga penumpang. Pengecoh briefing keselamatan dibatalkan keliru karena shuttle baru pukul 06.00 justru membantu karyawan menghadiri briefing pukul 07.00.",
+    "passage": 38
+   },
+   {
+    "q": "What is special about the new 6:00 a.m. shuttle?",
+    "options": [
+     "It is reserved only for managers",
+     "It does not require identification cards",
+     "It travels directly to employees' homes",
+     "It arrives in time for the plant safety briefing"
+    ],
+    "answer": 3,
+    "explain": "Shuttle pukul 06.00 tiba sekitar 06.50 sehingga karyawan dapat mengikuti briefing keselamatan pukul 07.00. Pengecoh tanpa kartu identitas keliru karena semua karyawan wajib menunjukkan kartu saat naik.",
+    "passage": 38
+   },
+   {
+    "q": "It can be inferred that seat reservations",
+    "options": [
+     "are normally not available except for medical reasons",
+     "can be made by every employee through an application",
+     "guarantee a seat on the canceled shuttle",
+     "are required for the evening shift"
+    ],
+    "answer": 0,
+    "explain": "Kursi tersedia berdasarkan urutan datang, kecuali karyawan dengan persetujuan medis dapat memesan melalui SDM. Pengecoh semua karyawan dapat memesan keliru karena pengecualian medis menunjukkan reservasi bukan layanan umum.",
+    "passage": 38
+   },
+   {
+    "q": "What did the reviewer find in the main test?",
+    "options": [
+     "The fragile item was damaged",
+     "The application showed the wrong locations",
+     "All three packages arrived before 6 p.m.",
+     "Documents cost more than a car delivery"
+    ],
+    "answer": 2,
+    "explain": "Dokumen, perangkat elektronik, dan dudukan kue rapuh semuanya tiba sebelum pukul 18.00 dengan lokasi kurir akurat. Pengecoh barang rapuh rusak keliru karena ulasan tidak melaporkan kerusakan, hanya keterlambatan pada uji tambahan saat hujan.",
+    "passage": 39
+   },
+   {
+    "q": "Why did the cake stand delivery cost Rp42,000?",
+    "options": [
+     "It was insured for a large amount",
+     "It was delivered to another city",
+     "It required a car instead of a motorcycle",
+     "It arrived after the deadline"
+    ],
+    "answer": 2,
+    "explain": "Dudukan kue memerlukan mobil, bukan sepeda motor, sehingga biayanya Rp42.000. Pengecoh asuransi besar terdekat sebagai biaya tambahan keliru karena teks mengaitkan harga itu khusus dengan jenis kendaraan.",
+    "passage": 39
+   },
+   {
+    "q": "It can be inferred that customers with strict deadlines",
+    "options": [
+     "should not rely on ordering at the last minute in bad weather",
+     "must use a business account",
+     "cannot request proof of delivery",
+     "will always receive an exact arrival time"
+    ],
+    "answer": 0,
+    "explain": "Paket uji saat hujan deras tiba pukul 19.20 dan dukungan tidak dapat memberi waktu pasti, sehingga ulasan menyarankan memesan awal. Pengecoh waktu pasti selalu keliru karena ketidakpastian saat hujan adalah kelemahan yang dicatat.",
+    "passage": 39
+   },
+   {
+    "q": "What will happen on August 1 if Ms. Chen takes no action?",
+    "options": [
+     "All design projects will be deleted",
+     "The price will double for ten users",
+     "Storage will fall to 500 gigabytes",
+     "The subscription will renew and the saved card will be charged"
+    ],
+    "answer": 3,
+    "explain": "Langganan diperpanjang otomatis dua belas bulan dan kartu berakhiran 4821 ditagih bila metode pembayaran tidak diubah atau pembatalan tidak dilakukan. Pengecoh harga berlipat keliru karena harga perpanjangan sama dengan tahun lalu.",
+    "passage": 40
+   },
+   {
+    "q": "What new benefit is included in the renewed plan?",
+    "options": [
+     "Unlimited user accounts at no cost",
+     "Deleted designs can be restored for up to ninety days",
+     "Free printed copies of every project",
+     "Client meetings hosted by DesignPro staff"
+    ],
+    "answer": 1,
+    "explain": "Paket perpanjangan mencakup riwayat versi untuk memulihkan desain terhapus hingga sembilan puluh hari dan penyimpanan naik menjadi satu terabyte. Pengecoh pengguna tanpa batas keliru karena pengguna tambahan dikenai Rp480.000 per orang per tahun.",
+    "passage": 40
+   },
+   {
+    "q": "It can be inferred that administrators should review user accounts before July 31",
+    "options": [
+     "to delete projects shared with clients",
+     "to reduce storage below one terabyte",
+     "to cancel the version history feature",
+     "to avoid paying for accounts that are no longer needed"
+    ],
+    "answer": 3,
+    "explain": "Email meminta akun yang tidak diperlukan dihapus sebelum 31 Juli agar tidak masuk tagihan perpanjangan. Pengecoh menghapus proyek klien keliru karena peninjauan akun bertujuan mengendalikan biaya pengguna, bukan menghapus pekerjaan.",
+    "passage": 40
+   },
+   {
+    "q": "Who is the advertisement mainly intended for?",
+    "options": [
+     "Tourists who need a travel guide",
+     "Businesses communicating with overseas customers",
+     "Students translating literature for class",
+     "Publishers of children's storybooks"
+    ],
+    "answer": 1,
+    "explain": "Iklan menawarkan terjemahan katalog, situs, kemasan, kontrak, manual, dan proposal tender untuk pasar luar negeri. Pengecoh wisatawan keliru karena layanan berfokus pada dokumen bisnis dan kepercayaan pelanggan.",
+    "passage": 41
+   },
+   {
+    "q": "How does BahasaBridge check translation quality?",
+    "options": [
+     "Customers must correct every document themselves",
+     "Only computer software checks the translation",
+     "A second editor reviews numbers, names, and technical terms",
+     "Translators work without knowing the target language"
+    ],
+    "answer": 2,
+    "explain": "Setiap proyek diterjemahkan penutur asli bahasa tujuan dan diperiksa editor kedua untuk angka, nama, dan istilah teknis. Pengecoh hanya perangkat lunak keliru karena proses manusia dua tahap adalah keunggulan yang ditonjolkan.",
+    "passage": 41
+   },
+   {
+    "q": "The word \"quotation\" in the advertisement is closest in meaning to",
+    "options": [
+     "a stated price for a service",
+     "a famous sentence from a book",
+     "a delivery deadline",
+     "a cultural review"
+    ],
+    "answer": 0,
+    "explain": "Klien menerima quotation tetap sebelum pekerjaan dimulai dan harga dihitung dari jumlah kata, sehingga artinya penawaran harga layanan. Pengecoh kalimat terkenal keliru karena konteksnya perhitungan biaya terjemahan.",
+    "passage": 41
+   },
+   {
+    "q": "Why are the new booking rules being introduced?",
+    "options": [
+     "Rooms are reserved longer than needed while other teams lack space",
+     "The office is closing its second floor",
+     "Client presentations are no longer allowed",
+     "Employees have requested more food in meeting rooms"
+    ],
+    "answer": 0,
+    "explain": "Memo menyebut ruangan dipesan dua jam tetapi dipakai tiga puluh menit, sementara tim lain tidak mendapat ruang panggilan klien. Pengecoh presentasi klien dilarang keliru karena ruangan besar justru diprioritaskan untuk presentasi klien.",
+    "passage": 42
+   },
+   {
+    "q": "What happens if nobody arrives within fifteen minutes?",
+    "options": [
+     "The booking is extended for two hours",
+     "The team must pay for video equipment",
+     "The room becomes available to other employees",
+     "The room is reserved for the same time next week"
+    ],
+    "answer": 2,
+    "explain": "Ruangan dilepas untuk orang lain bila tidak ada yang tiba dalam lima belas menit dari waktu mulai. Pengecoh perpanjangan dua jam berlawanan dengan tujuan aturan, yaitu mencegah pemesanan menganggur memblokir kalender.",
+    "passage": 42
+   },
+   {
+    "q": "It can be inferred that large video rooms",
+    "options": [
+     "are the only rooms where food is permitted",
+     "should not be used for small internal discussions",
+     "must be booked every week without renewal",
+     "cannot be used for client presentations"
+    ],
+    "answer": 1,
+    "explain": "Ruangan besar berperlengkapan video untuk delapan orang atau lebih atau presentasi klien, sedangkan diskusi internal kecil memakai focus room. Pengecoh makanan hanya di ruangan besar keliru karena makanan hanya boleh di pantry dan Room 3.",
+    "passage": 42
+   },
+   {
+    "q": "What is the article mainly about?",
+    "options": [
+     "A rise in the price of wooden pallets",
+     "Why buyers ignore environmental practices",
+     "A new landfill in the Bekasi industrial area",
+     "Factories finding useful purposes for industrial waste"
+    ],
+    "answer": 3,
+    "explain": "Artikel memberi contoh sisa plastik menjadi papan konstruksi, minyak bekas menjadi biodiesel, dan palet diperbaiki untuk dijual. Pengecoh tempat pembuangan baru keliru karena fokusnya mengurangi sampah ke landfill.",
+    "passage": 43
+   },
+   {
+    "q": "Why did factories begin separating materials at the source?",
+    "options": [
+     "Buyers required every factory to burn pallets",
+     "It was cheaper than sorting mixed waste later",
+     "Workers refused to use color-coded bins",
+     "Disposal companies offered free equipment"
+    ],
+    "answer": 1,
+    "explain": "Manajer menemukan pemilahan di sumber lebih murah daripada membayar pekerja memilah sampah campuran kemudian. Pengecoh peralatan gratis keliru karena pabrik kemasan membeli peralatan sortir dari hasil penjualan sisa plastik.",
+    "passage": 43
+   },
+   {
+    "q": "It can be inferred that cooperation between factories",
+    "options": [
+     "is impossible because materials are always contaminated",
+     "will raise disposal fees for every company",
+     "depends on buyers choosing the cheapest supplier",
+     "could turn one company's leftovers into another's raw material"
+    ],
+    "answer": 3,
+    "explain": "Direktori bersama direncanakan agar sisa material satu pabrik cepat menemukan perusahaan lain yang membutuhkannya. Pengecoh selalu terkontaminasi keliru karena bahan bersih berhasil didaur ulang, meskipun bahan terkontaminasi tetap sulit.",
+    "passage": 43
+   },
+   {
+    "q": "What will participants study in Week 4?",
+    "options": [
+     "Writing clear emails and chat responses",
+     "Handling refunds and follow-up",
+     "Understanding customer needs",
+     "Career planning after assessment"
+    ],
+    "answer": 0,
+    "explain": "Jadwal Minggu 4 pada 26 Mei adalah menulis email dan respons chat yang jelas. Pengecoh refund dan tindak lanjut terdekat keliru karena topik itu diajarkan Minggu 5 pada 2 Juni.",
+    "passage": 44
+   },
+   {
+    "q": "What requirement applies to the final assessment?",
+    "options": [
+     "It can be watched as a recording",
+     "It is open to twenty-five employers",
+     "It must be completed in person",
+     "It replaces the certificate fee"
+    ],
+    "answer": 2,
+    "explain": "Peserta boleh mengikuti kelas langsung atau online, tetapi penilaian role-play akhir Minggu 6 wajib dilakukan langsung di kampus. Pengecoh rekaman keliru karena rekaman hanya untuk kelas yang terlewat akibat pekerjaan.",
+    "passage": 44
+   },
+   {
+    "q": "It can be inferred that the evening schedule is designed to",
+    "options": [
+     "prevent employers from sending groups",
+     "make online attendance impossible",
+     "allow working employees to attend after their jobs",
+     "finish the course in one week"
+    ],
+    "answer": 2,
+    "explain": "Kelas pukul 18.30 sampai 21.00 dan rekaman tersedia bagi yang terlewat karena pekerjaan, menunjukkan sasaran karyawan bekerja. Pengecoh online mustahil keliru karena sesi video langsung memang disediakan kecuali penilaian akhir.",
+    "passage": 44
+   },
+   {
+    "q": "Why does the reviewer say Kopi Sudut welcomes laptop users?",
+    "options": [
+     "It provides outlets, stable Internet, and no pressure to reorder quickly",
+     "It offers free printing and parking",
+     "It bans conversations at lunchtime",
+     "It gives every customer a private office"
+    ],
+    "answer": 0,
+    "explain": "Setiap meja dinding memiliki stopkontak, internet stabil, dan staf tidak menekan pemesanan lagi setelah sembilan puluh menit. Pengecoh cetak dan parkir gratis keliru karena tidak ada printer dan parkir terbatas.",
+    "passage": 45
+   },
+   {
+    "q": "What limitation applies to the quiet room?",
+    "options": [
+     "It has no power outlets",
+     "It can be used only for video calls",
+     "It is closed during lunch",
+     "It holds only six people and needs advance booking"
+    ],
+    "answer": 3,
+    "explain": "Ruang tenang di belakang hanya untuk enam orang dan harus dipesan sehari sebelumnya. Pengecoh tanpa stopkontak terdekat keliru karena stopkontak disebut pada meja sepanjang dinding, bukan sebagai kekurangan ruang tenang.",
+    "passage": 45
+   },
+   {
+    "q": "It can be inferred that the cafe may be unsuitable for",
+    "options": [
+     "writing for a few hours",
+     "an important video call in the front area at lunchtime",
+     "an informal meeting of five people",
+     "studying near a window"
+    ],
+    "answer": 1,
+    "explain": "Mesin espresso, percakapan konter, dan musik kadang terlalu keras untuk panggilan video, terutama saat makan siang. Pengecoh menulis beberapa jam keliru karena fasilitas dan sikap staf justru mendukung pekerjaan lama.",
+    "passage": 45
+   },
+   {
+    "q": "Why was the safety notice sent?",
+    "options": [
+     "A new kettle model will be sold in March",
+     "Customers must repair handles themselves",
+     "Service centers will close for inspection",
+     "Some kettle handles may become loose and spill hot water"
+    ],
+    "answer": 3,
+    "explain": "Sebagian kecil ketel AH-220 produksi Januari sampai Maret 2025 mungkin pegangannya longgar dan menumpahkan air panas. Pengecoh memperbaiki sendiri berlawanan dengan peringatan agar pelanggan tidak mencoba memperbaiki pegangan.",
+    "passage": 46
+   },
+   {
+    "q": "What should owners of affected kettles do?",
+    "options": [
+     "Continue using them carefully until December",
+     "Stop using them and arrange a free inspection or return",
+     "Remove the label under the base",
+     "Pay for a replacement model"
+    ],
+    "answer": 1,
+    "explain": "Pemilik diminta berhenti memakai ketel sampai diperiksa gratis di pusat layanan atau dikembalikan dengan label prabayar. Pengecoh membayar pengganti keliru karena ketel terdampak diganti model baru tanpa biaya.",
+    "passage": 46
+   },
+   {
+    "q": "It can be inferred that kettles produced after March 2025",
+    "options": [
+     "must also be returned immediately",
+     "have caused serious injuries",
+     "do not have the same handle problem",
+     "cannot be taken to service centers"
+    ],
+    "answer": 2,
+    "explain": "Ketel sesudah Maret 2025 memakai desain pegangan berbeda dan tidak termasuk pemberitahuan. Pengecoh cedera serius keliru karena teks menyatakan belum ada laporan cedera serius.",
+    "passage": 46
+   },
+   {
+    "q": "What services does Dapur Nusantara offer?",
+    "options": [
+     "Catering for company events of different sizes",
+     "Cooking classes for restaurant chefs",
+     "Rental of office meeting rooms",
+     "Daily meals for individual homes"
+    ],
+    "answer": 0,
+    "explain": "Iklan menawarkan rice box seminar, buffet ulang tahun perusahaan, dan coffee break untuk dua puluh sampai lima ratus tamu. Pengecoh kelas memasak keliru karena perusahaan menyiapkan dan mengantar makanan, bukan mengajar koki.",
+    "passage": 47
+   },
+   {
+    "q": "When can vegetarian or nut-free meals be prepared?",
+    "options": [
+     "When they are requested at the time of ordering",
+     "Only for events with five hundred guests",
+     "After the buffet has been set up",
+     "Only if delivery is within fifteen kilometers"
+    ],
+    "answer": 0,
+    "explain": "Pilihan vegetarian, rendah garam, dan bebas kacang dapat disiapkan bila diminta saat pemesanan. Pengecoh sesudah buffet disiapkan keliru karena kebutuhan diet harus disampaikan sejak memesan agar dapur dapat menyiapkannya.",
+    "passage": 47
+   },
+   {
+    "q": "It can be inferred that large events require earlier booking because",
+    "options": [
+     "delivery is never free for large orders",
+     "menus cannot be labeled for buffets",
+     "the kitchen needs more time to prepare for many guests",
+     "coordinators work only two weeks a year"
+    ],
+    "answer": 2,
+    "explain": "Acara lebih dari dua ratus tamu harus dipesan dua minggu sebelumnya, lebih awal daripada batas tiga hari biasa. Pengecoh pengiriman tidak pernah gratis keliru karena pengiriman gratis dalam lima belas kilometer untuk minimal lima puluh tamu.",
+    "passage": 47
+   },
+   {
+    "q": "What is the main change in the commission plan?",
+    "options": [
+     "Commission will end for new customers",
+     "Commission will also be paid on repeat orders for twelve months",
+     "Representatives will be paid before invoices are settled",
+     "Team leaders will lose quarterly bonuses"
+    ],
+    "answer": 1,
+    "explain": "Rencana baru memberi lima persen untuk pesanan pertama dan dua persen untuk pesanan berulang selama dua belas bulan berikutnya. Pengecoh dibayar sebelum faktur lunas keliru karena komisi dihitung setelah pelanggan membayar penuh.",
+    "passage": 48
+   },
+   {
+    "q": "When is commission calculated?",
+    "options": [
+     "When a lead is shared with a colleague",
+     "Before an order is confirmed",
+     "Only when a product is returned",
+     "After the customer pays the invoice in full"
+    ],
+    "answer": 3,
+    "explain": "Komisi dihitung sesudah faktur dibayar penuh, dan pembatalan atau pengembalian menyebabkan potongan pada pembayaran berikutnya. Pengecoh saat produk dikembalikan keliru karena pengembalian mengurangi komisi, bukan memicunya.",
+    "passage": 48
+   },
+   {
+    "q": "It can be inferred that the company wants representatives to",
+    "options": [
+     "avoid helping colleagues with leads",
+     "maintain customer relationships after the first sale",
+     "focus only on acquiring new customers",
+     "promise delivery before July 1"
+    ],
+    "answer": 1,
+    "explain": "Komisi pesanan berulang dan bonus kepuasan tim mendorong layanan tindak lanjut serta berbagi prospek. Pengecoh fokus hanya pelanggan baru adalah kelemahan rencana lama yang ingin diperbaiki perusahaan.",
+    "passage": 48
+   },
+   {
+    "q": "What is the article mainly about?",
+    "options": [
+     "A competition among chili sauce producers",
+     "Why minimarkets refuse local products",
+     "A plan to close small craft businesses",
+     "A mentoring program that supports women small-business owners"
+    ],
+    "answer": 3,
+    "explain": "Artikel membahas pendampingan enam bulan untuk pemilik usaha makanan, fesyen, dan kerajinan dalam harga, kemasan, pembukuan, dan pelanggan baru. Pengecoh kompetisi saus keliru karena saus Dewi hanya contoh hasil pendampingan.",
+    "passage": 49
+   },
+   {
+    "q": "How did mentoring help Dewi Anggraini?",
+    "options": [
+     "She learned to calculate costs and improve her product label",
+     "She lowered her price below every competitor",
+     "She stopped selling to minimarkets",
+     "She hired a mentor as an assistant"
+    ],
+    "answer": 0,
+    "explain": "Mentor membantu Dewi menghitung botol dan pengiriman, menaikkan harga sedikit, serta memperbaiki label hingga dua minimarket mau menjual sausnya. Pengecoh menurunkan harga keliru karena sebelumnya ia menyalin harga pesaing tanpa menghitung biaya.",
+    "passage": 49
+   },
+   {
+    "q": "It can be inferred that the program",
+    "options": [
+     "guarantees higher income for all women",
+     "pairs participants only with logistics experts",
+     "does not require every participant to expand her business",
+     "lasts for three years for each participant"
+    ],
+    "answer": 2,
+    "explain": "Sebagian pemilik memilih tetap kecil untuk merawat keluarga dan mentor dilatih menghormati pilihan itu. Pengecoh jaminan pendapatan semua keliru karena sekitar dua pertiga melaporkan pendapatan lebih tinggi, bukan semuanya.",
+    "passage": 49
+   }
+  ]
+ }
 }

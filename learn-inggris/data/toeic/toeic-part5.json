@@ -2,8 +2,8 @@
   "id": "toeic-part5",
   "section": "TOEIC Reading",
   "title": "Part 5: Incomplete Sentences",
-  "subtitle": "60 soal kalimat rumpang bisnis: bentuk kata, tata bahasa, dan kosakata",
-  "minutes": 30,
+  "subtitle": "150 soal kalimat rumpang bisnis: bentuk kata, tata bahasa, dan kosakata",
+  "minutes": 75,
   "lesson": {
     "intro": "Part 5 menguji kemampuan memilih kata atau frasa yang paling tepat untuk melengkapi kalimat bisnis yang rumpang. Kuncinya adalah membaca seluruh kalimat, mengenali fungsi kata yang hilang, lalu memeriksa hubungan makna antar klausa sebelum memilih opsi.",
     "points": [
@@ -61,7 +61,7 @@
   },
   "test": {
     "kind": "reading",
-    "instructions": "Pilih satu jawaban yang paling tepat untuk melengkapi setiap kalimat. Kerjakan 60 soal dalam 30 menit dan perhatikan konteks bisnis pada setiap kalimat.",
+    "instructions": "Pilih satu jawaban yang paling tepat untuk melengkapi setiap kalimat. Kerjakan 150 soal dalam 75 menit dan perhatikan konteks bisnis pada setiap kalimat.",
     "questions": [
       {
         "q": "The finance team submitted a detailed ___ of last quarter's expenses to the director.",
@@ -722,6 +722,996 @@
         ],
         "answer": 0,
         "explain": "Setelah preposisi by, pronoun yang benar adalah objek me dalam gabungan Ms. Lestari and me. My adalah kepemilikan, sedangkan mine berdiri sendiri dan I adalah subjek, sehingga keduanya tidak tepat sesudah by."
+      },
+      {
+        "q": "The marketing team made a careful ___ of customer feedback before revising the campaign.",
+        "options": [
+          "analysis",
+          "analyze",
+          "analytical",
+          "analytically"
+        ],
+        "answer": 0,
+        "explain": "Sesudah frasa a careful dan sebelum of dibutuhkan kata benda, yaitu analysis. Analyze adalah kata kerja, analytical kata sifat, dan analytically kata keterangan sehingga ketiganya tidak dapat mengisi posisi kata benda itu."
+      },
+      {
+        "q": "Please handle the glass samples ___ because they break easily during transport.",
+        "options": [
+          "careful",
+          "carefully",
+          "care",
+          "carefulness"
+        ],
+        "answer": 1,
+        "explain": "Kata yang menerangkan kata kerja handle harus berupa kata keterangan, yaitu carefully. Careful adalah kata sifat, sedangkan care dan carefulness adalah kata benda yang tidak menerangkan tindakan."
+      },
+      {
+        "q": "The new software is remarkably ___ for first-time users in the branch offices.",
+        "options": [
+          "use",
+          "user",
+          "user-friendly",
+          "usefulness"
+        ],
+        "answer": 2,
+        "explain": "Sesudah kata kerja is dan kata keterangan remarkably dibutuhkan kata sifat user-friendly. Use adalah kata kerja, user kata benda orang, dan usefulness kata benda abstrak sehingga tidak cocok sebagai pelengkap sifat."
+      },
+      {
+        "q": "Our company values ___ communication between departments during busy periods.",
+        "options": [
+          "effect",
+          "effectively",
+          "effectiveness",
+          "effective"
+        ],
+        "answer": 3,
+        "explain": "Sebelum kata benda communication dibutuhkan kata sifat effective. Effect dan effectiveness adalah kata benda, sedangkan effectively adalah kata keterangan yang tidak dapat menerangkan kata benda."
+      },
+      {
+        "q": "The director's ___ to expand abroad surprised several board members.",
+        "options": [
+          "decision",
+          "decide",
+          "decisive",
+          "decidedly"
+        ],
+        "answer": 0,
+        "explain": "Sesudah kata kepemilikan director's dibutuhkan kata benda decision sebagai subjek kalimat. Decide adalah kata kerja, decisive kata sifat, dan decidedly kata keterangan."
+      },
+      {
+        "q": "Employees should respond ___ to customer complaints received by email.",
+        "options": [
+          "prompt",
+          "promptly",
+          "promptness",
+          "prompting"
+        ],
+        "answer": 1,
+        "explain": "Kata yang menerangkan kata kerja respond adalah kata keterangan promptly. Prompt adalah kata sifat, promptness kata benda, dan prompting bentuk kata kerja yang tidak lengkap dalam pola ini."
+      },
+      {
+        "q": "The warehouse manager gave a brief ___ of the new safety procedures.",
+        "options": [
+          "explain",
+          "explanatory",
+          "explanation",
+          "explained"
+        ],
+        "answer": 2,
+        "explain": "Sesudah a brief dibutuhkan kata benda explanation yang berarti penjelasan. Explain dan explained adalah bentuk kata kerja, sedangkan explanatory adalah kata sifat."
+      },
+      {
+        "q": "This report is ___ important for next week's budget discussion.",
+        "options": [
+          "extreme",
+          "extremity",
+          "extremeness",
+          "extremely"
+        ],
+        "answer": 3,
+        "explain": "Kata yang menerangkan kata sifat important harus berupa kata keterangan, yaitu extremely. Extreme adalah kata sifat, sedangkan extremity dan extremeness adalah kata benda."
+      },
+      {
+        "q": "The hotel offers ___ rates for corporate guests who stay longer than a week.",
+        "options": [
+          "competitive",
+          "compete",
+          "competition",
+          "competitively"
+        ],
+        "answer": 0,
+        "explain": "Sebelum kata benda rates dibutuhkan kata sifat competitive. Compete adalah kata kerja, competition kata benda, dan competitively kata keterangan."
+      },
+      {
+        "q": "Her ___ in handling difficult clients earned her a promotion last year.",
+        "options": [
+          "skillful",
+          "skill",
+          "skillfully",
+          "skilled"
+        ],
+        "answer": 1,
+        "explain": "Sesudah kata kepemilikan her dibutuhkan kata benda skill sebagai subjek kalimat. Skillful dan skilled adalah kata sifat, sedangkan skillfully adalah kata keterangan."
+      },
+      {
+        "q": "The instructions on the box are written ___ so warehouse staff can follow them.",
+        "options": [
+          "simple",
+          "simplicity",
+          "simply",
+          "simplification"
+        ],
+        "answer": 2,
+        "explain": "Kata yang menerangkan kata kerja pasif are written adalah kata keterangan simply. Simple adalah kata sifat, sedangkan simplicity dan simplification adalah kata benda."
+      },
+      {
+        "q": "A ___ delivery service is essential for our online store during peak season.",
+        "options": [
+          "rely",
+          "reliance",
+          "reliably",
+          "reliable"
+        ],
+        "answer": 3,
+        "explain": "Sebelum kata benda delivery dibutuhkan kata sifat reliable yang berarti dapat diandalkan. Rely adalah kata kerja, reliance kata benda, dan reliably kata keterangan."
+      },
+      {
+        "q": "The seminar will take place ___ Tuesday morning in the training center.",
+        "options": [
+          "on",
+          "in",
+          "at",
+          "by"
+        ],
+        "answer": 0,
+        "explain": "Hari spesifik seperti Tuesday memakai preposisi on. In dipakai untuk bulan atau tahun, at untuk jam, dan by berarti paling lambat."
+      },
+      {
+        "q": "She has worked in the accounting department ___ 2019.",
+        "options": [
+          "for",
+          "since",
+          "from",
+          "until"
+        ],
+        "answer": 1,
+        "explain": "Titik awal waktu 2019 dengan present perfect memakai since. For diikuti durasi, from tidak berpasangan dengan present perfect seperti ini, dan until menunjukkan batas akhir."
+      },
+      {
+        "q": "The manager is responsible ___ approving all travel requests from her team.",
+        "options": [
+          "of",
+          "with",
+          "for",
+          "to"
+        ],
+        "answer": 2,
+        "explain": "Pola responsible for berarti bertanggung jawab atas suatu tugas. Responsible of, with, dan to bukan pasangan preposisi yang baku untuk makna ini."
+      },
+      {
+        "q": "Our office moved to a larger building ___ the central station last month.",
+        "options": [
+          "among",
+          "through",
+          "onto",
+          "near"
+        ],
+        "answer": 3,
+        "explain": "Near berarti dekat dengan stasiun, sesuai konteks lokasi gedung. Among berarti di antara banyak hal, through berarti melalui, dan onto menunjukkan gerakan ke atas permukaan."
+      },
+      {
+        "q": "The workshop runs ___ Monday to Wednesday at the convention center.",
+        "options": [
+          "from",
+          "since",
+          "by",
+          "until"
+        ],
+        "answer": 0,
+        "explain": "Pola from Monday to Wednesday menunjukkan rentang hari penyelenggaraan. Since menunjukkan titik awal lampau, by berarti paling lambat, dan until menekankan batas akhir saja."
+      },
+      {
+        "q": "He is very interested ___ learning data analysis for his new role.",
+        "options": [
+          "on",
+          "in",
+          "at",
+          "for"
+        ],
+        "answer": 1,
+        "explain": "Pola interested in berarti tertarik pada sesuatu dan diikuti bentuk -ing. Interested on, at, dan for bukan pasangan yang baku."
+      },
+      {
+        "q": "The goods were delivered ___ truck from the factory to the distribution center.",
+        "options": [
+          "with",
+          "on",
+          "by",
+          "in"
+        ],
+        "answer": 2,
+        "explain": "Alat transportasi dalam pola pasif ini memakai by, yaitu by truck. With menunjukkan alat atau pendamping, sedangkan on dan in tidak membentuk frasa cara pengiriman yang baku di sini."
+      },
+      {
+        "q": "We need to focus ___ improving customer satisfaction this quarter.",
+        "options": [
+          "at",
+          "for",
+          "with",
+          "on"
+        ],
+        "answer": 3,
+        "explain": "Pola focus on berarti berfokus pada sesuatu dan diikuti bentuk -ing. Focus at, for, dan with tidak baku untuk makna memusatkan perhatian."
+      },
+      {
+        "q": "She apologized ___ the delay in sending the invoice to the client.",
+        "options": [
+          "for",
+          "to",
+          "with",
+          "at"
+        ],
+        "answer": 0,
+        "explain": "Pola apologize for dipakai untuk hal yang disesali, yaitu keterlambatan. Apologize to diikuti orang yang menerima permintaan maaf, sedangkan with dan at tidak cocok."
+      },
+      {
+        "q": "The new employee was assigned ___ the sales department for her first month.",
+        "options": [
+          "at",
+          "to",
+          "with",
+          "from"
+        ],
+        "answer": 1,
+        "explain": "Pola assigned to berarti ditempatkan pada suatu departemen. Assigned at, with, dan from tidak menunjukkan tujuan penempatan secara baku."
+      },
+      {
+        "q": "Prices vary ___ region to region depending on transportation costs.",
+        "options": [
+          "among",
+          "across",
+          "from",
+          "through"
+        ],
+        "answer": 2,
+        "explain": "Pola from region to region menunjukkan perbedaan dari satu wilayah ke wilayah lain. Among, across, dan through tidak membentuk pola perbandingan wilayah ini."
+      },
+      {
+        "q": "She depends ___ her assistant to organize her schedule every day.",
+        "options": [
+          "at",
+          "with",
+          "for",
+          "on"
+        ],
+        "answer": 3,
+        "explain": "Pola depend on berarti bergantung pada seseorang. Depend at, with, dan for bukan pasangan preposisi yang baku."
+      },
+      {
+        "q": "___ sales dropped last month, the company still met its annual target.",
+        "options": [
+          "Although",
+          "Because",
+          "Unless",
+          "So that"
+        ],
+        "answer": 0,
+        "explain": "Although menunjukkan pertentangan antara penjualan turun dan target tetap tercapai. Because memberi sebab yang tidak logis, unless berarti kecuali jika, dan so that menunjukkan tujuan."
+      },
+      {
+        "q": "Please call me ___ you arrive at the airport so I can arrange pickup.",
+        "options": [
+          "despite",
+          "when",
+          "because of",
+          "instead of"
+        ],
+        "answer": 1,
+        "explain": "When memperkenalkan klausa waktu you arrive at the airport. Despite, because of, dan instead of diikuti frasa benda atau bentuk -ing, bukan klausa lengkap."
+      },
+      {
+        "q": "The store extended its hours ___ more customers could shop after work.",
+        "options": [
+          "although",
+          "unless",
+          "so that",
+          "whereas"
+        ],
+        "answer": 2,
+        "explain": "So that menunjukkan tujuan perpanjangan jam buka, yaitu agar pelanggan dapat berbelanja. Although dan whereas menunjukkan pertentangan, sedangkan unless berarti kecuali jika."
+      },
+      {
+        "q": "We will hire additional staff ___ the workload increases next quarter.",
+        "options": [
+          "despite",
+          "because of",
+          "instead of",
+          "if"
+        ],
+        "answer": 3,
+        "explain": "If memperkenalkan syarat berupa klausa the workload increases. Despite, because of, dan instead of tidak diikuti klausa lengkap seperti ini."
+      },
+      {
+        "q": "___ the rain, the outdoor product launch continued as planned.",
+        "options": [
+          "Despite",
+          "Although",
+          "Because",
+          "Unless"
+        ],
+        "answer": 0,
+        "explain": "Despite diikuti frasa benda the rain untuk menunjukkan pertentangan. Although, because, dan unless harus diikuti klausa lengkap, bukan frasa benda saja."
+      },
+      {
+        "q": "He checked the figures twice ___ he wanted to avoid any mistakes.",
+        "options": [
+          "although",
+          "because",
+          "unless",
+          "whereas"
+        ],
+        "answer": 1,
+        "explain": "Because memperkenalkan sebab berupa klausa he wanted to avoid mistakes. Although dan whereas menunjukkan pertentangan, sedangkan unless berarti kecuali jika."
+      },
+      {
+        "q": "The report is ready, ___ the presentation slides still need revision.",
+        "options": [
+          "because",
+          "so that",
+          "but",
+          "unless"
+        ],
+        "answer": 2,
+        "explain": "But menghubungkan dua klausa yang bertentangan, yaitu laporan siap tetapi slide belum selesai. Because menunjukkan sebab, so that tujuan, dan unless syarat pengecualian."
+      },
+      {
+        "q": "You cannot access the system ___ you have a valid password.",
+        "options": [
+          "because",
+          "although",
+          "so that",
+          "unless"
+        ],
+        "answer": 3,
+        "explain": "Unless berarti kecuali jika atau jika tidak, sesuai syarat kata sandi yang sah. Because menunjukkan sebab, although pertentangan, dan so that tujuan."
+      },
+      {
+        "q": "___ the manager was away, her deputy handled all urgent matters.",
+        "options": [
+          "While",
+          "Despite",
+          "Because of",
+          "Instead of"
+        ],
+        "answer": 0,
+        "explain": "While memperkenalkan klausa waktu the manager was away. Despite, because of, dan instead of diikuti frasa benda atau bentuk -ing, bukan klausa lengkap."
+      },
+      {
+        "q": "The company offers flexible hours, ___ employees can balance work and family.",
+        "options": [
+          "whereas",
+          "so",
+          "unless",
+          "although"
+        ],
+        "answer": 1,
+        "explain": "So menunjukkan hasil dari jam kerja fleksibel, yaitu karyawan dapat menyeimbangkan pekerjaan dan keluarga. Whereas dan although menunjukkan pertentangan, sedangkan unless berarti kecuali jika."
+      },
+      {
+        "q": "Sales rose in the north, ___ they fell slightly in the south.",
+        "options": [
+          "because of",
+          "due to",
+          "whereas",
+          "in spite"
+        ],
+        "answer": 2,
+        "explain": "Whereas menunjukkan pertentangan antara penjualan utara yang naik dan selatan yang turun. Because of dan due to menyatakan sebab dengan frasa benda, sedangkan in spite tidak lengkap tanpa of."
+      },
+      {
+        "q": "___ you leave the office, please turn off your computer and lights.",
+        "options": [
+          "Despite",
+          "Because of",
+          "Instead of",
+          "Before"
+        ],
+        "answer": 3,
+        "explain": "Before memperkenalkan klausa waktu you leave the office. Despite, because of, dan instead of tidak diikuti klausa lengkap seperti ini."
+      },
+      {
+        "q": "The supervisor asked ___ to lead the project because of her experience.",
+        "options": [
+          "her",
+          "she",
+          "hers",
+          "herself"
+        ],
+        "answer": 0,
+        "explain": "Sesudah kata kerja asked dibutuhkan pronoun objek her sebelum to lead. She adalah subjek, hers berdiri sendiri, dan herself adalah reflexive yang tidak cocok karena subjeknya supervisor."
+      },
+      {
+        "q": "This office is ___, so please knock before entering.",
+        "options": [
+          "my",
+          "mine",
+          "me",
+          "myself"
+        ],
+        "answer": 1,
+        "explain": "Sesudah kata kerja is dan tanpa kata benda sesudahnya dibutuhkan pronoun kepemilikan mine. My harus diikuti kata benda, me adalah objek, dan myself adalah reflexive."
+      },
+      {
+        "q": "The employees organized the charity event by ___ without outside help.",
+        "options": [
+          "them",
+          "their",
+          "themselves",
+          "theirs"
+        ],
+        "answer": 2,
+        "explain": "Frasa by themselves berarti sendiri tanpa bantuan orang lain untuk subjek jamak employees. Them adalah objek biasa, their kata sifat kepemilikan, dan theirs berdiri sendiri sebagai kepemilikan."
+      },
+      {
+        "q": "___ laptop is this on the meeting table?",
+        "options": [
+          "Who",
+          "Whom",
+          "Which of",
+          "Whose"
+        ],
+        "answer": 3,
+        "explain": "Whose menanyakan kepemilikan sebelum kata benda laptop. Who dan whom menanyakan orang sebagai subjek atau objek, sedangkan which of harus diikuti frasa seperti the laptops."
+      },
+      {
+        "q": "Please give the keys to Budi and ___ when you leave the office.",
+        "options": [
+          "him",
+          "he",
+          "his",
+          "himself"
+        ],
+        "answer": 0,
+        "explain": "Sesudah preposisi to dibutuhkan pronoun objek him dalam gabungan Budi and him. He adalah subjek, his kepemilikan, dan himself reflexive yang tidak cocok karena subjeknya you."
+      },
+      {
+        "q": "Each of the candidates submitted ___ resume before the deadline.",
+        "options": [
+          "theirs",
+          "their",
+          "them",
+          "they"
+        ],
+        "answer": 1,
+        "explain": "Sebelum kata benda resume dibutuhkan kata sifat kepemilikan their. Theirs berdiri sendiri, them adalah objek, dan they adalah subjek."
+      },
+      {
+        "q": "The company updated ___ website to make online ordering easier.",
+        "options": [
+          "it's",
+          "it",
+          "its",
+          "itself"
+        ],
+        "answer": 2,
+        "explain": "Sebelum kata benda website dibutuhkan kata sifat kepemilikan its tanpa apostrof. It's berarti it is, it adalah pronoun subjek atau objek, dan itself adalah reflexive."
+      },
+      {
+        "q": "The employee ___ designed the new logo received an award from the director.",
+        "options": [
+          "whom",
+          "which",
+          "whose",
+          "who"
+        ],
+        "answer": 3,
+        "explain": "Who menjadi subjek klausa designed the new logo untuk orang. Whom adalah objek, which untuk benda, dan whose menunjukkan kepemilikan."
+      },
+      {
+        "q": "The report ___ was submitted yesterday contains the final sales figures.",
+        "options": [
+          "which",
+          "who",
+          "whom",
+          "whose"
+        ],
+        "answer": 0,
+        "explain": "Which merujuk pada benda report dan menjadi subjek was submitted. Who dan whom untuk orang, sedangkan whose menunjukkan kepemilikan."
+      },
+      {
+        "q": "Please help ___ to coffee while you wait for the meeting to start.",
+        "options": [
+          "you",
+          "yourself",
+          "your",
+          "yours"
+        ],
+        "answer": 1,
+        "explain": "Ungkapan help yourself berarti silakan ambil sendiri untuk satu orang yang diajak bicara. You adalah subjek atau objek biasa, your kepemilikan sebelum kata benda, dan yours berdiri sendiri."
+      },
+      {
+        "q": "Is this seat ___ or is it already taken by another participant?",
+        "options": [
+          "your",
+          "you",
+          "yours",
+          "yourself"
+        ],
+        "answer": 2,
+        "explain": "Sesudah kata kerja is dan tanpa kata benda sesudahnya dibutuhkan pronoun kepemilikan yours. Your harus diikuti kata benda, you adalah subjek atau objek, dan yourself adalah reflexive."
+      },
+      {
+        "q": "The team ___ on the new product design since last month.",
+        "options": [
+          "work",
+          "works",
+          "working",
+          "has been working"
+        ],
+        "answer": 3,
+        "explain": "Frasa since last month dengan kegiatan yang masih berlangsung memakai present perfect continuous has been working. Work dan works adalah present simple, sedangkan working tidak lengkap tanpa kata kerja bantu."
+      },
+      {
+        "q": "Every morning, the receptionist ___ messages for the manager.",
+        "options": [
+          "takes",
+          "take",
+          "taking",
+          "taken"
+        ],
+        "answer": 0,
+        "explain": "Kebiasaan rutin every morning dengan subjek tunggal receptionist memakai present simple takes. Take untuk subjek jamak, sedangkan taking dan taken tidak lengkap tanpa kata kerja bantu."
+      },
+      {
+        "q": "The documents were signed yesterday and ___ to the client by courier.",
+        "options": [
+          "send",
+          "sent",
+          "sends",
+          "sending"
+        ],
+        "answer": 1,
+        "explain": "Bentuk sent sejajar dengan were signed dalam kalimat pasif lampau, yaitu were signed and sent. Send dan sends adalah present, sedangkan sending tidak lengkap dalam pola ini."
+      },
+      {
+        "q": "By next June, she ___ at this company for ten years.",
+        "options": [
+          "works",
+          "worked",
+          "will have worked",
+          "is work"
+        ],
+        "answer": 2,
+        "explain": "By next June dengan durasi sepuluh tahun yang tercapai pada titik masa depan memakai future perfect will have worked. Works dan worked tidak menunjukkan pencapaian itu, dan is work salah bentuk."
+      },
+      {
+        "q": "The number of applicants ___ increased significantly this year.",
+        "options": [
+          "have",
+          "are",
+          "were",
+          "has"
+        ],
+        "answer": 3,
+        "explain": "Subjek the number dianggap tunggal sehingga memakai has increased. Have, are, dan were untuk subjek jamak, padahal kata kepala subjeknya adalah number."
+      },
+      {
+        "q": "A number of employees ___ requested flexible working hours.",
+        "options": [
+          "have",
+          "has",
+          "is",
+          "was"
+        ],
+        "answer": 0,
+        "explain": "Frasa a number of berarti sejumlah dan diikuti subjek jamak employees, sehingga memakai have requested. Has, is, dan was adalah bentuk tunggal."
+      },
+      {
+        "q": "When I arrived at the office, the meeting ___ already started.",
+        "options": [
+          "has",
+          "had",
+          "have",
+          "is"
+        ],
+        "answer": 1,
+        "explain": "Kejadian yang selesai sebelum kejadian lampau lain arrived memakai past perfect had started. Has dan have adalah present perfect, sedangkan is tidak cocok dengan started dalam pola ini."
+      },
+      {
+        "q": "The manager ___ the budget proposal tomorrow afternoon.",
+        "options": [
+          "review",
+          "reviewing",
+          "will review",
+          "reviewed yesterday"
+        ],
+        "answer": 2,
+        "explain": "Penanda tomorrow afternoon menunjukkan masa depan sehingga will review yang tepat. Review tidak cocok dengan subjek tunggal, reviewing tidak lengkap, dan reviewed yesterday bertentangan dengan tomorrow."
+      },
+      {
+        "q": "The list of items ___ on the desk near the printer.",
+        "options": [
+          "are",
+          "were",
+          "have",
+          "is"
+        ],
+        "answer": 3,
+        "explain": "Kata kepala subjek adalah list yang tunggal, sehingga kata kerjanya is. Are, were, dan have untuk subjek jamak, padahal of items hanya menerangkan list."
+      },
+      {
+        "q": "She ___ in Jakarta for five years before moving to Surabaya in 2020.",
+        "options": [
+          "had lived",
+          "lives",
+          "live",
+          "is living"
+        ],
+        "answer": 0,
+        "explain": "Tinggal di Jakarta terjadi sebelum pindah pada 2020, sehingga past perfect had lived yang tepat. Lives, live, dan is living adalah bentuk present yang bertentangan dengan urutan lampau ini."
+      },
+      {
+        "q": "The train ___ at 7 a.m. every day from the central station.",
+        "options": [
+          "depart",
+          "departs",
+          "departing",
+          "departed yesterday"
+        ],
+        "answer": 1,
+        "explain": "Jadwal rutin every day dengan subjek tunggal train memakai present simple departs. Depart untuk subjek jamak, departing tidak lengkap, dan departed yesterday bertentangan dengan jadwal rutin."
+      },
+      {
+        "q": "If I ___ more time, I would review the proposal more carefully.",
+        "options": [
+          "have",
+          "will have",
+          "had",
+          "am having"
+        ],
+        "answer": 2,
+        "explain": "Klausa utama would review menandakan kalimat syarat tipe kedua, sehingga klausa if memakai past simple had. Have dan am having adalah present, sedangkan will have tidak dipakai pada klausa if pola ini."
+      },
+      {
+        "q": "This laptop is ___ than the one I used last year.",
+        "options": [
+          "lightest",
+          "light",
+          "lightly",
+          "lighter"
+        ],
+        "answer": 3,
+        "explain": "Kata than menandakan comparative lighter untuk membandingkan dua laptop. Lightest adalah superlative, light bentuk dasar, dan lightly kata keterangan."
+      },
+      {
+        "q": "Of all the candidates, Sari is the ___ experienced in marketing.",
+        "options": [
+          "most",
+          "more",
+          "much",
+          "very"
+        ],
+        "answer": 0,
+        "explain": "Perbandingan di antara semua kandidat memakai superlative most experienced. More untuk dua hal, sedangkan much dan very tidak membentuk superlative."
+      },
+      {
+        "q": "The new office is ___ from the station than the old one.",
+        "options": [
+          "farthest",
+          "farther",
+          "far",
+          "more far"
+        ],
+        "answer": 1,
+        "explain": "Than membutuhkan comparative farther untuk jarak dua kantor. Farthest adalah superlative, far bentuk dasar, dan more far tidak baku."
+      },
+      {
+        "q": "Our prices are ___ competitive than those of our main rival.",
+        "options": [
+          "most",
+          "much",
+          "more",
+          "very"
+        ],
+        "answer": 2,
+        "explain": "Kata sifat competitive membentuk comparative dengan more dan diikuti than. Most adalah superlative, sedangkan much dan very tidak menunjukkan perbandingan dua pihak."
+      },
+      {
+        "q": "This is the ___ hotel in the city center for business travelers.",
+        "options": [
+          "better",
+          "good",
+          "well",
+          "best"
+        ],
+        "answer": 3,
+        "explain": "Sesudah the dan dalam konteks pilihan tertinggi dipakai superlative best dari good. Better adalah comparative, good bentuk dasar, dan well kata keterangan."
+      },
+      {
+        "q": "She speaks English ___ than her colleague in the sales team.",
+        "options": [
+          "more fluently",
+          "most fluently",
+          "fluent",
+          "fluently"
+        ],
+        "answer": 0,
+        "explain": "Kata yang menerangkan speaks dan diikuti than adalah comparative adverb more fluently. Most fluently adalah superlative, fluent kata sifat, dan fluently tanpa more tidak menunjukkan perbandingan."
+      },
+      {
+        "q": "The second quarter was ___ profitable than the first quarter.",
+        "options": [
+          "least",
+          "less",
+          "little",
+          "few"
+        ],
+        "answer": 1,
+        "explain": "Less profitable berarti kurang menguntungkan dan diikuti than untuk dua kuartal. Least adalah superlative, little untuk jumlah tak terhitung, dan few untuk benda yang dapat dihitung."
+      },
+      {
+        "q": "As the company grows, its expenses become ___.",
+        "options": [
+          "highest",
+          "high",
+          "higher",
+          "highly"
+        ],
+        "answer": 2,
+        "explain": "Perubahan yang bertambah seiring pertumbuhan memakai comparative higher sesudah become. Highest membutuhkan the dan konteks tertinggi, high bentuk dasar, dan highly kata keterangan."
+      },
+      {
+        "q": "He arrived ___ of all the participants at the conference.",
+        "options": [
+          "earlier",
+          "early",
+          "more early",
+          "earliest"
+        ],
+        "answer": 3,
+        "explain": "Frasa of all the participants menandakan superlative earliest. Earlier adalah comparative untuk dua pihak, early bentuk dasar, dan more early tidak baku."
+      },
+      {
+        "q": "The more you practice, the ___ you become at presentations.",
+        "options": [
+          "better",
+          "best",
+          "good",
+          "well"
+        ],
+        "answer": 0,
+        "explain": "Pola the more yang diikuti the better menunjukkan perubahan yang berbanding lurus. Best adalah superlative, good bentuk dasar, dan well kata keterangan."
+      },
+      {
+        "q": "The company announced a ___ in profits due to higher production costs.",
+        "options": [
+          "increase",
+          "decline",
+          "promotion",
+          "salary"
+        ],
+        "answer": 1,
+        "explain": "Biaya produksi yang lebih tinggi menyebabkan decline, yaitu penurunan laba. Increase berarti kenaikan yang berlawanan makna, sedangkan promotion dan salary tidak cocok dengan frasa in profits."
+      },
+      {
+        "q": "Please attach your ___ when applying for the marketing position.",
+        "options": [
+          "receipt",
+          "invoice",
+          "resume",
+          "warranty"
+        ],
+        "answer": 2,
+        "explain": "Resume adalah dokumen riwayat kerja yang dilampirkan saat melamar pekerjaan. Receipt adalah bukti pembayaran, invoice tagihan, dan warranty garansi."
+      },
+      {
+        "q": "Guests must pay a ___ if they cancel their reservation late.",
+        "options": [
+          "discount",
+          "refund",
+          "bonus",
+          "penalty"
+        ],
+        "answer": 3,
+        "explain": "Penalty adalah denda yang dibayar karena pembatalan terlambat. Discount adalah potongan harga, refund pengembalian uang, dan bonus tambahan penghasilan."
+      },
+      {
+        "q": "Our company signed a ___ with a local distributor last week.",
+        "options": [
+          "contract",
+          "receipt",
+          "complaint",
+          "discount"
+        ],
+        "answer": 0,
+        "explain": "Contract adalah perjanjian yang ditandatangani dengan distributor. Receipt adalah bukti pembayaran, complaint keluhan, dan discount potongan harga."
+      },
+      {
+        "q": "The manager approved the ___ for new office equipment this month.",
+        "options": [
+          "complaint",
+          "budget",
+          "resignation",
+          "advertisement"
+        ],
+        "answer": 1,
+        "explain": "Budget adalah anggaran yang disetujui untuk membeli peralatan kantor. Complaint berarti keluhan, resignation pengunduran diri, dan advertisement iklan."
+      },
+      {
+        "q": "Customers can pay by credit card or bank ___ at our online store.",
+        "options": [
+          "transport",
+          "translate",
+          "transfer",
+          "transmit"
+        ],
+        "answer": 2,
+        "explain": "Bank transfer adalah frasa baku untuk pembayaran lewat transfer bank. Transport berarti angkutan, translate menerjemahkan, dan transmit mengirimkan sinyal atau data."
+      },
+      {
+        "q": "The airline offers a full ___ if the flight is canceled by the company.",
+        "options": [
+          "discount",
+          "receipt",
+          "salary",
+          "refund"
+        ],
+        "answer": 3,
+        "explain": "Refund adalah pengembalian uang penuh bila penerbangan dibatalkan maskapai. Discount adalah potongan harga, receipt bukti pembayaran, dan salary gaji."
+      },
+      {
+        "q": "She was promoted to ___ manager after five years in the department.",
+        "options": [
+          "senior",
+          "junior",
+          "temporary",
+          "retired"
+        ],
+        "answer": 0,
+        "explain": "Promosi setelah lima tahun mengarah pada jabatan senior manager. Junior berarti tingkat bawah, temporary sementara, dan retired sudah pensiun."
+      },
+      {
+        "q": "The factory increased ___ to meet growing demand for its products.",
+        "options": [
+          "product",
+          "production",
+          "productive",
+          "produce"
+        ],
+        "answer": 1,
+        "explain": "Production adalah kata benda yang berarti jumlah hasil produksi pabrik. Product adalah barangnya, productive kata sifat, dan produce kata kerja menghasilkan."
+      },
+      {
+        "q": "All employees receive an annual ___ based on company performance.",
+        "options": [
+          "penalty",
+          "invoice",
+          "bonus",
+          "receipt"
+        ],
+        "answer": 2,
+        "explain": "Bonus adalah tambahan penghasilan tahunan berdasarkan kinerja perusahaan. Penalty adalah denda, invoice tagihan, dan receipt bukti pembayaran."
+      },
+      {
+        "q": "The company plans to open a new ___ in Surabaya next year.",
+        "options": [
+          "brand",
+          "budget",
+          "badge",
+          "branch"
+        ],
+        "answer": 3,
+        "explain": "Branch berarti kantor cabang yang dibuka di kota lain. Brand adalah merek, budget anggaran, dan badge tanda pengenal."
+      },
+      {
+        "q": "Please ___ the form and return it to the human resources department.",
+        "options": [
+          "fill out",
+          "look after",
+          "run out",
+          "take off"
+        ],
+        "answer": 0,
+        "explain": "Fill out the form berarti mengisi formulir secara lengkap. Look after berarti menjaga, run out berarti habis, dan take off berarti melepas atau lepas landas."
+      },
+      {
+        "q": "The meeting was ___ until next week because the director was ill.",
+        "options": [
+          "put on",
+          "put off",
+          "put up",
+          "put away"
+        ],
+        "answer": 1,
+        "explain": "Put off berarti menunda rapat sampai minggu depan. Put on berarti memakai atau menyelenggarakan, put up memasang, dan put away menyimpan."
+      },
+      {
+        "q": "We need to ___ a solution to the delivery problem as soon as possible.",
+        "options": [
+          "look forward to",
+          "get along with",
+          "come up with",
+          "run out of"
+        ],
+        "answer": 2,
+        "explain": "Come up with a solution berarti menemukan atau mengusulkan solusi. Look forward to berarti menantikan, get along with akur dengan, dan run out of kehabisan."
+      },
+      {
+        "q": "She ___ the job offer because the salary was too low.",
+        "options": [
+          "turned up",
+          "turned on",
+          "turned into",
+          "turned down"
+        ],
+        "answer": 3,
+        "explain": "Turned down berarti menolak tawaran pekerjaan. Turned up berarti muncul, turned on menyalakan, dan turned into berubah menjadi."
+      },
+      {
+        "q": "The company will ___ fifty employees due to the economic downturn.",
+        "options": [
+          "lay off",
+          "lay down",
+          "lay out",
+          "lay aside"
+        ],
+        "answer": 0,
+        "explain": "Lay off berarti memberhentikan karyawan karena kondisi perusahaan. Lay down berarti meletakkan atau menetapkan, lay out menata, dan lay aside menyisihkan."
+      },
+      {
+        "q": "Please ___ your shoes before entering the prayer room.",
+        "options": [
+          "take up",
+          "take off",
+          "take over",
+          "take after"
+        ],
+        "answer": 1,
+        "explain": "Take off your shoes berarti melepas sepatu sebelum masuk ruangan. Take up berarti mulai menekuni, take over mengambil alih, dan take after mirip dengan."
+      },
+      {
+        "q": "He ___ his own business after working for a large company for years.",
+        "options": [
+          "set off",
+          "set aside",
+          "set up",
+          "set out"
+        ],
+        "answer": 2,
+        "explain": "Set up his own business berarti mendirikan usaha sendiri. Set off berarti berangkat, set aside menyisihkan, dan set out berangkat atau mulai melakukan sesuatu."
+      },
+      {
+        "q": "The printer has ___ paper again, so please order more supplies.",
+        "options": [
+          "run into",
+          "run over",
+          "run away",
+          "run out of"
+        ],
+        "answer": 3,
+        "explain": "Run out of paper berarti kehabisan kertas. Run into berarti bertemu tanpa sengaja atau menabrak, run over melindas, dan run away melarikan diri."
+      },
+      {
+        "q": "We look forward ___ hearing from you about the proposal.",
+        "options": [
+          "to",
+          "for",
+          "at",
+          "with"
+        ],
+        "answer": 0,
+        "explain": "Pola look forward to selalu diikuti kata benda atau bentuk -ing seperti hearing. Look forward for, at, dan with bukan pasangan yang baku."
+      },
+      {
+        "q": "The manager asked the team to ___ the new policy carefully before Friday.",
+        "options": [
+          "go up",
+          "go over",
+          "go away",
+          "go out"
+        ],
+        "answer": 1,
+        "explain": "Go over berarti meninjau atau memeriksa kebijakan dengan teliti. Go up berarti naik, go away pergi, dan go out keluar."
       }
     ]
   }
