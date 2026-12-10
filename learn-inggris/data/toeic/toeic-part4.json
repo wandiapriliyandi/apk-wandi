@@ -1,0 +1,470 @@
+{
+ "id": "toeic-part4",
+ "section": "TOEIC Listening",
+ "title": "Part 4: Talks",
+ "subtitle": "Memahami pengumuman, iklan, dan pidato pendek: tujuan, detail, dan instruksi",
+ "minutes": 15,
+ "lesson": {
+  "intro": "Part 4 TOEIC Listening berisi monolog pendek seperti pengumuman bandara, iklan, ramalan cuaca, dan sambutan konferensi, diikuti tiga pertanyaan. Pembicara satu orang, jadi fokus pada tujuan pengumuman dan detail angka, waktu, serta tempat.",
+  "points": [
+   {
+    "h": "Kenali jenis monolog dari pembuka",
+    "body": "Kata seperti attention passengers, welcome, dan introducing langsung menunjukkan pengumuman, sambutan, atau iklan.",
+    "example": "Attention, passengers on platform three."
+   },
+   {
+    "h": "Tangkap perubahan dari rencana awal",
+    "body": "Pengumuman sering menyebut jadwal lama lalu jadwal baru; yang diuji biasanya jadwal baru.",
+    "example": "Now scheduled to leave at four twenty instead of three forty."
+   },
+   {
+    "h": "Catat instruksi untuk pendengar",
+    "body": "Pertanyaan sering menanyakan apa yang harus dilakukan pendengar, misalnya menuju meja transfer.",
+    "example": "Visit the transfer desk near gate twelve."
+   },
+   {
+    "h": "Bedakan angka yang berdekatan",
+    "body": "Satu monolog bisa memuat banyak angka: jam, durasi, harga, dan jumlah. Kaitkan tiap angka dengan maknanya.",
+    "example": "Twenty percent off; first one hundred customers."
+   },
+   {
+    "h": "Tujuan iklan adalah menjual",
+    "body": "Pada iklan, jawaban benar biasanya keunggulan produk atau penawaran khusus minggu ini.",
+    "example": "Order this week and receive free delivery."
+   }
+  ],
+  "tips": [
+   "Baca pertanyaan dulu untuk tahu apakah yang dicari alasan, waktu, atau instruksi.",
+   "Tulis angka beserta labelnya, misalnya 4.20 berangkat, 20 menit pembaruan.",
+   "Kalimat penutup sering berisi instruksi atau ajakan bertindak."
+  ],
+  "comparisons": [
+   {
+    "title": "Jadwal lama vs baru",
+    "left": "scheduled to depart at six fifteen",
+    "right": "will now leave from platform five",
+    "note": "Perubahan bisa soal waktu atau tempat. Perhatikan kata now dan instead sebagai penanda perubahan."
+   },
+   {
+    "title": "Alasan vs instruksi",
+    "left": "due to heavy rain",
+    "right": "visit the transfer desk",
+    "note": "Due to dan because of menjawab why; kata kerja perintah menjawab what should you do."
+   },
+   {
+    "title": "Diskon vs gratis",
+    "left": "twenty percent off fresh produce",
+    "right": "free reusable shopping bag",
+    "note": "Diskon persen berbeda dari gratis. Perhatikan barang apa yang didiskon dan apa yang gratis."
+   }
+  ]
+ },
+ "test": {
+  "kind": "listening",
+  "instructions": "Dengarkan tiap pengumuman atau talk, lalu jawab tiga pertanyaan tentang isi monolog tersebut.",
+  "audios": [
+   {
+    "title": "Airport Flight Announcement",
+    "transcript": "Good afternoon, passengers. This is an announcement for flight GA two zero five to Jakarta. Due to heavy rain at our destination, departure will be delayed by approximately forty minutes. The flight is now scheduled to leave at four twenty instead of three forty. Passengers with connecting flights should visit the transfer desk near gate twelve, where our staff will help you rebook if necessary. Complimentary meal vouchers are available at the information counter for all passengers on this flight. We apologize for the inconvenience and will update you again in twenty minutes. Thank you for your patience and for choosing our airline. Our customer service team remains available at all counters if you need assistance with hotels, meals, or alternative flights during this delay period today."
+   },
+   {
+    "title": "New Store Opening",
+    "transcript": "Welcome, everyone, to the grand opening of Fresh Mart's newest location here on Central Avenue. To celebrate, we are offering twenty percent off all fresh produce this weekend only. The first one hundred customers today will also receive a free reusable shopping bag. Our store is open daily from seven in the morning until ten at night, and free parking is available behind the building. Do not forget to visit our bakery section, where fresh bread is baked every morning by our in-house bakers. Thank you for joining us, and we look forward to serving this neighborhood for many years. Members who download our mobile application this month will also receive double reward points on every purchase made during the opening celebration period."
+   },
+   {
+    "title": "Company Training Notice",
+    "transcript": "Attention, all employees. Next week, the company will introduce a new expense reporting system. To help everyone learn the system, the finance department will hold training sessions on Tuesday and Thursday afternoon in the main conference room. Each session lasts one hour, and employees only need to attend one of the two sessions. Please bring your employee ID card, as attendance will be recorded for compliance purposes. If you cannot attend either session, contact your supervisor to arrange an individual briefing. The old paper forms will no longer be accepted after the end of this month. A short guide to the new system will be emailed to all staff before the first session, so please read it in advance."
+   },
+   {
+    "title": "Weather Forecast",
+    "transcript": "Good evening, and here is the weather forecast for tomorrow. The morning will start cloudy with light rain in the northern part of the city. By noon, the rain should stop and skies will gradually clear, with temperatures reaching twenty-eight degrees in the afternoon. Winds will be moderate, so it will feel comfortable outdoors. However, another band of rain is expected to arrive late tomorrow night and continue into Thursday morning. Drivers are advised to leave earlier than usual on Thursday, as wet roads may slow traffic during the morning rush hour. Stay tuned for updates after the news. For the latest radar images and hourly updates, please visit our website or download the weather application on your mobile phone today."
+   },
+   {
+    "title": "Museum Tour Information",
+    "transcript": "Welcome to the City History Museum. Guided tours begin every hour at the main entrance and last approximately forty-five minutes. Our most popular exhibition this season features photographs of the city from one hundred years ago, located on the second floor. Photography is allowed in most galleries, but please do not use flash, as bright light can damage the older documents on display. The museum cafe on the ground floor serves lunch until three o'clock. Before you leave, visit our gift shop, where members receive a ten percent discount on books and souvenirs. Enjoy your visit. Audio guides are available in five languages at the information desk for visitors who prefer to explore the museum at their own pace."
+   },
+   {
+    "title": "Product Advertisement",
+    "transcript": "Are you tired of carrying a heavy laptop bag everywhere? Introducing the TravelPro backpack, designed for busy professionals. It weighs only eight hundred grams but fits a fifteen-inch laptop, documents, and a water bottle. The padded straps protect your shoulders, and the waterproof material keeps your belongings dry in the rain. A hidden pocket on the back safely stores your passport and wallet while you travel. Order this week and receive free delivery anywhere in the country. Visit our website or any TravelPro store to try one today. Travel light, travel smart, with TravelPro. Every TravelPro backpack comes with a two-year warranty covering zippers, straps, and stitching, so you can purchase with complete confidence today."
+   },
+   {
+    "title": "Office Safety Reminder",
+    "transcript": "This is a reminder about safety procedures in our building. In case of fire, please use the nearest staircase and do not use the elevators. Assembly points are located in the parking lot across the street, where floor wardens will check attendance. Fire drills are held every six months, and the next drill is scheduled for next Monday at ten in the morning. Please keep hallways and emergency exits clear of boxes and equipment at all times. If you notice a blocked exit or a damaged fire extinguisher, report it to the building management office immediately. New employees should also familiarize themselves with the location of the nearest emergency exit from their regular work area during their first week."
+   },
+   {
+    "title": "Conference Welcome Speech",
+    "transcript": "Good morning, and welcome to the annual Digital Marketing Conference. This year, we are proud to host more than five hundred participants from twenty different countries. Over the next two days, you will hear from industry leaders about social media trends, data analysis, and customer engagement. Please note that all keynote speeches will be held in the main hall, while smaller workshops take place in rooms on the second floor. A networking lunch is provided today at twelve thirty in the garden restaurant. We hope you leave with new ideas and valuable professional connections. Thank you for being here. Conference badges must be worn at all times, and presentation slides will be shared with registered participants by email after the event ends."
+   },
+   {
+    "title": "Train Service Update",
+    "transcript": "Attention, passengers on platform three. The express train to the airport, scheduled to depart at six fifteen, will now leave from platform five instead. This change is due to maintenance work on the tracks at platform three. The departure time remains the same, and the journey to the airport takes approximately thirty-five minutes. Passengers holding tickets for the express service may board any car. Local trains to the city center will continue to depart from platform three as usual. We apologize for any confusion and thank you for your understanding. Station staff wearing yellow vests are available on both platforms to assist passengers with luggage, tickets, and directions to the correct train."
+   },
+   {
+    "title": "Library Announcement",
+    "transcript": "Hello, everyone. This is a reminder from the public library that our reading rooms will close early this Friday at four o'clock for staff training. Normal hours resume on Saturday morning at nine. Also, our popular children's storytelling program moves to Sunday afternoons starting this week, so families can join after lunch. Members can now renew borrowed books online through our website, up to two times, as long as no other member has reserved the book. Finally, please remember that food and drinks are not permitted in the reading rooms. Thank you for helping us keep the library clean and quiet. Our librarians are always happy to recommend books for readers of all ages, so please ask at the front desk anytime."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Why is the flight delayed?",
+    "options": [
+     "Because of heavy rain at the destination.",
+     "Because of a technical problem.",
+     "Because the crew is late.",
+     "Because the gate is closed."
+    ],
+    "answer": 0,
+    "explain": "Pengumuman menyebut hujan deras di kota tujuan sebagai sebab keterlambatan. Masalah teknis, kru terlambat, dan gerbang tutup tidak disebutkan.",
+    "audio": 0
+   },
+   {
+    "q": "What time will the flight now depart?",
+    "options": [
+     "At three forty.",
+     "At four twenty.",
+     "At four o'clock.",
+     "In twenty minutes."
+    ],
+    "answer": 1,
+    "explain": "Keberangkatan dijadwalkan ulang pukul empat dua puluh, mundur empat puluh menit dari pukul tiga empat puluh. Dua puluh menit adalah waktu pembaruan berikutnya.",
+    "audio": 0
+   },
+   {
+    "q": "What should passengers with connecting flights do?",
+    "options": [
+     "Collect a meal voucher first.",
+     "Wait at the information counter.",
+     "Visit the transfer desk near gate twelve.",
+     "Board the plane immediately."
+    ],
+    "answer": 2,
+    "explain": "Penumpang penerbangan lanjutan diminta ke meja transfer dekat gerbang dua belas untuk pemesanan ulang. Kupon makan diambil di konter informasi oleh semua penumpang.",
+    "audio": 0
+   },
+   {
+    "q": "What is being announced?",
+    "options": [
+     "A sale at a clothing store.",
+     "The closing of a bakery.",
+     "A cooking competition.",
+     "The opening of a new supermarket location."
+    ],
+    "answer": 3,
+    "explain": "Pembicara menyambut pembukaan lokasi terbaru Fresh Mart di Central Avenue. Bukan obral pakaian, penutupan toko roti, atau lomba memasak.",
+    "audio": 1
+   },
+   {
+    "q": "What discount is offered this weekend?",
+    "options": [
+     "Twenty percent off fresh produce.",
+     "Twenty percent off all items.",
+     "Free bread for every customer.",
+     "Half price on shopping bags."
+    ],
+    "answer": 0,
+    "explain": "Diskon dua puluh persen hanya untuk produk segar akhir pekan ini. Tas belanja gratis untuk seratus pelanggan pertama, bukan roti gratis untuk semua.",
+    "audio": 1
+   },
+   {
+    "q": "Where is parking available?",
+    "options": [
+     "Across the street.",
+     "Behind the building.",
+     "On Central Avenue.",
+     "In the bakery section."
+    ],
+    "answer": 1,
+    "explain": "Parkir gratis tersedia di belakang gedung. Seberang jalan dan Central Avenue adalah lokasi toko, sedangkan bagian roti ada di dalam toko.",
+    "audio": 1
+   },
+   {
+    "q": "What is the announcement about?",
+    "options": [
+     "A change in salary payment dates.",
+     "New rules for business travel.",
+     "Training for a new expense reporting system.",
+     "An office renovation schedule."
+    ],
+    "answer": 2,
+    "explain": "Pengumuman tentang pelatihan sistem pelaporan pengeluaran baru minggu depan. Tanggal gaji, aturan perjalanan, dan renovasi kantor tidak dibahas.",
+    "audio": 2
+   },
+   {
+    "q": "How many sessions must each employee attend?",
+    "options": [
+     "Both sessions.",
+     "Three sessions.",
+     "None, attendance is optional.",
+     "Only one of the two sessions."
+    ],
+    "answer": 3,
+    "explain": "Karyawan cukup menghadiri satu dari dua sesi Selasa atau Kamis. Kehadiran dicatat, jadi tidak opsional, dan tidak perlu mengikuti keduanya.",
+    "audio": 2
+   },
+   {
+    "q": "What should employees bring?",
+    "options": [
+     "Their employee ID card.",
+     "Old paper forms.",
+     "A laptop computer.",
+     "Their expense receipts."
+    ],
+    "answer": 0,
+    "explain": "Karyawan diminta membawa kartu identitas karyawan untuk pencatatan kehadiran. Formulir kertas lama justru tidak diterima lagi akhir bulan.",
+    "audio": 2
+   },
+   {
+    "q": "What will the weather be like tomorrow afternoon?",
+    "options": [
+     "Heavy rain all afternoon.",
+     "Clear with temperatures around twenty-eight degrees.",
+     "Cold and windy.",
+     "Snowy in the north."
+    ],
+    "answer": 1,
+    "explain": "Hujan berhenti siang hari dan langit cerah dengan suhu dua puluh delapan derajat sore hari. Hujan deras dan dingin tidak diramalkan untuk sore besok.",
+    "audio": 3
+   },
+   {
+    "q": "When is more rain expected?",
+    "options": [
+     "Tomorrow at noon.",
+     "This evening.",
+     "Late tomorrow night into Thursday morning.",
+     "Friday afternoon."
+    ],
+    "answer": 2,
+    "explain": "Gelombang hujan berikutnya tiba larut malam besok dan berlanjut Kamis pagi. Siang besok justru cerah setelah hujan pagi berhenti.",
+    "audio": 3
+   },
+   {
+    "q": "What advice is given to drivers?",
+    "options": [
+     "Avoid driving tomorrow afternoon.",
+     "Use public transportation tonight.",
+     "Drive faster on wet roads.",
+     "Leave earlier than usual on Thursday."
+    ],
+    "answer": 3,
+    "explain": "Pengemudi disarankan berangkat lebih awal Kamis karena jalan basah memperlambat lalu lintas jam sibuk pagi. Saran lain tidak diberikan dalam ramalan.",
+    "audio": 3
+   },
+   {
+    "q": "How long does a guided tour last?",
+    "options": [
+     "About forty-five minutes.",
+     "One hour.",
+     "Two hours.",
+     "Thirty minutes."
+    ],
+    "answer": 0,
+    "explain": "Tur berpemandu berlangsung sekitar empat puluh lima menit dan mulai tiap jam. Satu jam adalah interval keberangkatan tur, bukan durasinya.",
+    "audio": 4
+   },
+   {
+    "q": "What is visitors not allowed to do?",
+    "options": [
+     "Take photographs at all.",
+     "Use flash photography.",
+     "Visit the second floor.",
+     "Eat in the cafe."
+    ],
+    "answer": 1,
+    "explain": "Fotografi diperbolehkan di sebagian besar galeri, tetapi lampu kilat dilarang karena merusak dokumen tua. Lantai dua dan kafe justru dianjurkan dikunjungi.",
+    "audio": 4
+   },
+   {
+    "q": "What discount do members receive?",
+    "options": [
+     "Free lunch at the cafe.",
+     "Free guided tours.",
+     "Ten percent off books and souvenirs.",
+     "Twenty percent off tickets."
+    ],
+    "answer": 2,
+    "explain": "Anggota mendapat diskon sepuluh persen buku dan suvenir di toko hadiah. Makan siang gratis, tur gratis, dan diskon tiket tidak disebutkan.",
+    "audio": 4
+   },
+   {
+    "q": "What product is being advertised?",
+    "options": [
+     "A laptop computer.",
+     "A waterproof jacket.",
+     "A travel wallet.",
+     "A lightweight backpack for professionals."
+    ],
+    "answer": 3,
+    "explain": "Iklan memperkenalkan ransel TravelPro ringan untuk profesional sibuk. Laptop, jaket, dan dompet hanya disebut sebagai barang yang muat atau tersimpan di dalamnya.",
+    "audio": 5
+   },
+   {
+    "q": "How much does the backpack weigh?",
+    "options": [
+     "Eight hundred grams.",
+     "Fifteen kilograms.",
+     "One kilogram.",
+     "Five hundred grams."
+    ],
+    "answer": 0,
+    "explain": "Ransel hanya berbobot delapan ratus gram. Lima belas adalah ukuran laptop inci yang muat, bukan berat ransel.",
+    "audio": 5
+   },
+   {
+    "q": "What special offer is available this week?",
+    "options": [
+     "A free water bottle.",
+     "Free delivery nationwide.",
+     "Half price for students.",
+     "A free passport holder."
+    ],
+    "answer": 1,
+    "explain": "Pemesanan minggu ini mendapat pengiriman gratis ke seluruh negeri. Botol air, harga pelajar, dan tempat paspor gratis tidak ditawarkan.",
+    "audio": 5
+   },
+   {
+    "q": "What should employees do in case of fire?",
+    "options": [
+     "Take the elevator down.",
+     "Stay at their desks.",
+     "Use the nearest staircase.",
+     "Open all windows."
+    ],
+    "answer": 2,
+    "explain": "Saat kebakaran karyawan harus memakai tangga terdekat dan tidak memakai lift. Tetap di meja dan membuka jendela bertentangan dengan prosedur keselamatan.",
+    "audio": 6
+   },
+   {
+    "q": "Where are the assembly points?",
+    "options": [
+     "In the main lobby.",
+     "On the roof of the building.",
+     "In the basement.",
+     "In the parking lot across the street."
+    ],
+    "answer": 3,
+    "explain": "Titik kumpul berada di tempat parkir seberang jalan, tempat petugas lantai memeriksa kehadiran. Lobi, atap, dan ruang bawah tanah tidak disebutkan.",
+    "audio": 6
+   },
+   {
+    "q": "When is the next fire drill?",
+    "options": [
+     "Next Monday at ten in the morning.",
+     "Every six months on Friday.",
+     "Tomorrow afternoon.",
+     "At the end of the year."
+    ],
+    "answer": 0,
+    "explain": "Latihan kebakaran berikutnya Senin depan pukul sepuluh pagi. Enam bulan adalah frekuensi latihan, bukan tanggal latihan berikutnya.",
+    "audio": 6
+   },
+   {
+    "q": "How many participants are attending the conference?",
+    "options": [
+     "Twenty.",
+     "More than five hundred.",
+     "Two hundred.",
+     "One thousand."
+    ],
+    "answer": 1,
+    "explain": "Konferensi dihadiri lebih dari lima ratus peserta dari dua puluh negara. Dua puluh adalah jumlah negara, bukan jumlah peserta.",
+    "audio": 7
+   },
+   {
+    "q": "Where will workshops take place?",
+    "options": [
+     "In the main hall.",
+     "In the garden restaurant.",
+     "In rooms on the second floor.",
+     "Online only."
+    ],
+    "answer": 2,
+    "explain": "Lokakarya kecil berlangsung di ruangan lantai dua, sedangkan pidato utama di aula utama. Restoran taman untuk makan siang jejaring.",
+    "audio": 7
+   },
+   {
+    "q": "What is provided at twelve thirty today?",
+    "options": [
+     "A keynote speech.",
+     "A workshop on data analysis.",
+     "Free conference materials.",
+     "A networking lunch."
+    ],
+    "answer": 3,
+    "explain": "Makan siang jejaring disediakan pukul dua belas tiga puluh di restoran taman. Pidato utama dan lokakarya adalah sesi lain dalam jadwal.",
+    "audio": 7
+   },
+   {
+    "q": "What has changed about the express train?",
+    "options": [
+     "It will leave from platform five.",
+     "Its departure time is later.",
+     "It will not stop at the airport.",
+     "Its tickets are more expensive."
+    ],
+    "answer": 0,
+    "explain": "Kereta ekspres kini berangkat dari peron lima, bukan peron tiga, karena perawatan rel. Waktu berangkat tetap sama dan tujuan bandara tidak berubah.",
+    "audio": 8
+   },
+   {
+    "q": "How long is the journey to the airport?",
+    "options": [
+     "Fifteen minutes.",
+     "About thirty-five minutes.",
+     "One hour.",
+     "Six minutes."
+    ],
+    "answer": 1,
+    "explain": "Perjalanan ke bandara memakan waktu sekitar tiga puluh lima menit. Enam lima belas adalah jam keberangkatan, bukan durasi perjalanan.",
+    "audio": 8
+   },
+   {
+    "q": "Which trains still use platform three?",
+    "options": [
+     "Express trains to the airport.",
+     "All trains this morning.",
+     "Local trains to the city center.",
+     "No trains at all."
+    ],
+    "answer": 2,
+    "explain": "Kereta lokal ke pusat kota tetap berangkat dari peron tiga seperti biasa. Kereta ekspres bandara yang berpindah ke peron lima.",
+    "audio": 8
+   },
+   {
+    "q": "Why will the library close early on Friday?",
+    "options": [
+     "For building repairs.",
+     "Because of a holiday.",
+     "For a children's program.",
+     "For staff training."
+    ],
+    "answer": 3,
+    "explain": "Ruang baca tutup awal Jumat pukul empat untuk pelatihan staf. Perbaikan gedung, hari libur, dan program anak bukan alasannya.",
+    "audio": 9
+   },
+   {
+    "q": "When does the storytelling program take place now?",
+    "options": [
+     "On Sunday afternoons.",
+     "On Friday evenings.",
+     "On Saturday mornings.",
+     "Every weekday afternoon."
+    ],
+    "answer": 0,
+    "explain": "Program mendongeng anak pindah ke Minggu sore mulai minggu ini agar keluarga bisa ikut sesudah makan siang. Jadwal lain tidak sesuai pengumuman.",
+    "audio": 9
+   },
+   {
+    "q": "How many times can members renew books online?",
+    "options": [
+     "Only once.",
+     "Up to two times.",
+     "Three times.",
+     "Unlimited times."
+    ],
+    "answer": 1,
+    "explain": "Buku dapat diperpanjang daring sampai dua kali selama tidak dipesan anggota lain. Perpanjangan tidak terbatas tidak diperbolehkan.",
+    "audio": 9
+   }
+  ]
+ }
+}

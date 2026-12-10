@@ -1,0 +1,1718 @@
+{
+  "id": "toeic-vocab-bisnis",
+  "section": "TOEIC Kosakata",
+  "title": "Kosakata Bisnis & Kantor",
+  "subtitle": "150 soal kosakata bisnis, kantor, keuangan, dan perjalanan dinas gaya TOEIC.",
+  "minutes": 45,
+  "lesson": {
+    "intro": "Kosakata bisnis adalah fondasi tes TOEIC karena hampir semua soal Reading dan Listening memakai konteks kantor, keuangan, pemasaran, dan perjalanan dinas. Pelajaran ini melatih kata yang paling sering muncul dalam rapat, email, invoice, rekrutmen, dan layanan pelanggan, lengkap dengan kolokasi dan kata mirip yang sering tertukar. Kerjakan soal dengan memperhatikan konteks kalimat, bukan hanya arti kata secara terpisah.",
+    "points": [
+      {
+        "h": "Baca konteks, bukan kata tunggal",
+        "body": "Dalam soal kalimat rumpang, kata sebelum dan sesudah titik-titik menentukan jawaban. Perhatikan subjek, kata kerja, dan kata depan yang menyertainya, karena pilihan yang artinya mirip sering hanya satu yang cocok secara gramatikal.",
+        "example": "We need to discuss the budget. Kata discuss langsung diikuti objek, sedangkan talk memerlukan about."
+      },
+      {
+        "h": "Kuasai kolokasi bisnis",
+        "body": "Banyak ungkapan bisnis adalah pasangan kata tetap, seperti make a decision, place an order, confirm receipt, dan raise a concern. Menghafal pasangan kata jauh lebih efektif daripada menghafal kata satu per satu.",
+        "example": "Please place an order for twenty boxes. Pasangan place dan order adalah kolokasi baku untuk memesan barang."
+      },
+      {
+        "h": "Bedakan kata yang mirip",
+        "body": "TOEIC sering menguji kata yang mirip ejaan atau bunyi tetapi berbeda arti, seperti economic dan economical, principal dan principle, serta employee dan employer. Catat pasangan seperti ini beserta contoh kalimatnya.",
+        "example": "Buying in bulk is economical. Economical berarti hemat, sedangkan economic berarti berkaitan dengan ekonomi."
+      },
+      {
+        "h": "Kenali phrasal verb kantor",
+        "body": "Phrasal verb seperti wrap up, get back to, lay off, dan follow up sangat umum dalam percakapan dan email bisnis. Arti phrasal verb tidak bisa ditebak dari kata penyusunnya, jadi pelajari sebagai satu kesatuan.",
+        "example": "I will get back to you later today. Ungkapan ini berarti saya akan menghubungi Anda kembali nanti."
+      },
+      {
+        "h": "Perhatikan bentuk kata",
+        "body": "Pengecoh sering berupa bentuk lain dari kata yang sama, misalnya advise dan advice atau satisfied dan satisfaction. Tentukan dulu kelas kata yang dibutuhkan kalimat, apakah kata benda, kata kerja, kata sifat, atau kata keterangan.",
+        "example": "Could you advise me on the price? Sesudah could you diperlukan kata kerja advise, bukan kata benda advice."
+      }
+    ],
+    "tips": [
+      "Tentukan kelas kata yang dibutuhkan sebelum membaca semua pilihan, lalu coret pilihan yang kelas katanya salah.",
+      "Cari kata kunci konteks seperti invoice, meeting, atau customer untuk mempersempit tema kosakata yang relevan.",
+      "Bila dua pilihan artinya mirip, periksa kata depan dan kolokasinya, karena di situlah biasanya penentu jawaban yang benar."
+    ],
+    "comparisons": [
+      {
+        "title": "Economic vs Economical",
+        "left": "Economic: berkaitan dengan ekonomi, misalnya economic growth.",
+        "right": "Economical: hemat atau tidak boros, misalnya an economical car.",
+        "note": "Bila kalimat menekankan penghematan uang, pilih economical. Bila membahas keadaan ekonomi secara umum, pilih economic."
+      },
+      {
+        "title": "Principal vs Principle",
+        "left": "Principal: utama, kepala sekolah, atau pokok pinjaman.",
+        "right": "Principle: prinsip atau asas yang menjadi pedoman.",
+        "note": "Ingat akhiran pal pada principal yang berhubungan dengan orang atau jumlah pokok, sedangkan principle selalu berarti asas."
+      },
+      {
+        "title": "Employee vs Employer",
+        "left": "Employee: karyawan yang bekerja untuk perusahaan.",
+        "right": "Employer: perusahaan atau orang yang mempekerjakan karyawan.",
+        "note": "Akhiran ee menunjukkan pihak yang menerima tindakan, sedangkan er menunjukkan pihak yang melakukan tindakan mempekerjakan."
+      }
+    ]
+  },
+  "test": {
+    "kind": "reading",
+    "instructions": "Pilih satu jawaban yang paling tepat untuk melengkapi setiap kalimat atau menjawab pertanyaan sinonim. Kerjakan 150 soal dalam 45 menit tanpa kamus, lalu baca penjelasan untuk setiap soal yang salah.",
+    "questions": [
+      {
+        "q": "Before the meeting, Mr Tan sent the ___ so everyone would know the topics to be discussed.",
+        "options": [
+          "agenda",
+          "minutes",
+          "invoice",
+          "deadline"
+        ],
+        "answer": 0,
+        "explain": "Agenda adalah daftar topik yang akan dibahas dalam rapat. Minutes adalah catatan hasil rapat yang dibuat sesudah rapat selesai, jadi urutan waktunya berbeda."
+      },
+      {
+        "q": "The training session was ___ until next Monday because the trainer was ill.",
+        "options": [
+          "attended",
+          "postponed",
+          "announced",
+          "advanced"
+        ],
+        "answer": 1,
+        "explain": "Postponed berarti ditunda ke waktu yang lebih lambat, sesuai frasa until next Monday. Advanced justru berarti dimajukan lebih awal, kebalikan dari maksud kalimat."
+      },
+      {
+        "q": "Please read the ___ of yesterday's meeting to check what decisions were made.",
+        "options": [
+          "agenda",
+          "brochure",
+          "minutes",
+          "receipt"
+        ],
+        "answer": 2,
+        "explain": "Minutes dalam konteks rapat berarti notulen atau catatan resmi hasil rapat. Agenda adalah daftar topik sebelum rapat, bukan catatan keputusan sesudahnya."
+      },
+      {
+        "q": "Ms Lee will ___ the meeting and make sure everyone gets a chance to speak.",
+        "options": [
+          "sit",
+          "follow",
+          "join",
+          "chair"
+        ],
+        "answer": 3,
+        "explain": "Chair sebagai kata kerja berarti memimpin rapat. Join hanya berarti ikut serta sebagai peserta, bukan memimpin jalannya rapat."
+      },
+      {
+        "q": "After a long discussion, the team finally reached a ___ on the new schedule.",
+        "options": [
+          "consensus",
+          "complaint",
+          "contract",
+          "discount"
+        ],
+        "answer": 0,
+        "explain": "Consensus berarti kesepakatan bersama yang dicapai semua pihak. Contract adalah dokumen perjanjian tertulis, bukan kesepakatan hasil diskusi itu sendiri."
+      },
+      {
+        "q": "The report must be finished by Friday, so please do not miss the ___.",
+        "options": [
+          "headline",
+          "deadline",
+          "baseline",
+          "outline"
+        ],
+        "answer": 1,
+        "explain": "Deadline adalah batas waktu terakhir untuk menyelesaikan sesuatu. Outline adalah kerangka atau garis besar isi, bukan batas waktu."
+      },
+      {
+        "q": "I would like to ___ a new plan for reducing office costs.",
+        "options": [
+          "purpose",
+          "oppose",
+          "propose",
+          "suppose"
+        ],
+        "answer": 2,
+        "explain": "Propose berarti mengajukan atau mengusulkan sesuatu untuk dipertimbangkan. Oppose berarti menentang usulan, jadi maknanya berlawanan."
+      },
+      {
+        "q": "The director ___ the budget, so the project can start next week.",
+        "options": [
+          "proved",
+          "improved",
+          "removed",
+          "approved"
+        ],
+        "answer": 3,
+        "explain": "Approved berarti menyetujui secara resmi sehingga sesuatu boleh berjalan. Improved berarti memperbaiki kualitas, bukan memberi izin resmi."
+      },
+      {
+        "q": "Each ___ received a name badge at the entrance to the conference hall.",
+        "options": [
+          "attendee",
+          "attendance",
+          "attention",
+          "attendant"
+        ],
+        "answer": 0,
+        "explain": "Attendee adalah orang yang menghadiri acara atau rapat. Attendance adalah kehadiran atau jumlah yang hadir, bukan orangnya."
+      },
+      {
+        "q": "We need to ___ the interview for Tuesday morning at ten.",
+        "options": [
+          "cancel",
+          "schedule",
+          "delay",
+          "attend"
+        ],
+        "answer": 1,
+        "explain": "Schedule sebagai kata kerja berarti menjadwalkan atau menetapkan waktu. Attend berarti menghadiri acara yang sudah terjadwal, bukan menetapkan waktunya."
+      },
+      {
+        "q": "In the sentence 'She gave a brief summary of the report', the word 'brief' is closest in meaning to ___.",
+        "options": [
+          "detailed",
+          "boring",
+          "short",
+          "final"
+        ],
+        "answer": 2,
+        "explain": "Brief berarti singkat atau ringkas, sama seperti short dalam konteks ringkasan. Detailed justru berarti terperinci dan panjang, kebalikan dari brief."
+      },
+      {
+        "q": "We need to ___ the budget carefully before we make any changes.",
+        "options": [
+          "talk",
+          "speak",
+          "tell",
+          "discuss"
+        ],
+        "answer": 3,
+        "explain": "Discuss adalah kata kerja transitif yang langsung diikuti objek, jadi discuss the budget sudah tepat. Talk memerlukan kata depan about sebelum objek, sehingga talk the budget tidak gramatikal."
+      },
+      {
+        "q": "The committee will make a ___ about the supplier tomorrow.",
+        "options": [
+          "decision",
+          "decide",
+          "decisive",
+          "decidedly"
+        ],
+        "answer": 0,
+        "explain": "Kolokasi yang benar adalah make a decision yang berarti mengambil keputusan. Decide adalah kata kerja, sehingga tidak bisa mengikuti kata sandang a."
+      },
+      {
+        "q": "After the meeting, each manager received a list of ___ to complete before Friday.",
+        "options": [
+          "action movies",
+          "action items",
+          "action figures",
+          "action scenes"
+        ],
+        "answer": 1,
+        "explain": "Action items adalah tugas tindak lanjut yang disepakati dalam rapat untuk dikerjakan peserta. Pilihan lain merujuk pada hiburan atau mainan, bukan tugas kerja."
+      },
+      {
+        "q": "The proposal was approved by a ___ vote, with every member voting yes.",
+        "options": [
+          "majority",
+          "secret",
+          "unanimous",
+          "final"
+        ],
+        "answer": 2,
+        "explain": "Unanimous berarti disetujui semua orang tanpa kecuali, sesuai keterangan every member voting yes. Majority hanya berarti suara terbanyak, belum tentu semua setuju."
+      },
+      {
+        "q": "It was already six o'clock, so the chair decided to ___ the meeting.",
+        "options": [
+          "attend",
+          "announce",
+          "arrange",
+          "adjourn"
+        ],
+        "answer": 3,
+        "explain": "Adjourn berarti menutup atau menangguhkan rapat secara resmi. Arrange berarti mengatur atau menyiapkan rapat, bukan menutupnya."
+      },
+      {
+        "q": "Honesty is a basic ___ that every employee in this company must follow.",
+        "options": [
+          "principle",
+          "principal",
+          "principally",
+          "princess"
+        ],
+        "answer": 0,
+        "explain": "Principle berarti prinsip atau asas yang menjadi pedoman perilaku. Principal berarti utama atau kepala sekolah dan juga pokok pinjaman, bukan asas."
+      },
+      {
+        "q": "All ___ are asked to turn off their phones during the presentation.",
+        "options": [
+          "participation",
+          "participants",
+          "participate",
+          "participating"
+        ],
+        "answer": 1,
+        "explain": "Participants adalah kata benda jamak untuk orang yang ikut serta dalam kegiatan. Participation adalah kata benda abstrak untuk keikutsertaan, bukan orangnya."
+      },
+      {
+        "q": "During the meeting, Ms Rao ___ a concern about the rising delivery costs.",
+        "options": [
+          "lifted up",
+          "grew",
+          "raised",
+          "arose"
+        ],
+        "answer": 2,
+        "explain": "Kolokasi raise a concern berarti menyampaikan kekhawatiran untuk dibahas. Arose berarti muncul dan tidak bisa diikuti objek a concern."
+      },
+      {
+        "q": "We have covered all the topics, so let us ___ the meeting with a short summary.",
+        "options": [
+          "break down",
+          "put off",
+          "look into",
+          "wrap up"
+        ],
+        "answer": 3,
+        "explain": "Wrap up adalah phrasal verb yang berarti mengakhiri atau menyimpulkan kegiatan. Put off berarti menunda, jadi tidak cocok dengan ringkasan penutup."
+      },
+      {
+        "q": "Please ___ the price list to your email so the client can open it.",
+        "options": [
+          "attach",
+          "attack",
+          "attract",
+          "attend"
+        ],
+        "answer": 0,
+        "explain": "Attach berarti melampirkan berkas pada email. Attract berarti menarik perhatian, bukan melampirkan dokumen."
+      },
+      {
+        "q": "Please find the contract ___ to this email for your review.",
+        "options": [
+          "attaching",
+          "attached",
+          "attachment",
+          "attachable"
+        ],
+        "answer": 1,
+        "explain": "Frasa baku email adalah please find attached yang berarti terlampir bersama email ini. Attachment adalah kata benda untuk lampirannya, bukan bentuk yang mengikuti find di sini."
+      },
+      {
+        "q": "Thank you for your message. I will ___ your email this afternoon.",
+        "options": [
+          "reply",
+          "responding",
+          "reply to",
+          "respond"
+        ],
+        "answer": 2,
+        "explain": "Reply memerlukan kata depan to sebelum objek, sehingga reply to your email adalah bentuk yang benar. Respond juga memerlukan to, jadi respond your email tidak gramatikal."
+      },
+      {
+        "q": "Could you ___ this message to the sales team, please?",
+        "options": [
+          "forwards",
+          "forwarding",
+          "forwarded",
+          "forward"
+        ],
+        "answer": 3,
+        "explain": "Forward berarti meneruskan email kepada orang lain dan bentuk dasarnya mengikuti could you. Forwarded adalah bentuk lampau, tidak cocok sesudah kata kerja modal could."
+      },
+      {
+        "q": "Check the ___ address carefully before you send the email.",
+        "options": [
+          "recipient's",
+          "sender",
+          "subject",
+          "inbox"
+        ],
+        "answer": 0,
+        "explain": "Recipient adalah penerima email yang alamatnya harus diperiksa sebelum mengirim. Sender adalah pengirim, jadi alamat pengirim bukan yang dituju email."
+      },
+      {
+        "q": "Write a clear ___ so the reader knows what the email is about.",
+        "options": [
+          "signature line",
+          "subject line",
+          "bottom line",
+          "deadline"
+        ],
+        "answer": 1,
+        "explain": "Subject line adalah baris subjek yang merangkum isi email. Signature line adalah baris tanda tangan di akhir email, bukan ringkasan isi."
+      },
+      {
+        "q": "I am writing ___ your order of 12 May.",
+        "options": [
+          "regardless",
+          "regarded",
+          "regarding",
+          "regards"
+        ],
+        "answer": 2,
+        "explain": "Regarding berarti mengenai atau sehubungan dengan dan lazim membuka email bisnis. Regardless berarti terlepas dari, sehingga maknanya tidak sesuai."
+      },
+      {
+        "q": "Please ___ receipt of this document by replying to this email.",
+        "options": [
+          "confuse",
+          "confine",
+          "conform",
+          "confirm"
+        ],
+        "answer": 3,
+        "explain": "Kolokasi confirm receipt berarti mengonfirmasi bahwa dokumen sudah diterima. Conform berarti menyesuaikan diri dengan aturan, bukan mengonfirmasi penerimaan."
+      },
+      {
+        "q": "Please book the meeting room ___ so it is ready when the guests arrive.",
+        "options": [
+          "in advance",
+          "in front",
+          "in charge",
+          "in common"
+        ],
+        "answer": 0,
+        "explain": "In advance berarti sebelumnya atau jauh-jauh hari sebelum acara. In charge berarti bertanggung jawab, bukan keterangan waktu."
+      },
+      {
+        "q": "The client needs the figures urgently, so send them as soon as ___.",
+        "options": [
+          "possibly",
+          "possible",
+          "possibility",
+          "possiblely"
+        ],
+        "answer": 1,
+        "explain": "Frasa tetap as soon as possible berarti sesegera mungkin. Possibly adalah kata keterangan yang tidak bisa mengisi pola frasa tetap tersebut."
+      },
+      {
+        "q": "We ___ for the delay in replying to your inquiry.",
+        "options": [
+          "apology",
+          "apologetic",
+          "apologize",
+          "apologizes"
+        ],
+        "answer": 2,
+        "explain": "Apologize adalah kata kerja yang berarti meminta maaf dan cocok mengikuti subjek we. Apology adalah kata benda, sehingga tidak bisa menjadi predikat kalimat ini."
+      },
+      {
+        "q": "Thank you for your ___ about our new office chairs.",
+        "options": [
+          "injury",
+          "inquest",
+          "industry",
+          "inquiry"
+        ],
+        "answer": 3,
+        "explain": "Inquiry berarti pertanyaan atau permintaan informasi dari calon pelanggan. Injury berarti cedera, sangat berbeda dari konteks pertanyaan produk."
+      },
+      {
+        "q": "In the sentence 'Please respond promptly to customer messages', the word 'promptly' is closest in meaning to ___.",
+        "options": [
+          "quickly",
+          "politely",
+          "carefully",
+          "rarely"
+        ],
+        "answer": 0,
+        "explain": "Promptly berarti dengan segera atau cepat tanpa menunda. Politely berarti dengan sopan, yang menekankan cara bukan kecepatan."
+      },
+      {
+        "q": "Please ___ the finance manager on this email so she can see the figures too.",
+        "options": [
+          "copy machine",
+          "cc",
+          "see",
+          "send copy"
+        ],
+        "answer": 1,
+        "explain": "Cc dalam email berarti mengirim salinan pesan kepada orang lain yang perlu tahu. See berarti melihat dan tidak membentuk kolokasi email yang dimaksud."
+      },
+      {
+        "q": "I have written a ___ of the reply, but I have not sent it yet.",
+        "options": [
+          "drift",
+          "draught",
+          "draft",
+          "draftsman"
+        ],
+        "answer": 2,
+        "explain": "Draft adalah draf atau tulisan awal yang belum final dan belum dikirim. Drift berarti hanyut atau bergeser perlahan, bukan tulisan awal."
+      },
+      {
+        "q": "Could you ___ me on the best price for this order?",
+        "options": [
+          "advice",
+          "advisable",
+          "advisor",
+          "advise"
+        ],
+        "answer": 3,
+        "explain": "Advise adalah kata kerja yang berarti memberi saran dan cocok sesudah could you. Advice adalah kata benda untuk sarannya, bukan kata kerja."
+      },
+      {
+        "q": "There are fifty unread messages in my ___ this morning.",
+        "options": [
+          "inbox",
+          "mailbox",
+          "mailbox key",
+          "post office"
+        ],
+        "answer": 0,
+        "explain": "Inbox adalah kotak masuk tempat email yang diterima tersimpan. Post office adalah kantor pos fisik, bukan folder email."
+      },
+      {
+        "q": "Her email ___ includes her name, job title, and phone number.",
+        "options": [
+          "sign",
+          "signature",
+          "signal",
+          "signpost"
+        ],
+        "answer": 1,
+        "explain": "Signature dalam email adalah blok penutup berisi nama, jabatan, dan kontak pengirim. Signal berarti sinyal, bukan penutup email."
+      },
+      {
+        "q": "We will ___ all staff by email when the office moves to the new building.",
+        "options": [
+          "notice",
+          "note",
+          "notify",
+          "notion"
+        ],
+        "answer": 2,
+        "explain": "Notify berarti memberitahu secara resmi, biasanya diikuti orang yang diberi tahu. Notice sebagai kata kerja berarti menyadari, bukan memberitahu orang lain."
+      },
+      {
+        "q": "I am in a meeting now, but I will ___ you later today.",
+        "options": [
+          "get over",
+          "get rid of",
+          "get along with",
+          "get back to"
+        ],
+        "answer": 3,
+        "explain": "Get back to someone berarti menghubungi kembali seseorang nanti. Get rid of berarti membuang atau menyingkirkan, tidak cocok untuk janji menghubungi."
+      },
+      {
+        "q": "The supplier sent an ___ for the computers, and payment is due in 30 days.",
+        "options": [
+          "invoice",
+          "envelope",
+          "inventory",
+          "invitation"
+        ],
+        "answer": 0,
+        "explain": "Invoice adalah tagihan resmi yang mencantumkan jumlah yang harus dibayar. Inventory adalah daftar stok barang, bukan dokumen tagihan."
+      },
+      {
+        "q": "Keep the ___ as proof that you paid for the printer.",
+        "options": [
+          "recipe",
+          "receipt",
+          "reception",
+          "recipient"
+        ],
+        "answer": 1,
+        "explain": "Receipt adalah tanda terima atau bukti pembayaran. Recipe adalah resep masakan, kata yang mirip bunyinya tetapi berbeda arti."
+      },
+      {
+        "q": "The marketing team has a limited ___, so it cannot spend much on advertising.",
+        "options": [
+          "bucket",
+          "bargain",
+          "budget",
+          "bundle"
+        ],
+        "answer": 2,
+        "explain": "Budget adalah anggaran dana yang dialokasikan untuk keperluan tertentu. Bargain berarti barang murah atau tawar-menawar, bukan alokasi dana."
+      },
+      {
+        "q": "Travel is the largest ___ for the sales department this year.",
+        "options": [
+          "expensive",
+          "experience",
+          "experiment",
+          "expense"
+        ],
+        "answer": 3,
+        "explain": "Expense adalah pengeluaran atau biaya yang dikeluarkan perusahaan. Expensive adalah kata sifat yang berarti mahal, bukan kata benda biaya."
+      },
+      {
+        "q": "The company's ___ grew last year because it sold more products online.",
+        "options": [
+          "revenue",
+          "review",
+          "reserve",
+          "refund"
+        ],
+        "answer": 0,
+        "explain": "Revenue adalah pendapatan perusahaan dari penjualan barang atau jasa. Refund adalah pengembalian uang kepada pelanggan, bukan pendapatan."
+      },
+      {
+        "q": "After paying all costs, the shop made a small ___ last month.",
+        "options": [
+          "profile",
+          "profit",
+          "program",
+          "promise"
+        ],
+        "answer": 1,
+        "explain": "Profit adalah laba, yaitu sisa pendapatan sesudah semua biaya dibayar. Profile adalah gambaran atau profil, bukan hasil keuangan."
+      },
+      {
+        "q": "Members receive a ten percent ___ on all office supplies.",
+        "options": [
+          "discussion",
+          "discovery",
+          "discount",
+          "distance"
+        ],
+        "answer": 2,
+        "explain": "Discount adalah potongan harga yang diberikan kepada pembeli. Discussion adalah diskusi, tidak berhubungan dengan potongan harga."
+      },
+      {
+        "q": "If the product is damaged, the customer can ask for a full ___.",
+        "options": [
+          "refusal",
+          "refreshment",
+          "reference",
+          "refund"
+        ],
+        "answer": 3,
+        "explain": "Refund adalah pengembalian uang yang sudah dibayar pelanggan. Reference adalah rujukan atau referensi, bukan pengembalian uang."
+      },
+      {
+        "q": "Payment is ___ within fourteen days of the invoice date.",
+        "options": [
+          "due",
+          "do",
+          "dew",
+          "duty free"
+        ],
+        "answer": 0,
+        "explain": "Due dalam konteks pembayaran berarti jatuh tempo atau harus dibayar pada waktu tertentu. Duty free berarti bebas bea, bukan keterangan jatuh tempo."
+      },
+      {
+        "q": "The bill is two weeks ___, so the supplier sent a reminder.",
+        "options": [
+          "overpaid",
+          "overdue",
+          "overnight",
+          "overall"
+        ],
+        "answer": 1,
+        "explain": "Overdue berarti sudah melewati batas waktu pembayaran. Overpaid berarti membayar terlalu banyak, bukan terlambat membayar."
+      },
+      {
+        "q": "The hotel will ___ an extra fee for late checkout.",
+        "options": [
+          "change",
+          "choose",
+          "charge",
+          "chargeable"
+        ],
+        "answer": 2,
+        "explain": "Charge sebagai kata kerja berarti mengenakan biaya kepada pelanggan. Change berarti mengubah atau uang kembalian, bukan mengenakan biaya."
+      },
+      {
+        "q": "Please transfer the money to our company bank ___.",
+        "options": [
+          "accountant",
+          "accounting",
+          "accountable",
+          "account"
+        ],
+        "answer": 3,
+        "explain": "Bank account adalah rekening bank tempat uang ditransfer. Accountant adalah orang yang bekerja sebagai akuntan, bukan rekening."
+      },
+      {
+        "q": "You must pay a ___ of 500 dollars before we reserve the hall.",
+        "options": [
+          "deposit",
+          "depot",
+          "departure",
+          "department"
+        ],
+        "answer": 0,
+        "explain": "Deposit adalah uang muka atau setoran awal untuk mengamankan pemesanan. Departure berarti keberangkatan, bukan pembayaran awal."
+      },
+      {
+        "q": "She went to the bank to ___ cash for the office party.",
+        "options": [
+          "withhold",
+          "withdraw",
+          "withdrawn",
+          "withstand"
+        ],
+        "answer": 1,
+        "explain": "Withdraw cash berarti menarik uang tunai dari rekening. Withhold berarti menahan sesuatu agar tidak diberikan, bukan menarik uang."
+      },
+      {
+        "q": "The company took out a ___ from the bank to buy new machines.",
+        "options": [
+          "lawn",
+          "lane",
+          "loan",
+          "lean"
+        ],
+        "answer": 2,
+        "explain": "Loan adalah pinjaman uang dari bank yang harus dikembalikan. Lawn adalah halaman rumput, tidak berhubungan dengan pinjaman."
+      },
+      {
+        "q": "The bank charges ___ of five percent a year on this loan.",
+        "options": [
+          "interested",
+          "interesting",
+          "interestedly",
+          "interest"
+        ],
+        "answer": 3,
+        "explain": "Interest dalam keuangan berarti bunga atas pinjaman atau simpanan. Interested adalah kata sifat yang berarti tertarik, bukan bunga."
+      },
+      {
+        "q": "Every business must pay ___ to the government each year.",
+        "options": [
+          "tax",
+          "text",
+          "task",
+          "taste"
+        ],
+        "answer": 0,
+        "explain": "Tax adalah pajak yang wajib dibayar kepada pemerintah. Task adalah tugas, bukan kewajiban pembayaran kepada negara."
+      },
+      {
+        "q": "Employees receive their ___ at the end of each month.",
+        "options": [
+          "salad",
+          "salary",
+          "gallery",
+          "salvation"
+        ],
+        "answer": 1,
+        "explain": "Salary adalah gaji tetap yang dibayar berkala kepada karyawan. Gallery adalah galeri atau ruang pamer, bukan pembayaran karyawan."
+      },
+      {
+        "q": "Buying in bulk is more ___ because it saves money in the long run.",
+        "options": [
+          "economic",
+          "economy",
+          "economical",
+          "economist"
+        ],
+        "answer": 2,
+        "explain": "Economical berarti hemat atau tidak boros, tepat untuk pembelian yang menghemat uang. Economic berarti berkaitan dengan ekonomi secara umum, bukan hemat."
+      },
+      {
+        "q": "Each month, part of the payment reduces the ___ of the loan, not just the interest.",
+        "options": [
+          "principle",
+          "principal's",
+          "principally",
+          "principal"
+        ],
+        "answer": 3,
+        "explain": "Principal dalam pinjaman berarti pokok utang, yaitu jumlah awal yang dipinjam. Principle berarti asas atau prinsip, bukan pokok pinjaman."
+      },
+      {
+        "q": "The company plans to ___ ten new engineers this year.",
+        "options": [
+          "recruit",
+          "retire",
+          "resign",
+          "reschedule"
+        ],
+        "answer": 0,
+        "explain": "Recruit berarti merekrut atau mencari karyawan baru untuk bergabung. Resign berarti mengundurkan diri, kebalikan dari proses merekrut."
+      },
+      {
+        "q": "Each ___ must submit a cover letter with the application form.",
+        "options": [
+          "application",
+          "applicant",
+          "appliance",
+          "applicable"
+        ],
+        "answer": 1,
+        "explain": "Applicant adalah orang yang melamar pekerjaan. Application adalah lamaran atau formulirnya, bukan orang yang melamar."
+      },
+      {
+        "q": "Please attach your ___ so we can see your work experience.",
+        "options": [
+          "resumption",
+          "result",
+          "resume",
+          "resource"
+        ],
+        "answer": 2,
+        "explain": "Resume adalah dokumen ringkasan pendidikan dan pengalaman kerja pelamar. Resource berarti sumber daya, bukan dokumen riwayat kerja."
+      },
+      {
+        "q": "She has an ___ for the manager position tomorrow morning.",
+        "options": [
+          "interval",
+          "interest",
+          "intervention",
+          "interview"
+        ],
+        "answer": 3,
+        "explain": "Interview adalah wawancara kerja antara pelamar dan perusahaan. Interval adalah jeda waktu, bukan pertemuan wawancara."
+      },
+      {
+        "q": "We decided to ___ Mr Park because he has five years of experience.",
+        "options": [
+          "hire",
+          "fire",
+          "retire",
+          "hireling"
+        ],
+        "answer": 0,
+        "explain": "Hire berarti mempekerjakan seseorang. Fire berarti memecat karyawan, makna yang berlawanan dengan hire."
+      },
+      {
+        "q": "As an ___, she receives health insurance from the company.",
+        "options": [
+          "employer",
+          "employee",
+          "employment",
+          "employ"
+        ],
+        "answer": 1,
+        "explain": "Employee adalah karyawan yang bekerja untuk perusahaan. Employer adalah perusahaan atau orang yang mempekerjakan, pihak yang memberi asuransi."
+      },
+      {
+        "q": "After three years of good work, he received a ___ to senior manager.",
+        "options": [
+          "promoter",
+          "proposal",
+          "promotion",
+          "protection"
+        ],
+        "answer": 2,
+        "explain": "Promotion dalam pekerjaan berarti kenaikan jabatan. Proposal adalah usulan, bukan kenaikan posisi karyawan."
+      },
+      {
+        "q": "Ms Chen decided to ___ from her job to start her own business.",
+        "options": [
+          "assign",
+          "design",
+          "sign",
+          "resign"
+        ],
+        "answer": 3,
+        "explain": "Resign berarti mengundurkan diri dari pekerjaan secara sukarela. Assign berarti menugaskan seseorang, bukan berhenti bekerja."
+      },
+      {
+        "q": "Mr Gomez will ___ next year after forty years with the company.",
+        "options": [
+          "retire",
+          "retreat",
+          "retiree",
+          "rewrite"
+        ],
+        "answer": 0,
+        "explain": "Retire berarti pensiun sesudah masa kerja yang panjang. Retreat berarti mundur atau menyepi, bukan berhenti bekerja karena usia."
+      },
+      {
+        "q": "New staff receive two weeks of ___ before they start serving customers.",
+        "options": [
+          "trading",
+          "training",
+          "tracking",
+          "treating"
+        ],
+        "answer": 1,
+        "explain": "Training adalah pelatihan untuk membekali karyawan keterampilan kerja. Trading adalah perdagangan, bukan program pelatihan karyawan baru."
+      },
+      {
+        "q": "Her annual performance ___ will be held with her supervisor next week.",
+        "options": [
+          "preview",
+          "reviews",
+          "review",
+          "revision"
+        ],
+        "answer": 2,
+        "explain": "Performance review adalah penilaian kinerja berkala antara karyawan dan atasan. Preview adalah pratinjau, bukan penilaian kinerja."
+      },
+      {
+        "q": "The human resources ___ handles hiring and staff benefits.",
+        "options": [
+          "departure",
+          "departmental",
+          "dependent",
+          "department"
+        ],
+        "answer": 3,
+        "explain": "Department adalah departemen atau bagian dalam organisasi perusahaan. Departure berarti keberangkatan, bukan unit organisasi."
+      },
+      {
+        "q": "If you have a problem at work, please speak to your immediate ___.",
+        "options": [
+          "supervisor",
+          "supervision",
+          "supervise",
+          "supermarket"
+        ],
+        "answer": 0,
+        "explain": "Supervisor adalah atasan langsung yang mengawasi pekerjaan karyawan. Supervision adalah pengawasan sebagai kegiatan abstrak, bukan orangnya."
+      },
+      {
+        "q": "Nurses at this hospital work an eight-hour ___ each day.",
+        "options": [
+          "shirt",
+          "shift",
+          "ship",
+          "shade"
+        ],
+        "answer": 1,
+        "explain": "Shift adalah giliran kerja dengan jam tertentu, misalnya delapan jam. Shirt adalah kemeja, kata yang mirip ejaannya tetapi berbeda arti."
+      },
+      {
+        "q": "He worked ___ last night to finish the urgent report.",
+        "options": [
+          "overnight bag",
+          "overall",
+          "overtime",
+          "overlook"
+        ],
+        "answer": 2,
+        "explain": "Overtime berarti lembur, yaitu bekerja melebihi jam kerja normal. Overall berarti secara keseluruhan, bukan tambahan jam kerja."
+      },
+      {
+        "q": "Health insurance and paid leave are part of the employee ___.",
+        "options": [
+          "benefiting",
+          "beneficial",
+          "benefactors",
+          "benefits"
+        ],
+        "answer": 3,
+        "explain": "Benefits dalam pekerjaan adalah tunjangan dan fasilitas selain gaji pokok. Beneficial adalah kata sifat yang berarti bermanfaat, bukan tunjangan."
+      },
+      {
+        "q": "In the sentence 'Only qualified candidates will be contacted', the word 'qualified' is closest in meaning to ___.",
+        "options": [
+          "having the necessary skills",
+          "having many friends",
+          "being very polite",
+          "working full time"
+        ],
+        "answer": 0,
+        "explain": "Qualified berarti memiliki keterampilan dan syarat yang diperlukan untuk suatu pekerjaan. Bekerja penuh waktu menunjukkan status jam kerja, bukan kelayakan keterampilan."
+      },
+      {
+        "q": "There is a ___ for a receptionist in our Jakarta office.",
+        "options": [
+          "vacation",
+          "vacancy",
+          "vacuum",
+          "vacant"
+        ],
+        "answer": 1,
+        "explain": "Vacancy adalah lowongan pekerjaan yang belum terisi. Vacation adalah liburan, bukan posisi kosong yang dibuka."
+      },
+      {
+        "q": "New employees serve a three-month ___ period before becoming permanent.",
+        "options": [
+          "promotion",
+          "production",
+          "probation",
+          "protection"
+        ],
+        "answer": 2,
+        "explain": "Probation period adalah masa percobaan karyawan baru sebelum diangkat tetap. Promotion adalah kenaikan jabatan, bukan masa percobaan."
+      },
+      {
+        "q": "The factory had to ___ fifty workers when orders fell sharply.",
+        "options": [
+          "lay down",
+          "lay out",
+          "lay over",
+          "lay off"
+        ],
+        "answer": 3,
+        "explain": "Lay off adalah phrasal verb yang berarti memberhentikan karyawan karena perusahaan kekurangan pekerjaan. Lay out berarti menata atau menyusun sesuatu, bukan memberhentikan pekerja."
+      },
+      {
+        "q": "The company will ___ its new smartphone at a press event next month.",
+        "options": [
+          "launch",
+          "lunch",
+          "land",
+          "learn"
+        ],
+        "answer": 0,
+        "explain": "Launch berarti meluncurkan produk baru ke pasar secara resmi. Lunch adalah makan siang, kata yang mirip bunyinya tetapi berbeda arti."
+      },
+      {
+        "q": "We ___ our products on social media to reach young customers.",
+        "options": [
+          "advice",
+          "advertise",
+          "advertisement",
+          "adventure"
+        ],
+        "answer": 1,
+        "explain": "Advertise adalah kata kerja yang berarti mengiklankan produk. Advertisement adalah kata benda untuk iklannya, bukan kata kerja sesudah subjek we."
+      },
+      {
+        "q": "Customers trust this ___ because its products are always reliable.",
+        "options": [
+          "branch",
+          "band",
+          "brand",
+          "brandish"
+        ],
+        "answer": 2,
+        "explain": "Brand adalah merek yang dikenal dan dipercaya pelanggan. Branch adalah cabang perusahaan, bukan nama merek produk."
+      },
+      {
+        "q": "Our target ___ is working parents who need quick meals.",
+        "options": [
+          "marketed",
+          "marketplace",
+          "mark",
+          "market"
+        ],
+        "answer": 3,
+        "explain": "Target market adalah kelompok pelanggan sasaran yang dituju produk. Mark adalah tanda atau nilai, bukan kelompok pelanggan."
+      },
+      {
+        "q": "The advertising ___ increased sales by twenty percent.",
+        "options": [
+          "campaign",
+          "campground",
+          "campus",
+          "complaint"
+        ],
+        "answer": 0,
+        "explain": "Campaign adalah kampanye pemasaran yang dirancang untuk tujuan tertentu. Complaint adalah keluhan pelanggan, bukan rangkaian kegiatan promosi."
+      },
+      {
+        "q": "Our main ___ lowered its prices, so we must respond quickly.",
+        "options": [
+          "competitiveness",
+          "competitor",
+          "competent",
+          "computer"
+        ],
+        "answer": 1,
+        "explain": "Competitor adalah perusahaan pesaing yang menjual produk serupa. Competition adalah persaingannya sebagai konsep, bukan perusahaan pesaingnya."
+      },
+      {
+        "q": "There is strong ___ for electric bicycles in this city.",
+        "options": [
+          "demanding",
+          "democracy",
+          "demand",
+          "demonstration"
+        ],
+        "answer": 2,
+        "explain": "Demand dalam ekonomi berarti permintaan atau keinginan membeli suatu produk. Demonstration adalah peragaan atau unjuk rasa, bukan permintaan pasar."
+      },
+      {
+        "q": "Sales ___ sharply after the price cut was announced.",
+        "options": [
+          "raised",
+          "arisen",
+          "rise",
+          "rose"
+        ],
+        "answer": 3,
+        "explain": "Rose adalah bentuk lampau dari rise yang berarti naik dan tidak memerlukan objek. Raised memerlukan objek, sehingga sales raised tidak lengkap."
+      },
+      {
+        "q": "The company holds a thirty percent ___ of the local coffee market.",
+        "options": [
+          "share",
+          "chair",
+          "sharing",
+          "shade"
+        ],
+        "answer": 0,
+        "explain": "Market share adalah pangsa pasar, yaitu bagian penjualan yang dikuasai perusahaan. Shareholder adalah pemegang saham, bukan pangsa pasar."
+      },
+      {
+        "q": "Stores ___ the new drink with free samples at the entrance.",
+        "options": [
+          "promise",
+          "promote",
+          "promotee",
+          "promotion"
+        ],
+        "answer": 1,
+        "explain": "Promote berarti mempromosikan produk agar dikenal dan dibeli pelanggan. Promise berarti berjanji, bukan kegiatan promosi."
+      },
+      {
+        "q": "Take a ___ from the stand to read about our tour packages.",
+        "options": [
+          "broccoli",
+          "browser",
+          "brochure",
+          "brooch"
+        ],
+        "answer": 2,
+        "explain": "Brochure adalah brosur berisi informasi produk atau layanan. Browser adalah peramban internet, bukan bahan cetakan promosi."
+      },
+      {
+        "q": "We conducted a ___ to ask customers what they think of our service.",
+        "options": [
+          "survival",
+          "surveyed",
+          "service",
+          "survey"
+        ],
+        "answer": 3,
+        "explain": "Survey adalah survei untuk mengumpulkan pendapat responden. Survival berarti kelangsungan hidup, bukan pengumpulan pendapat pelanggan."
+      },
+      {
+        "q": "Customer ___ helps us improve our products and services.",
+        "options": [
+          "feedback",
+          "feedbacks",
+          "feed",
+          "backpack"
+        ],
+        "answer": 0,
+        "explain": "Feedback adalah masukan atau tanggapan pelanggan tentang produk dan layanan. Backpack adalah tas punggung, tidak berhubungan dengan masukan pelanggan."
+      },
+      {
+        "q": "Bright window displays help ___ shoppers into the store.",
+        "options": [
+          "attack",
+          "attract",
+          "attach",
+          "attend"
+        ],
+        "answer": 1,
+        "explain": "Attract berarti menarik perhatian atau minat orang agar datang. Attach berarti melampirkan, bukan menarik pengunjung toko."
+      },
+      {
+        "q": "Their marketing ___ focuses on online videos instead of television ads.",
+        "options": [
+          "strategically",
+          "stranger",
+          "strategy",
+          "storage"
+        ],
+        "answer": 2,
+        "explain": "Strategy adalah strategi atau rencana menyeluruh untuk mencapai tujuan pemasaran. Storage adalah penyimpanan, bukan rencana pemasaran."
+      },
+      {
+        "q": "Our prices are ___ , so many customers choose us over other shops.",
+        "options": [
+          "competition",
+          "competitor",
+          "compete",
+          "competitive"
+        ],
+        "answer": 3,
+        "explain": "Competitive adalah kata sifat yang berarti mampu bersaing, tepat untuk harga yang menarik. Competitor adalah kata benda untuk pesaing, tidak cocok sesudah are."
+      },
+      {
+        "q": "The main ___ of this laptop is its long battery life.",
+        "options": [
+          "feature",
+          "future",
+          "furniture",
+          "featured"
+        ],
+        "answer": 0,
+        "explain": "Feature adalah fitur atau ciri unggulan suatu produk. Future berarti masa depan, bukan ciri produk."
+      },
+      {
+        "q": "The company plans to ___ into new markets in Southeast Asia.",
+        "options": [
+          "expend",
+          "expand",
+          "expense",
+          "expansion"
+        ],
+        "answer": 1,
+        "explain": "Expand berarti memperluas usaha ke pasar baru. Expend berarti menghabiskan sumber daya, bukan memperluas pasar."
+      },
+      {
+        "q": "Good content helps the brand ___ with followers on social media.",
+        "options": [
+          "engagingly",
+          "engine",
+          "engage",
+          "enlarge"
+        ],
+        "answer": 2,
+        "explain": "Engage with berarti berinteraksi dan membangun keterlibatan dengan audiens. Enlarge berarti memperbesar ukuran, bukan berinteraksi dengan pengikut."
+      },
+      {
+        "q": "Many new customers hear about the restaurant by word of ___.",
+        "options": [
+          "month",
+          "mouse",
+          "mountain",
+          "mouth"
+        ],
+        "answer": 3,
+        "explain": "Word of mouth adalah promosi dari mulut ke mulut melalui rekomendasi orang. Month berarti bulan, kata yang mirip ejaannya tetapi berbeda arti."
+      },
+      {
+        "q": "Your travel ___ shows the flight times and hotel address.",
+        "options": [
+          "itinerary",
+          "itinerant",
+          "inventory",
+          "invitation"
+        ],
+        "answer": 0,
+        "explain": "Itinerary adalah rencana perjalanan yang memuat jadwal dan tempat yang dituju. Inventory adalah daftar stok, bukan jadwal perjalanan."
+      },
+      {
+        "q": "Please show your ___ and passport at the gate.",
+        "options": [
+          "boarding house",
+          "boarding pass",
+          "pass board",
+          "passcode"
+        ],
+        "answer": 1,
+        "explain": "Boarding pass adalah kartu naik pesawat yang ditunjukkan di gerbang keberangkatan. Boarding house adalah rumah kos, bukan dokumen penerbangan."
+      },
+      {
+        "q": "The ___ of flight GA402 has been delayed by one hour.",
+        "options": [
+          "department",
+          "departs",
+          "departure",
+          "dependent"
+        ],
+        "answer": 2,
+        "explain": "Departure adalah keberangkatan pesawat dari bandara. Department adalah departemen, bukan keberangkatan penerbangan."
+      },
+      {
+        "q": "Passengers waited in the ___ lounge before boarding the plane.",
+        "options": [
+          "departed",
+          "department",
+          "depart",
+          "departure"
+        ],
+        "answer": 3,
+        "explain": "Departure lounge adalah ruang tunggu keberangkatan di bandara. Depart adalah kata kerja berangkat, tidak membentuk nama ruang tunggu."
+      },
+      {
+        "q": "I would like to make a ___ for a double room for two nights.",
+        "options": [
+          "reservation",
+          "reserved",
+          "reserving",
+          "resource"
+        ],
+        "answer": 0,
+        "explain": "Reservation adalah pemesanan kamar atau tempat yang dilakukan sebelumnya. Resource berarti sumber daya, bukan pemesanan kamar."
+      },
+      {
+        "q": "Guests can ___ at the hotel desk from two in the afternoon.",
+        "options": [
+          "check out",
+          "check in",
+          "checkup",
+          "check over"
+        ],
+        "answer": 1,
+        "explain": "Check in berarti mendaftar masuk saat tiba di hotel. Check out adalah proses keluar hotel, kebalikan dari check in."
+      },
+      {
+        "q": "After landing, collect your ___ from the baggage claim area.",
+        "options": [
+          "language",
+          "luggage-free",
+          "luggage",
+          "lunch"
+        ],
+        "answer": 2,
+        "explain": "Luggage adalah bagasi atau barang bawaan penumpang. Language adalah bahasa, kata yang mirip ejaannya tetapi berbeda arti."
+      },
+      {
+        "q": "He prefers an ___ seat so he can stand up easily during the flight.",
+        "options": [
+          "island",
+          "aisles",
+          "idle",
+          "aisle"
+        ],
+        "answer": 3,
+        "explain": "Aisle seat adalah kursi di sisi lorong pesawat. Island berarti pulau, bukan posisi kursi pesawat."
+      },
+      {
+        "q": "A ___ ticket is cheaper than two one-way tickets.",
+        "options": [
+          "round-trip",
+          "round table",
+          "trips",
+          "around trip"
+        ],
+        "answer": 0,
+        "explain": "Round-trip berarti perjalanan pulang pergi dalam satu tiket. Round table adalah meja bundar atau diskusi, bukan jenis tiket."
+      },
+      {
+        "q": "The train ___ to the airport is fifteen dollars.",
+        "options": [
+          "fair",
+          "fare",
+          "fear",
+          "far"
+        ],
+        "answer": 1,
+        "explain": "Fare adalah ongkos atau tarif perjalanan dengan kendaraan umum. Fair berarti adil atau pameran, bukan tarif perjalanan."
+      },
+      {
+        "q": "The conference fee includes ___ for two nights at the hotel.",
+        "options": [
+          "accommodate",
+          "accommodating",
+          "accommodation",
+          "account"
+        ],
+        "answer": 2,
+        "explain": "Accommodation adalah akomodasi atau tempat menginap selama perjalanan. Account adalah rekening, bukan tempat menginap."
+      },
+      {
+        "q": "She is away on a business ___ to meet clients in Singapore.",
+        "options": [
+          "trap",
+          "tripod",
+          "strip",
+          "trip"
+        ],
+        "answer": 3,
+        "explain": "Business trip adalah perjalanan dinas untuk urusan pekerjaan. Trap adalah perangkap, bukan perjalanan pekerjaan."
+      },
+      {
+        "q": "Check that your passport does not ___ before you travel abroad.",
+        "options": [
+          "expire",
+          "inspire",
+          "requires",
+          "expiring"
+        ],
+        "answer": 0,
+        "explain": "Expire berarti kedaluwarsa atau habis masa berlakunya, seperti paspor. Inspire berarti menginspirasi, bukan habis masa berlaku."
+      },
+      {
+        "q": "A free ___ bus runs between the hotel and the airport every hour.",
+        "options": [
+          "shutter",
+          "shuttle",
+          "shuttles",
+          "shuffle"
+        ],
+        "answer": 1,
+        "explain": "Shuttle bus adalah bus antar jemput yang bolak balik pada rute tetap. Shutter adalah penutup jendela atau kamera, bukan bus antar jemput."
+      },
+      {
+        "q": "Please ___ before noon and return your room key to the desk.",
+        "options": [
+          "check in",
+          "check up",
+          "check out",
+          "checkouts"
+        ],
+        "answer": 2,
+        "explain": "Check out berarti menyelesaikan proses keluar hotel dan menyerahkan kunci. Check in adalah proses masuk hotel, kebalikan dari check out."
+      },
+      {
+        "q": "The ___ of spare parts will arrive at the factory on Thursday.",
+        "options": [
+          "shipped",
+          "shipyard",
+          "shipwreck",
+          "shipment"
+        ],
+        "answer": 3,
+        "explain": "Shipment adalah pengiriman barang dalam jumlah tertentu dari satu tempat ke tempat lain. Shipyard adalah galangan kapal, bukan kiriman barang."
+      },
+      {
+        "q": "Free ___ is available for orders over fifty dollars.",
+        "options": [
+          "delivery",
+          "deliver",
+          "delivering",
+          "delicacy"
+        ],
+        "answer": 0,
+        "explain": "Delivery adalah pengantaran barang kepada pembeli. Deliver adalah kata kerja mengantar, tidak cocok sesudah kata sifat free sebagai subjek."
+      },
+      {
+        "q": "All finished products are stored in the ___ before shipping.",
+        "options": [
+          "warehousing",
+          "warehouse",
+          "workhouse",
+          "warehouse-like"
+        ],
+        "answer": 1,
+        "explain": "Warehouse adalah gudang penyimpanan barang sebelum dikirim. Workhouse adalah rumah kerja paksa zaman dulu, bukan gudang perusahaan."
+      },
+      {
+        "q": "We check our ___ every week to know how many items remain in stock.",
+        "options": [
+          "invention",
+          "invitation",
+          "inventory",
+          "invoice"
+        ],
+        "answer": 2,
+        "explain": "Inventory adalah persediaan barang beserta daftar jumlahnya di gudang. Invoice adalah tagihan pembayaran, bukan daftar stok."
+      },
+      {
+        "q": "Our main ___ delivers fresh vegetables to the restaurant every morning.",
+        "options": [
+          "supplied",
+          "supplies",
+          "supplement",
+          "supplier"
+        ],
+        "answer": 3,
+        "explain": "Supplier adalah pemasok yang menyediakan barang untuk perusahaan. Supplies adalah barang persediaannya, bukan pihak yang memasok."
+      },
+      {
+        "q": "Please place an ___ for twenty boxes of printer paper.",
+        "options": [
+          "order",
+          "orders",
+          "ordering",
+          "orderly"
+        ],
+        "answer": 0,
+        "explain": "Kolokasi place an order berarti memesan barang secara resmi. Orderly adalah kata sifat yang berarti tertib, bukan pesanan."
+      },
+      {
+        "q": "Use the ___ number to follow your package online.",
+        "options": [
+          "tracked",
+          "tracking",
+          "tractor",
+          "tracker"
+        ],
+        "answer": 1,
+        "explain": "Tracking number adalah nomor pelacakan untuk memantau posisi paket. Tractor adalah traktor, bukan nomor pelacakan."
+      },
+      {
+        "q": "The courier delivered a small ___ to the reception desk.",
+        "options": [
+          "packaged",
+          "packet",
+          "package",
+          "pack"
+        ],
+        "answer": 2,
+        "explain": "Package adalah paket atau bungkusan barang yang dikirim. Packaging adalah bahan kemasannya, bukan paket yang diterima."
+      },
+      {
+        "q": "Mark the box ___ so handlers know the glass inside can break.",
+        "options": [
+          "fragment",
+          "fragrant",
+          "fragility",
+          "fragile"
+        ],
+        "answer": 3,
+        "explain": "Fragile berarti mudah pecah atau rapuh sehingga harus ditangani hati-hati. Fragrant berarti harum, bukan mudah pecah."
+      },
+      {
+        "q": "Imported goods must pass through ___ at the port.",
+        "options": [
+          "customs",
+          "customers",
+          "custom",
+          "costumes"
+        ],
+        "answer": 0,
+        "explain": "Customs adalah bea cukai yang memeriksa barang impor di pelabuhan atau bandara. Customers adalah pelanggan, kata yang mirip tetapi berbeda arti."
+      },
+      {
+        "q": "Indonesia ___ coffee to many countries around the world.",
+        "options": [
+          "imports",
+          "exports",
+          "exporter",
+          "exposes"
+        ],
+        "answer": 1,
+        "explain": "Export berarti mengekspor atau menjual barang ke luar negeri. Import adalah kebalikannya, yaitu membeli barang dari luar negeri."
+      },
+      {
+        "q": "The shop ___ shoes from Vietnam and sells them locally.",
+        "options": [
+          "exports",
+          "importer",
+          "imports",
+          "imposes"
+        ],
+        "answer": 2,
+        "explain": "Import berarti mengimpor barang dari luar negeri untuk dijual di dalam negeri. Export berarti menjual ke luar negeri, arah perdagangannya berlawanan."
+      },
+      {
+        "q": "Air ___ is faster than sea transport but much more expensive.",
+        "options": [
+          "fright",
+          "freighted",
+          "flight meal",
+          "freight"
+        ],
+        "answer": 3,
+        "explain": "Freight adalah angkutan barang, misalnya melalui udara atau laut. Fright berarti rasa takut, bukan pengangkutan barang."
+      },
+      {
+        "q": "Sorry, that model is out of ___ at the moment.",
+        "options": [
+          "stock",
+          "stockpile",
+          "stocking",
+          "stuck"
+        ],
+        "answer": 0,
+        "explain": "Frasa out of stock berarti stok habis atau barang tidak tersedia. Stuck berarti macet atau tersangkut, bukan kehabisan stok."
+      },
+      {
+        "q": "We will ___ your order within twenty-four hours of payment.",
+        "options": [
+          "dispatched",
+          "dispatch",
+          "displace",
+          "dispatcher"
+        ],
+        "answer": 1,
+        "explain": "Dispatch berarti mengirimkan barang pesanan kepada pembeli. Displace berarti memindahkan atau menggusur, bukan mengirim pesanan."
+      },
+      {
+        "q": "A customer filed a ___ because the washing machine stopped working.",
+        "options": [
+          "compliment",
+          "compliance",
+          "complaint",
+          "complaining"
+        ],
+        "answer": 2,
+        "explain": "Complaint adalah keluhan pelanggan tentang produk atau layanan yang bermasalah. Compliment adalah pujian, makna yang berlawanan dengan keluhan."
+      },
+      {
+        "q": "We ___ sincerely for the inconvenience caused by the delay.",
+        "options": [
+          "apology",
+          "apologetic",
+          "apologizes",
+          "apologize"
+        ],
+        "answer": 3,
+        "explain": "Apologize adalah kata kerja meminta maaf yang cocok dengan subjek we dan keterangan sincerely. Apology adalah kata benda, sehingga tidak bisa menjadi predikat."
+      },
+      {
+        "q": "Our support team worked quickly to ___ the customer's problem.",
+        "options": [
+          "resolve",
+          "resolute",
+          "resolved",
+          "resort"
+        ],
+        "answer": 0,
+        "explain": "Resolve berarti menyelesaikan masalah sampai tuntas. Resort adalah tempat liburan atau jalan terakhir, bukan menyelesaikan masalah pelanggan."
+      },
+      {
+        "q": "Most guests were ___ with the friendly service at the hotel.",
+        "options": [
+          "satisfies",
+          "satisfied",
+          "satisfaction",
+          "satisfy"
+        ],
+        "answer": 1,
+        "explain": "Satisfied adalah kata sifat yang berarti merasa puas dan cocok sesudah were. Satisfaction adalah kata benda kepuasan, tidak cocok sesudah kata kerja bantu were."
+      },
+      {
+        "q": "This phone comes with a two-year ___ covering repair costs.",
+        "options": [
+          "warranted",
+          "warning",
+          "warranty",
+          "warehouse"
+        ],
+        "answer": 2,
+        "explain": "Warranty adalah garansi resmi yang menanggung biaya perbaikan selama jangka waktu tertentu. Warning adalah peringatan, bukan jaminan perbaikan."
+      },
+      {
+        "q": "If the size does not fit, you may ___ the shirt for a larger one.",
+        "options": [
+          "excharge",
+          "exchanged",
+          "exclaim",
+          "exchange"
+        ],
+        "answer": 3,
+        "explain": "Exchange berarti menukar barang dengan barang lain, misalnya ukuran yang berbeda. Exclaim berarti berseru, bukan menukar barang."
+      },
+      {
+        "q": "Our return ___ allows refunds within thirty days of purchase.",
+        "options": [
+          "policy",
+          "police",
+          "policies",
+          "politics"
+        ],
+        "answer": 0,
+        "explain": "Return policy adalah kebijakan pengembalian barang yang ditetapkan toko. Police adalah kepolisian, kata yang mirip ejaannya tetapi berbeda arti."
+      },
+      {
+        "q": "A customer service ___ will answer your call shortly.",
+        "options": [
+          "represented",
+          "representative",
+          "represent",
+          "represents"
+        ],
+        "answer": 1,
+        "explain": "Representative adalah petugas perwakilan layanan pelanggan yang melayani penelepon. Represent adalah kata kerja mewakili, bukan orang yang menjawab telepon."
+      },
+      {
+        "q": "If you need further ___, please contact our help desk.",
+        "options": [
+          "assists",
+          "assist",
+          "assistance",
+          "assisted"
+        ],
+        "answer": 2,
+        "explain": "Assistance adalah bantuan yang diberikan kepada pelanggan yang membutuhkan. Assist adalah kata kerja membantu, tidak cocok sesudah kata sifat further."
+      },
+      {
+        "q": "We ___ that all our products are tested before delivery.",
+        "options": [
+          "guaranteeing",
+          "guarantor",
+          "guard",
+          "guarantee"
+        ],
+        "answer": 3,
+        "explain": "Guarantee sebagai kata kerja berarti menjamin sesuatu benar atau berkualitas. Guard berarti menjaga atau penjaga, bukan memberi jaminan."
+      },
+      {
+        "q": "In the sentence 'The customer returned the faulty printer', the word 'faulty' is closest in meaning to ___.",
+        "options": [
+          "defective",
+          "expensive",
+          "popular",
+          "heavy"
+        ],
+        "answer": 0,
+        "explain": "Faulty berarti rusak atau cacat sehingga tidak berfungsi dengan baik, sama seperti defective. Expensive berarti mahal, yang tidak menunjukkan kerusakan produk."
+      },
+      {
+        "q": "The technician helped her ___ the connection problem over the phone.",
+        "options": [
+          "troubled",
+          "troubleshoot",
+          "troubleshooter",
+          "shoot trouble"
+        ],
+        "answer": 1,
+        "explain": "Troubleshoot berarti mencari dan mengatasi sumber masalah teknis. Troubleshooter adalah orang yang ahli mengatasi masalah, bukan kata kerjanya."
+      },
+      {
+        "q": "You can ___ your subscription online before it expires.",
+        "options": [
+          "removal",
+          "renews",
+          "renew",
+          "review"
+        ],
+        "answer": 2,
+        "explain": "Renew berarti memperpanjang masa langganan sebelum habis. Review berarti meninjau atau mengulas, bukan memperpanjang langganan."
+      },
+      {
+        "q": "Members can ___ to the premium plan for extra features.",
+        "options": [
+          "upstairs",
+          "upgraded",
+          "uphold",
+          "upgrade"
+        ],
+        "answer": 3,
+        "explain": "Upgrade berarti meningkatkan ke tingkat layanan yang lebih tinggi. Uphold berarti menegakkan aturan, bukan menaikkan paket layanan."
+      },
+      {
+        "q": "He decided to ___ his membership because he moved to another city.",
+        "options": [
+          "cancel",
+          "cancels",
+          "cancelling",
+          "candle"
+        ],
+        "answer": 0,
+        "explain": "Cancel berarti membatalkan atau menghentikan keanggotaan yang berjalan. Candle adalah lilin, kata yang mirip bunyinya tetapi berbeda arti."
+      },
+      {
+        "q": "Our ___ team is available twenty-four hours a day.",
+        "options": [
+          "supports",
+          "support",
+          "suppose",
+          "supportively"
+        ],
+        "answer": 1,
+        "explain": "Support team adalah tim dukungan yang membantu pelanggan setiap saat. Suppose berarti mengira atau menduga, bukan tim bantuan."
+      },
+      {
+        "q": "Staff are trained to ___ difficult complaints calmly and politely.",
+        "options": [
+          "handling",
+          "handlebar",
+          "handle",
+          "hand"
+        ],
+        "answer": 2,
+        "explain": "Handle a complaint berarti menangani keluhan dengan cara yang tepat. Handlebar adalah setang sepeda, bukan menangani keluhan."
+      },
+      {
+        "q": "Reward points help build customer ___ so shoppers return to the store.",
+        "options": [
+          "loyally",
+          "royalty",
+          "loyalty's",
+          "loyalty"
+        ],
+        "answer": 3,
+        "explain": "Customer loyalty adalah kesetiaan pelanggan yang membuat mereka kembali berbelanja. Royalty adalah keluarga kerajaan atau royalti karya, bukan kesetiaan pelanggan."
+      },
+      {
+        "q": "The restaurant received a five-star ___ from a happy diner.",
+        "options": [
+          "rating",
+          "rates",
+          "ratio",
+          "rated"
+        ],
+        "answer": 0,
+        "explain": "Rating adalah penilaian atau peringkat bintang yang diberikan pelanggan. Ratio adalah perbandingan angka, bukan penilaian bintang."
+      },
+      {
+        "q": "We always ___ with customers after a repair to make sure they are satisfied.",
+        "options": [
+          "following",
+          "follow up",
+          "look up",
+          "put up"
+        ],
+        "answer": 1,
+        "explain": "Follow up with berarti menghubungi kembali pelanggan untuk memastikan hasil layanan memuaskan. Look up berarti mencari informasi, bukan menindaklanjuti pelanggan."
+      }
+    ]
+  }
+}

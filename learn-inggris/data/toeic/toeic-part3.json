@@ -1,0 +1,470 @@
+{
+ "id": "toeic-part3",
+ "section": "TOEIC Listening",
+ "title": "Part 3: Conversations",
+ "subtitle": "Memahami percakapan kantor dan bisnis: tujuan, detail, dan langkah berikutnya",
+ "minutes": 15,
+ "lesson": {
+  "intro": "Part 3 TOEIC Listening berisi percakapan dua orang tentang pekerjaan dan bisnis, diikuti tiga pertanyaan. Pertanyaan biasanya menanyakan topik, detail penting, dan apa yang akan dilakukan pembicara berikutnya.",
+  "points": [
+   {
+    "h": "Tangkap situasi dari kalimat pertama",
+    "body": "Pembuka percakapan hampir selalu menyebut masalah atau tujuan, misalnya memindah rapat atau memesan perlengkapan.",
+    "example": "They need to move Thursday's meeting."
+   },
+   {
+    "h": "Catat angka dan waktu",
+    "body": "Angka sering diuji dan pengecoh memakai angka lain dari percakapan yang sama, misalnya tanggal versus jumlah kamar.",
+    "example": "Twenty rooms from October tenth to twelfth."
+   },
+   {
+    "h": "Perhatikan keputusan akhir",
+    "body": "Rencana awal sering berubah; jawaban benar adalah kesepakatan terakhir, bukan usulan pertama.",
+    "example": "Friday at two works for me."
+   },
+   {
+    "h": "Tandai siapa melakukan apa",
+    "body": "Pertanyaan langkah berikutnya menguji pembagian tugas antara dua pembicara.",
+    "example": "I will update the invitation. I will print the report."
+   },
+   {
+    "h": "Inferensi dari konteks",
+    "body": "Pekerjaan atau lokasi pembicara disimpulkan dari kata kunci seperti client, warehouse, dan budget.",
+    "example": "The speakers probably work in sales."
+   }
+  ],
+  "tips": [
+   "Baca tiga pertanyaan sebelum audio diputar agar tahu detail yang dicari.",
+   "Jangan berhenti pada satu kata yang terdengar; dengarkan sampai keputusan akhir.",
+   "Bedakan angka yang mirip: fifteen dan fifty, thirteen dan thirty."
+  ],
+  "comparisons": [
+   {
+    "title": "Usulan vs keputusan",
+    "left": "How about Friday morning?",
+    "right": "Friday afternoon works for me.",
+    "note": "Usulan belum tentu disetujui. Jawaban soal jadwal mengikuti kesepakatan terakhir."
+   },
+   {
+    "title": "Masalah vs solusi",
+    "left": "The internet is down.",
+    "right": "A technician is replacing the switch.",
+    "note": "Pertanyaan masalah dijawab penyebab atau gangguan; pertanyaan solusi dijawab tindakan perbaikan."
+   },
+   {
+    "title": "Alasan vs tujuan",
+    "left": "Because the director is traveling.",
+    "right": "To discuss the sales report.",
+    "note": "Because menjawab why, sedangkan to plus kata kerja menjawab tujuan pertemuan."
+   }
+  ]
+ },
+ "test": {
+  "kind": "listening",
+  "instructions": "Dengarkan tiap percakapan, lalu jawab tiga pertanyaan tentang percakapan tersebut.",
+  "audios": [
+   {
+    "title": "Rescheduling a Client Meeting",
+    "transcript": "Woman: Hi, Mark. I just got an email from our client at Bright Foods. They need to move Thursday's meeting because their director will be traveling that day. Man: That is a problem, because the conference room is already booked on Friday morning. Woman: They suggested Friday afternoon at two o'clock instead. I checked, and the large room on the third floor is free then. Man: Friday at two works for me. Could you update the calendar invitation and send the client the revised agenda? Woman: Sure. I will also print extra copies of the sales report so everyone has one during the discussion."
+   },
+   {
+    "title": "Ordering Office Supplies",
+    "transcript": "Man: Hello, this is Daniel from the accounting department. We are running low on printer paper and ink cartridges again. Woman: I can place an order today. How many boxes of paper do you need this time? Man: Five boxes should last us until the end of the month. Also, could you add twenty blue pens and a pack of sticky notes? Woman: Certainly. The supplier usually delivers within two business days, so the items should arrive by Wednesday. Man: That is fine. Please charge the order to our department budget and send me the receipt by email for our records."
+   },
+   {
+    "title": "A New Employee's First Week",
+    "transcript": "Woman: Welcome to the team, James. How is your first week going so far? Man: Very well, thanks. I have finished the online training, but I still do not have access to the shared drive. Woman: I will ask the IT department to set that up for you this afternoon. In the meantime, you can use the printed manuals on your desk. Man: That would help a lot. Also, who should I contact if I have questions about payroll? Woman: Talk to Susan in human resources. Her office is next to the elevator, and she handles all salary and benefits questions for new staff."
+   },
+   {
+    "title": "Hotel Reservation for a Conference",
+    "transcript": "Man: Good afternoon. I would like to reserve rooms for our sales conference next month. Woman: Certainly, sir. How many rooms will you need, and for which dates? Man: We need twenty rooms from October tenth to October twelfth. Most guests will arrive in the evening, so late check-in would be helpful. Woman: That is no problem. Our conference hall can seat eighty people, and breakfast is included in the room rate. Man: Perfect. Could you also arrange a projector and microphones in the hall? Woman: Yes, our events team will set up the equipment before your first session begins."
+   },
+   {
+    "title": "Discussing a Product Launch",
+    "transcript": "Woman: The new mobile application is almost ready, but the marketing team wants one more week to prepare the advertisements. Man: Delaying the launch could be risky because our competitor releases a similar product next month. Woman: I understand, but launching with unfinished advertisements may hurt our first impression. Man: How about a smaller launch for existing customers first, then a public launch two weeks later? Woman: That is a good compromise. Existing customers can test the application and give feedback while marketing finishes the campaign. Man: Great. I will inform the development team today so they can prepare the early access version."
+   },
+   {
+    "title": "Fixing the Office Internet",
+    "transcript": "Man: Hi, this is the support desk. I understand your department has no internet connection this morning. Woman: That is right. None of our computers can open email or the company website, but the phones are working fine. Man: We found a faulty switch in the server room. Our technician is replacing it now, and service should return within an hour. Woman: Thank you. We have a video conference with a client at eleven, so we really need the connection back before then. Man: It should be ready well before eleven. I will call you as soon as the repair is finished to confirm."
+   },
+   {
+    "title": "Planning a Business Trip",
+    "transcript": "Woman: Your flight to Singapore leaves at seven on Monday morning, so you should arrive at the airport by five thirty. Man: That is quite early. Is there a later flight available? Woman: There is one at ten, but it arrives after your first meeting begins at two in the afternoon. Man: Then I will keep the early flight. Could you book a hotel near the client's office? Woman: I already reserved a room at the Marina Hotel, which is a five-minute walk from their building. Man: Excellent. Please send me the flight and hotel confirmations by email this afternoon."
+   },
+   {
+    "title": "Reviewing Quarterly Sales",
+    "transcript": "Man: Let us look at the sales figures for this quarter. Overall revenue grew by eight percent compared with last quarter. Woman: That is good news. Which product contributed the most to the growth? Man: Our office furniture line performed best, especially desks and chairs for home offices. However, printer sales dropped because many companies are reducing paper use. Woman: Should we lower printer prices to attract buyers? Man: Instead, I suggest promoting our paperless document software, since that is where customer demand is moving. Woman: I agree. I will prepare a proposal for the software campaign and present it on Friday."
+   },
+   {
+    "title": "Renting Office Space",
+    "transcript": "Woman: Thank you for visiting the property. This office space is two hundred square meters and includes a meeting room and a small kitchen. Man: The space looks suitable for our team of fifteen people. What is the monthly rent? Woman: It is three thousand dollars per month, including utilities and parking for five cars. Man: That is within our budget. When could we move in if we sign the contract this week? Woman: The previous tenant leaves on Friday, and we will clean and repaint the office over the weekend. You could move in next Monday. Man: Perfect. Please send the contract to my lawyer for review."
+   },
+   {
+    "title": "Preparing a Trade Show Booth",
+    "transcript": "Man: Our trade show booth needs to be ready by nine on Saturday morning. Have the display banners arrived yet? Woman: The banners arrived yesterday, but the product samples are still at the warehouse. Man: I will ask the warehouse team to deliver the samples on Friday afternoon. How many staff members will work at the booth? Woman: Four people, including you and me. We will take turns so everyone gets a lunch break. Man: Good. Please also prepare brochures and a sign-up sheet for visitors who want a product demonstration. Woman: I will print two hundred brochures tomorrow morning."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Why does the client want to move the meeting?",
+    "options": [
+     "Their director will be traveling on Thursday.",
+     "The conference room is being repaired.",
+     "They lost the sales report.",
+     "The director wants a larger room."
+    ],
+    "answer": 0,
+    "explain": "Wanita menyebut direktur klien bepergian pada hari Kamis, jadi rapat harus dipindah. Ruangan tidak diperbaiki, laporan tidak hilang, dan ukuran ruangan bukan alasannya.",
+    "audio": 0
+   },
+   {
+    "q": "When will the meeting take place?",
+    "options": [
+     "On Thursday morning.",
+     "On Friday afternoon at two o'clock.",
+     "On Friday morning.",
+     "Next Monday at two o'clock."
+    ],
+    "answer": 1,
+    "explain": "Klien mengusulkan Jumat pukul dua siang dan pria menyetujuinya. Kamis adalah jadwal lama, Jumat pagi ruangan sudah terpesan, dan Senin tidak pernah disebut.",
+    "audio": 0
+   },
+   {
+    "q": "What will the woman do next?",
+    "options": [
+     "Book a flight for the director.",
+     "Cancel the meeting completely.",
+     "Update the invitation and print the sales report.",
+     "Call the client to complain."
+    ],
+    "answer": 2,
+    "explain": "Pria meminta wanita memperbarui undangan kalender dan wanita akan mencetak laporan penjualan. Tidak ada pemesanan penerbangan, pembatalan, atau keluhan kepada klien.",
+    "audio": 0
+   },
+   {
+    "q": "What is the man mainly calling about?",
+    "options": [
+     "Reporting a broken printer.",
+     "Asking about his salary.",
+     "Booking a meeting room.",
+     "Ordering office supplies for his department."
+    ],
+    "answer": 3,
+    "explain": "Pria menelepon karena kertas printer dan tinta menipis lalu memesan perlengkapan. Printer tidak rusak, dan ia tidak menanyakan gaji atau memesan ruangan.",
+    "audio": 1
+   },
+   {
+    "q": "How many boxes of paper does he request?",
+    "options": [
+     "Five boxes.",
+     "Two boxes.",
+     "Ten boxes.",
+     "Twenty boxes."
+    ],
+    "answer": 0,
+    "explain": "Pria meminta lima boks kertas agar cukup sampai akhir bulan. Dua adalah jumlah hari pengiriman, dua puluh adalah jumlah pulpen, dan sepuluh tidak disebut.",
+    "audio": 1
+   },
+   {
+    "q": "When should the supplies arrive?",
+    "options": [
+     "By the end of the month.",
+     "By Wednesday.",
+     "Tomorrow morning.",
+     "Next Friday."
+    ],
+    "answer": 1,
+    "explain": "Pemasok biasanya mengirim dalam dua hari kerja sehingga barang tiba hari Rabu. Akhir bulan adalah perkiraan kertas habis, bukan waktu pengiriman.",
+    "audio": 1
+   },
+   {
+    "q": "What problem does the man mention?",
+    "options": [
+     "His computer is broken.",
+     "He lost his employee badge.",
+     "He cannot access the shared drive yet.",
+     "His training was canceled."
+    ],
+    "answer": 2,
+    "explain": "Pria sudah menyelesaikan pelatihan daring tetapi belum punya akses ke shared drive. Komputernya tidak rusak, lencana tidak hilang, dan pelatihan tidak dibatalkan.",
+    "audio": 2
+   },
+   {
+    "q": "What will the woman do this afternoon?",
+    "options": [
+     "Give him a tour of the building.",
+     "Introduce him to Susan.",
+     "Print new manuals for him.",
+     "Ask IT to set up his access."
+    ],
+    "answer": 3,
+    "explain": "Wanita akan meminta departemen IT menyiapkan akses sore ini. Tur gedung tidak disebut, Susan hanya disarankan untuk dihubungi, dan manual cetak sudah ada di meja.",
+    "audio": 2
+   },
+   {
+    "q": "Who handles payroll questions?",
+    "options": [
+     "Susan in human resources.",
+     "The IT department.",
+     "The man's supervisor.",
+     "The finance director."
+    ],
+    "answer": 0,
+    "explain": "Wanita menyebut Susan di sumber daya manusia menangani pertanyaan gaji dan tunjangan. IT mengurus akses, sedangkan atasan dan direktur keuangan tidak disebut untuk payroll.",
+    "audio": 2
+   },
+   {
+    "q": "Why is the man calling the hotel?",
+    "options": [
+     "To complain about his room.",
+     "To reserve rooms for a sales conference.",
+     "To apply for a job.",
+     "To cancel a reservation."
+    ],
+    "answer": 1,
+    "explain": "Pria ingin memesan kamar untuk konferensi penjualan bulan depan. Ia tidak mengeluh, melamar kerja, atau membatalkan reservasi.",
+    "audio": 3
+   },
+   {
+    "q": "How many rooms does he need?",
+    "options": [
+     "Ten rooms.",
+     "Twelve rooms.",
+     "Twenty rooms.",
+     "Eighty rooms."
+    ],
+    "answer": 2,
+    "explain": "Pria meminta dua puluh kamar dari 10 sampai 12 Oktober. Sepuluh dan dua belas adalah tanggal, sedangkan delapan puluh adalah kapasitas aula konferensi.",
+    "audio": 3
+   },
+   {
+    "q": "What equipment does he request?",
+    "options": [
+     "Extra beds and towels.",
+     "A printer and computers.",
+     "Tables for a banquet.",
+     "A projector and microphones."
+    ],
+    "answer": 3,
+    "explain": "Pria meminta proyektor dan mikrofon di aula, dan tim acara akan menyiapkannya. Tempat tidur, printer, dan meja perjamuan tidak diminta.",
+    "audio": 3
+   },
+   {
+    "q": "What does the marketing team want?",
+    "options": [
+     "One more week to prepare advertisements.",
+     "A bigger budget for developers.",
+     "To cancel the product launch.",
+     "To hire more designers."
+    ],
+    "answer": 0,
+    "explain": "Tim pemasaran ingin tambahan satu minggu menyiapkan iklan. Anggaran, pembatalan, dan perekrutan desainer tidak dibahas dalam percakapan.",
+    "audio": 4
+   },
+   {
+    "q": "Why is delaying the launch risky?",
+    "options": [
+     "The application has many errors.",
+     "A competitor releases a similar product next month.",
+     "Customers are demanding refunds.",
+     "The office will close for holidays."
+    ],
+    "answer": 1,
+    "explain": "Pria khawatir pesaing merilis produk serupa bulan depan. Kesalahan aplikasi, pengembalian dana, dan libur kantor tidak disebutkan sebagai risiko.",
+    "audio": 4
+   },
+   {
+    "q": "What compromise do they agree on?",
+    "options": [
+     "Cancel the advertisements completely.",
+     "Release the product next year.",
+     "Launch first for existing customers, then publicly.",
+     "Lower the price for everyone."
+    ],
+    "answer": 2,
+    "explain": "Mereka sepakat meluncurkan lebih dulu untuk pelanggan lama sebagai uji coba, lalu peluncuran publik dua minggu kemudian. Iklan tidak dibatalkan dan harga tidak diturunkan.",
+    "audio": 4
+   },
+   {
+    "q": "What problem does the woman report?",
+    "options": [
+     "The phones are not working.",
+     "Her computer screen is broken.",
+     "Email messages were deleted.",
+     "Her department has no internet connection."
+    ],
+    "answer": 3,
+    "explain": "Komputer departemen wanita tidak bisa membuka email atau situs perusahaan karena internet mati. Telepon justru berfungsi, layar tidak rusak, dan email tidak terhapus.",
+    "audio": 5
+   },
+   {
+    "q": "What caused the problem?",
+    "options": [
+     "A faulty switch in the server room.",
+     "A power outage in the building.",
+     "A virus on the computers.",
+     "Bad weather outside."
+    ],
+    "answer": 0,
+    "explain": "Meja dukungan menemukan switch rusak di ruang server dan teknisi sedang menggantinya. Listrik padam, virus, dan cuaca buruk tidak disebutkan.",
+    "audio": 5
+   },
+   {
+    "q": "Why does the woman need the connection soon?",
+    "options": [
+     "She must send a report at noon.",
+     "She has a video conference at eleven.",
+     "Clients are visiting the office.",
+     "The office closes early today."
+    ],
+    "answer": 1,
+    "explain": "Wanita punya konferensi video dengan klien pukul sebelas sehingga internet harus kembali sebelum itu. Laporan, kunjungan klien, dan pulang awal tidak dibahas.",
+    "audio": 5
+   },
+   {
+    "q": "When does the man's flight leave?",
+    "options": [
+     "At five thirty on Monday.",
+     "At ten on Monday morning.",
+     "At seven on Monday morning.",
+     "At two in the afternoon."
+    ],
+    "answer": 2,
+    "explain": "Penerbangan pria berangkat pukul tujuh Senin pagi. Pukul lima tiga puluh adalah waktu tiba di bandara, pukul sepuluh penerbangan alternatif, dan pukul dua awal rapat.",
+    "audio": 6
+   },
+   {
+    "q": "Why can he not take the later flight?",
+    "options": [
+     "It is fully booked.",
+     "It costs much more.",
+     "It stops in another city.",
+     "It arrives after his first meeting begins."
+    ],
+    "answer": 3,
+    "explain": "Penerbangan pukul sepuluh tiba setelah rapat pertama dimulai pukul dua, jadi tidak bisa dipilih. Penuh, mahal, dan transit tidak disebutkan.",
+    "audio": 6
+   },
+   {
+    "q": "Where is his hotel located?",
+    "options": [
+     "A five-minute walk from the client's office.",
+     "Next to the airport.",
+     "In the city center far away.",
+     "Across from the train station."
+    ],
+    "answer": 0,
+    "explain": "Hotel Marina hanya lima menit jalan kaki dari gedung klien. Lokasi dekat bandara, pusat kota jauh, dan seberang stasiun tidak sesuai percakapan.",
+    "audio": 6
+   },
+   {
+    "q": "How did overall revenue change this quarter?",
+    "options": [
+     "It dropped by eight percent.",
+     "It grew by eight percent.",
+     "It stayed exactly the same.",
+     "It doubled compared with last quarter."
+    ],
+    "answer": 1,
+    "explain": "Pendapatan keseluruhan tumbuh delapan persen dibanding kuartal lalu. Pendapatan tidak turun, tidak tetap, dan tidak berlipat dua.",
+    "audio": 7
+   },
+   {
+    "q": "Which product performed best?",
+    "options": [
+     "Printers.",
+     "Document software.",
+     "Office furniture.",
+     "Home computers."
+    ],
+    "answer": 2,
+    "explain": "Lini furnitur kantor, terutama meja dan kursi kantor rumah, berkinerja terbaik. Penjualan printer justru turun dan perangkat lunak baru akan dipromosikan.",
+    "audio": 7
+   },
+   {
+    "q": "What will the woman prepare?",
+    "options": [
+     "A price list for printers.",
+     "A report on furniture designs.",
+     "A budget for new employees.",
+     "A proposal for a software campaign."
+    ],
+    "answer": 3,
+    "explain": "Wanita akan menyiapkan proposal kampanye perangkat lunak dokumen tanpa kertas untuk dipresentasikan Jumat. Daftar harga printer dan laporan desain tidak direncanakan.",
+    "audio": 7
+   },
+   {
+    "q": "How large is the office space?",
+    "options": [
+     "Two hundred square meters.",
+     "Fifteen square meters.",
+     "Five hundred square meters.",
+     "Three thousand square meters."
+    ],
+    "answer": 0,
+    "explain": "Ruang kantor seluas dua ratus meter persegi. Lima belas adalah jumlah tim, lima jumlah parkir mobil, dan tiga ribu adalah harga sewa bulanan.",
+    "audio": 8
+   },
+   {
+    "q": "What is included in the rent?",
+    "options": [
+     "Furniture and computers.",
+     "Utilities and parking for five cars.",
+     "A receptionist and cleaners.",
+     "Free meals for employees."
+    ],
+    "answer": 1,
+    "explain": "Sewa tiga ribu dolar termasuk utilitas dan parkir lima mobil. Furnitur, resepsionis, dan makanan gratis tidak termasuk dalam penawaran.",
+    "audio": 8
+   },
+   {
+    "q": "When could the man's team move in?",
+    "options": [
+     "This Friday.",
+     "Over the weekend.",
+     "Next Monday.",
+     "Next month."
+    ],
+    "answer": 2,
+    "explain": "Penyewa lama keluar Jumat, kantor dibersihkan akhir pekan, jadi tim bisa masuk Senin depan. Jumat dan akhir pekan masih masa persiapan.",
+    "audio": 8
+   },
+   {
+    "q": "When must the booth be ready?",
+    "options": [
+     "On Friday afternoon.",
+     "Tomorrow morning.",
+     "By noon on Sunday.",
+     "By nine on Saturday morning."
+    ],
+    "answer": 3,
+    "explain": "Stan pameran harus siap pukul sembilan Sabtu pagi. Jumat sore sampel diantar dan besok pagi brosur dicetak, keduanya persiapan sebelum tenggat.",
+    "audio": 9
+   },
+   {
+    "q": "What is still at the warehouse?",
+    "options": [
+     "The product samples.",
+     "The display banners.",
+     "The brochures.",
+     "The sign-up sheets."
+    ],
+    "answer": 0,
+    "explain": "Spanduk sudah tiba kemarin, tetapi sampel produk masih di gudang dan akan diantar Jumat sore. Brosur dan lembar pendaftaran disiapkan wanita.",
+    "audio": 9
+   },
+   {
+    "q": "How many brochures will the woman print?",
+    "options": [
+     "Four.",
+     "Two hundred.",
+     "Fifty.",
+     "One thousand."
+    ],
+    "answer": 1,
+    "explain": "Wanita akan mencetak dua ratus brosur besok pagi. Empat adalah jumlah staf stan, sedangkan lima puluh dan seribu tidak disebutkan.",
+    "audio": 9
+   }
+  ]
+ }
+}

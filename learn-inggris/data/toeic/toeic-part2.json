@@ -1,0 +1,470 @@
+{
+ "id": "toeic-part2",
+ "section": "TOEIC Listening",
+ "title": "Part 2: Question-Response",
+ "subtitle": "Memilih respons terbaik untuk pertanyaan pendek seputar kantor dan bisnis",
+ "minutes": 10,
+ "lesson": {
+  "intro": "Part 2 TOEIC Listening berisi pertanyaan atau pernyataan pendek, lalu tiga pilihan respons yang diucapkan. Di aplikasi ini tiap audio memuat tiga pertanyaan berurutan dan kamu memilih respons terbaik untuk tiap pertanyaan.",
+  "points": [
+   {
+    "h": "Dengar kata tanya pertama",
+    "body": "Who meminta orang, where tempat, when waktu, why alasan, how much harga, dan how long durasi. Respons benar selalu sejenis dengan yang diminta.",
+    "example": "How much is it? It costs fifty dollars."
+   },
+   {
+    "h": "Pertanyaan ya/tidak tidak selalu dijawab yes/no",
+    "body": "Could you, would you, dan tawaran bantuan dijawab kesediaan atau penolakan sopan, bukan sekadar yes.",
+    "example": "Could you send the file? Sure, I will send it today."
+   },
+   {
+    "h": "Waspadai kata yang diulang",
+    "body": "Pengecoh sering mengulang kata dari pertanyaan tetapi tidak menjawabnya, misalnya kata office pada jawaban lokasi untuk pertanyaan waktu.",
+    "example": "When is the meeting? Salah: In the office. Benar: At nine."
+   },
+   {
+    "h": "Respons tidak langsung bisa benar",
+    "body": "Jawaban seperti I am not sure, let me check tetap wajar untuk pertanyaan informasi.",
+    "example": "Who approved this? I am not sure, but I can check."
+   },
+   {
+    "h": "Perhatikan tawaran dan usulan",
+    "body": "Why don't we dan shall we adalah usulan; responsnya persetujuan atau alternatif, bukan alasan.",
+    "example": "Why don't we meet at noon? That sounds good."
+   }
+  ],
+  "tips": [
+   "Fokus pada kata pertama pertanyaan sebelum mendengar pilihan.",
+   "Coret respons yang jenis informasinya tidak cocok dengan kata tanya.",
+   "Jangan terkecoh kata yang sama bunyinya, misalnya price dan prize."
+  ],
+  "comparisons": [
+   {
+    "title": "How long vs How often",
+    "left": "How long will it take? Two hours.",
+    "right": "How often do you go? Every week.",
+    "note": "How long menanyakan durasi, how often menanyakan frekuensi. Keduanya sering tertukar."
+   },
+   {
+    "title": "Would you mind",
+    "left": "Would you mind waiting? Not at all.",
+    "right": "Would you like some coffee? Yes, please.",
+    "note": "Not at all berarti tidak keberatan alias bersedia; yes pada would you mind justru berarti keberatan."
+   },
+   {
+    "title": "Why vs What for",
+    "left": "Why was it delayed? Because of the weather.",
+    "right": "What is this form for? For travel requests.",
+    "note": "Why meminta sebab dengan because; what for meminta tujuan atau kegunaan."
+   }
+  ]
+ },
+ "test": {
+  "kind": "listening",
+  "instructions": "Dengarkan tiga pertanyaan pada tiap audio, lalu pilih respons terbaik untuk tiap pertanyaan.",
+  "audios": [
+   {
+    "title": "Pertanyaan Kantor 1",
+    "transcript": "Woman: What time does the meeting start tomorrow? Man: Where should I submit the expense report? Woman: Who is in charge of the new marketing project?"
+   },
+   {
+    "title": "Pertanyaan Kantor 2",
+    "transcript": "Woman: Could you send me the updated price list? Man: How long will the training session last? Woman: Why was the shipment delayed?"
+   },
+   {
+    "title": "Pertanyaan Kantor 3",
+    "transcript": "Woman: When is the deadline for the annual report? Man: Would you like me to book a room for the interview? Woman: How many copies of the brochure do we need?"
+   },
+   {
+    "title": "Pertanyaan Kantor 4",
+    "transcript": "Woman: Where can I find the employee handbook? Man: What should I do if the printer runs out of paper? Woman: Who approved the budget for this quarter?"
+   },
+   {
+    "title": "Pertanyaan Kantor 5",
+    "transcript": "Woman: Could we move the presentation to Thursday? Man: How often do you back up the server data? Woman: What is the best way to reach the airport from here?"
+   },
+   {
+    "title": "Pertanyaan Kantor 6",
+    "transcript": "Woman: When will the new software be installed? Man: Would you mind reviewing my proposal before Friday? Woman: Where is the nearest post office?"
+   },
+   {
+    "title": "Pertanyaan Kantor 7",
+    "transcript": "Woman: How much does the conference registration cost? Man: What time should we leave for the client visit? Woman: Who should I contact about the broken air conditioner?"
+   },
+   {
+    "title": "Pertanyaan Kantor 8",
+    "transcript": "Woman: Could you explain how this machine works? Man: When does the warranty on this equipment expire? Woman: How did the sales team perform last quarter?"
+   },
+   {
+    "title": "Pertanyaan Kantor 9",
+    "transcript": "Woman: Where will the company picnic be held this year? Man: What do you think of the new office layout? Woman: Who is presenting at tomorrow's workshop?"
+   },
+   {
+    "title": "Pertanyaan Kantor 10",
+    "transcript": "Woman: Could I speak with the manager, please? Man: How long does delivery usually take? Woman: Why did you choose this supplier?"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Pilih respons terbaik untuk pertanyaan pertama.",
+    "options": [
+     "It starts at nine in the morning.",
+     "In the main conference room.",
+     "Yes, I will attend it.",
+     "About thirty people."
+    ],
+    "answer": 0,
+    "explain": "Pertanyaan what time meminta jam, jadi jawaban harus menyebut waktu pukul sembilan. Ruangan menjawab where, yes menjawab pertanyaan ya/tidak, dan jumlah orang menjawab how many.",
+    "audio": 0
+   },
+   {
+    "q": "Pilih respons terbaik untuk pertanyaan kedua.",
+    "options": [
+     "By Friday afternoon.",
+     "You can submit it to the finance office.",
+     "It was quite expensive.",
+     "Yes, I submitted mine."
+    ],
+    "answer": 1,
+    "explain": "Where menanyakan tempat, jadi kantor keuangan adalah jawaban tepat. Jumat menjawab when, expensive hanya komentar biaya, dan yes tidak menjawab tempat.",
+    "audio": 0
+   },
+   {
+    "q": "Pilih respons terbaik untuk pertanyaan ketiga.",
+    "options": [
+     "It starts next Monday.",
+     "In the marketing department.",
+     "Ms. Carter is leading that project.",
+     "Because sales are growing."
+    ],
+    "answer": 2,
+    "explain": "Who meminta orang, yaitu Ms. Carter. Senin menjawab when, departemen menjawab where, dan because menjawab why.",
+    "audio": 0
+   },
+   {
+    "q": "Pilih respons terbaik untuk pertanyaan pertama.",
+    "options": [
+     "The prices went up last month.",
+     "It is on the second floor.",
+     "No, I have not seen it.",
+     "Sure, I will email it to you today."
+    ],
+    "answer": 3,
+    "explain": "Permintaan could you send dijawab kesediaan mengirim lewat email hari ini. Kenaikan harga hanya info, lantai dua menjawab lokasi, dan no menolak tanpa alasan.",
+    "audio": 1
+   },
+   {
+    "q": "Pilih respons terbaik untuk pertanyaan kedua.",
+    "options": [
+     "It will last about two hours.",
+     "In the training room upstairs.",
+     "About twenty employees.",
+     "Yes, it is mandatory."
+    ],
+    "answer": 0,
+    "explain": "How long menanyakan durasi, jadi sekitar dua jam yang benar. Ruangan menjawab where, jumlah karyawan menjawab how many, dan yes menjawab pertanyaan ya/tidak.",
+    "audio": 1
+   },
+   {
+    "q": "Pilih respons terbaik untuk pertanyaan ketiga.",
+    "options": [
+     "It arrived yesterday morning.",
+     "Because of bad weather at the port.",
+     "The warehouse manager called.",
+     "To the distribution center."
+    ],
+    "answer": 1,
+    "explain": "Why meminta alasan, yaitu cuaca buruk di pelabuhan. Kemarin menjawab when, manajer gudang menjawab who, dan pusat distribusi menjawab where.",
+    "audio": 1
+   },
+   {
+    "q": "Pilih respons terbaik untuk pertanyaan pertama.",
+    "options": [
+     "The finance team is writing it.",
+     "It is about fifty pages long.",
+     "The deadline is March fifteenth.",
+     "Yes, it is almost finished."
+    ],
+    "answer": 2,
+    "explain": "When meminta tanggal, yaitu 15 Maret. Tim keuangan menjawab who, jumlah halaman menjawab how long, dan yes tidak memberi tanggal.",
+    "audio": 2
+   },
+   {
+    "q": "Pilih respons terbaik untuk pertanyaan kedua.",
+    "options": [
+     "The interview went very well.",
+     "He has ten years of experience.",
+     "In the human resources office.",
+     "Yes, please. That would be very helpful."
+    ],
+    "answer": 3,
+    "explain": "Tawaran would you like me to dijawab penerimaan sopan yes, please. Hasil wawancara dan pengalaman tidak menjawab tawaran, ruangan menjawab where.",
+    "audio": 2
+   },
+   {
+    "q": "Pilih respons terbaik untuk pertanyaan ketiga.",
+    "options": [
+     "We need about five hundred copies.",
+     "They are printed in color.",
+     "By the end of the week.",
+     "The design team made them."
+    ],
+    "answer": 0,
+    "explain": "How many meminta jumlah, yaitu lima ratus eksemplar. Warna cetak dan tim desain bukan jumlah, akhir pekan menjawab when.",
+    "audio": 2
+   },
+   {
+    "q": "Pilih respons terbaik untuk pertanyaan pertama.",
+    "options": [
+     "The new employees start Monday.",
+     "It is available on the company website.",
+     "Yes, I read it last year.",
+     "It has about eighty pages."
+    ],
+    "answer": 1,
+    "explain": "Where menanyakan lokasi, jadi situs perusahaan yang benar. Senin menjawab when, yes tidak memberi lokasi, dan jumlah halaman menjawab how long.",
+    "audio": 3
+   },
+   {
+    "q": "Pilih respons terbaik untuk pertanyaan kedua.",
+    "options": [
+     "It prints very quickly.",
+     "The printer is quite old.",
+     "You can get more paper from the supply room.",
+     "Yes, it ran out yesterday."
+    ],
+    "answer": 2,
+    "explain": "What should I do meminta tindakan, yaitu mengambil kertas di ruang perlengkapan. Kecepatan dan usia printer hanya komentar, yes tidak memberi solusi.",
+    "audio": 3
+   },
+   {
+    "q": "Pilih respons terbaik untuk pertanyaan ketiga.",
+    "options": [
+     "It was approved last week.",
+     "About two million dollars.",
+     "Because costs increased.",
+     "The finance director approved it."
+    ],
+    "answer": 3,
+    "explain": "Who meminta orang yang menyetujui, yaitu direktur keuangan. Minggu lalu menjawab when, jumlah uang menjawab how much, dan because menjawab why.",
+    "audio": 3
+   },
+   {
+    "q": "Pilih respons terbaik untuk pertanyaan pertama.",
+    "options": [
+     "Thursday works for me. Let us do that.",
+     "The presentation slides are ready.",
+     "About fifteen people will come.",
+     "In the auditorium downstairs."
+    ],
+    "answer": 0,
+    "explain": "Usulan memindah ke Kamis dijawab persetujuan bahwa Kamis cocok. Slide siap dan jumlah peserta tidak menjawab usulan, auditorium menjawab where.",
+    "audio": 4
+   },
+   {
+    "q": "Pilih respons terbaik untuk pertanyaan kedua.",
+    "options": [
+     "The server is in the basement.",
+     "We back it up every night.",
+     "It takes about an hour.",
+     "Yes, the data is secure."
+    ],
+    "answer": 1,
+    "explain": "How often menanyakan frekuensi, jadi setiap malam yang benar. Ruang bawah tanah menjawab where, satu jam menjawab how long, yes tidak menyebut frekuensi.",
+    "audio": 4
+   },
+   {
+    "q": "Pilih respons terbaik untuk pertanyaan ketiga.",
+    "options": [
+     "The flight leaves at noon.",
+     "I went there last summer.",
+     "The express train is the fastest option.",
+     "Yes, the airport is busy."
+    ],
+    "answer": 2,
+    "explain": "What is the best way meminta cara, yaitu kereta ekspres tercepat. Jam terbang menjawab when, pengalaman lalu dan yes tidak menjawab cara.",
+    "audio": 4
+   },
+   {
+    "q": "Pilih respons terbaik untuk pertanyaan pertama.",
+    "options": [
+     "The IT department ordered it.",
+     "It is easier to use.",
+     "Yes, we need an upgrade.",
+     "It will be installed over the weekend."
+    ],
+    "answer": 3,
+    "explain": "When meminta waktu pemasangan, yaitu akhir pekan. Departemen IT menjawab who, kemudahan adalah komentar, dan yes tidak memberi waktu.",
+    "audio": 5
+   },
+   {
+    "q": "Pilih respons terbaik untuk pertanyaan kedua.",
+    "options": [
+     "Not at all. I will look at it tomorrow.",
+     "The proposal is ten pages.",
+     "Friday is a holiday.",
+     "Yes, I wrote it myself."
+    ],
+    "answer": 0,
+    "explain": "Would you mind dijawab not at all yang berarti bersedia, lalu janji memeriksa besok. Jumlah halaman dan hari libur tidak menjawab permintaan, yes justru berarti keberatan.",
+    "audio": 5
+   },
+   {
+    "q": "Pilih respons terbaik untuk pertanyaan ketiga.",
+    "options": [
+     "It closes at five o'clock.",
+     "It is just around the corner from here.",
+     "I mailed the package yesterday.",
+     "Yes, stamps are sold there."
+    ],
+    "answer": 1,
+    "explain": "Where menanyakan lokasi, jadi di tikungan dekat sini yang tepat. Jam tutup menjawab when, pengalaman mengirim dan yes tidak memberi lokasi.",
+    "audio": 5
+   },
+   {
+    "q": "Pilih respons terbaik untuk pertanyaan pertama.",
+    "options": [
+     "About three hundred people registered.",
+     "It is held in Chicago.",
+     "It costs two hundred dollars per person.",
+     "Yes, lunch is included."
+    ],
+    "answer": 2,
+    "explain": "How much meminta harga, yaitu dua ratus dolar per orang. Jumlah peserta menjawab how many, Chicago menjawab where, dan yes tidak menyebut harga.",
+    "audio": 6
+   },
+   {
+    "q": "Pilih respons terbaik untuk pertanyaan kedua.",
+    "options": [
+     "The client is very friendly.",
+     "By taxi, I think.",
+     "Yes, I visited them before.",
+     "We should leave by eight thirty."
+    ],
+    "answer": 3,
+    "explain": "What time meminta jam berangkat, yaitu pukul delapan tiga puluh. Keramahan klien bukan jawaban, taksi menjawab how, dan yes tidak memberi jam.",
+    "audio": 6
+   },
+   {
+    "q": "Pilih respons terbaik untuk pertanyaan ketiga.",
+    "options": [
+     "Please contact the maintenance team.",
+     "It broke down yesterday.",
+     "The office is very warm.",
+     "Yes, it needs repair."
+    ],
+    "answer": 0,
+    "explain": "Who menanyakan siapa yang dihubungi, yaitu tim pemeliharaan. Kemarin menjawab when, suhu kantor hanya komentar, dan yes tidak menyebut orang.",
+    "audio": 6
+   },
+   {
+    "q": "Pilih respons terbaik untuk pertanyaan pertama.",
+    "options": [
+     "It was bought last year.",
+     "Of course. First, press the green button.",
+     "The machine is very large.",
+     "No, it is not working today."
+    ],
+    "answer": 1,
+    "explain": "Permintaan menjelaskan cara kerja dijawab kesediaan plus langkah pertama menekan tombol hijau. Tahun beli dan ukuran bukan penjelasan, no menolak permintaan.",
+    "audio": 7
+   },
+   {
+    "q": "Pilih respons terbaik untuk pertanyaan kedua.",
+    "options": [
+     "The equipment is still new.",
+     "Yes, it has a warranty.",
+     "It expires at the end of next year.",
+     "The supplier provided it."
+    ],
+    "answer": 2,
+    "explain": "When meminta waktu berakhir garansi, yaitu akhir tahun depan. Kondisi baru dan yes tidak memberi waktu, pemasok menjawab who.",
+    "audio": 7
+   },
+   {
+    "q": "Pilih respons terbaik untuk pertanyaan ketiga.",
+    "options": [
+     "The quarter ends in June.",
+     "About forty salespeople.",
+     "Yes, they work hard.",
+     "They exceeded their target by ten percent."
+    ],
+    "answer": 3,
+    "explain": "How did perform menanyakan hasil kinerja, yaitu melampaui target sepuluh persen. Juni menjawab when, jumlah orang menjawab how many, dan yes terlalu umum.",
+    "audio": 7
+   },
+   {
+    "q": "Pilih respons terbaik untuk pertanyaan pertama.",
+    "options": [
+     "It will be held at Riverside Park.",
+     "Last year's picnic was fun.",
+     "About two hundred employees.",
+     "Yes, families are invited."
+    ],
+    "answer": 0,
+    "explain": "Where meminta tempat piknik, yaitu Riverside Park. Kenangan tahun lalu bukan lokasi, jumlah karyawan menjawab how many, dan yes tidak memberi tempat.",
+    "audio": 8
+   },
+   {
+    "q": "Pilih respons terbaik untuk pertanyaan kedua.",
+    "options": [
+     "The office is on the fifth floor.",
+     "I think it makes collaboration much easier.",
+     "We moved in last month.",
+     "Yes, I work there."
+    ],
+    "answer": 1,
+    "explain": "What do you think meminta pendapat, yaitu tata ruang memudahkan kolaborasi. Lantai lima menjawab where, bulan lalu menjawab when, dan yes bukan pendapat.",
+    "audio": 8
+   },
+   {
+    "q": "Pilih respons terbaik untuk pertanyaan ketiga.",
+    "options": [
+     "It starts at ten o'clock.",
+     "In the training center.",
+     "Dr. Nguyen will give the presentation.",
+     "Because the topic is important."
+    ],
+    "answer": 2,
+    "explain": "Who meminta pembicara, yaitu Dr. Nguyen. Jam sepuluh menjawab when, pusat pelatihan menjawab where, dan because menjawab why.",
+    "audio": 8
+   },
+   {
+    "q": "Pilih respons terbaik untuk pertanyaan pertama.",
+    "options": [
+     "The manager is very busy today.",
+     "Yes, she manages the team.",
+     "About ten minutes ago.",
+     "Certainly. I will transfer your call."
+    ],
+    "answer": 3,
+    "explain": "Permintaan berbicara dengan manajer dijawab kesediaan mengalihkan panggilan. Kesibukan dan jabatan tidak memenuhi permintaan, sepuluh menit lalu menjawab when.",
+    "audio": 9
+   },
+   {
+    "q": "Pilih respons terbaik untuk pertanyaan kedua.",
+    "options": [
+     "It usually takes three business days.",
+     "The delivery truck is outside.",
+     "Yes, delivery is free.",
+     "To your office address."
+    ],
+    "answer": 0,
+    "explain": "How long menanyakan durasi pengiriman, yaitu tiga hari kerja. Truk di luar dan gratis bukan durasi, alamat menjawab where.",
+    "audio": 9
+   },
+   {
+    "q": "Pilih respons terbaik untuk pertanyaan ketiga.",
+    "options": [
+     "The supplier is in another city.",
+     "Their prices and quality were the best.",
+     "We signed the contract in May.",
+     "Yes, we chose them."
+    ],
+    "answer": 1,
+    "explain": "Why meminta alasan memilih, yaitu harga dan kualitas terbaik. Kota lain menjawab where, Mei menjawab when, dan yes hanya mengulang tanpa alasan.",
+    "audio": 9
+   }
+  ]
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "materials": [
+  {
+   "id": "toeic-part1",
+   "section": "TOEIC Listening",
+   "title": "Part 1: Photographs",
+   "subtitle": "Memilih kalimat yang paling tepat menggambarkan foto adegan kantor dan keseharian",
+   "file": "toeic-part1.json",
+   "questions": 30
+  },
+  {
+   "id": "toeic-part2",
+   "section": "TOEIC Listening",
+   "title": "Part 2: Question-Response",
+   "subtitle": "Memilih respons terbaik untuk pertanyaan pendek seputar kantor dan bisnis",
+   "file": "toeic-part2.json",
+   "questions": 30
+  },
+  {
+   "id": "toeic-part3",
+   "section": "TOEIC Listening",
+   "title": "Part 3: Conversations",
+   "subtitle": "Memahami percakapan kantor dan bisnis: tujuan, detail, dan langkah berikutnya",
+   "file": "toeic-part3.json",
+   "questions": 30
+  },
+  {
+   "id": "toeic-part4",
+   "section": "TOEIC Listening",
+   "title": "Part 4: Talks",
+   "subtitle": "Memahami pengumuman, iklan, dan pidato pendek: tujuan, detail, dan instruksi",
+   "file": "toeic-part4.json",
+   "questions": 30
+  },
+  {
+   "id": "toeic-part5",
+   "section": "TOEIC Reading",
+   "title": "Part 5: Incomplete Sentences",
+   "subtitle": "60 soal kalimat rumpang bisnis: bentuk kata, tata bahasa, dan kosakata",
+   "file": "toeic-part5.json",
+   "questions": 60
+  },
+  {
+   "id": "toeic-part6",
+   "section": "TOEIC Reading",
+   "title": "Part 6: Text Completion",
+   "subtitle": "Melengkapi rumpang dalam teks bisnis seperti email, memo, iklan, dan pengumuman.",
+   "file": "toeic-part6.json",
+   "questions": 24
+  },
+  {
+   "id": "toeic-part7",
+   "section": "TOEIC Reading",
+   "title": "Part 7: Reading Comprehension",
+   "subtitle": "Baca teks bisnis singkat lalu jawab soal tujuan, detail, inferensi, dan kosakata.",
+   "file": "toeic-part7.json",
+   "questions": 30
+  },
+  {
+   "id": "toeic-vocab-bisnis",
+   "section": "TOEIC Kosakata",
+   "title": "Kosakata Bisnis & Kantor",
+   "subtitle": "150 soal kosakata bisnis, kantor, keuangan, dan perjalanan dinas gaya TOEIC.",
+   "file": "toeic-vocab-bisnis.json",
+   "questions": 150
+  }
+ ]
+}

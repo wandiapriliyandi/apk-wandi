@@ -1,0 +1,398 @@
+{
+ "id": "toeic-part1",
+ "section": "TOEIC Listening",
+ "title": "Part 1: Photographs",
+ "subtitle": "Memilih kalimat yang paling tepat menggambarkan foto adegan kantor dan keseharian",
+ "minutes": 10,
+ "lesson": {
+  "intro": "Part 1 TOEIC Listening menampilkan satu foto dan empat kalimat pernyataan. Hanya satu kalimat yang benar-benar sesuai dengan foto. Kuncinya adalah memperhatikan siapa melakukan apa, di mana, dan benda apa yang benar-benar terlihat.",
+  "points": [
+   {
+    "h": "Perhatikan pelaku dan aktivitas utama",
+    "body": "Tanyakan siapa orangnya dan apa yang sedang ia lakukan. Kalimat benar biasanya memakai present continuous untuk aktivitas yang terlihat.",
+    "example": "A woman is typing on a laptop."
+   },
+   {
+    "h": "Bedakan benda terlihat dan aktivitas",
+    "body": "Benda yang ada di foto belum tentu sedang dipakai. Kopi di meja tidak berarti orang sedang minum kopi.",
+    "example": "A cup is on the desk. (bukan: She is drinking coffee.)"
+   },
+   {
+    "h": "Waspadai kata yang mirip bunyinya",
+    "body": "Pengecoh sering memakai kata yang bunyinya mirip kata yang benar, misalnya walking dan working.",
+    "example": "He is walking to the office. vs He is working at the office."
+   },
+   {
+    "h": "Perhatikan posisi dan jumlah",
+    "body": "Kata seperti in front of, next to, between, dan jumlah orang atau benda sering jadi penentu.",
+    "example": "Two men are standing in front of a board."
+   },
+   {
+    "h": "Jangan menebak di luar foto",
+    "body": "Kalimat tentang alasan, rencana, atau kejadian sebelum foto tidak bisa dibuktikan dari gambar.",
+    "example": "Salah: She is late for a meeting. Benar: She is checking her watch."
+   }
+  ],
+  "tips": [
+   "Lihat foto dulu dan sebutkan dalam hati siapa, melakukan apa, di mana.",
+   "Coret kalimat yang menyebut benda atau orang yang tidak ada di foto.",
+   "Hati-hati kalimat pasif: The boxes are stacked berbeda dari Workers are stacking boxes."
+  ],
+  "comparisons": [
+   {
+    "title": "Sedang melakukan vs sudah selesai",
+    "left": "A man is opening the door.",
+    "right": "The door is open.",
+    "note": "Kalimat pertama menekankan aktivitas orang, kalimat kedua menekankan keadaan pintu. Sesuaikan dengan foto."
+   },
+   {
+    "title": "Terparkir vs berjalan",
+    "left": "A truck is parked by the warehouse.",
+    "right": "A truck is driving past the warehouse.",
+    "note": "Parked berarti diam terparkir; driving berarti sedang bergerak. Foto diam biasanya parked."
+   },
+   {
+    "title": "Memegang vs memakai",
+    "left": "She is holding an umbrella.",
+    "right": "She is using an umbrella in the rain.",
+    "note": "Holding hanya memegang; using berarti payung terbuka melindungi dari hujan. Perhatikan keadaan payung di foto."
+   }
+  ]
+ },
+ "test": {
+  "kind": "listening",
+  "instructions": "Lihat deskripsi foto pada tiap soal, lalu pilih kalimat yang paling tepat menggambarkan foto tersebut.",
+  "questions": [
+   {
+    "q": "[Foto: Seorang wanita berjas duduk di meja kantor sambil mengetik di laptop; secangkir kopi ada di samping laptop.] Pilih kalimat yang paling tepat menggambarkan foto.",
+    "options": [
+     "A woman is typing on a laptop at her desk.",
+     "A woman is drinking coffee by a window.",
+     "A woman is talking on the phone.",
+     "A woman is carrying a laptop down a hallway."
+    ],
+    "answer": 0,
+    "explain": "Foto menunjukkan wanita duduk mengetik di laptop di mejanya, jadi kalimat mengetik yang tepat. Kopi hanya ada di sampingnya, bukan sedang diminum, dan tidak ada telepon atau lorong dalam foto."
+   },
+   {
+    "q": "[Foto: Dua pria berdiri di depan papan tulis berisi grafik; satu pria menunjuk grafik sambil berbicara.] Pilih kalimat yang paling tepat menggambarkan foto.",
+    "options": [
+     "Two men are writing on a whiteboard.",
+     "One man is pointing at a chart while the other listens.",
+     "A man is erasing a chart from the board.",
+     "Two men are sitting around a table."
+    ],
+    "answer": 1,
+    "explain": "Satu pria menunjuk grafik dan pria lain mendengarkan, persis seperti kalimat benar. Tidak ada yang menulis atau menghapus papan, dan keduanya berdiri, bukan duduk."
+   },
+   {
+    "q": "[Foto: Sebuah truk pengiriman terparkir di depan gudang; pintu belakang truk terbuka dan kotak-kotak terlihat di dalamnya.] Pilih kalimat yang paling tepat menggambarkan foto.",
+    "options": [
+     "A truck is driving on a highway.",
+     "Workers are loading boxes onto a ship.",
+     "A delivery truck is parked in front of a warehouse.",
+     "A warehouse is being built next to a road."
+    ],
+    "answer": 2,
+    "explain": "Truk terparkir diam di depan gudang dengan pintu terbuka, jadi kata parked yang benar. Truk tidak sedang berjalan, tidak ada kapal, dan gudang tidak sedang dibangun."
+   },
+   {
+    "q": "[Foto: Seorang pelayan membawa nampan berisi dua piring makanan menuju meja pelanggan di restoran.] Pilih kalimat yang paling tepat menggambarkan foto.",
+    "options": [
+     "A waiter is taking an order from customers.",
+     "Customers are reading menus at a table.",
+     "A cook is preparing food in the kitchen.",
+     "A waiter is carrying a tray of food to a table."
+    ],
+    "answer": 3,
+    "explain": "Pelayan sedang membawa nampan makanan ke meja, bukan mencatat pesanan. Pelanggan tidak membaca menu dan dapur tidak terlihat dalam foto."
+   },
+   {
+    "q": "[Foto: Beberapa kursi kosong tersusun rapi menghadap panggung kecil di ruang konferensi.] Pilih kalimat yang paling tepat menggambarkan foto.",
+    "options": [
+     "Rows of empty chairs are facing a stage.",
+     "People are watching a presentation.",
+     "Chairs are stacked in a corner.",
+     "A speaker is standing on the stage."
+    ],
+    "answer": 0,
+    "explain": "Kursi-kursi kosong tersusun menghadap panggung, belum ada orang sama sekali. Kursi tidak ditumpuk di sudut dan tidak ada pembicara di panggung."
+   },
+   {
+    "q": "[Foto: Seorang teknisi berhelm memeriksa panel listrik dengan obeng; kabel-kabel terlihat di panel.] Pilih kalimat yang paling tepat menggambarkan foto.",
+    "options": [
+     "A technician is climbing a ladder.",
+     "A technician is repairing an electrical panel.",
+     "A worker is painting a wall.",
+     "An engineer is drawing a diagram."
+    ],
+    "answer": 1,
+    "explain": "Teknisi memeriksa panel listrik dengan obeng, jadi aktivitasnya memperbaiki panel. Tidak ada tangga, cat dinding, atau gambar diagram dalam foto."
+   },
+   {
+    "q": "[Foto: Wanita berdiri di bandara sambil menarik koper beroda dan melihat papan jadwal penerbangan.] Pilih kalimat yang paling tepat menggambarkan foto.",
+    "options": [
+     "A woman is checking in at a counter.",
+     "A woman is boarding an airplane.",
+     "A woman is pulling a suitcase through an airport.",
+     "A woman is waiting for a taxi outside."
+    ],
+    "answer": 2,
+    "explain": "Wanita menarik koper beroda di dalam bandara sambil melihat papan jadwal. Ia tidak sedang check-in di konter, naik pesawat, atau menunggu taksi di luar."
+   },
+   {
+    "q": "[Foto: Tiga orang duduk mengelilingi meja rapat; dokumen dan laptop terbuka di depan mereka.] Pilih kalimat yang paling tepat menggambarkan foto.",
+    "options": [
+     "Three people are standing in an elevator.",
+     "A team is presenting to a large audience.",
+     "People are eating lunch in a cafeteria.",
+     "Three people are sitting around a conference table."
+    ],
+    "answer": 3,
+    "explain": "Tiga orang duduk mengelilingi meja rapat dengan dokumen dan laptop. Tidak ada lift, audiens besar, atau suasana kantin dalam foto."
+   },
+   {
+    "q": "[Foto: Seorang pria menyiram tanaman di taman kantor dengan selang air.] Pilih kalimat yang paling tepat menggambarkan foto.",
+    "options": [
+     "A man is watering plants in a garden.",
+     "A man is cutting grass with a mower.",
+     "A man is planting a tree.",
+     "A man is sweeping a sidewalk."
+    ],
+    "answer": 0,
+    "explain": "Pria menyiram tanaman memakai selang, jadi watering plants yang tepat. Tidak ada mesin pemotong rumput, penanaman pohon, atau sapu trotoar."
+   },
+   {
+    "q": "[Foto: Rak-rak supermarket penuh botol dan kaleng; seorang pelanggan mendorong troli di lorong.] Pilih kalimat yang paling tepat menggambarkan foto.",
+    "options": [
+     "A cashier is scanning groceries.",
+     "A customer is pushing a cart down a supermarket aisle.",
+     "Shelves in a store are completely empty.",
+     "A customer is paying at the checkout."
+    ],
+    "answer": 1,
+    "explain": "Pelanggan mendorong troli di lorong rak yang penuh. Tidak ada kasir memindai barang, rak justru penuh, dan pelanggan belum di kasir."
+   },
+   {
+    "q": "[Foto: Seorang dokter berbicara dengan pasien yang duduk di tempat tidur rumah sakit.] Pilih kalimat yang paling tepat menggambarkan foto.",
+    "options": [
+     "A doctor is performing surgery.",
+     "A patient is walking in a hallway.",
+     "A doctor is talking to a patient in a hospital room.",
+     "Nurses are pushing a wheelchair."
+    ],
+    "answer": 2,
+    "explain": "Dokter berbicara dengan pasien yang duduk di tempat tidur, bukan melakukan operasi. Pasien tidak berjalan dan tidak ada kursi roda dalam foto."
+   },
+   {
+    "q": "[Foto: Bangunan kantor kaca bertingkat dengan beberapa jendela menyala pada malam hari.] Pilih kalimat yang paling tepat menggambarkan foto.",
+    "options": [
+     "Workers are entering an office building.",
+     "A building is under construction.",
+     "Cars are parked in front of a hotel.",
+     "Lights are on in some windows of an office building."
+    ],
+    "answer": 3,
+    "explain": "Foto hanya menampilkan gedung kantor kaca pada malam hari dengan sebagian jendela menyala. Tidak ada pekerja masuk, konstruksi, atau mobil hotel."
+   },
+   {
+    "q": "[Foto: Seorang wanita memegang payung sambil menyeberang jalan yang basah karena hujan.] Pilih kalimat yang paling tepat menggambarkan foto.",
+    "options": [
+     "A woman is crossing a wet street with an umbrella.",
+     "A woman is waiting at a bus stop.",
+     "A woman is riding a bicycle in the rain.",
+     "Cars are stopped at a traffic light."
+    ],
+    "answer": 0,
+    "explain": "Wanita memegang payung dan menyeberang jalan basah. Ia tidak menunggu bus, tidak naik sepeda, dan fokus foto bukan mobil di lampu merah."
+   },
+   {
+    "q": "[Foto: Dua pekerja gudang mengangkat kotak besar bersama-sama ke atas palet.] Pilih kalimat yang paling tepat menggambarkan foto.",
+    "options": [
+     "Two workers are driving a forklift.",
+     "Two workers are lifting a large box onto a pallet.",
+     "A worker is counting boxes on a shelf.",
+     "Boxes are falling off a truck."
+    ],
+    "answer": 1,
+    "explain": "Dua pekerja mengangkat kotak besar bersama ke palet secara manual. Tidak ada forklift yang dikendarai, penghitungan di rak, atau kotak jatuh dari truk."
+   },
+   {
+    "q": "[Foto: Seorang pria berbicara di depan mikrofon pada konferensi pers; kamera-kamera mengarah padanya.] Pilih kalimat yang paling tepat menggambarkan foto.",
+    "options": [
+     "A man is singing on a stage.",
+     "Reporters are leaving a conference room.",
+     "A man is speaking into a microphone at a press conference.",
+     "A man is adjusting a camera."
+    ],
+    "answer": 2,
+    "explain": "Pria berbicara ke mikrofon di konferensi pers dengan kamera mengarah padanya. Ia tidak bernyanyi, wartawan tidak pergi, dan ia tidak mengatur kamera."
+   },
+   {
+    "q": "[Foto: Meja kerja dengan dua monitor, keyboard, dan kursi kosong; tidak ada orang di foto.] Pilih kalimat yang paling tepat menggambarkan foto.",
+    "options": [
+     "A man is working at two computers.",
+     "A woman is adjusting her chair.",
+     "People are sharing a desk.",
+     "A desk is equipped with two monitors and a keyboard."
+    ],
+    "answer": 3,
+    "explain": "Foto hanya meja dengan dua monitor, keyboard, dan kursi kosong tanpa orang. Jadi kalimat tentang peralatan meja yang benar, bukan aktivitas orang."
+   },
+   {
+    "q": "[Foto: Seorang kurir menyerahkan paket kepada wanita di depan pintu rumah.] Pilih kalimat yang paling tepat menggambarkan foto.",
+    "options": [
+     "A courier is handing a package to a woman.",
+     "A woman is mailing a letter at a post office.",
+     "A courier is riding a motorcycle.",
+     "A man is opening a package at home."
+    ],
+    "answer": 0,
+    "explain": "Kurir menyerahkan paket langsung kepada wanita di depan pintu. Bukan mengirim surat di kantor pos, naik motor, atau membuka paket."
+   },
+   {
+    "q": "[Foto: Pesawat terparkir di gerbang bandara; tangga penumpang terhubung ke pintu pesawat.] Pilih kalimat yang paling tepat menggambarkan foto.",
+    "options": [
+     "An airplane is taking off from a runway.",
+     "An airplane is parked at an airport gate.",
+     "Passengers are walking through a terminal.",
+     "A pilot is checking the weather."
+    ],
+    "answer": 1,
+    "explain": "Pesawat diam terparkir di gerbang dengan tangga terhubung. Pesawat tidak lepas landas, penumpang tidak berjalan di terminal, dan pilot tidak terlihat."
+   },
+   {
+    "q": "[Foto: Seorang guru menulis di papan tulis sementara siswa-siswa duduk memperhatikan.] Pilih kalimat yang paling tepat menggambarkan foto.",
+    "options": [
+     "Students are taking an exam.",
+     "A teacher is handing out books.",
+     "A teacher is writing on a board in front of students.",
+     "Students are leaving a classroom."
+    ],
+    "answer": 2,
+    "explain": "Guru menulis di papan dan siswa memperhatikan dari tempat duduk. Siswa tidak sedang ujian, guru tidak membagikan buku, dan tidak ada yang keluar kelas."
+   },
+   {
+    "q": "[Foto: Lelaki berjas memeriksa jam tangannya sambil berdiri di peron stasiun kereta.] Pilih kalimat yang paling tepat menggambarkan foto.",
+    "options": [
+     "A man is boarding a train.",
+     "A man is buying a ticket.",
+     "Passengers are sitting inside a train.",
+     "A man is checking his watch on a train platform."
+    ],
+    "answer": 3,
+    "explain": "Pria berdiri di peron sambil memeriksa jam tangan, menunggu kereta. Ia belum naik kereta, tidak membeli tiket, dan tidak duduk di dalam kereta."
+   },
+   {
+    "q": "[Foto: Tangan seseorang menandatangani dokumen di atas meja dengan pulpen.] Pilih kalimat yang paling tepat menggambarkan foto.",
+    "options": [
+     "A person is signing a document with a pen.",
+     "A person is typing a report.",
+     "A person is reading a newspaper.",
+     "A person is sealing an envelope."
+    ],
+    "answer": 0,
+    "explain": "Tangan menandatangani dokumen dengan pulpen, jadi signing a document yang tepat. Tidak ada mengetik, membaca koran, atau menyegel amplop."
+   },
+   {
+    "q": "[Foto: Beberapa sepeda terparkir berjejer di rak sepeda dekat pintu masuk gedung.] Pilih kalimat yang paling tepat menggambarkan foto.",
+    "options": [
+     "People are riding bicycles on a street.",
+     "Bicycles are parked in a rack near a building entrance.",
+     "A man is repairing a bicycle.",
+     "Bicycles are being loaded onto a bus."
+    ],
+    "answer": 1,
+    "explain": "Sepeda-sepeda terparkir diam di rak dekat pintu gedung. Tidak ada orang mengendarai, memperbaiki, atau memuat sepeda ke bus."
+   },
+   {
+    "q": "[Foto: Seorang wanita memilih sayuran di pasar; keranjang belanja ada di tangannya.] Pilih kalimat yang paling tepat menggambarkan foto.",
+    "options": [
+     "A woman is cooking vegetables at home.",
+     "A vendor is weighing fruit.",
+     "A woman is selecting vegetables at a market.",
+     "A woman is planting vegetables."
+    ],
+    "answer": 2,
+    "explain": "Wanita memilih sayuran di pasar sambil membawa keranjang. Ia tidak memasak di rumah, tidak ada penjual menimbang buah, dan ia tidak menanam sayuran."
+   },
+   {
+    "q": "[Foto: Ruang tunggu klinik dengan beberapa orang duduk; seorang perawat memanggil nama dari pintu.] Pilih kalimat yang paling tepat menggambarkan foto.",
+    "options": [
+     "A nurse is examining a patient.",
+     "People are exercising in a gym.",
+     "A doctor is writing a prescription.",
+     "People are waiting in a clinic waiting room."
+    ],
+    "answer": 3,
+    "explain": "Orang-orang duduk menunggu di ruang tunggu klinik. Perawat hanya memanggil nama, bukan memeriksa pasien, dan tidak ada suasana gym atau penulisan resep."
+   },
+   {
+    "q": "[Foto: Seorang insinyur memakai rompi keselamatan menunjuk cetak biru kepada dua rekan di lokasi proyek.] Pilih kalimat yang paling tepat menggambarkan foto.",
+    "options": [
+     "An engineer is showing a blueprint to colleagues.",
+     "Workers are pouring concrete.",
+     "An engineer is operating a crane.",
+     "Colleagues are eating at a construction site."
+    ],
+    "answer": 0,
+    "explain": "Insinyur menunjuk cetak biru kepada rekan-rekannya, jadi menunjukkan blueprint yang benar. Tidak ada pengecoran beton, crane yang dioperasikan, atau makan bersama."
+   },
+   {
+    "q": "[Foto: Kapal kargo besar berlabuh di pelabuhan dengan kontainer bertumpuk di geladak.] Pilih kalimat yang paling tepat menggambarkan foto.",
+    "options": [
+     "A ship is sailing in the open sea.",
+     "A cargo ship is docked at a port.",
+     "Workers are unloading a small boat.",
+     "Containers are being painted."
+    ],
+    "answer": 1,
+    "explain": "Kapal kargo berlabuh diam di pelabuhan dengan kontainer bertumpuk. Kapal tidak berlayar di laut lepas dan tidak ada perahu kecil atau pengecatan kontainer."
+   },
+   {
+    "q": "[Foto: Seorang wanita berlatih presentasi sendirian di ruang rapat sambil memegang remote.] Pilih kalimat yang paling tepat menggambarkan foto.",
+    "options": [
+     "A woman is presenting to a large crowd.",
+     "A woman is turning off a projector.",
+     "A woman is practicing a presentation in a meeting room.",
+     "People are applauding a speaker."
+    ],
+    "answer": 2,
+    "explain": "Wanita berlatih presentasi sendirian memegang remote di ruang rapat. Tidak ada kerumunan besar, ia tidak mematikan proyektor, dan tidak ada tepuk tangan."
+   },
+   {
+    "q": "[Foto: Antrean orang di depan loket bank; satu nasabah sedang dilayani petugas.] Pilih kalimat yang paling tepat menggambarkan foto.",
+    "options": [
+     "A bank is closed for the day.",
+     "Customers are using ATM machines.",
+     "A guard is opening a vault.",
+     "Customers are lining up at a bank counter."
+    ],
+    "answer": 3,
+    "explain": "Nasabah mengantre di depan loket dan satu orang dilayani. Bank tidak tutup, tidak ada mesin ATM yang dipakai, dan brankas tidak dibuka."
+   },
+   {
+    "q": "[Foto: Seorang petani memanen sayuran di ladang hijau pada pagi hari.] Pilih kalimat yang paling tepat menggambarkan foto.",
+    "options": [
+     "A farmer is harvesting vegetables in a field.",
+     "A farmer is driving a tractor on a road.",
+     "Vegetables are being sold at a store.",
+     "A farmer is watering dry soil."
+    ],
+    "answer": 0,
+    "explain": "Petani memanen sayuran di ladang hijau. Ia tidak mengendarai traktor di jalan, sayuran belum dijual di toko, dan tanah tidak kering disiram."
+   },
+   {
+    "q": "[Foto: Dua wanita berjabat tangan di lobi kantor sambil tersenyum; satu membawa map dokumen.] Pilih kalimat yang paling tepat menggambarkan foto.",
+    "options": [
+     "Two women are arguing in a hallway.",
+     "Two women are shaking hands in an office lobby.",
+     "A woman is giving a presentation.",
+     "Two women are waiting for an elevator."
+    ],
+    "answer": 1,
+    "explain": "Dua wanita berjabat tangan sambil tersenyum di lobi, tanda pertemuan bisnis. Mereka tidak bertengkar, tidak presentasi, dan tidak menunggu lift."
+   }
+  ]
+ }
+}
