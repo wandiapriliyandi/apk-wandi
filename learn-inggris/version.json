@@ -1,5 +1,5 @@
 {
-  "version": "1.8.12",
-  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/learn-inggris/LearnInggris-v1.8.12.apk",
-  "notes": "Baru: Tes Simulasi Gabungan TOEFL, satu tes menghasilkan dua skor estimasi sekaligus, ITP (310-677) dan iBT (1-6). Standar dijaga tinggi, penskoran tidak dimurah-murahkan."
+  "version": "1.9.12",
+  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/learn-inggris/LearnEnglish-v1.9.12.apk",
+  "notes": "Baru: Tes Dasar per Bagian berjenjang per level, 150 paket latihan langsung soal (1350 soal) dari kata, frase, kalimat, sampai listening/reading/writing. Nama file unduhan kini Learn English."
 }
