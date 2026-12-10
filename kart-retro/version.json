@@ -1,5 +1,5 @@
 {
-  "version": "0.2.1",
-  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/kart-retro/KartRetroGP-v0.2.1.apk",
-  "notes": "Perbaikan setir: panah kanan/kiri tidak tertukar lagi (sentuh & keyboard). Visual dirombak: render resolusi penuh, tekstur aspal & rumput, garis tepi + marka tengah, bayangan kart, pohon & gunung & awan lebih detail. Tampilan kini memenuhi layar, HUD utuh tidak terpotong."
+  "version": "0.2.2",
+  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/kart-retro/KartRetroGP-v0.2.2.apk",
+  "notes": "Kartu produk sesudah balapan diperbarui atas masukan Wandi: tanpa tulisan LANJUT dan tanpa label iklan — tutup kartu kini tombol X di pojok, tombol BELI tetap di tengah. Isi lain sama dengan 0.2.1 (setir sudah benar, visual resolusi penuh)."
 }
