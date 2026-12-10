@@ -1,5 +1,5 @@
 {
-  "version": "1.17.12",
-  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/learn-inggris/LearnEnglish-v1.17.12.apk",
-  "notes": "Menu baru: Dashboard jadi pintu masuk ke tes, ada Leaderboard dan Profil tersendiri. Tombol back kini mundur selayar."
+  "version": "1.18.12",
+  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/learn-inggris/LearnEnglish-v1.18.12.apk",
+  "notes": "Keluar aplikasi kini back 2x di Dashboard. Menu: Dashboard, Belajar, Materi, Leaderboard, Kata, Profil."
 }
