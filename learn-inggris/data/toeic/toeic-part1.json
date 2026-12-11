@@ -72,7 +72,9 @@
      "A woman is carrying a laptop down a hallway."
     ],
     "answer": 0,
-    "explain": "Foto menunjukkan wanita duduk mengetik di laptop di mejanya, jadi kalimat mengetik yang tepat. Kopi hanya ada di sampingnya, bukan sedang diminum, dan tidak ada telepon atau lorong dalam foto."
+    "explain": "Foto menunjukkan wanita duduk mengetik di laptop di mejanya, jadi kalimat mengetik yang tepat. Kopi hanya ada di sampingnya, bukan sedang diminum, dan tidak ada telepon atau lorong dalam foto.",
+    "image": "toeic/img/part1-001.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Dua pria berdiri di depan papan tulis berisi grafik; satu pria menunjuk grafik sambil berbicara.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -83,7 +85,9 @@
      "Two men are sitting around a table."
     ],
     "answer": 1,
-    "explain": "Satu pria menunjuk grafik dan pria lain mendengarkan, persis seperti kalimat benar. Tidak ada yang menulis atau menghapus papan, dan keduanya berdiri, bukan duduk."
+    "explain": "Satu pria menunjuk grafik dan pria lain mendengarkan, persis seperti kalimat benar. Tidak ada yang menulis atau menghapus papan, dan keduanya berdiri, bukan duduk.",
+    "image": "toeic/img/part1-002.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Sebuah truk pengiriman terparkir di depan gudang; pintu belakang truk terbuka dan kotak-kotak terlihat di dalamnya.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -94,7 +98,9 @@
      "A warehouse is being built next to a road."
     ],
     "answer": 2,
-    "explain": "Truk terparkir diam di depan gudang dengan pintu terbuka, jadi kata parked yang benar. Truk tidak sedang berjalan, tidak ada kapal, dan gudang tidak sedang dibangun."
+    "explain": "Truk terparkir diam di depan gudang dengan pintu terbuka, jadi kata parked yang benar. Truk tidak sedang berjalan, tidak ada kapal, dan gudang tidak sedang dibangun.",
+    "image": "toeic/img/part1-003.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang pelayan membawa nampan berisi dua piring makanan menuju meja pelanggan di restoran.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -105,7 +111,9 @@
      "A waiter is carrying a tray of food to a table."
     ],
     "answer": 3,
-    "explain": "Pelayan sedang membawa nampan makanan ke meja, bukan mencatat pesanan. Pelanggan tidak membaca menu dan dapur tidak terlihat dalam foto."
+    "explain": "Pelayan sedang membawa nampan makanan ke meja, bukan mencatat pesanan. Pelanggan tidak membaca menu dan dapur tidak terlihat dalam foto.",
+    "image": "toeic/img/part1-004.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Beberapa kursi kosong tersusun rapi menghadap panggung kecil di ruang konferensi.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -116,7 +124,9 @@
      "A speaker is standing on the stage."
     ],
     "answer": 0,
-    "explain": "Kursi-kursi kosong tersusun menghadap panggung, belum ada orang sama sekali. Kursi tidak ditumpuk di sudut dan tidak ada pembicara di panggung."
+    "explain": "Kursi-kursi kosong tersusun menghadap panggung, belum ada orang sama sekali. Kursi tidak ditumpuk di sudut dan tidak ada pembicara di panggung.",
+    "image": "toeic/img/part1-005.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang teknisi berhelm memeriksa panel listrik dengan obeng; kabel-kabel terlihat di panel.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -127,7 +137,9 @@
      "An engineer is drawing a diagram."
     ],
     "answer": 1,
-    "explain": "Teknisi memeriksa panel listrik dengan obeng, jadi aktivitasnya memperbaiki panel. Tidak ada tangga, cat dinding, atau gambar diagram dalam foto."
+    "explain": "Teknisi memeriksa panel listrik dengan obeng, jadi aktivitasnya memperbaiki panel. Tidak ada tangga, cat dinding, atau gambar diagram dalam foto.",
+    "image": "toeic/img/part1-006.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Wanita berdiri di bandara sambil menarik koper beroda dan melihat papan jadwal penerbangan.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -138,7 +150,9 @@
      "A woman is waiting for a taxi outside."
     ],
     "answer": 2,
-    "explain": "Wanita menarik koper beroda di dalam bandara sambil melihat papan jadwal. Ia tidak sedang check-in di konter, naik pesawat, atau menunggu taksi di luar."
+    "explain": "Wanita menarik koper beroda di dalam bandara sambil melihat papan jadwal. Ia tidak sedang check-in di konter, naik pesawat, atau menunggu taksi di luar.",
+    "image": "toeic/img/part1-007.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Tiga orang duduk mengelilingi meja rapat; dokumen dan laptop terbuka di depan mereka.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -149,7 +163,9 @@
      "Three people are sitting around a conference table."
     ],
     "answer": 3,
-    "explain": "Tiga orang duduk mengelilingi meja rapat dengan dokumen dan laptop. Tidak ada lift, audiens besar, atau suasana kantin dalam foto."
+    "explain": "Tiga orang duduk mengelilingi meja rapat dengan dokumen dan laptop. Tidak ada lift, audiens besar, atau suasana kantin dalam foto.",
+    "image": "toeic/img/part1-008.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang pria menyiram tanaman di taman kantor dengan selang air.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -160,7 +176,9 @@
      "A man is sweeping a sidewalk."
     ],
     "answer": 0,
-    "explain": "Pria menyiram tanaman memakai selang, jadi watering plants yang tepat. Tidak ada mesin pemotong rumput, penanaman pohon, atau sapu trotoar."
+    "explain": "Pria menyiram tanaman memakai selang, jadi watering plants yang tepat. Tidak ada mesin pemotong rumput, penanaman pohon, atau sapu trotoar.",
+    "image": "toeic/img/part1-009.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Rak-rak supermarket penuh botol dan kaleng; seorang pelanggan mendorong troli di lorong.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -171,7 +189,9 @@
      "A customer is paying at the checkout."
     ],
     "answer": 1,
-    "explain": "Pelanggan mendorong troli di lorong rak yang penuh. Tidak ada kasir memindai barang, rak justru penuh, dan pelanggan belum di kasir."
+    "explain": "Pelanggan mendorong troli di lorong rak yang penuh. Tidak ada kasir memindai barang, rak justru penuh, dan pelanggan belum di kasir.",
+    "image": "toeic/img/part1-010.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang dokter berbicara dengan pasien yang duduk di tempat tidur rumah sakit.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -182,7 +202,9 @@
      "Nurses are pushing a wheelchair."
     ],
     "answer": 2,
-    "explain": "Dokter berbicara dengan pasien yang duduk di tempat tidur, bukan melakukan operasi. Pasien tidak berjalan dan tidak ada kursi roda dalam foto."
+    "explain": "Dokter berbicara dengan pasien yang duduk di tempat tidur, bukan melakukan operasi. Pasien tidak berjalan dan tidak ada kursi roda dalam foto.",
+    "image": "toeic/img/part1-011.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Bangunan kantor kaca bertingkat dengan beberapa jendela menyala pada malam hari.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -193,7 +215,9 @@
      "Lights are on in some windows of an office building."
     ],
     "answer": 3,
-    "explain": "Foto hanya menampilkan gedung kantor kaca pada malam hari dengan sebagian jendela menyala. Tidak ada pekerja masuk, konstruksi, atau mobil hotel."
+    "explain": "Foto hanya menampilkan gedung kantor kaca pada malam hari dengan sebagian jendela menyala. Tidak ada pekerja masuk, konstruksi, atau mobil hotel.",
+    "image": "toeic/img/part1-012.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang wanita memegang payung sambil menyeberang jalan yang basah karena hujan.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -204,7 +228,9 @@
      "Cars are stopped at a traffic light."
     ],
     "answer": 0,
-    "explain": "Wanita memegang payung dan menyeberang jalan basah. Ia tidak menunggu bus, tidak naik sepeda, dan fokus foto bukan mobil di lampu merah."
+    "explain": "Wanita memegang payung dan menyeberang jalan basah. Ia tidak menunggu bus, tidak naik sepeda, dan fokus foto bukan mobil di lampu merah.",
+    "image": "toeic/img/part1-013.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Dua pekerja gudang mengangkat kotak besar bersama-sama ke atas palet.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -215,7 +241,9 @@
      "Boxes are falling off a truck."
     ],
     "answer": 1,
-    "explain": "Dua pekerja mengangkat kotak besar bersama ke palet secara manual. Tidak ada forklift yang dikendarai, penghitungan di rak, atau kotak jatuh dari truk."
+    "explain": "Dua pekerja mengangkat kotak besar bersama ke palet secara manual. Tidak ada forklift yang dikendarai, penghitungan di rak, atau kotak jatuh dari truk.",
+    "image": "toeic/img/part1-014.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang pria berbicara di depan mikrofon pada konferensi pers; kamera-kamera mengarah padanya.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -226,7 +254,9 @@
      "A man is adjusting a camera."
     ],
     "answer": 2,
-    "explain": "Pria berbicara ke mikrofon di konferensi pers dengan kamera mengarah padanya. Ia tidak bernyanyi, wartawan tidak pergi, dan ia tidak mengatur kamera."
+    "explain": "Pria berbicara ke mikrofon di konferensi pers dengan kamera mengarah padanya. Ia tidak bernyanyi, wartawan tidak pergi, dan ia tidak mengatur kamera.",
+    "image": "toeic/img/part1-015.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Meja kerja dengan dua monitor, keyboard, dan kursi kosong; tidak ada orang di foto.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -237,7 +267,9 @@
      "A desk is equipped with two monitors and a keyboard."
     ],
     "answer": 3,
-    "explain": "Foto hanya meja dengan dua monitor, keyboard, dan kursi kosong tanpa orang. Jadi kalimat tentang peralatan meja yang benar, bukan aktivitas orang."
+    "explain": "Foto hanya meja dengan dua monitor, keyboard, dan kursi kosong tanpa orang. Jadi kalimat tentang peralatan meja yang benar, bukan aktivitas orang.",
+    "image": "toeic/img/part1-016.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang kurir menyerahkan paket kepada wanita di depan pintu rumah.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -248,7 +280,9 @@
      "A man is opening a package at home."
     ],
     "answer": 0,
-    "explain": "Kurir menyerahkan paket langsung kepada wanita di depan pintu. Bukan mengirim surat di kantor pos, naik motor, atau membuka paket."
+    "explain": "Kurir menyerahkan paket langsung kepada wanita di depan pintu. Bukan mengirim surat di kantor pos, naik motor, atau membuka paket.",
+    "image": "toeic/img/part1-017.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Pesawat terparkir di gerbang bandara; tangga penumpang terhubung ke pintu pesawat.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -259,7 +293,9 @@
      "A pilot is checking the weather."
     ],
     "answer": 1,
-    "explain": "Pesawat diam terparkir di gerbang dengan tangga terhubung. Pesawat tidak lepas landas, penumpang tidak berjalan di terminal, dan pilot tidak terlihat."
+    "explain": "Pesawat diam terparkir di gerbang dengan tangga terhubung. Pesawat tidak lepas landas, penumpang tidak berjalan di terminal, dan pilot tidak terlihat.",
+    "image": "toeic/img/part1-018.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang guru menulis di papan tulis sementara siswa-siswa duduk memperhatikan.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -270,7 +306,9 @@
      "Students are leaving a classroom."
     ],
     "answer": 2,
-    "explain": "Guru menulis di papan dan siswa memperhatikan dari tempat duduk. Siswa tidak sedang ujian, guru tidak membagikan buku, dan tidak ada yang keluar kelas."
+    "explain": "Guru menulis di papan dan siswa memperhatikan dari tempat duduk. Siswa tidak sedang ujian, guru tidak membagikan buku, dan tidak ada yang keluar kelas.",
+    "image": "toeic/img/part1-019.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Lelaki berjas memeriksa jam tangannya sambil berdiri di peron stasiun kereta.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -281,7 +319,9 @@
      "A man is checking his watch on a train platform."
     ],
     "answer": 3,
-    "explain": "Pria berdiri di peron sambil memeriksa jam tangan, menunggu kereta. Ia belum naik kereta, tidak membeli tiket, dan tidak duduk di dalam kereta."
+    "explain": "Pria berdiri di peron sambil memeriksa jam tangan, menunggu kereta. Ia belum naik kereta, tidak membeli tiket, dan tidak duduk di dalam kereta.",
+    "image": "toeic/img/part1-020.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Tangan seseorang menandatangani dokumen di atas meja dengan pulpen.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -292,7 +332,9 @@
      "A person is sealing an envelope."
     ],
     "answer": 0,
-    "explain": "Tangan menandatangani dokumen dengan pulpen, jadi signing a document yang tepat. Tidak ada mengetik, membaca koran, atau menyegel amplop."
+    "explain": "Tangan menandatangani dokumen dengan pulpen, jadi signing a document yang tepat. Tidak ada mengetik, membaca koran, atau menyegel amplop.",
+    "image": "toeic/img/part1-021.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Beberapa sepeda terparkir berjejer di rak sepeda dekat pintu masuk gedung.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -303,7 +345,9 @@
      "Bicycles are being loaded onto a bus."
     ],
     "answer": 1,
-    "explain": "Sepeda-sepeda terparkir diam di rak dekat pintu gedung. Tidak ada orang mengendarai, memperbaiki, atau memuat sepeda ke bus."
+    "explain": "Sepeda-sepeda terparkir diam di rak dekat pintu gedung. Tidak ada orang mengendarai, memperbaiki, atau memuat sepeda ke bus.",
+    "image": "toeic/img/part1-022.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang wanita memilih sayuran di pasar; keranjang belanja ada di tangannya.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -314,7 +358,9 @@
      "A woman is planting vegetables."
     ],
     "answer": 2,
-    "explain": "Wanita memilih sayuran di pasar sambil membawa keranjang. Ia tidak memasak di rumah, tidak ada penjual menimbang buah, dan ia tidak menanam sayuran."
+    "explain": "Wanita memilih sayuran di pasar sambil membawa keranjang. Ia tidak memasak di rumah, tidak ada penjual menimbang buah, dan ia tidak menanam sayuran.",
+    "image": "toeic/img/part1-023.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Ruang tunggu klinik dengan beberapa orang duduk; seorang perawat memanggil nama dari pintu.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -325,7 +371,9 @@
      "People are waiting in a clinic waiting room."
     ],
     "answer": 3,
-    "explain": "Orang-orang duduk menunggu di ruang tunggu klinik. Perawat hanya memanggil nama, bukan memeriksa pasien, dan tidak ada suasana gym atau penulisan resep."
+    "explain": "Orang-orang duduk menunggu di ruang tunggu klinik. Perawat hanya memanggil nama, bukan memeriksa pasien, dan tidak ada suasana gym atau penulisan resep.",
+    "image": "toeic/img/part1-024.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang insinyur memakai rompi keselamatan menunjuk cetak biru kepada dua rekan di lokasi proyek.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -336,7 +384,9 @@
      "Colleagues are eating at a construction site."
     ],
     "answer": 0,
-    "explain": "Insinyur menunjuk cetak biru kepada rekan-rekannya, jadi menunjukkan blueprint yang benar. Tidak ada pengecoran beton, crane yang dioperasikan, atau makan bersama."
+    "explain": "Insinyur menunjuk cetak biru kepada rekan-rekannya, jadi menunjukkan blueprint yang benar. Tidak ada pengecoran beton, crane yang dioperasikan, atau makan bersama.",
+    "image": "toeic/img/part1-025.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Kapal kargo besar berlabuh di pelabuhan dengan kontainer bertumpuk di geladak.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -347,7 +397,9 @@
      "Containers are being painted."
     ],
     "answer": 1,
-    "explain": "Kapal kargo berlabuh diam di pelabuhan dengan kontainer bertumpuk. Kapal tidak berlayar di laut lepas dan tidak ada perahu kecil atau pengecatan kontainer."
+    "explain": "Kapal kargo berlabuh diam di pelabuhan dengan kontainer bertumpuk. Kapal tidak berlayar di laut lepas dan tidak ada perahu kecil atau pengecatan kontainer.",
+    "image": "toeic/img/part1-026.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang wanita berlatih presentasi sendirian di ruang rapat sambil memegang remote.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -358,7 +410,9 @@
      "People are applauding a speaker."
     ],
     "answer": 2,
-    "explain": "Wanita berlatih presentasi sendirian memegang remote di ruang rapat. Tidak ada kerumunan besar, ia tidak mematikan proyektor, dan tidak ada tepuk tangan."
+    "explain": "Wanita berlatih presentasi sendirian memegang remote di ruang rapat. Tidak ada kerumunan besar, ia tidak mematikan proyektor, dan tidak ada tepuk tangan.",
+    "image": "toeic/img/part1-027.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Antrean orang di depan loket bank; satu nasabah sedang dilayani petugas.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -369,7 +423,9 @@
      "Customers are lining up at a bank counter."
     ],
     "answer": 3,
-    "explain": "Nasabah mengantre di depan loket dan satu orang dilayani. Bank tidak tutup, tidak ada mesin ATM yang dipakai, dan brankas tidak dibuka."
+    "explain": "Nasabah mengantre di depan loket dan satu orang dilayani. Bank tidak tutup, tidak ada mesin ATM yang dipakai, dan brankas tidak dibuka.",
+    "image": "toeic/img/part1-028.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang petani memanen sayuran di ladang hijau pada pagi hari.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -380,7 +436,9 @@
      "A farmer is watering dry soil."
     ],
     "answer": 0,
-    "explain": "Petani memanen sayuran di ladang hijau. Ia tidak mengendarai traktor di jalan, sayuran belum dijual di toko, dan tanah tidak kering disiram."
+    "explain": "Petani memanen sayuran di ladang hijau. Ia tidak mengendarai traktor di jalan, sayuran belum dijual di toko, dan tanah tidak kering disiram.",
+    "image": "toeic/img/part1-029.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Dua wanita berjabat tangan di lobi kantor sambil tersenyum; satu membawa map dokumen.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -391,7 +449,9 @@
      "Two women are waiting for an elevator."
     ],
     "answer": 1,
-    "explain": "Dua wanita berjabat tangan sambil tersenyum di lobi, tanda pertemuan bisnis. Mereka tidak bertengkar, tidak presentasi, dan tidak menunggu lift."
+    "explain": "Dua wanita berjabat tangan sambil tersenyum di lobi, tanda pertemuan bisnis. Mereka tidak bertengkar, tidak presentasi, dan tidak menunggu lift.",
+    "image": "toeic/img/part1-030.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang resepsionis memakai headset sambil berbicara dan menatap layar komputer di meja depan kantor.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -402,7 +462,9 @@
      "A receptionist is leaving the office with a bag."
     ],
     "answer": 0,
-    "explain": "Foto memperlihatkan resepsionis berheadset berbicara sambil menatap layar komputer. Pengecoh salah karena tidak ada tamu yang disambut di pintu, majalah yang ditata, atau tas untuk pergi."
+    "explain": "Foto memperlihatkan resepsionis berheadset berbicara sambil menatap layar komputer. Pengecoh salah karena tidak ada tamu yang disambut di pintu, majalah yang ditata, atau tas untuk pergi.",
+    "image": "toeic/img/part1-031.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang pria berdiri di mesin fotokopi sambil meletakkan dokumen di atas kaca pemindai.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -413,7 +475,9 @@
      "A man is reading a document in an armchair."
     ],
     "answer": 1,
-    "explain": "Foto memperlihatkan pria meletakkan dokumen di atas kaca mesin fotokopi. Pengecoh salah karena ia tidak memperbaiki mesin dengan obeng, mengangkat mesin, atau membaca di kursi santai."
+    "explain": "Foto memperlihatkan pria meletakkan dokumen di atas kaca mesin fotokopi. Pengecoh salah karena ia tidak memperbaiki mesin dengan obeng, mengangkat mesin, atau membaca di kursi santai.",
+    "image": "toeic/img/part1-032.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang wanita memasukkan map ke laci lemari arsip yang terbuka di kantor.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -424,7 +488,9 @@
      "A woman is stacking folders on the floor."
     ],
     "answer": 2,
-    "explain": "Foto memperlihatkan wanita memasukkan map ke laci arsip yang terbuka. Pengecoh salah karena lemari tidak sedang dikunci, map bukan diambil dari rak buku, dan tidak ada tumpukan map di lantai."
+    "explain": "Foto memperlihatkan wanita memasukkan map ke laci arsip yang terbuka. Pengecoh salah karena lemari tidak sedang dikunci, map bukan diambil dari rak buku, dan tidak ada tumpukan map di lantai.",
+    "image": "toeic/img/part1-033.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Ruang rapat kosong dengan layar proyektor menampilkan grafik batang dan meja panjang tanpa orang.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -435,7 +501,9 @@
      "A chart is displayed on a projector screen in an empty meeting room."
     ],
     "answer": 3,
-    "explain": "Foto memperlihatkan layar proyektor menampilkan grafik batang di ruang rapat yang kosong. Pengecoh salah karena tidak ada karyawan yang berdiskusi, presenter yang menunjuk, atau pekerja yang menata kursi."
+    "explain": "Foto memperlihatkan layar proyektor menampilkan grafik batang di ruang rapat yang kosong. Pengecoh salah karena tidak ada karyawan yang berdiskusi, presenter yang menunjuk, atau pekerja yang menata kursi.",
+    "image": "toeic/img/part1-034.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang pria berjalan di lorong kantor sambil membawa tumpukan kertas dengan kedua tangan.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -446,7 +514,9 @@
      "A man is handing papers to a colleague at a desk."
     ],
     "answer": 0,
-    "explain": "Foto memperlihatkan pria berjalan di lorong sambil membawa tumpukan kertas. Pengecoh salah karena tidak ada troli kotak, tangga tempat duduk, atau rekan yang menerima kertas di meja."
+    "explain": "Foto memperlihatkan pria berjalan di lorong sambil membawa tumpukan kertas. Pengecoh salah karena tidak ada troli kotak, tangga tempat duduk, atau rekan yang menerima kertas di meja.",
+    "image": "toeic/img/part1-035.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Dua rekan kerja menatap monitor yang sama; satu orang menunjuk angka pada layar.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -457,7 +527,9 @@
      "Two colleagues are arguing over a printed report."
     ],
     "answer": 1,
-    "explain": "Foto memperlihatkan dua rekan menatap monitor yang sama dan satu orang menunjuk layar. Pengecoh salah karena mereka tidak berjabat tangan, memasang monitor, atau bertengkar soal laporan cetak."
+    "explain": "Foto memperlihatkan dua rekan menatap monitor yang sama dan satu orang menunjuk layar. Pengecoh salah karena mereka tidak berjabat tangan, memasang monitor, atau bertengkar soal laporan cetak.",
+    "image": "toeic/img/part1-036.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang wanita menempelkan catatan tempel kuning pada papan kaca berisi daftar tugas.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -468,7 +540,9 @@
      "A woman is carrying a glass board into a room."
     ],
     "answer": 2,
-    "explain": "Foto memperlihatkan wanita menempelkan catatan kuning pada papan kaca daftar tugas. Pengecoh salah karena ia tidak menghapus tulisan, membaca catatan sambil duduk, atau membawa papan kaca."
+    "explain": "Foto memperlihatkan wanita menempelkan catatan kuning pada papan kaca daftar tugas. Pengecoh salah karena ia tidak menghapus tulisan, membaca catatan sambil duduk, atau membawa papan kaca.",
+    "image": "toeic/img/part1-037.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang pria berlutut di samping kursi kantor sambil mengencangkan roda kursi dengan kunci pas.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -479,7 +553,9 @@
      "A man is tightening the wheel of an office chair."
     ],
     "answer": 3,
-    "explain": "Foto memperlihatkan pria berlutut mengencangkan roda kursi kantor dengan kunci pas. Pengecoh salah karena ia tidak duduk menelepon, memindahkan kursi ke lift, atau membersihkan kursi dengan kain."
+    "explain": "Foto memperlihatkan pria berlutut mengencangkan roda kursi kantor dengan kunci pas. Pengecoh salah karena ia tidak duduk menelepon, memindahkan kursi ke lift, atau membersihkan kursi dengan kain.",
+    "image": "toeic/img/part1-038.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang petugas kebersihan menyedot debu karpet kantor pada malam hari di antara meja-meja kosong.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -490,7 +566,9 @@
      "A cleaner is emptying trash cans in a hallway."
     ],
     "answer": 0,
-    "explain": "Foto memperlihatkan petugas menyedot debu karpet di antara meja kantor yang kosong. Pengecoh salah karena lantai dapur tidak dipel, pekerja kantor tidak terlihat, dan tempat sampah tidak sedang dikosongkan."
+    "explain": "Foto memperlihatkan petugas menyedot debu karpet di antara meja kantor yang kosong. Pengecoh salah karena lantai dapur tidak dipel, pekerja kantor tidak terlihat, dan tempat sampah tidak sedang dikosongkan.",
+    "image": "toeic/img/part1-039.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang wanita menarik tali tirai untuk membuka jendela besar yang menghadap gedung-gedung kota.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -501,7 +579,9 @@
      "A woman is looking at buildings from a balcony."
     ],
     "answer": 1,
-    "explain": "Foto memperlihatkan wanita menarik tali untuk membuka tirai jendela besar kantor. Pengecoh salah karena tirai dibuka bukan ditutup, jendela tidak dicuci, dan ia tidak berada di balkon."
+    "explain": "Foto memperlihatkan wanita menarik tali untuk membuka tirai jendela besar kantor. Pengecoh salah karena tirai dibuka bukan ditutup, jendela tidak dicuci, dan ia tidak berada di balkon.",
+    "image": "toeic/img/part1-040.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Dua rekan berdiri di ruang istirahat sambil memegang mug dan berbincang di dekat mesin kopi.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -512,7 +592,9 @@
      "Two colleagues are carrying mugs to a meeting room."
     ],
     "answer": 2,
-    "explain": "Foto memperlihatkan dua rekan memegang mug dan berbincang dekat mesin kopi. Pengecoh salah karena mereka tidak memperbaiki mesin, mencuci mug, atau membawa mug ke ruang rapat."
+    "explain": "Foto memperlihatkan dua rekan memegang mug dan berbincang dekat mesin kopi. Pengecoh salah karena mereka tidak memperbaiki mesin, mencuci mug, atau membawa mug ke ruang rapat.",
+    "image": "toeic/img/part1-041.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang teknisi berlutut di bawah meja kantor sambil menyambungkan kabel komputer.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -523,7 +605,9 @@
      "A technician is connecting computer cables under a desk."
     ],
     "answer": 3,
-    "explain": "Foto memperlihatkan teknisi menyambungkan kabel komputer di bawah meja. Pengecoh salah karena ia tidak merakit meja, mengganti monitor, atau menguji printer."
+    "explain": "Foto memperlihatkan teknisi menyambungkan kabel komputer di bawah meja. Pengecoh salah karena ia tidak merakit meja, mengganti monitor, atau menguji printer.",
+    "image": "toeic/img/part1-042.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang wanita meletakkan selembar dokumen pada mesin pemindai di samping komputernya.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -534,7 +618,9 @@
      "A woman is sealing documents in an envelope."
     ],
     "answer": 0,
-    "explain": "Foto memperlihatkan wanita meletakkan dokumen pada pemindai di samping komputer. Pengecoh salah karena tidak ada cetak foto studio, penghancur dokumen, atau amplop yang disegel."
+    "explain": "Foto memperlihatkan wanita meletakkan dokumen pada pemindai di samping komputer. Pengecoh salah karena tidak ada cetak foto studio, penghancur dokumen, atau amplop yang disegel.",
+    "image": "toeic/img/part1-043.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang pria berdiri di samping papan flipchart sambil menjelaskan diagram kepada empat rekan yang duduk.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -545,7 +631,9 @@
      "A man is folding a flip chart after a meeting."
     ],
     "answer": 1,
-    "explain": "Foto memperlihatkan pria menjelaskan diagram flipchart kepada rekan yang duduk. Pengecoh salah karena rekan tidak berada di rumah, tidak bertepuk tangan, dan flipchart tidak sedang dilipat."
+    "explain": "Foto memperlihatkan pria menjelaskan diagram flipchart kepada rekan yang duduk. Pengecoh salah karena rekan tidak berada di rumah, tidak bertepuk tangan, dan flipchart tidak sedang dilipat.",
+    "image": "toeic/img/part1-044.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Beberapa meja kantor dengan laptop tertutup dan kursi tersusun rapi; ruangan tampak belum dipakai pagi itu.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -556,7 +644,9 @@
      "Workers are arranging desks for an event."
     ],
     "answer": 2,
-    "explain": "Foto memperlihatkan laptop tertutup berada di meja rapi tanpa orang di ruangan. Pengecoh salah karena karyawan tidak terlihat membuka laptop, mengemas tas, atau menata meja untuk acara."
+    "explain": "Foto memperlihatkan laptop tertutup berada di meja rapi tanpa orang di ruangan. Pengecoh salah karena karyawan tidak terlihat membuka laptop, mengemas tas, atau menata meja untuk acara.",
+    "image": "toeic/img/part1-045.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang wanita menyerahkan map biru kepada rekan pria yang duduk di seberang meja.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -567,7 +657,9 @@
      "A woman is handing a blue folder to a seated colleague."
     ],
     "answer": 3,
-    "explain": "Foto memperlihatkan wanita menyerahkan map biru kepada rekan yang duduk di seberang meja. Pengecoh salah karena map tidak diambil dari rak, tidak ditandatangani, dan tidak dimasukkan ke laci."
+    "explain": "Foto memperlihatkan wanita menyerahkan map biru kepada rekan yang duduk di seberang meja. Pengecoh salah karena map tidak diambil dari rak, tidak ditandatangani, dan tidak dimasukkan ke laci.",
+    "image": "toeic/img/part1-046.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang pria melambaikan tangan ke kamera laptop saat panggilan video dengan tiga wajah di layar.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -578,7 +670,9 @@
      "Three people are sitting beside a man at a desk."
     ],
     "answer": 0,
-    "explain": "Foto memperlihatkan pria melambaikan tangan ke kamera laptop dan tiga wajah tampak di layar. Pengecoh salah karena ia tidak menonton film sendirian, menutup laptop, atau duduk bersama tiga orang secara langsung."
+    "explain": "Foto memperlihatkan pria melambaikan tangan ke kamera laptop dan tiga wajah tampak di layar. Pengecoh salah karena ia tidak menonton film sendirian, menutup laptop, atau duduk bersama tiga orang secara langsung.",
+    "image": "toeic/img/part1-047.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang petugas keamanan memeriksa kartu identitas karyawan di pintu masuk gedung kantor.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -589,7 +683,9 @@
      "A security guard is locking the office entrance."
     ],
     "answer": 1,
-    "explain": "Foto memperlihatkan petugas keamanan memeriksa kartu identitas karyawan di pintu masuk. Pengecoh salah karena ia tidak mengatur mobil, gerbang tidak kosong, dan pintu tidak sedang dikunci."
+    "explain": "Foto memperlihatkan petugas keamanan memeriksa kartu identitas karyawan di pintu masuk. Pengecoh salah karena ia tidak mengatur mobil, gerbang tidak kosong, dan pintu tidak sedang dikunci.",
+    "image": "toeic/img/part1-048.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang wanita menyusun binder berwarna di rak buku kantor menurut urutan labelnya.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -600,7 +696,9 @@
      "A woman is carrying binders up a staircase."
     ],
     "answer": 2,
-    "explain": "Foto memperlihatkan wanita menyusun binder berlabel pada rak buku kantor. Pengecoh salah karena ia tidak meminjam dari perpustakaan, membaca binder, atau membawanya menaiki tangga."
+    "explain": "Foto memperlihatkan wanita menyusun binder berlabel pada rak buku kantor. Pengecoh salah karena ia tidak meminjam dari perpustakaan, membaca binder, atau membawanya menaiki tangga.",
+    "image": "toeic/img/part1-049.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang pria membuka penutup printer kantor dan menarik keluar kertas yang tersangkut.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -611,7 +709,9 @@
      "A man is removing jammed paper from an office printer."
     ],
     "answer": 3,
-    "explain": "Foto memperlihatkan pria membuka printer dan menarik kertas yang tersangkut. Pengecoh salah karena ia tidak memasukkan kertas warna, mengambil hasil cetak dari baki, atau memasang printer di rak."
+    "explain": "Foto memperlihatkan pria membuka printer dan menarik kertas yang tersangkut. Pengecoh salah karena ia tidak memasukkan kertas warna, mengambil hasil cetak dari baki, atau memasang printer di rak.",
+    "image": "toeic/img/part1-050.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Empat karyawan makan siang bersama di meja kantin kantor dengan kotak makanan di depan mereka.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -622,7 +722,9 @@
      "Four employees are clearing dishes from a table."
     ],
     "answer": 0,
-    "explain": "Foto memperlihatkan empat karyawan makan bersama dengan kotak makanan di meja kantin. Pengecoh salah karena mereka tidak memasak di dapur, mengantre membeli makanan, atau membereskan piring."
+    "explain": "Foto memperlihatkan empat karyawan makan bersama dengan kotak makanan di meja kantin. Pengecoh salah karena mereka tidak memasak di dapur, mengantre membeli makanan, atau membereskan piring.",
+    "image": "toeic/img/part1-051.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang wanita memakai headset sambil menulis catatan pada buku kecil di mejanya.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -633,7 +735,9 @@
      "A woman is putting on a headset before leaving."
     ],
     "answer": 1,
-    "explain": "Foto memperlihatkan wanita berheadset menulis catatan pada buku kecil di meja. Pengecoh salah karena ia tidak membaca di ruang tunggu, menyerahkan buku, atau bersiap pergi."
+    "explain": "Foto memperlihatkan wanita berheadset menulis catatan pada buku kecil di meja. Pengecoh salah karena ia tidak membaca di ruang tunggu, menyerahkan buku, atau bersiap pergi.",
+    "image": "toeic/img/part1-052.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang pria membuka kotak kardus berisi alat tulis di atas meja kantor.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -644,7 +748,9 @@
      "A man is throwing empty boxes into a bin."
     ],
     "answer": 2,
-    "explain": "Foto memperlihatkan pria membuka kotak kardus berisi alat tulis di atas meja. Pengecoh salah karena ia tidak mengemas untuk pengiriman, membawa kotak ke gudang, atau membuang kotak kosong."
+    "explain": "Foto memperlihatkan pria membuka kotak kardus berisi alat tulis di atas meja. Pengecoh salah karena ia tidak mengemas untuk pengiriman, membawa kotak ke gudang, atau membuang kotak kosong.",
+    "image": "toeic/img/part1-053.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Pintu lift terbuka di lobi kantor yang kosong dengan lantai marmer mengkilap.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -655,7 +761,9 @@
      "Elevator doors stand open in an empty office lobby."
     ],
     "answer": 3,
-    "explain": "Foto memperlihatkan pintu lift terbuka di lobi kosong berlantai marmer. Pengecoh salah karena tidak ada karyawan keluar lift, petugas menahan pintu, atau orang mengantre."
+    "explain": "Foto memperlihatkan pintu lift terbuka di lobi kosong berlantai marmer. Pengecoh salah karena tidak ada karyawan keluar lift, petugas menahan pintu, atau orang mengantre.",
+    "image": "toeic/img/part1-054.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang wanita menunjuk kalender dinding besar sambil memegang spidol untuk menandai jadwal tim.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -666,7 +774,9 @@
      "A woman is erasing marks from a wall calendar."
     ],
     "answer": 0,
-    "explain": "Foto memperlihatkan wanita memegang spidol dan menunjuk kalender dinding besar. Pengecoh salah karena kalender tidak sedang digantung, ia tidak melihat ponsel, dan tanda tidak dihapus."
+    "explain": "Foto memperlihatkan wanita memegang spidol dan menunjuk kalender dinding besar. Pengecoh salah karena kalender tidak sedang digantung, ia tidak melihat ponsel, dan tanda tidak dihapus.",
+    "image": "toeic/img/part1-055.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang pria menyiram tanaman kecil dalam pot di sudut meja kerjanya dengan gelas air.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -677,7 +787,9 @@
      "A man is moving a potted plant to another desk."
     ],
     "answer": 1,
-    "explain": "Foto memperlihatkan pria menyiram tanaman pot kecil di meja dengan gelas air. Pengecoh salah karena ia tidak mengganti pot, memangkas daun, atau memindahkan tanaman."
+    "explain": "Foto memperlihatkan pria menyiram tanaman pot kecil di meja dengan gelas air. Pengecoh salah karena ia tidak mengganti pot, memangkas daun, atau memindahkan tanaman.",
+    "image": "toeic/img/part1-056.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Dua orang meneliti kontrak di meja; satu orang menunjuk pasal sementara yang lain memegang pulpen.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -688,7 +800,9 @@
      "Two people are filing a contract in a cabinet."
     ],
     "answer": 2,
-    "explain": "Foto memperlihatkan dua orang meneliti kontrak dan satu orang menunjuk pasalnya. Pengecoh salah karena mereka tidak menandatangani di rumah, merobek kontrak, atau mengarsipkannya."
+    "explain": "Foto memperlihatkan dua orang meneliti kontrak dan satu orang menunjuk pasalnya. Pengecoh salah karena mereka tidak menandatangani di rumah, merobek kontrak, atau mengarsipkannya.",
+    "image": "toeic/img/part1-057.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang wanita membawa nampan berisi tiga cangkir kopi masuk ke ruang rapat.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -699,7 +813,9 @@
      "A woman is carrying a tray of coffee cups into a meeting room."
     ],
     "answer": 3,
-    "explain": "Foto memperlihatkan wanita membawa nampan tiga cangkir kopi masuk ruang rapat. Pengecoh salah karena cangkir bukan kosong yang dikumpulkan, kopi tidak dituang di dapur, dan ia tidak minum sendirian."
+    "explain": "Foto memperlihatkan wanita membawa nampan tiga cangkir kopi masuk ruang rapat. Pengecoh salah karena cangkir bukan kosong yang dikumpulkan, kopi tidak dituang di dapur, dan ia tidak minum sendirian.",
+    "image": "toeic/img/part1-058.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang pria memutar kunci untuk mengunci lemari arsip logam di samping mejanya.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -710,7 +826,9 @@
      "A man is moving a filing cabinet across a room."
     ],
     "answer": 0,
-    "explain": "Foto memperlihatkan pria memutar kunci lemari arsip logam di samping meja. Pengecoh salah karena ia tidak membuka brankas, mencari isi laci, atau memindahkan lemari."
+    "explain": "Foto memperlihatkan pria memutar kunci lemari arsip logam di samping meja. Pengecoh salah karena ia tidak membuka brankas, mencari isi laci, atau memindahkan lemari.",
+    "image": "toeic/img/part1-059.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Beberapa karyawan membawa tas dan mantel menuju pintu keluar kantor di bawah jam dinding yang menunjukkan sore hari.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -721,7 +839,9 @@
      "Employees are gathering under a clock for a meeting."
     ],
     "answer": 1,
-    "explain": "Foto memperlihatkan karyawan membawa tas dan mantel menuju pintu keluar pada sore hari. Pengecoh salah karena mereka bukan baru tiba pagi hari, tidak menggantung mantel, dan tidak berkumpul untuk rapat."
+    "explain": "Foto memperlihatkan karyawan membawa tas dan mantel menuju pintu keluar pada sore hari. Pengecoh salah karena mereka bukan baru tiba pagi hari, tidak menggantung mantel, dan tidak berkumpul untuk rapat.",
+    "image": "toeic/img/part1-060.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang pramuniaga melipat sweter dan menyusunnya di meja pajangan toko pakaian.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -732,7 +852,9 @@
      "Sweaters are being packed into shopping bags."
     ],
     "answer": 2,
-    "explain": "Foto memperlihatkan pramuniaga melipat sweter di meja pajangan toko pakaian. Pengecoh salah karena tidak ada pelanggan mencoba sweter, sweter tidak digantung, dan tidak dikemas ke tas belanja."
+    "explain": "Foto memperlihatkan pramuniaga melipat sweter di meja pajangan toko pakaian. Pengecoh salah karena tidak ada pelanggan mencoba sweter, sweter tidak digantung, dan tidak dikemas ke tas belanja.",
+    "image": "toeic/img/part1-061.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang kasir menyerahkan uang kembalian kepada pelanggan di konter toko kelontong.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -743,7 +865,9 @@
      "A cashier is handing change to a customer at a counter."
     ],
     "answer": 3,
-    "explain": "Foto memperlihatkan kasir menyerahkan uang kembalian kepada pelanggan di konter. Pengecoh salah karena pelanggan tidak membayar dengan kartu, toko tidak sedang ditutup, dan belanjaan tidak dikemas."
+    "explain": "Foto memperlihatkan kasir menyerahkan uang kembalian kepada pelanggan di konter. Pengecoh salah karena pelanggan tidak membayar dengan kartu, toko tidak sedang ditutup, dan belanjaan tidak dikemas.",
+    "image": "toeic/img/part1-062.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang pembuat roti menyusun roti yang baru dipanggang pada rak kayu di toko roti.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -754,7 +878,9 @@
      "A baker is slicing a loaf for a customer."
     ],
     "answer": 0,
-    "explain": "Foto memperlihatkan pembuat roti menyusun roti baru pada rak kayu. Pengecoh salah karena adonan tidak sedang diuleni, pelanggan tidak terlihat memilih, dan roti tidak diiris."
+    "explain": "Foto memperlihatkan pembuat roti menyusun roti baru pada rak kayu. Pengecoh salah karena adonan tidak sedang diuleni, pelanggan tidak terlihat memilih, dan roti tidak diiris.",
+    "image": "toeic/img/part1-063.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang barista menuangkan susu berbusa ke cangkir kopi untuk membentuk pola di permukaan.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -765,7 +891,9 @@
      "A barista is washing cups beside an espresso machine."
     ],
     "answer": 1,
-    "explain": "Foto memperlihatkan barista menuangkan susu berbusa ke kopi membentuk pola. Pengecoh salah karena biji kopi tidak digiling, pelanggan tidak mengaduk, dan cangkir tidak dicuci."
+    "explain": "Foto memperlihatkan barista menuangkan susu berbusa ke kopi membentuk pola. Pengecoh salah karena biji kopi tidak digiling, pelanggan tidak mengaduk, dan cangkir tidak dicuci.",
+    "image": "toeic/img/part1-064.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang penjahit mengukur bahu pelanggan pria yang mengenakan jas setengah jadi.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -776,7 +904,9 @@
      "A tailor is ironing a finished suit."
     ],
     "answer": 2,
-    "explain": "Foto memperlihatkan penjahit mengukur bahu pelanggan yang memakai jas setengah jadi. Pengecoh salah karena jas tidak dijahit dengan mesin, kain tidak dipilih, dan jas tidak disetrika."
+    "explain": "Foto memperlihatkan penjahit mengukur bahu pelanggan yang memakai jas setengah jadi. Pengecoh salah karena jas tidak dijahit dengan mesin, kain tidak dipilih, dan jas tidak disetrika.",
+    "image": "toeic/img/part1-065.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang montir mencondongkan badan ke ruang mesin mobil dengan kap terbuka sambil memegang senter.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -787,7 +917,9 @@
      "A mechanic holding a flashlight is inspecting a car engine."
     ],
     "answer": 3,
-    "explain": "Foto memperlihatkan montir memegang senter dan memeriksa mesin mobil berkap terbuka. Pengecoh salah karena ban tidak diganti, pengemudi tidak membuka kap, dan mesin tidak dicuci."
+    "explain": "Foto memperlihatkan montir memegang senter dan memeriksa mesin mobil berkap terbuka. Pengecoh salah karena ban tidak diganti, pengemudi tidak membuka kap, dan mesin tidak dicuci.",
+    "image": "toeic/img/part1-066.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang penata rambut memotong rambut pelanggan wanita yang duduk menghadap cermin salon.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -798,7 +930,9 @@
      "A hairdresser is sweeping hair from a salon floor."
     ],
     "answer": 0,
-    "explain": "Foto memperlihatkan penata rambut memotong rambut pelanggan yang duduk menghadap cermin. Pengecoh salah karena rambut tidak dicuci, pelanggan tidak mengeringkan sendiri, dan lantai tidak disapu."
+    "explain": "Foto memperlihatkan penata rambut memotong rambut pelanggan yang duduk menghadap cermin. Pengecoh salah karena rambut tidak dicuci, pelanggan tidak mengeringkan sendiri, dan lantai tidak disapu.",
+    "image": "toeic/img/part1-067.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang penjual bunga merangkai mawar dan daun hijau di dalam vas kaca di toko bunga.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -809,7 +943,9 @@
      "A florist is watering plants outside a shop."
     ],
     "answer": 1,
-    "explain": "Foto memperlihatkan penjual bunga merangkai mawar dan daun hijau dalam vas kaca. Pengecoh salah karena buket tidak dibungkus kertas, pelanggan tidak mencium bunga, dan tanaman tidak disiram."
+    "explain": "Foto memperlihatkan penjual bunga merangkai mawar dan daun hijau dalam vas kaca. Pengecoh salah karena buket tidak dibungkus kertas, pelanggan tidak mencium bunga, dan tanaman tidak disiram.",
+    "image": "toeic/img/part1-068.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang koki melempar sayuran dalam wajan di atas kompor menyala di dapur restoran.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -820,7 +956,9 @@
      "A chef is washing a pan in a restaurant sink."
     ],
     "answer": 2,
-    "explain": "Foto memperlihatkan koki melempar sayuran dalam wajan di atas kompor menyala. Pengecoh salah karena sayuran tidak dipotong, tidak disajikan ke tamu, dan wajan tidak dicuci."
+    "explain": "Foto memperlihatkan koki melempar sayuran dalam wajan di atas kompor menyala. Pengecoh salah karena sayuran tidak dipotong, tidak disajikan ke tamu, dan wajan tidak dicuci.",
+    "image": "toeic/img/part1-069.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang kurir memindai label paket di depan pintu rumah dengan mobil pengiriman terparkir di belakangnya.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -831,7 +969,9 @@
      "A courier is scanning a package label outside a house."
     ],
     "answer": 3,
-    "explain": "Foto memperlihatkan kurir memindai label paket di depan rumah dan mobil pengiriman terparkir di belakang. Pengecoh salah karena paket tidak dimuat ke mobil, warga tidak menandatangani, dan kurir tidak pergi."
+    "explain": "Foto memperlihatkan kurir memindai label paket di depan rumah dan mobil pengiriman terparkir di belakang. Pengecoh salah karena paket tidak dimuat ke mobil, warga tidak menandatangani, dan kurir tidak pergi.",
+    "image": "toeic/img/part1-070.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang agen properti menunjukkan dapur apartemen kepada pasangan yang melihat sekeliling ruangan.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -842,7 +982,9 @@
      "Workers are renovating an apartment kitchen."
     ],
     "answer": 0,
-    "explain": "Foto memperlihatkan agen properti menunjukkan dapur apartemen kepada pasangan. Pengecoh salah karena pasangan tidak memasak, kontrak tidak ditandatangani, dan dapur tidak direnovasi."
+    "explain": "Foto memperlihatkan agen properti menunjukkan dapur apartemen kepada pasangan. Pengecoh salah karena pasangan tidak memasak, kontrak tidak ditandatangani, dan dapur tidak direnovasi.",
+    "image": "toeic/img/part1-071.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang penjual mendemonstrasikan ponsel baru kepada pelanggan di konter toko elektronik.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -853,7 +995,9 @@
      "A customer is paying for a phone at a register."
     ],
     "answer": 1,
-    "explain": "Foto memperlihatkan penjual mendemonstrasikan ponsel baru kepada pelanggan di konter. Pengecoh salah karena ponsel tidak diperbaiki, tidak ditata di etalase, dan belum dibayar di kasir."
+    "explain": "Foto memperlihatkan penjual mendemonstrasikan ponsel baru kepada pelanggan di konter. Pengecoh salah karena ponsel tidak diperbaiki, tidak ditata di etalase, dan belum dibayar di kasir.",
+    "image": "toeic/img/part1-072.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang pekerja pabrik memeriksa botol-botol yang bergerak di ban berjalan.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -864,7 +1008,9 @@
      "A worker is repairing a stopped conveyor belt."
     ],
     "answer": 2,
-    "explain": "Foto memperlihatkan pekerja memeriksa botol yang bergerak di ban berjalan. Pengecoh salah karena botol tidak dikemas ke peti, pekerja terlihat jelas, dan ban berjalan tidak diperbaiki."
+    "explain": "Foto memperlihatkan pekerja memeriksa botol yang bergerak di ban berjalan. Pengecoh salah karena botol tidak dikemas ke peti, pekerja terlihat jelas, dan ban berjalan tidak diperbaiki.",
+    "image": "toeic/img/part1-073.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Sebuah forklift mengangkat palet berisi kotak di lorong gudang yang tinggi raknya.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -875,7 +1021,9 @@
      "A forklift is lifting a pallet of boxes in a warehouse aisle."
     ],
     "answer": 3,
-    "explain": "Foto memperlihatkan forklift mengangkat palet kotak di lorong gudang. Pengecoh salah karena pekerja tidak mendorong palet, forklift tidak terparkir, dan kotak tidak ditumpuk di pintu."
+    "explain": "Foto memperlihatkan forklift mengangkat palet kotak di lorong gudang. Pengecoh salah karena pekerja tidak mendorong palet, forklift tidak terparkir, dan kotak tidak ditumpuk di pintu.",
+    "image": "toeic/img/part1-074.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang pedagang menimbang jeruk dengan timbangan gantung untuk pelanggan di pasar.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -886,7 +1034,9 @@
      "A customer is paying a vendor for oranges."
     ],
     "answer": 0,
-    "explain": "Foto memperlihatkan pedagang menimbang jeruk dengan timbangan gantung untuk pelanggan. Pengecoh salah karena pelanggan tidak memasukkan jeruk ke keranjang, jeruk tidak ditata, dan pembayaran belum terjadi."
+    "explain": "Foto memperlihatkan pedagang menimbang jeruk dengan timbangan gantung untuk pelanggan. Pengecoh salah karena pelanggan tidak memasukkan jeruk ke keranjang, jeruk tidak ditata, dan pembayaran belum terjadi.",
+    "image": "toeic/img/part1-075.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Petugas resepsionis hotel menyerahkan kartu kunci kepada tamu yang berdiri di meja depan.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -897,7 +1047,9 @@
      "A porter is carrying luggage through a hotel lobby."
     ],
     "answer": 1,
-    "explain": "Foto memperlihatkan resepsionis hotel menyerahkan kartu kunci kepada tamu di meja depan. Pengecoh salah karena tamu tidak mengembalikan kunci, resepsionis tidak menelepon, dan porter tidak terlihat."
+    "explain": "Foto memperlihatkan resepsionis hotel menyerahkan kartu kunci kepada tamu di meja depan. Pengecoh salah karena tamu tidak mengembalikan kunci, resepsionis tidak menelepon, dan porter tidak terlihat.",
+    "image": "toeic/img/part1-076.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang pemandu wisata memegang bendera kecil sambil berbicara kepada rombongan di jalan kota tua.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -908,7 +1060,9 @@
      "Tourists are photographing buildings in an old town."
     ],
     "answer": 2,
-    "explain": "Foto memperlihatkan pemandu memegang bendera kecil dan berbicara kepada rombongan di kota tua. Pengecoh salah karena mereka tidak di museum atau bus, dan wisatawan tidak sedang memotret gedung."
+    "explain": "Foto memperlihatkan pemandu memegang bendera kecil dan berbicara kepada rombongan di kota tua. Pengecoh salah karena mereka tidak di museum atau bus, dan wisatawan tidak sedang memotret gedung.",
+    "image": "toeic/img/part1-077.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang fotografer memotret sepatu produk di studio dengan lampu payung di kedua sisi.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -919,7 +1073,9 @@
      "A photographer is taking pictures of a shoe in a studio."
     ],
     "answer": 3,
-    "explain": "Foto memperlihatkan fotografer memotret sepatu produk dengan lampu studio di kedua sisi. Pengecoh salah karena tidak ada model memakai sepatu, kamera sedang dipakai, dan sepatu bukan pajangan toko."
+    "explain": "Foto memperlihatkan fotografer memotret sepatu produk dengan lampu studio di kedua sisi. Pengecoh salah karena tidak ada model memakai sepatu, kamera sedang dipakai, dan sepatu bukan pajangan toko.",
+    "image": "toeic/img/part1-078.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang tukang kayu mengukur papan dengan meteran di meja kerja bengkelnya.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -930,7 +1086,9 @@
      "A carpenter is carrying planks into a workshop."
     ],
     "answer": 0,
-    "explain": "Foto memperlihatkan tukang kayu mengukur papan dengan meteran di meja kerja. Pengecoh salah karena papan tidak digergaji, kursi tidak dicat, dan papan tidak dibawa masuk."
+    "explain": "Foto memperlihatkan tukang kayu mengukur papan dengan meteran di meja kerja. Pengecoh salah karena papan tidak digergaji, kursi tidak dicat, dan papan tidak dibawa masuk.",
+    "image": "toeic/img/part1-079.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang teknisi listrik berdiri di tangga sambil memasang lampu langit-langit.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -941,7 +1099,9 @@
      "An electrician is testing wires on the floor."
     ],
     "answer": 1,
-    "explain": "Foto memperlihatkan teknisi listrik di tangga memasang lampu langit-langit. Pengecoh salah karena stopkontak tidak diganti, langit-langit tidak dicat, dan kabel tidak diuji di lantai."
+    "explain": "Foto memperlihatkan teknisi listrik di tangga memasang lampu langit-langit. Pengecoh salah karena stopkontak tidak diganti, langit-langit tidak dicat, dan kabel tidak diuji di lantai.",
+    "image": "toeic/img/part1-080.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang tukang ledeng berlutut di bawah wastafel sambil mengencangkan pipa dengan kunci inggris.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -952,7 +1112,9 @@
      "A plumber is carrying pipes into a bathroom."
     ],
     "answer": 2,
-    "explain": "Foto memperlihatkan tukang ledeng mengencangkan pipa di bawah wastafel dengan kunci inggris. Pengecoh salah karena keran baru tidak dipasang, pemilik rumah tidak membersihkan, dan pipa tidak dibawa masuk."
+    "explain": "Foto memperlihatkan tukang ledeng mengencangkan pipa di bawah wastafel dengan kunci inggris. Pengecoh salah karena keran baru tidak dipasang, pemilik rumah tidak membersihkan, dan pipa tidak dibawa masuk.",
+    "image": "toeic/img/part1-081.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang pelukis dinding menggunakan rol panjang untuk mengecat bagian luar toko.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -963,7 +1125,9 @@
      "A painter is using a long roller to paint a storefront wall."
     ],
     "answer": 3,
-    "explain": "Foto memperlihatkan pelukis memakai rol panjang mengecat dinding luar toko. Pengecoh salah karena papan nama tidak dicat, jendela tidak dicuci, dan cat tidak sedang dicampur."
+    "explain": "Foto memperlihatkan pelukis memakai rol panjang mengecat dinding luar toko. Pengecoh salah karena papan nama tidak dicat, jendela tidak dicuci, dan cat tidak sedang dicampur.",
+    "image": "toeic/img/part1-082.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang penjual perhiasan memeriksa cincin dengan kaca pembesar di belakang etalase kaca.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -974,7 +1138,9 @@
      "A jeweler is polishing a necklace with a cloth."
     ],
     "answer": 0,
-    "explain": "Foto memperlihatkan penjual perhiasan memeriksa cincin dengan kaca pembesar. Pengecoh salah karena pelanggan tidak mencoba cincin, cincin tidak ditata, dan kalung tidak dipoles."
+    "explain": "Foto memperlihatkan penjual perhiasan memeriksa cincin dengan kaca pembesar. Pengecoh salah karena pelanggan tidak mencoba cincin, cincin tidak ditata, dan kalung tidak dipoles.",
+    "image": "toeic/img/part1-083.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang apoteker menyerahkan kantong obat kepada pelanggan di konter apotek.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -985,7 +1151,9 @@
      "A pharmacist is stocking shelves with bottles."
     ],
     "answer": 1,
-    "explain": "Foto memperlihatkan apoteker menyerahkan kantong obat kepada pelanggan di konter. Pengecoh salah karena pil tidak dihitung, pelanggan tidak membaca label rak, dan rak tidak diisi."
+    "explain": "Foto memperlihatkan apoteker menyerahkan kantong obat kepada pelanggan di konter. Pengecoh salah karena pil tidak dihitung, pelanggan tidak membaca label rak, dan rak tidak diisi.",
+    "image": "toeic/img/part1-084.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang pustakawan memindai kode batang buku di meja layanan perpustakaan.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -996,7 +1164,9 @@
      "A reader is borrowing a book from a friend."
     ],
     "answer": 2,
-    "explain": "Foto memperlihatkan pustakawan memindai kode batang buku di meja layanan. Pengecoh salah karena buku tidak dikembalikan ke kotak, tidak disusun di rak, dan tidak dipinjam dari teman."
+    "explain": "Foto memperlihatkan pustakawan memindai kode batang buku di meja layanan. Pengecoh salah karena buku tidak dikembalikan ke kotak, tidak disusun di rak, dan tidak dipinjam dari teman.",
+    "image": "toeic/img/part1-085.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang akuntan menggunakan kalkulator sambil memeriksa tumpukan kuitansi di mejanya.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1007,7 +1177,9 @@
      "An accountant is using a calculator while checking receipts."
     ],
     "answer": 3,
-    "explain": "Foto memperlihatkan akuntan memakai kalkulator sambil memeriksa tumpukan kuitansi. Pengecoh salah karena kuitansi tidak diarsipkan, klien tidak menyerahkan kuitansi, dan laporan tidak dicetak."
+    "explain": "Foto memperlihatkan akuntan memakai kalkulator sambil memeriksa tumpukan kuitansi. Pengecoh salah karena kuitansi tidak diarsipkan, klien tidak menyerahkan kuitansi, dan laporan tidak dicetak.",
+    "image": "toeic/img/part1-086.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang arsitek menunjuk maket gedung kepada klien yang duduk di seberang meja.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1018,7 +1190,9 @@
      "Workers are constructing a building from a model."
     ],
     "answer": 0,
-    "explain": "Foto memperlihatkan arsitek menunjuk maket gedung kepada klien di seberang meja. Pengecoh salah karena maket tidak dibuat sendirian, klien tidak memotret, dan gedung asli tidak dibangun."
+    "explain": "Foto memperlihatkan arsitek menunjuk maket gedung kepada klien di seberang meja. Pengecoh salah karena maket tidak dibuat sendirian, klien tidak memotret, dan gedung asli tidak dibangun.",
+    "image": "toeic/img/part1-087.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Sebuah crane konstruksi mengangkat balok baja di atas lokasi pembangunan gedung.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1029,7 +1203,9 @@
      "Steel beams are stacked near a construction fence."
     ],
     "answer": 1,
-    "explain": "Foto memperlihatkan crane mengangkat balok baja di atas lokasi pembangunan. Pengecoh salah karena pekerja tidak mengarahkan dari tanah, crane tidak terparkir, dan balok tidak ditumpuk di pagar."
+    "explain": "Foto memperlihatkan crane mengangkat balok baja di atas lokasi pembangunan. Pengecoh salah karena pekerja tidak mengarahkan dari tanah, crane tidak terparkir, dan balok tidak ditumpuk di pagar.",
+    "image": "toeic/img/part1-088.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Para pekerja memindahkan peti ikan dari perahu ke dermaga pasar ikan pada pagi hari.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1040,7 +1216,9 @@
      "Workers are cleaning an empty fishing boat."
     ],
     "answer": 2,
-    "explain": "Foto memperlihatkan pekerja memindahkan peti ikan dari perahu ke dermaga. Pengecoh salah karena jaring tidak ditebar, pelanggan tidak membeli ikan, dan perahu tidak dibersihkan."
+    "explain": "Foto memperlihatkan pekerja memindahkan peti ikan dari perahu ke dermaga. Pengecoh salah karena jaring tidak ditebar, pelanggan tidak membeli ikan, dan perahu tidak dibersihkan.",
+    "image": "toeic/img/part1-089.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang pedagang kaki lima memanggang sate di atas panggangan berasap di gerobaknya.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1051,7 +1229,9 @@
      "A street vendor is grilling skewers over a smoky grill."
     ],
     "answer": 3,
-    "explain": "Foto memperlihatkan pedagang memanggang sate di atas panggangan berasap. Pengecoh salah karena makanan tidak disajikan ke pelanggan duduk, pesanan tidak dicatat, dan panggangan tidak dibersihkan."
+    "explain": "Foto memperlihatkan pedagang memanggang sate di atas panggangan berasap. Pengecoh salah karena makanan tidak disajikan ke pelanggan duduk, pesanan tidak dicatat, dan panggangan tidak dibersihkan.",
+    "image": "toeic/img/part1-090.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang pria menggoreng telur dalam wajan di dapur rumah sambil memegang spatula.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1062,7 +1242,9 @@
      "A man is washing a frying pan in a sink."
     ],
     "answer": 0,
-    "explain": "Foto memperlihatkan pria memegang spatula dan menggoreng telur dalam wajan. Pengecoh salah karena telur tidak dipecahkan ke mangkuk, tidak disajikan di meja, dan wajan tidak dicuci."
+    "explain": "Foto memperlihatkan pria memegang spatula dan menggoreng telur dalam wajan. Pengecoh salah karena telur tidak dipecahkan ke mangkuk, tidak disajikan di meja, dan wajan tidak dicuci.",
+    "image": "toeic/img/part1-091.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang wanita melipat pakaian dari keranjang cucian di sofa ruang keluarga.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1073,7 +1255,9 @@
      "A woman is ironing clothes beside a sofa."
     ],
     "answer": 1,
-    "explain": "Foto memperlihatkan wanita melipat pakaian dari keranjang di sofa ruang keluarga. Pengecoh salah karena pakaian tidak dijemur, tidak dimasukkan ke mesin cuci, dan tidak disetrika."
+    "explain": "Foto memperlihatkan wanita melipat pakaian dari keranjang di sofa ruang keluarga. Pengecoh salah karena pakaian tidak dijemur, tidak dimasukkan ke mesin cuci, dan tidak disetrika.",
+    "image": "toeic/img/part1-092.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang pria duduk di bangku taman sambil mengikat tali sepatu larinya.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1084,7 +1268,9 @@
      "A man is resting after a run on a bench."
     ],
     "answer": 2,
-    "explain": "Foto memperlihatkan pria duduk di bangku taman mengikat tali sepatu lari. Pengecoh salah karena ia tidak meregangkan badan, tidak di rumah, dan aktivitasnya mengikat tali bukan beristirahat."
+    "explain": "Foto memperlihatkan pria duduk di bangku taman mengikat tali sepatu lari. Pengecoh salah karena ia tidak meregangkan badan, tidak di rumah, dan aktivitasnya mengikat tali bukan beristirahat.",
+    "image": "toeic/img/part1-093.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang pria berjalan di taman sambil memegang tali kekang anjing cokelatnya.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1095,7 +1281,9 @@
      "A man is walking a brown dog on a leash in a park."
     ],
     "answer": 3,
-    "explain": "Foto memperlihatkan pria berjalan memegang tali kekang anjing cokelat di taman. Pengecoh salah karena anjing tidak diberi makan, tidak berlari bebas, dan tidak dilatih melompat."
+    "explain": "Foto memperlihatkan pria berjalan memegang tali kekang anjing cokelat di taman. Pengecoh salah karena anjing tidak diberi makan, tidak berlari bebas, dan tidak dilatih melompat.",
+    "image": "toeic/img/part1-094.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang wanita berkacamata hitam membaca buku di bangku taman yang teduh.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1106,7 +1294,9 @@
      "A woman is choosing a book at an outdoor stall."
     ],
     "answer": 0,
-    "explain": "Foto memperlihatkan wanita berkacamata hitam membaca buku di bangku taman. Pengecoh salah karena ia tidak menulis catatan, berbincang dengan teman, atau memilih buku di lapak."
+    "explain": "Foto memperlihatkan wanita berkacamata hitam membaca buku di bangku taman. Pengecoh salah karena ia tidak menulis catatan, berbincang dengan teman, atau memilih buku di lapak.",
+    "image": "toeic/img/part1-095.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Sebuah keluarga duduk di atas tikar piknik di bawah pohon dengan roti lapis dan buah.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1117,7 +1307,9 @@
      "A family is packing food into a picnic basket."
     ],
     "answer": 1,
-    "explain": "Foto memperlihatkan keluarga duduk di tikar piknik bawah pohon dengan makanan. Pengecoh salah karena tenda tidak didirikan, anak tidak bermain bola, dan makanan tidak dikemas."
+    "explain": "Foto memperlihatkan keluarga duduk di tikar piknik bawah pohon dengan makanan. Pengecoh salah karena tenda tidak didirikan, anak tidak bermain bola, dan makanan tidak dikemas.",
+    "image": "toeic/img/part1-096.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang pria memperbaiki ban sepeda yang dilepas di garasi rumahnya.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1128,7 +1320,9 @@
      "A man is washing a bicycle beside a garage."
     ],
     "answer": 2,
-    "explain": "Foto memperlihatkan pria memperbaiki ban sepeda yang dilepas di garasi. Pengecoh salah karena ban tidak dipompa di luar, sepeda tidak digantung, dan sepeda tidak dicuci."
+    "explain": "Foto memperlihatkan pria memperbaiki ban sepeda yang dilepas di garasi. Pengecoh salah karena ban tidak dipompa di luar, sepeda tidak digantung, dan sepeda tidak dicuci.",
+    "image": "toeic/img/part1-097.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang wanita menggantung kemeja basah pada rak jemuran di balkon apartemen.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1139,7 +1333,9 @@
      "A woman is hanging wet shirts on a drying rack."
     ],
     "answer": 3,
-    "explain": "Foto memperlihatkan wanita menggantung kemeja basah pada rak jemuran balkon. Pengecoh salah karena kemeja tidak dilipat, tidak dicuci di wastafel, dan tidak tertiup dari pagar."
+    "explain": "Foto memperlihatkan wanita menggantung kemeja basah pada rak jemuran balkon. Pengecoh salah karena kemeja tidak dilipat, tidak dicuci di wastafel, dan tidak tertiup dari pagar.",
+    "image": "toeic/img/part1-098.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang pria menyikat gigi di depan cermin kamar mandi.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1150,7 +1346,9 @@
      "A man is combing his hair before leaving."
     ],
     "answer": 0,
-    "explain": "Foto memperlihatkan pria menyikat gigi di depan cermin kamar mandi. Pengecoh salah karena ia tidak bercukur, mencuci muka, atau menyisir rambut."
+    "explain": "Foto memperlihatkan pria menyikat gigi di depan cermin kamar mandi. Pengecoh salah karena ia tidak bercukur, mencuci muka, atau menyisir rambut.",
+    "image": "toeic/img/part1-099.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang wanita menyiram bunga dalam pot di balkon dengan kaleng penyiram kecil.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1161,7 +1359,9 @@
      "A woman is picking flowers from balcony pots."
     ],
     "answer": 1,
-    "explain": "Foto memperlihatkan wanita menyiram bunga pot di balkon dengan kaleng kecil. Pengecoh salah karena bunga tidak dirangkai di vas, ditanam di tanah, atau dipetik."
+    "explain": "Foto memperlihatkan wanita menyiram bunga pot di balkon dengan kaleng kecil. Pengecoh salah karena bunga tidak dirangkai di vas, ditanam di tanah, atau dipetik.",
+    "image": "toeic/img/part1-100.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang pria tua duduk di alun-alun sambil memberi remah roti kepada merpati.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1172,7 +1372,9 @@
      "An elderly man is buying bread at a square stall."
     ],
     "answer": 2,
-    "explain": "Foto memperlihatkan pria tua memberi remah roti kepada merpati di alun-alun. Pengecoh salah karena ia tidak hanya menonton, anak tidak mengejar merpati, dan roti tidak dibeli."
+    "explain": "Foto memperlihatkan pria tua memberi remah roti kepada merpati di alun-alun. Pengecoh salah karena ia tidak hanya menonton, anak tidak mengejar merpati, dan roti tidak dibeli.",
+    "image": "toeic/img/part1-101.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Sekelompok orang melakukan gerakan yoga di atas matras di taman pada pagi hari.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1183,7 +1385,9 @@
      "A group of people are doing yoga on mats in a park."
     ],
     "answer": 3,
-    "explain": "Foto memperlihatkan sekelompok orang melakukan yoga di matras taman pagi hari. Pengecoh salah karena mereka tidak pemanasan lomba lari, tidak meditasi di dalam ruangan, dan matras tidak digulung."
+    "explain": "Foto memperlihatkan sekelompok orang melakukan yoga di matras taman pagi hari. Pengecoh salah karena mereka tidak pemanasan lomba lari, tidak meditasi di dalam ruangan, dan matras tidak digulung.",
+    "image": "toeic/img/part1-102.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang pria memancing dari dermaga kayu dengan ember di samping kakinya.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1194,7 +1398,9 @@
      "A man is sitting on a pier eating lunch."
     ],
     "answer": 0,
-    "explain": "Foto memperlihatkan pria memancing dari dermaga kayu dengan ember di sampingnya. Pengecoh salah karena jaring tidak ditebar, ikan tidak dibersihkan, dan ia tidak makan siang."
+    "explain": "Foto memperlihatkan pria memancing dari dermaga kayu dengan ember di sampingnya. Pengecoh salah karena jaring tidak ditebar, ikan tidak dibersihkan, dan ia tidak makan siang.",
+    "image": "toeic/img/part1-103.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang wanita berenang gaya bebas di jalur kolam renang memakai topi dan kacamata renang.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1205,7 +1411,9 @@
      "Children are playing in shallow pool water."
     ],
     "answer": 1,
-    "explain": "Foto memperlihatkan wanita bertopi renang berenang gaya bebas di jalur kolam. Pengecoh salah karena ia tidak melompat ke kolam, beristirahat di tepi, atau bermain di air dangkal."
+    "explain": "Foto memperlihatkan wanita bertopi renang berenang gaya bebas di jalur kolam. Pengecoh salah karena ia tidak melompat ke kolam, beristirahat di tepi, atau bermain di air dangkal.",
+    "image": "toeic/img/part1-104.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Sepasang suami istri berdansa pelan di dapur sambil tersenyum satu sama lain.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1216,7 +1424,9 @@
      "A couple is washing dishes after dinner."
     ],
     "answer": 2,
-    "explain": "Foto memperlihatkan pasangan berdansa pelan di dapur sambil tersenyum. Pengecoh salah karena mereka tidak memasak, berlatih di studio, atau mencuci piring."
+    "explain": "Foto memperlihatkan pasangan berdansa pelan di dapur sambil tersenyum. Pengecoh salah karena mereka tidak memasak, berlatih di studio, atau mencuci piring.",
+    "image": "toeic/img/part1-105.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang pria mengeluarkan bahan makanan dari kantong kertas dan menyusunnya di meja dapur.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1227,7 +1437,9 @@
      "A man is unpacking groceries onto a kitchen counter."
     ],
     "answer": 3,
-    "explain": "Foto memperlihatkan pria mengeluarkan bahan makanan dari kantong ke meja dapur. Pengecoh salah karena bahan makanan tidak dikemas, tidak dibawa masuk, dan belum dimasukkan kulkas."
+    "explain": "Foto memperlihatkan pria mengeluarkan bahan makanan dari kantong ke meja dapur. Pengecoh salah karena bahan makanan tidak dikemas, tidak dibawa masuk, dan belum dimasukkan kulkas.",
+    "image": "toeic/img/part1-106.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang wanita menjahit kancing pada kemeja dengan jarum dan benang di pangkuannya.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1238,7 +1450,9 @@
      "A woman is folding a shirt on her lap."
     ],
     "answer": 0,
-    "explain": "Foto memperlihatkan wanita menjahit kancing kemeja dengan jarum dan benang. Pengecoh salah karena kemeja tidak disetrika, kancing tidak dipilih di toko, dan kemeja tidak dilipat."
+    "explain": "Foto memperlihatkan wanita menjahit kancing kemeja dengan jarum dan benang. Pengecoh salah karena kemeja tidak disetrika, kancing tidak dipilih di toko, dan kemeja tidak dilipat.",
+    "image": "toeic/img/part1-107.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang anak laki-laki menerbangkan layang-layang di pantai sementara ayahnya memperhatikan.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1249,7 +1463,9 @@
      "A boy is collecting shells along a beach."
     ],
     "answer": 1,
-    "explain": "Foto memperlihatkan anak menerbangkan layang-layang di pantai dan ayahnya memperhatikan. Pengecoh salah karena mereka tidak membuat istana pasir, belajar berenang, atau mengumpulkan kerang."
+    "explain": "Foto memperlihatkan anak menerbangkan layang-layang di pantai dan ayahnya memperhatikan. Pengecoh salah karena mereka tidak membuat istana pasir, belajar berenang, atau mengumpulkan kerang.",
+    "image": "toeic/img/part1-108.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Beberapa orang mengantre di depan truk makanan sambil melihat menu di sisi truk.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1260,7 +1476,9 @@
      "People are leaving a food truck with their meals."
     ],
     "answer": 2,
-    "explain": "Foto memperlihatkan orang mengantre di truk makanan sambil melihat menu. Pengecoh salah karena mereka belum makan di meja, makanan tidak diserahkan, dan mereka tidak pergi membawa makanan."
+    "explain": "Foto memperlihatkan orang mengantre di truk makanan sambil melihat menu. Pengecoh salah karena mereka belum makan di meja, makanan tidak diserahkan, dan mereka tidak pergi membawa makanan.",
+    "image": "toeic/img/part1-109.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang pria menyekop salju dari jalan masuk rumahnya pada pagi musim dingin.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1271,7 +1489,9 @@
      "A man is shoveling snow from his driveway."
     ],
     "answer": 3,
-    "explain": "Foto memperlihatkan pria menyekop salju dari jalan masuk rumah. Pengecoh salah karena daun tidak disapu, anak tidak membuat manusia salju, dan kaca mobil tidak dibersihkan."
+    "explain": "Foto memperlihatkan pria menyekop salju dari jalan masuk rumah. Pengecoh salah karena daun tidak disapu, anak tidak membuat manusia salju, dan kaca mobil tidak dibersihkan.",
+    "image": "toeic/img/part1-110.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang wanita memotret matahari terbenam di pantai dengan ponselnya.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1282,7 +1502,9 @@
      "A woman is filming waves at a beach."
     ],
     "answer": 0,
-    "explain": "Foto memperlihatkan wanita memotret matahari terbenam di pantai dengan ponsel. Pengecoh salah karena ia tidak duduk menonton saja, tidak swafoto bersama teman, dan tidak merekam ombak."
+    "explain": "Foto memperlihatkan wanita memotret matahari terbenam di pantai dengan ponsel. Pengecoh salah karena ia tidak duduk menonton saja, tidak swafoto bersama teman, dan tidak merekam ombak.",
+    "image": "toeic/img/part1-111.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang pria bermain gitar akustik sambil duduk di sofa ruang keluarga.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1293,7 +1515,9 @@
      "A man is putting a guitar into its case."
     ],
     "answer": 1,
-    "explain": "Foto memperlihatkan pria bermain gitar akustik di sofa ruang keluarga. Pengecoh salah karena gitar tidak sedang disetem, anak tidak terlihat, dan gitar tidak dimasukkan ke kotak."
+    "explain": "Foto memperlihatkan pria bermain gitar akustik di sofa ruang keluarga. Pengecoh salah karena gitar tidak sedang disetem, anak tidak terlihat, dan gitar tidak dimasukkan ke kotak.",
+    "image": "toeic/img/part1-112.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang wanita bermain piano sementara dua anak duduk mendengarkan di sampingnya.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1304,7 +1528,9 @@
      "A woman is closing the lid of a piano."
     ],
     "answer": 2,
-    "explain": "Foto memperlihatkan wanita bermain piano dan dua anak mendengarkan di sampingnya. Pengecoh salah karena mereka tidak belajar membaca not di meja, anak tidak berlatih sendiri, dan tutup piano tidak ditutup."
+    "explain": "Foto memperlihatkan wanita bermain piano dan dua anak mendengarkan di sampingnya. Pengecoh salah karena mereka tidak belajar membaca not di meja, anak tidak berlatih sendiri, dan tutup piano tidak ditutup.",
+    "image": "toeic/img/part1-113.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang pria mencuci mobilnya di halaman rumah dengan spons dan ember busa.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1315,7 +1541,9 @@
      "A man is washing his car with a sponge and a bucket."
     ],
     "answer": 3,
-    "explain": "Foto memperlihatkan pria mencuci mobil di halaman dengan spons dan ember busa. Pengecoh salah karena mobil tidak dipoles di garasi, tidak disemprot di tempat cuci, dan ban tidak diperiksa."
+    "explain": "Foto memperlihatkan pria mencuci mobil di halaman dengan spons dan ember busa. Pengecoh salah karena mobil tidak dipoles di garasi, tidak disemprot di tempat cuci, dan ban tidak diperiksa.",
+    "image": "toeic/img/part1-114.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang wanita menyapu daun kering dari teras rumah dengan sapu lidi.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1326,7 +1554,9 @@
      "A woman is collecting leaves into a bag indoors."
     ],
     "answer": 0,
-    "explain": "Foto memperlihatkan wanita menyapu daun kering dari teras dengan sapu lidi. Pengecoh salah karena daun tidak digaruk di halaman, tanaman tidak disiram, dan daun tidak dikumpulkan di dalam rumah."
+    "explain": "Foto memperlihatkan wanita menyapu daun kering dari teras dengan sapu lidi. Pengecoh salah karena daun tidak digaruk di halaman, tanaman tidak disiram, dan daun tidak dikumpulkan di dalam rumah.",
+    "image": "toeic/img/part1-115.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang pria berjalan di trotoar sambil membawa kantong belanja kertas yang penuh.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1337,7 +1567,9 @@
      "A man is handing a shopping bag to a cashier."
     ],
     "answer": 1,
-    "explain": "Foto memperlihatkan pria berjalan di trotoar membawa kantong belanja kertas penuh. Pengecoh salah karena kantong tidak dimasukkan bagasi, ia tidak di dalam toko, dan tidak menyerahkan kantong ke kasir."
+    "explain": "Foto memperlihatkan pria berjalan di trotoar membawa kantong belanja kertas penuh. Pengecoh salah karena kantong tidak dimasukkan bagasi, ia tidak di dalam toko, dan tidak menyerahkan kantong ke kasir.",
+    "image": "toeic/img/part1-116.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang wanita menarik buku dari rak tinggi perpustakaan sambil membaca judul punggung buku lain.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1348,7 +1580,9 @@
      "A woman is returning a book to a low shelf."
     ],
     "answer": 2,
-    "explain": "Foto memperlihatkan wanita menarik buku dari rak tinggi perpustakaan. Pengecoh salah karena ia tidak membaca di meja, pustakawan tidak menyerahkan buku, dan buku bukan dikembalikan ke rak rendah."
+    "explain": "Foto memperlihatkan wanita menarik buku dari rak tinggi perpustakaan. Pengecoh salah karena ia tidak membaca di meja, pustakawan tidak menyerahkan buku, dan buku bukan dikembalikan ke rak rendah.",
+    "image": "toeic/img/part1-117.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Penonton duduk di bioskop gelap sambil memegang popcorn dan menatap layar besar.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1359,7 +1593,9 @@
      "Audience members holding popcorn are watching a large cinema screen."
     ],
     "answer": 3,
-    "explain": "Foto memperlihatkan penonton memegang popcorn dan menatap layar besar bioskop. Pengecoh salah karena popcorn tidak dibeli di lobi, penonton tidak keluar, dan proyektor tidak dimuat."
+    "explain": "Foto memperlihatkan penonton memegang popcorn dan menatap layar besar bioskop. Pengecoh salah karena popcorn tidak dibeli di lobi, penonton tidak keluar, dan proyektor tidak dimuat.",
+    "image": "toeic/img/part1-118.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang pria berlari di jalur tepi sungai memakai earphone dan pakaian olahraga.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1370,7 +1606,9 @@
      "Cyclists are riding along a riverside path."
     ],
     "answer": 0,
-    "explain": "Foto memperlihatkan pria berlari di jalur tepi sungai memakai earphone. Pengecoh salah karena ia tidak membawa anjing, tidak meregangkan badan, dan tidak ada pesepeda."
+    "explain": "Foto memperlihatkan pria berlari di jalur tepi sungai memakai earphone. Pengecoh salah karena ia tidak membawa anjing, tidak meregangkan badan, dan tidak ada pesepeda.",
+    "image": "toeic/img/part1-119.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang wanita berlutut di kebun rumah sambil menanam bibit sayuran ke tanah.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1381,7 +1619,9 @@
      "A woman is buying seedlings at a garden shop."
     ],
     "answer": 1,
-    "explain": "Foto memperlihatkan wanita berlutut menanam bibit sayuran ke tanah kebun. Pengecoh salah karena sayuran tidak dipanen, bibit tidak disiram, dan bibit tidak dibeli di toko."
+    "explain": "Foto memperlihatkan wanita berlutut menanam bibit sayuran ke tanah kebun. Pengecoh salah karena sayuran tidak dipanen, bibit tidak disiram, dan bibit tidak dibeli di toko.",
+    "image": "toeic/img/part1-120.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Penumpang menaiki bus antarkota sementara pengemudi membuka bagasi bawah untuk koper.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1392,7 +1632,9 @@
      "Passengers are waiting inside a coach station."
     ],
     "answer": 2,
-    "explain": "Foto memperlihatkan penumpang menaiki bus dan pengemudi membuka bagasi bawah. Pengecoh salah karena penumpang tidak turun, pengemudi tidak memuat sendiri, dan mereka tidak menunggu di dalam terminal."
+    "explain": "Foto memperlihatkan penumpang menaiki bus dan pengemudi membuka bagasi bawah. Pengecoh salah karena penumpang tidak turun, pengemudi tidak memuat sendiri, dan mereka tidak menunggu di dalam terminal.",
+    "image": "toeic/img/part1-121.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang wanita menyentuh layar mesin tiket di stasiun sambil memegang kartu pembayaran.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1403,7 +1645,9 @@
      "A woman holding a payment card is using a ticket machine."
     ],
     "answer": 3,
-    "explain": "Foto memperlihatkan wanita memegang kartu pembayaran dan menyentuh layar mesin tiket. Pengecoh salah karena tiket tidak diambil dari petugas, jadwal dinding tidak dilihat, dan kartu tidak ditempel di gerbang."
+    "explain": "Foto memperlihatkan wanita memegang kartu pembayaran dan menyentuh layar mesin tiket. Pengecoh salah karena tiket tidak diambil dari petugas, jadwal dinding tidak dilihat, dan kartu tidak ditempel di gerbang.",
+    "image": "toeic/img/part1-122.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang pria mempelajari peta jalur kereta bawah tanah yang terpasang di dinding stasiun.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1414,7 +1658,9 @@
      "A man is reading a newspaper on a subway platform."
     ],
     "answer": 0,
-    "explain": "Foto memperlihatkan pria mempelajari peta kereta bawah tanah di dinding stasiun. Pengecoh salah karena ia tidak membeli kartu, bertanya kepada petugas, atau membaca koran."
+    "explain": "Foto memperlihatkan pria mempelajari peta kereta bawah tanah di dinding stasiun. Pengecoh salah karena ia tidak membeli kartu, bertanya kepada petugas, atau membaca koran.",
+    "image": "toeic/img/part1-123.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Sebuah taksi berhenti di depan hotel dan pengemudinya membukakan pintu untuk penumpang.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1425,7 +1671,9 @@
      "A hotel porter is loading luggage into a taxi."
     ],
     "answer": 1,
-    "explain": "Foto memperlihatkan taksi berhenti di hotel dan pengemudi membukakan pintu penumpang. Pengecoh salah karena penumpang tidak membayar, taksi tidak kosong menunggu, dan porter tidak memuat bagasi."
+    "explain": "Foto memperlihatkan taksi berhenti di hotel dan pengemudi membukakan pintu penumpang. Pengecoh salah karena penumpang tidak membayar, taksi tidak kosong menunggu, dan porter tidak memuat bagasi.",
+    "image": "toeic/img/part1-124.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Sepasang tamu menarik koper beroda melintasi lobi hotel berlampu gantung besar.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1436,7 +1684,9 @@
      "Guests are sitting beneath a chandelier in a lobby."
     ],
     "answer": 2,
-    "explain": "Foto memperlihatkan dua tamu menarik koper beroda melintasi lobi hotel. Pengecoh salah karena mereka tidak check out, porter tidak membawa koper, dan tamu tidak duduk."
+    "explain": "Foto memperlihatkan dua tamu menarik koper beroda melintasi lobi hotel. Pengecoh salah karena mereka tidak check out, porter tidak membawa koper, dan tamu tidak duduk.",
+    "image": "toeic/img/part1-125.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang pilot berseragam berjalan di terminal bandara sambil menarik tas beroda kecil.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1447,7 +1697,9 @@
      "A pilot in uniform is walking through an airport terminal with a rolling bag."
     ],
     "answer": 3,
-    "explain": "Foto memperlihatkan pilot berseragam berjalan di terminal menarik tas beroda. Pengecoh salah karena ia tidak di kokpit, tidak menyambut di pintu pesawat, dan tidak menunggu bersama penumpang."
+    "explain": "Foto memperlihatkan pilot berseragam berjalan di terminal menarik tas beroda. Pengecoh salah karena ia tidak di kokpit, tidak menyambut di pintu pesawat, dan tidak menunggu bersama penumpang.",
+    "image": "toeic/img/part1-126.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang pramugari menuangkan minuman untuk penumpang yang duduk di lorong kabin pesawat.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1458,7 +1710,9 @@
      "A flight attendant is collecting trays after a meal."
     ],
     "answer": 0,
-    "explain": "Foto memperlihatkan pramugari menuangkan minuman untuk penumpang yang duduk di kabin. Pengecoh salah karena alat keselamatan tidak didemonstrasikan, penumpang tidak naik pesawat, dan nampan tidak dikumpulkan."
+    "explain": "Foto memperlihatkan pramugari menuangkan minuman untuk penumpang yang duduk di kabin. Pengecoh salah karena alat keselamatan tidak didemonstrasikan, penumpang tidak naik pesawat, dan nampan tidak dikumpulkan.",
+    "image": "toeic/img/part1-127.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang penumpang membaca majalah di kursi pesawat dekat jendela yang memperlihatkan awan.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1469,7 +1723,9 @@
      "A passenger is placing a magazine in a seat pocket."
     ],
     "answer": 1,
-    "explain": "Foto memperlihatkan penumpang membaca majalah di kursi dekat jendela pesawat. Pengecoh salah karena ia tidak tidur, tidak hanya melihat awan, dan majalah tidak dimasukkan ke kantong kursi."
+    "explain": "Foto memperlihatkan penumpang membaca majalah di kursi dekat jendela pesawat. Pengecoh salah karena ia tidak tidur, tidak hanya melihat awan, dan majalah tidak dimasukkan ke kantong kursi.",
+    "image": "toeic/img/part1-128.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Penumpang feri berdiri di geladak sambil memandang laut dan pulau di kejauhan.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1480,7 +1736,9 @@
      "A ferry crew member is tying ropes at a dock."
     ],
     "answer": 2,
-    "explain": "Foto memperlihatkan penumpang feri berdiri di geladak memandang pulau jauh. Pengecoh salah karena mereka tidak naik feri, tidak makan di kabin, dan awak tidak mengikat tali."
+    "explain": "Foto memperlihatkan penumpang feri berdiri di geladak memandang pulau jauh. Pengecoh salah karena mereka tidak naik feri, tidak makan di kabin, dan awak tidak mengikat tali.",
+    "image": "toeic/img/part1-129.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang pesepeda berhelm menyeberangi jembatan kota di atas sungai.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1491,7 +1749,9 @@
      "A cyclist wearing a helmet is crossing a city bridge."
     ],
     "answer": 3,
-    "explain": "Foto memperlihatkan pesepeda berhelm menyeberangi jembatan kota di atas sungai. Pengecoh salah karena sepeda tidak diperbaiki, pejalan kaki bukan fokusnya, dan pesepeda tidak menunggu lampu."
+    "explain": "Foto memperlihatkan pesepeda berhelm menyeberangi jembatan kota di atas sungai. Pengecoh salah karena sepeda tidak diperbaiki, pejalan kaki bukan fokusnya, dan pesepeda tidak menunggu lampu.",
+    "image": "toeic/img/part1-130.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang pengendara motor berhelm berhenti di lampu merah di persimpangan kota.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1502,7 +1762,9 @@
      "Traffic is moving through a green light."
     ],
     "answer": 0,
-    "explain": "Foto memperlihatkan pengendara motor berhelm berhenti di lampu merah persimpangan. Pengecoh salah karena motor tidak diparkir, bahan bakar tidak diisi, dan lampu bukan hijau."
+    "explain": "Foto memperlihatkan pengendara motor berhelm berhenti di lampu merah persimpangan. Pengecoh salah karena motor tidak diparkir, bahan bakar tidak diisi, dan lampu bukan hijau.",
+    "image": "toeic/img/part1-131.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang wanita mengangkat tangan untuk menghentikan taksi sambil berdiri di samping kopernya.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1513,7 +1775,9 @@
      "A woman is waiting for a bus beside her suitcase."
     ],
     "answer": 1,
-    "explain": "Foto memperlihatkan wanita di samping koper mengangkat tangan menghentikan taksi. Pengecoh salah karena koper tidak dimuat, pengemudi tidak dibayar, dan ia tidak menunggu bus."
+    "explain": "Foto memperlihatkan wanita di samping koper mengangkat tangan menghentikan taksi. Pengecoh salah karena koper tidak dimuat, pengemudi tidak dibayar, dan ia tidak menunggu bus.",
+    "image": "toeic/img/part1-132.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang pria menerima kunci mobil sewaan dari petugas di konter bandara.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1524,7 +1788,9 @@
      "A clerk is checking the passport of a man at a counter."
     ],
     "answer": 2,
-    "explain": "Foto memperlihatkan pria menerima kunci mobil sewaan dari petugas konter bandara. Pengecoh salah karena kunci tidak dikembalikan, mobil tidak dipilih di parkiran, dan paspor tidak diperiksa."
+    "explain": "Foto memperlihatkan pria menerima kunci mobil sewaan dari petugas konter bandara. Pengecoh salah karena kunci tidak dikembalikan, mobil tidak dipilih di parkiran, dan paspor tidak diperiksa.",
+    "image": "toeic/img/part1-133.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Dua wisatawan berfoto swafoto dengan menara terkenal di belakang mereka.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1535,7 +1801,9 @@
      "Two tourists are taking a selfie in front of a famous tower."
     ],
     "answer": 3,
-    "explain": "Foto memperlihatkan dua wisatawan swafoto dengan menara terkenal di belakang. Pengecoh salah karena mereka tidak menaiki tangga, pemandu tidak memotret, dan tiket tidak dibeli."
+    "explain": "Foto memperlihatkan dua wisatawan swafoto dengan menara terkenal di belakang. Pengecoh salah karena mereka tidak menaiki tangga, pemandu tidak memotret, dan tiket tidak dibeli.",
+    "image": "toeic/img/part1-134.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang pendaki beransel besar berjalan di jalur gunung melewati papan penunjuk arah.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1546,7 +1814,9 @@
      "A hiker is reading a map at a trail entrance."
     ],
     "answer": 0,
-    "explain": "Foto memperlihatkan pendaki beransel besar berjalan melewati papan penunjuk jalur gunung. Pengecoh salah karena ia tidak beristirahat, tidak mendirikan kemah, dan tidak membaca peta."
+    "explain": "Foto memperlihatkan pendaki beransel besar berjalan melewati papan penunjuk jalur gunung. Pengecoh salah karena ia tidak beristirahat, tidak mendirikan kemah, dan tidak membaca peta.",
+    "image": "toeic/img/part1-135.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Sepasang pekemah mendirikan tenda di tepi danau yang dikelilingi pepohonan.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1557,7 +1827,9 @@
      "Campers are packing a tent into a car."
     ],
     "answer": 1,
-    "explain": "Foto memperlihatkan dua pekemah mendirikan tenda di tepi danau berpohon. Pengecoh salah karena mereka tidak memasak, memancing, atau mengemas tenda ke mobil."
+    "explain": "Foto memperlihatkan dua pekemah mendirikan tenda di tepi danau berpohon. Pengecoh salah karena mereka tidak memasak, memancing, atau mengemas tenda ke mobil.",
+    "image": "toeic/img/part1-136.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang wanita memilih kartu pos di lapak suvenir pasar wisata.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1568,7 +1840,9 @@
      "A woman is buying stamps at a post office."
     ],
     "answer": 2,
-    "explain": "Foto memperlihatkan wanita memilih kartu pos di lapak suvenir. Pengecoh salah karena kartu pos tidak ditulis di kafe, penjual tidak menata rak, dan prangko tidak dibeli."
+    "explain": "Foto memperlihatkan wanita memilih kartu pos di lapak suvenir. Pengecoh salah karena kartu pos tidak ditulis di kafe, penjual tidak menata rak, dan prangko tidak dibeli.",
+    "image": "toeic/img/part1-137.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang pria memasukkan dua koper ke bagasi mobil yang terbuka di depan rumah.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1579,7 +1853,9 @@
      "A man is loading two suitcases into an open car trunk."
     ],
     "answer": 3,
-    "explain": "Foto memperlihatkan pria memasukkan dua koper ke bagasi mobil terbuka. Pengecoh salah karena koper tidak dikeluarkan, bagasi belum ditutup, dan koper tidak hanya menunggu."
+    "explain": "Foto memperlihatkan pria memasukkan dua koper ke bagasi mobil terbuka. Pengecoh salah karena koper tidak dikeluarkan, bagasi belum ditutup, dan koper tidak hanya menunggu.",
+    "image": "toeic/img/part1-138.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Kereta tiba di peron sementara penumpang berdiri di belakang garis kuning.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1590,7 +1866,9 @@
      "Passengers are crossing tracks at a station."
     ],
     "answer": 0,
-    "explain": "Foto memperlihatkan kereta tiba dan penumpang menunggu di belakang garis kuning. Pengecoh salah karena penumpang belum naik, peron tidak kosong, dan tidak ada yang menyeberangi rel."
+    "explain": "Foto memperlihatkan kereta tiba dan penumpang menunggu di belakang garis kuning. Pengecoh salah karena penumpang belum naik, peron tidak kosong, dan tidak ada yang menyeberangi rel.",
+    "image": "toeic/img/part1-139.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Beberapa orang duduk di bangku halte bus di bawah papan rute.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1601,7 +1879,9 @@
      "People are reading a route map inside a bus."
     ],
     "answer": 1,
-    "explain": "Foto memperlihatkan beberapa orang duduk di bangku halte di bawah papan rute. Pengecoh salah karena mereka belum naik bus, bus tidak pergi, dan peta tidak dibaca di dalam bus."
+    "explain": "Foto memperlihatkan beberapa orang duduk di bangku halte di bawah papan rute. Pengecoh salah karena mereka belum naik bus, bus tidak pergi, dan peta tidak dibaca di dalam bus.",
+    "image": "toeic/img/part1-140.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang wanita menyerahkan paspor kepada petugas di bilik pemeriksaan imigrasi bandara.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1612,7 +1892,9 @@
      "An officer is stamping a passport on a desk."
     ],
     "answer": 2,
-    "explain": "Foto memperlihatkan wanita menyerahkan paspor kepada petugas imigrasi bandara. Pengecoh salah karena paspor tidak diambil kembali, fokus bukan antrean, dan cap belum diberikan."
+    "explain": "Foto memperlihatkan wanita menyerahkan paspor kepada petugas imigrasi bandara. Pengecoh salah karena paspor tidak diambil kembali, fokus bukan antrean, dan cap belum diberikan.",
+    "image": "toeic/img/part1-141.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang pria menukarkan uang kertas di konter penukaran mata uang asing.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1623,7 +1905,9 @@
      "A man is exchanging banknotes at a currency exchange counter."
     ],
     "answer": 3,
-    "explain": "Foto memperlihatkan pria menukarkan uang kertas di konter mata uang asing. Pengecoh salah karena ia tidak menarik uang dari ATM, koin tidak dihitung, dan papan kurs tidak dilihat."
+    "explain": "Foto memperlihatkan pria menukarkan uang kertas di konter mata uang asing. Pengecoh salah karena ia tidak menarik uang dari ATM, koin tidak dihitung, dan papan kurs tidak dilihat.",
+    "image": "toeic/img/part1-142.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Sebuah keluarga duduk di kursi gerbang bandara sambil memegang pas naik pesawat.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1634,7 +1918,9 @@
      "A family is buying snacks near an airport gate."
     ],
     "answer": 0,
-    "explain": "Foto memperlihatkan keluarga memegang pas naik dan duduk di kursi gerbang bandara. Pengecoh salah karena mereka tidak berjalan ke gerbang, tidak menunjukkan pas kepada petugas, dan tidak membeli camilan."
+    "explain": "Foto memperlihatkan keluarga memegang pas naik dan duduk di kursi gerbang bandara. Pengecoh salah karena mereka tidak berjalan ke gerbang, tidak menunjukkan pas kepada petugas, dan tidak membeli camilan.",
+    "image": "toeic/img/part1-143.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang kapten kapal memegang kemudi sambil memandang pelabuhan dari ruang kendali.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1645,7 +1931,9 @@
      "A captain is docking a boat with help from crew."
     ],
     "answer": 1,
-    "explain": "Foto memperlihatkan kapten memegang kemudi dan memandang pelabuhan dari ruang kendali. Pengecoh salah karena ia tidak memberi instruksi di geladak, muatan tidak dimuat, dan awak tidak membantu sandar."
+    "explain": "Foto memperlihatkan kapten memegang kemudi dan memandang pelabuhan dari ruang kendali. Pengecoh salah karena ia tidak memberi instruksi di geladak, muatan tidak dimuat, dan awak tidak membantu sandar.",
+    "image": "toeic/img/part1-144.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang wanita menaiki eskalator stasiun sambil memegang koper kecil di sampingnya.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1656,7 +1944,9 @@
      "Travelers are descending an escalator with luggage."
     ],
     "answer": 2,
-    "explain": "Foto memperlihatkan wanita memegang koper kecil menaiki eskalator stasiun. Pengecoh salah karena ia tidak menaiki tangga biasa, eskalator tidak berhenti, dan arahnya naik bukan turun."
+    "explain": "Foto memperlihatkan wanita memegang koper kecil menaiki eskalator stasiun. Pengecoh salah karena ia tidak menaiki tangga biasa, eskalator tidak berhenti, dan arahnya naik bukan turun.",
+    "image": "toeic/img/part1-145.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang pria mengganti ban mobil di tepi jalan dengan dongkrak dan ban cadangan.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1667,7 +1957,9 @@
      "A man is changing a car tire beside a road."
     ],
     "answer": 3,
-    "explain": "Foto memperlihatkan pria mengganti ban mobil di tepi jalan dengan dongkrak. Pengecoh salah karena tekanan udara tidak diperiksa, truk derek tidak ada, dan ban cadangan tidak disimpan."
+    "explain": "Foto memperlihatkan pria mengganti ban mobil di tepi jalan dengan dongkrak. Pengecoh salah karena tekanan udara tidak diperiksa, truk derek tidak ada, dan ban cadangan tidak disimpan.",
+    "image": "toeic/img/part1-146.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Penumpang menuruni tangga pesawat menuju landasan bandara yang cerah.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1678,7 +1970,9 @@
      "Passengers are waiting inside an airport terminal."
     ],
     "answer": 0,
-    "explain": "Foto memperlihatkan penumpang menuruni tangga pesawat ke landasan cerah. Pengecoh salah karena mereka tidak naik ke pesawat, tangga tidak dipasang awak darat, dan mereka tidak di terminal."
+    "explain": "Foto memperlihatkan penumpang menuruni tangga pesawat ke landasan cerah. Pengecoh salah karena mereka tidak naik ke pesawat, tangga tidak dipasang awak darat, dan mereka tidak di terminal.",
+    "image": "toeic/img/part1-147.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang wanita duduk di teras kafe jalanan dengan koper kecil dan peta kota terbuka.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1689,7 +1983,9 @@
      "A woman is folding a city map before leaving a cafe."
     ],
     "answer": 1,
-    "explain": "Foto memperlihatkan wanita berkoper kecil mempelajari peta kota terbuka di teras kafe. Pengecoh salah karena ia tidak memesan di konter, pelayan tidak menyajikan, dan peta tidak dilipat."
+    "explain": "Foto memperlihatkan wanita berkoper kecil mempelajari peta kota terbuka di teras kafe. Pengecoh salah karena ia tidak memesan di konter, pelayan tidak menyajikan, dan peta tidak dilipat.",
+    "image": "toeic/img/part1-148.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Seorang pria memotret air terjun dengan kamera di atas tripod di titik pandang.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1700,7 +1996,9 @@
      "A man is adjusting a tripod away from a waterfall."
     ],
     "answer": 2,
-    "explain": "Foto memperlihatkan pria memotret air terjun memakai kamera di tripod. Pengecoh salah karena ia tidak merekam dengan ponsel, wisatawan tidak berenang, dan tripod diarahkan ke air terjun."
+    "explain": "Foto memperlihatkan pria memotret air terjun memakai kamera di tripod. Pengecoh salah karena ia tidak merekam dengan ponsel, wisatawan tidak berenang, dan tripod diarahkan ke air terjun.",
+    "image": "toeic/img/part1-149.webp",
+    "credit": "Ilustrasi AI"
    },
    {
     "q": "[Foto: Beberapa balon udara berwarna naik di atas ladang saat matahari terbit sementara penonton memperhatikan.] Pilih kalimat yang paling tepat menggambarkan foto.",
@@ -1711,7 +2009,9 @@
      "Colorful hot air balloons are rising over a field at sunrise."
     ],
     "answer": 3,
-    "explain": "Foto memperlihatkan balon udara berwarna naik di atas ladang saat matahari terbit. Pengecoh salah karena balon tidak sedang ditiup, penumpang tidak mendarat, dan waktunya terbit bukan terbenam."
+    "explain": "Foto memperlihatkan balon udara berwarna naik di atas ladang saat matahari terbit. Pengecoh salah karena balon tidak sedang ditiup, penumpang tidak mendarat, dan waktunya terbit bukan terbenam.",
+    "image": "toeic/img/part1-150.webp",
+    "credit": "Ilustrasi AI"
    }
   ]
  }
