@@ -1,5 +1,5 @@
 {
-  "version": "1.21.14",
-  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/learn-inggris/LearnEnglish-v1.21.14.apk",
-  "notes": "Bar progres listening kini menunjukkan progres suara yang diputar, bukan nomor soal. Termasuk perbaikan listening v1.21.13 (TOEIC Part 1 ada tombol Dengar Pilihan A-D)."
+  "version": "1.21.15",
+  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/learn-inggris/LearnEnglish-v1.21.15.apk",
+  "notes": "Bar listening kini plus angka persen suara berjalan: 0% mulai, naik selama diputar, 100% selesai. Termasuk perbaikan listening + bar suara sebelumnya."
 }
