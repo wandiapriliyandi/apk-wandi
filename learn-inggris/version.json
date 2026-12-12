@@ -1,5 +1,5 @@
 {
-  "version": "1.21.16",
-  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/learn-inggris/LearnEnglish-v1.21.16.apk",
-  "notes": "TOEIC Part 1 Photographs kini ada gambarnya di semua soal. Termasuk perbaikan listening, bar suara, dan angka persen sebelumnya."
+  "version": "1.22.19",
+  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/learn-inggris/LearnEnglish-v1.22.19.apk",
+  "notes": "Tampilan, isi, dan alur dirapikan: menu Beranda-Belajar-Materi-Dashboard-Profil, kartu kategori warna-warni, tema terang/gelap, tombol Back mundur selangkah sampai Beranda (keluar hanya back 2x di Beranda), layar hasil Berikutnya/Ulangi/Kembali, kartu Lanjutkan, sambutan pengguna baru. Iklan tetap maks 3x/hari."
 }
