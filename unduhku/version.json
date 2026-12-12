@@ -1,5 +1,5 @@
 {
-  "version": "1.1.1",
-  "apk": "https://apk-wandi.pages.dev/unduhku/UnduhKu-v1.1.1.apk",
-  "notes": "Perbaikan pencatatan klik iklan: klik kini diantrekan di perangkat dan dikirim sampai berhasil, tidak hilang lagi saat aplikasi berpindah ke browser. Jenis klik buka/tutup dibedakan."
+  "version": "1.1.2",
+  "apk": "https://apk-wandi.pages.dev/unduhku/UnduhKu-v1.1.2.apk",
+  "notes": "Perbaikan aplikasi langsung close saat dibuka: tautan di clipboard kini diisikan saja dan pratinjau jalan sesudah ketuk tombol Pratinjau (bagikan langsung tetap otomatis). Kegagalan mesin unduh kini tampil sebagai pesan error di layar, tidak menutup aplikasi."
 }
