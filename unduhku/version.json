@@ -1,5 +1,5 @@
 {
-  "version": "1.1.3",
-  "apk": "https://apk-wandi.pages.dev/unduhku/UnduhKu-v1.1.3.apk",
-  "notes": "Perbaikan mesin unduh: pustaka commons-io yang hilang dari APK kini disertakan, pratinjau dan unduhan bisa jalan lagi. Tautan clipboard tetap diisikan dan pratinjau sesudah ketuk tombol."
+  "version": "1.1.4",
+  "apk": "https://apk-wandi.pages.dev/unduhku/UnduhKu-v1.1.4.apk",
+  "notes": "Mesin unduh diperbarui ke yt-dlp 2026.12.12 agar pratinjau TikTok dan platform lain jalan lagi. Pesan error kini bahasa Indonesia yang jelas."
 }
