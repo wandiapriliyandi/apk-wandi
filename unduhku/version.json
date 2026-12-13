@@ -1,5 +1,5 @@
 {
-  "version": "1.1.5",
-  "apk": "https://apk-wandi.pages.dev/unduhku/UnduhKu-v1.1.5.apk",
-  "notes": "Perbaiki pratinjau gagal NoClassDefFoundError media3: kelas sintetis yang dirujuk Jackson dan kelas hilang lain hasil audit menyeluruh kini ikut di APK."
+  "version": "1.1.6",
+  "apk": "https://apk-wandi.pages.dev/unduhku/UnduhKu-v1.1.6.apk",
+  "notes": "Perbaiki unduh TikTok gagal sesudah pratinjau berhasil: unduhan kini memakai hasil pratinjau tanpa mengekstrak ulang, dengan cadangan coba lagi otomatis."
 }
