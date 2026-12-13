@@ -1,5 +1,5 @@
 {
-  "version": "1.1.2",
-  "apk": "https://apk-wandi.pages.dev/unduhku/UnduhKu-v1.1.2.apk",
-  "notes": "Perbaikan aplikasi langsung close saat dibuka: tautan di clipboard kini diisikan saja dan pratinjau jalan sesudah ketuk tombol Pratinjau (bagikan langsung tetap otomatis). Kegagalan mesin unduh kini tampil sebagai pesan error di layar, tidak menutup aplikasi."
+  "version": "1.1.3",
+  "apk": "https://apk-wandi.pages.dev/unduhku/UnduhKu-v1.1.3.apk",
+  "notes": "Perbaikan mesin unduh: pustaka commons-io yang hilang dari APK kini disertakan, pratinjau dan unduhan bisa jalan lagi. Tautan clipboard tetap diisikan dan pratinjau sesudah ketuk tombol."
 }
