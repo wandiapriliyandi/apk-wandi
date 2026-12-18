@@ -1,0 +1,5 @@
+{
+  "version": "2.0.0",
+  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/emailku/EmailKu-v2.0.0.apk",
+  "notes": "Rilis pertama mobile: kelola banyak email Gmail dan email lain (Outlook, Yahoo, iCloud, Zoho, domain sendiri) dalam satu aplikasi Rust. Folder Bahasa Indonesia, cari, balas/teruskan, deteksi server otomatis, notifikasi email baru. Di HP login pakai kata sandi aplikasi."
+}
