@@ -1,5 +1,5 @@
 {
-  "version": "1.22.20",
-  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/learn-inggris/LearnEnglish-v1.22.20.apk",
-  "notes": "Perbaikan tombol Back HP: Back kini mundur selangkah ke halaman sebelumnya (modal/iklan ditutup dulu), tidak lagi menutup aplikasi. Keluar hanya dengan back 2x di Beranda."
+  "version": "1.22.21",
+  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/learn-inggris/LearnEnglish-v1.22.21.apk",
+  "notes": "Perbaikan 49 gambar TOEIC Part 1 yang error (tulisan ngawur, orang rusak, gambar tidak sesuai jawaban). Gambar kini juga tersimpan di aplikasi untuk offline. Tombol Back tetap mundur selangkah."
 }
