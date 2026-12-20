@@ -1,0 +1,574 @@
+{
+ "sumber": "https://katalog-wandi.pages.dev/produk.json",
+ "produk": [
+  {
+   "nama": "Mie Gacoan",
+   "harga": "Pesan via ShopeeFood — harga per menu di aplikasi",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gacoan.jpg",
+   "link": "https://spf.shopee.co.id/5VXB6CTd4Q",
+   "kategori": "Makanan & Minuman"
+  },
+  {
+   "nama": "FamilyMart Cipayung",
+   "harga": "Pesan via ShopeeFood — harga per menu di aplikasi",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/familymart.jpg",
+   "link": "https://spf.shopee.co.id/20xIwM2Qy5",
+   "kategori": "Makanan & Minuman"
+  },
+  {
+   "nama": "Sarung Bordir Pintu Aceh Motif Timbul",
+   "harga": "Cek harga & promo di Shopee",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sarung.jpg",
+   "link": "https://s.shopee.co.id/1CEZ4Ls1q",
+   "kategori": "Fashion Muslim"
+  },
+  {
+   "nama": "Nescafe Classic & Americano Sachet",
+   "harga": "Cek harga & promo di Shopee",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/nescafe.jpg",
+   "link": "https://s.shopee.co.id/4qHUKbUPqa",
+   "kategori": "Makanan & Minuman"
+  },
+  {
+   "nama": "Jas Hujan Ponco Setelan Wanita Tebal",
+   "harga": "Cek harga & promo di Shopee",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jashujan.jpg",
+   "link": "https://s.shopee.co.id/3qOx9GhHpi",
+   "kategori": "Fashion & Outdoor"
+  },
+  {
+   "nama": "Tumbler Vacuum Insulated Mug Tahan Panas & Dingin",
+   "harga": "Cek harga & promo di Shopee",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tumbler.jpg",
+   "link": "https://s.shopee.co.id/114lmLks2J",
+   "kategori": "Rumah Tangga",
+   "offline": true,
+   "gambar_lokal": "data/ads-offline.jpg"
+  },
+  {
+   "nama": "Mukena Lotus Series | Mukena Dewasa Medium Pouch Motif | Mukena 2in1 Motif Resleting Dagu | Mukena biasa dan lasercut",
+   "harga": "Rp49.112",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-lotus.jpg",
+   "link": "https://s.shopee.co.id/7VIQnbokBa",
+   "kategori": "Fashion Muslim"
+  },
+  {
+   "nama": "Latifa - Mukena Falisha Dewasa 2in1 Katun Foil Renda Mewah Bahan Adem (Free Tas)",
+   "harga": "Rp95.400",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-falisha-latifa.jpg",
+   "link": "https://s.shopee.co.id/1gKdqxifbC",
+   "kategori": "Fashion Muslim"
+  },
+  {
+   "nama": "Mukena Melati Dewasa Rayon Premium Bordir Mix Renda Jumbo (Free Tas)",
+   "harga": "Rp59.500",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-melati.jpg",
+   "link": "https://s.shopee.co.id/AUw2OKYfVh",
+   "kategori": "Fashion Muslim"
+  },
+  {
+   "nama": "Mukena Traveling Mini Pouch 2in1 Lasercut (Free Tas Mutiara)",
+   "harga": "Rp50.531",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-traveling-mini-pouch-mutiara.jpg",
+   "link": "https://s.shopee.co.id/9V3VCo4Cl3",
+   "kategori": "Fashion Muslim"
+  },
+  {
+   "nama": "Mukena Silk Premium Jumbo 2in1",
+   "harga": "Rp149.900",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-silk-premium-jumbo.jpg",
+   "link": "https://s.shopee.co.id/8VAy102ntY",
+   "kategori": "Fashion Muslim"
+  },
+  {
+   "nama": "Mysha_store.official Mukena Siti Khodijah Renda Katun",
+   "harga": "Rp50.322",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-siti-khodijah.jpg",
+   "link": "https://s.shopee.co.id/80EhQGN1Df",
+   "kategori": "Fashion Muslim"
+  },
+  {
+   "nama": "Mukena Batik Rayon Jumbo Premium (Ratri)",
+   "harga": "Rp65.231",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-batik-ratri.jpg",
+   "link": "https://s.shopee.co.id/9fMvPUypCj",
+   "kategori": "Fashion Muslim"
+  },
+  {
+   "nama": "Abizard Mukena Bali Rayon Premium Traveling (Granite)",
+   "harga": "Rp81.300–Rp87.900",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-granite-abizard.jpg",
+   "link": "https://s.shopee.co.id/40iYf77DV3",
+   "kategori": "Fashion Muslim"
+  },
+  {
+   "nama": "Hampers Mukena Sultan 2in1 Gift Box (Alsha)",
+   "harga": "Rp124.160–Rp128.000",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hampers-mukena-alsha.jpg",
+   "link": "https://s.shopee.co.id/80EhQUcbgR",
+   "kategori": "Fashion Muslim"
+  },
+  {
+   "nama": "One Set Rok Tunik Syar'i Set Pashmina Oval (Samira)",
+   "harga": "Rp146.999",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/samira-set-rok.jpg",
+   "link": "https://s.shopee.co.id/114x5g3PyC",
+   "kategori": "Fashion Muslim"
+  },
+  {
+   "nama": "Shilla Set Rok Bordir Crinkle Airflow LD 110",
+   "harga": "Rp43.550",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/shilla-set-rok.jpg",
+   "link": "https://s.shopee.co.id/4B1yrWPfug",
+   "kategori": "Fashion Muslim"
+  },
+  {
+   "nama": "Raisha Gamis Azzalea One Set Rok Outer Brukat",
+   "harga": "Rp159.999",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/raisha-gamis-azzalea.jpg",
+   "link": "https://s.shopee.co.id/9zzloFpesc",
+   "kategori": "Fashion Muslim"
+  },
+  {
+   "nama": "Sabira One Set Long Tunik Set Rok Crinkle Jumbo",
+   "harga": "Rp82.450",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sabira-one-set.jpg",
+   "link": "https://s.shopee.co.id/5VXMS06FTD",
+   "kategori": "Fashion Muslim"
+  },
+  {
+   "nama": "Maora Setelan Rok One Set Rompi Vest Hijab (Biroloutfit)",
+   "harga": "Rp78.500–Rp155.000",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/maora-set-rok.jpg",
+   "link": "https://s.shopee.co.id/1LhnUMTXjh",
+   "kategori": "Fashion Muslim"
+  },
+  {
+   "nama": "Shireen One Set Tunik Katun Linen + Rok (Khadeeja Hijab x Nadira)",
+   "harga": "Rp138.059–Rp263.664",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/shireen-one-set.jpg",
+   "link": "https://s.shopee.co.id/70MAEpGacx",
+   "kategori": "Fashion Muslim"
+  },
+  {
+   "nama": "Nemi One Set Tunik Rok Floral Manset Pashmina",
+   "harga": "Rp137.935",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/nemi-one-set.jpg",
+   "link": "https://s.shopee.co.id/9zzloNuKm8",
+   "kategori": "Fashion Muslim"
+  },
+  {
+   "nama": "Setelan Tunik Motif One Set Muslimah Kerah Shanghai + Kulot",
+   "harga": "Rp78.000",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/setelan-tunik-motif-shanghai.jpg",
+   "link": "https://s.shopee.co.id/3g5iH9ZV1R",
+   "kategori": "Fashion Muslim"
+  },
+  {
+   "nama": "Hijab Bergo Syar'i Instan Ukuran XL / Khimar Jersey Jumbo",
+   "harga": "Rp33.233 (dengan voucher)",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hijab-bergo-rr-hijab.jpg",
+   "link": "https://s.shopee.co.id/5VXMStR8Nt",
+   "kategori": "busana"
+  },
+  {
+   "nama": "Khaileena Hijab Segiempat Motif Voal Premium Edisi Ramadhan Lebaran",
+   "harga": "Rp56.000–Rp75.000",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/khaileena-segiempat-motif.jpg",
+   "link": "https://s.shopee.co.id/80EhRW80gg",
+   "kategori": "busana"
+  },
+  {
+   "nama": "Hijab Segiempat Bella Square Polos",
+   "harga": "Rp8.527–Rp13.500",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/bella-square-polos.jpg",
+   "link": "https://s.shopee.co.id/W8gVkj1ez",
+   "kategori": "busana"
+  },
+  {
+   "nama": "Hi'shoScarves Hijab Segi Empat Voal Motif Series Brianna",
+   "harga": "Rp36.364–Rp36.900",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hisho-brianna.jpg",
+   "link": "https://s.shopee.co.id/7VIQqdwfeC",
+   "kategori": "busana"
+  },
+  {
+   "nama": "Kulsoem Khimar Arafa Hijab Instan Syari Non Pet Jersey",
+   "harga": "Rp16.000–Rp59.700",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kulsoem-khimar-arafa-jersey.jpg",
+   "link": "https://s.shopee.co.id/2qWbI7UtO9",
+   "kategori": "busana"
+  },
+  {
+   "nama": "Elmitha Pashmina Instan Inner Oval Tutup Leher Royal Jersey",
+   "harga": "Rp50.016–Rp57.230",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/elmitha-pashmina-instan-inner-oval-royal-jersey.jpg",
+   "link": "https://s.shopee.co.id/2BGuUufl0v",
+   "kategori": "busana"
+  },
+  {
+   "nama": "Elhasna Hijab Pashmina Rayon Kaos Premium Turkish Shawl",
+   "harga": "Rp57.133 (voucher)",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/elhasna-pashmina-rayon-kaos-premium.jpg",
+   "link": "https://s.shopee.co.id/2BGuUvVJhQ",
+   "kategori": "busana"
+  },
+  {
+   "nama": "ZanoO Pasmina Melisae Oval Instan Daily",
+   "harga": "Rp28.900",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/zanoo-pasmina-melisae-oval-instan.jpg",
+   "link": "https://s.shopee.co.id/5LDwGljfSQ",
+   "kategori": "busana"
+  },
+  {
+   "nama": "Diens Hijab Pashmina 200x75 Ceruty Babydoll",
+   "harga": "Rp30.000",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/diens-pashmina-ceruty-babydoll-200x75.jpg",
+   "link": "https://s.shopee.co.id/9Kk528KpFA",
+   "kategori": "busana"
+  },
+  {
+   "nama": "Hijab Segi Empat Nur Sinar Azara Glamour",
+   "harga": "Rp17.200–Rp22.750",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/azara-segiempat-nur-sinar-glamour.jpg",
+   "link": "https://s.shopee.co.id/6L6TSeBE4V",
+   "kategori": "busana"
+  },
+  {
+   "nama": "ZanoO Marisa XL Hijab Instan Jumbo Khimar Bergo",
+   "harga": "Rp40.300",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/zanoo-marisa-xl-hijab-instan-jumbo.jpg",
+   "link": "https://s.shopee.co.id/3VmI5TTNwt",
+   "kategori": "busana"
+  },
+  {
+   "nama": "Pasmina Inner Jersey Nutup Leher Oval Instan",
+   "harga": "Rp23.521–Rp35.000",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/pasmina-inner-jersey-nutup-leher.jpg",
+   "link": "https://s.shopee.co.id/9zzlpQlsgk",
+   "kategori": "busana"
+  },
+  {
+   "nama": "Zain Collection Hijab Bergo Ovalia Instan Pet Antem Jersey Korea",
+   "harga": "Rp34.999–Rp70.000",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/zain-bergo-ovalia-jersey-korea.jpg",
+   "link": "https://s.shopee.co.id/6An3GPmGGx",
+   "kategori": "busana"
+  },
+  {
+   "nama": "Rinmu.id Ciput Tali Kaos Rayon Inner Basic Premium",
+   "harga": "Rp5.490 (voucher)",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/rinmu-ciput-tali-kaos-rayon.jpg",
+   "link": "https://s.shopee.co.id/6VPtf2ctCz",
+   "kategori": "aksesori"
+  },
+  {
+   "nama": "Pashmina Ceruty Babydoll Sabyan Premium 150x75",
+   "harga": "Rp9.900–Rp24.250",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/pashmina-ceruty-babydoll-sabyan-150x75.jpg",
+   "link": "https://s.shopee.co.id/LpGJjCsuC",
+   "kategori": "busana"
+  },
+  {
+   "nama": "Al Hasri Pashmina Rayon Viscose Rania",
+   "harga": "Rp40.000 (voucher)",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/al-hasri-pashmina-rayon-viscose-rania.jpg",
+   "link": "https://s.shopee.co.id/9zzlpVb3sz",
+   "kategori": "busana"
+  },
+  {
+   "nama": "RhenoHijab Pashmina Viscose Bamboo Premium",
+   "harga": "Rp33.519–Rp42.500",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/rheno-pashmina-viscose-bamboo.jpg",
+   "link": "https://s.shopee.co.id/6An3GTcbN2",
+   "kategori": "busana"
+  },
+  {
+   "nama": "Hijab Instan Segitiga Jersey Korea",
+   "harga": "Rp6.000–Rp15.000",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hijab-instan-segitiga-jersey-korea.jpg",
+   "link": "https://s.shopee.co.id/2gDB647Ssg",
+   "kategori": "busana"
+  },
+  {
+   "nama": "Jarum Pentul Mini Silver 150 Pcs",
+   "harga": "Rp5.362–Rp8.500",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jarum-pentul-mini-silver-150pcs.jpg",
+   "link": "https://s.shopee.co.id/2LaKhSqSLg",
+   "kategori": "aksesori"
+  },
+  {
+   "nama": "Hijab Segi Empat Paris Jadul Varisha Original",
+   "harga": "Rp16.399",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/segiempat-paris-jadul-varisha.jpg",
+   "link": "https://s.shopee.co.id/9Kk52LkN5o",
+   "kategori": "busana"
+  },
+  {
+   "nama": "Elzahra Kerudung Segi Empat Jumbo Syar'i Polycatton Lasercut",
+   "harga": "Rp40.000–Rp45.991",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/elzahra-segiempat-jumbo-syari-polycatton.jpg",
+   "link": "https://s.shopee.co.id/5qACrwNpKR",
+   "kategori": "busana"
+  },
+  {
+   "nama": "Hijab Bergo Hasna Tali Jersey Instan",
+   "harga": "Rp20.374",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/bergo-hasna-tali-jersey.jpg",
+   "link": "https://s.shopee.co.id/4qHfg8MUlC",
+   "kategori": "busana"
+  },
+  {
+   "nama": "Pashmina Kaos Jersey Premium 50 Warna",
+   "harga": "Rp13.900 (voucher)",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/pashmina-kaos-jersey-premium-50-warna.jpg",
+   "link": "https://s.shopee.co.id/20xUIw7Ius",
+   "kategori": "busana"
+  },
+  {
+   "nama": "JACE Hijab Segiempat Tiedye Bella Square Pollycotton Lasercut",
+   "harga": "Rp22.000",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jace-segiempat-tiedye-bella-square.jpg",
+   "link": "https://s.shopee.co.id/3VmI5jeet7",
+   "kategori": "busana"
+  },
+  {
+   "nama": "Pin Magnet Hijab Anti Slip Bros Jilbab Magnetik",
+   "harga": "Rp5.599–Rp12.893",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/pin-magnet-hijab-anti-slip.jpg",
+   "link": "https://s.shopee.co.id/1qe46gS6f6",
+   "kategori": "aksesori"
+  },
+  {
+   "nama": "Zain Collection Oval Jumbo Bergo Khimar Syari Jersey Korea Pet Antem",
+   "harga": "Rp54.400–Rp70.000",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/zain-oval-jumbo-jersey-korea.jpg",
+   "link": "https://s.shopee.co.id/4qHfgD8ErP",
+   "kategori": "busana"
+  },
+  {
+   "nama": "Sauqihijab Segiempat Polycotton Syari Jumbo 140",
+   "harga": "Rp55.260–Rp56.970",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sauqihijab-segiempat-polycotton-syari-140.jpg",
+   "link": "https://s.shopee.co.id/8fUOFHVo97",
+   "kategori": "busana"
+  },
+  {
+   "nama": "Ulya Hijab Segiempat Tiedye Pollycotton Motif Abstrak",
+   "harga": "Rp7.990–Rp26.990",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/ulya-segiempat-tiedye-pollycotton.jpg",
+   "link": "https://s.shopee.co.id/4qHfgFc9yO",
+   "kategori": "busana"
+  },
+  {
+   "nama": "SANSEN.id Pashban XL Pashmina Bandana Tali Syar'i",
+   "harga": "Rp48.900–Rp138.200",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sansen-pashban-xl-pashmina-bandana.jpg",
+   "link": "https://s.shopee.co.id/50b5saVDc7",
+   "kategori": "busana"
+  },
+  {
+   "nama": "Hijab Segitiga Inner 2 Layer Pollycotton",
+   "harga": "Rp14.092",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hijab-segitiga-inner-2layer-pollycotton.jpg",
+   "link": "https://s.shopee.co.id/AUw2QiA59F",
+   "kategori": "busana"
+  },
+  {
+   "nama": "Pashmina Rayon Tencel Pouch",
+   "harga": "Rp33.547–Rp39.006",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/pashmina-rayon-tencel-pouch.jpg",
+   "link": "https://s.shopee.co.id/1BONJZSZaN",
+   "kategori": "busana"
+  },
+  {
+   "nama": "Hijab Rose Turkis Series Jumbo 145 Voal Premium",
+   "harga": "Rp35.900–Rp52.900",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hijab-rose-turkis-jumbo-145-voal.jpg",
+   "link": "https://s.shopee.co.id/AAJC27y6H3",
+   "kategori": "busana"
+  },
+  {
+   "nama": "Bergo Maryam Cringkle Airflow Tali Premium",
+   "harga": "Rp13.450–Rp13.990",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/bergo-maryam-cringkle-airflow.jpg",
+   "link": "https://s.shopee.co.id/7AfaSdDW68",
+   "kategori": "busana"
+  },
+  {
+   "nama": "Milyarda Hijab Bergo Maudy Instan Syari Stella Premium",
+   "harga": "Rp39.800",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/milyarda-bergo-maudy-stella-premium.jpg",
+   "link": "https://s.shopee.co.id/70MAGLYzSg",
+   "kategori": "busana"
+  },
+  {
+   "nama": "Jilbab Instan Bergo Marisa L Hyget Premium",
+   "harga": "Rp14.800–Rp15.199",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/bergo-marisa-l-hyget.jpg",
+   "link": "https://s.shopee.co.id/2qWbIkJGNS",
+   "kategori": "busana"
+  },
+  {
+   "nama": "Jilbab Saudia Segiempat Katun Voal Rawis",
+   "harga": "Rp13.500",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/saudia-segiempat-katun-voal-rawis.jpg",
+   "link": "https://s.shopee.co.id/7Kz0f45Fcm",
+   "kategori": "busana"
+  },
+  {
+   "nama": "NJW Dress Premium Alia Gamis Wanita Mewah Elegant Lebaran 2026",
+   "harga": "Rp115.999–Rp119.999",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/njw-dress-premium-alia-gamis.jpg",
+   "link": "https://s.shopee.co.id/3B9RhuU2VR",
+   "kategori": "busana"
+  },
+  {
+   "nama": "Gamis Dhelisa Abaya Lebaran 2026 Payet",
+   "harga": "Rp127.800",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gamis-dhelisa-abaya-payet.jpg",
+   "link": "https://s.shopee.co.id/9AQeqwpsm1",
+   "kategori": "busana"
+  },
+  {
+   "nama": "Kayla Dress Gamis Kondangan Tille Mix Brukat",
+   "harga": "Rp80.000–Rp153.000",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kayla-dress-gamis-kondangan-tille-brukat.jpg",
+   "link": "https://s.shopee.co.id/8KrXrQfesG",
+   "kategori": "busana"
+  },
+  {
+   "nama": "Denara Dress Gamis Muslim Brukat Ceruty Babydoll",
+   "harga": "Rp147.850–Rp179.850",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/denara-dress-gamis-brukat-ceruty.jpg",
+   "link": "https://s.shopee.co.id/9pgLeCDTcB",
+   "kategori": "busana"
+  },
+  {
+   "nama": "NJW Dress Premium Dina Gamis Wanita Mewah Elegant Lebaran 2027",
+   "harga": "Rp129.999–Rp134.999",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/njw-dress-premium-dina-gamis.jpg",
+   "link": "https://s.shopee.co.id/70MAH05EEp",
+   "kategori": "busana"
+  },
+  {
+   "nama": "Devarina Kinar Dress Syakila Premium Mix Brukat",
+   "harga": "Rp122.784–Rp156.020",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/devarina-kinar-dress-syakila-brukat.jpg",
+   "link": "https://s.shopee.co.id/60Td5B57rU",
+   "kategori": "busana"
+  },
+  {
+   "nama": "Gamis Abaya Marbella Anti UV 2026 Payet Mutiara",
+   "harga": "Rp123.675–Rp136.080",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gamis-abaya-marbella-anti-uv-payet.jpg",
+   "link": "https://s.shopee.co.id/3VmI6bIdew",
+   "kategori": "busana"
+  },
+  {
+   "nama": "Gamis Clarissa Bahan Silk Premium Luxury Busui Friendly",
+   "harga": "Rp134.999–Rp144.999",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gamis-clarissa-silk-premium.jpg",
+   "link": "https://s.shopee.co.id/LpGKnLUTQ",
+   "kategori": "busana"
+  },
+  {
+   "nama": "Mustika Gamis Florencia Dress Ceruty Premium Digital Printing",
+   "harga": "Rp160.999–Rp177.999",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mustika-gamis-florencia-ceruty-printing.jpg",
+   "link": "https://s.shopee.co.id/80EhStqngC",
+   "kategori": "busana"
+  },
+  {
+   "nama": "Parayou Alina Gamis Set Hijab Free Cadar",
+   "harga": "Rp141.048–Rp154.849",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/parayou-alina-gamis-set-hijab.jpg",
+   "link": "https://s.shopee.co.id/7AfaTNYo8B",
+   "kategori": "busana"
+  },
+  {
+   "nama": "Gamis Abaya Safwa Bordir Ceruty Babydoll",
+   "harga": "Rp91.900–Rp255.000",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gamis-abaya-safwa-bordir-ceruty.jpg",
+   "link": "https://s.shopee.co.id/3VmI6urvhV",
+   "kategori": "busana"
+  },
+  {
+   "nama": "Gamis Amanda Rayon Twill Lengan Balon Kancing Busui",
+   "harga": "Rp101.430–Rp108.780",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gamis-amanda-rayon-twill-lengan-balon.jpg",
+   "link": "https://s.shopee.co.id/4qHfhNa90n",
+   "kategori": "busana"
+  },
+  {
+   "nama": "Ainun Dress Kurung Syari Melayu Ceruty Babydoll",
+   "harga": "Rp99.999–Rp125.101",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/ainun-dress-kurung-melayu-ceruty.jpg",
+   "link": "https://s.shopee.co.id/W8gXQudXi",
+   "kategori": "busana"
+  },
+  {
+   "nama": "Midi Dress Rayon Adem Bumil Busui Friendly",
+   "harga": "Rp119.500",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/midi-dress-rayon-adem-bumil-busui.jpg",
+   "link": "https://s.shopee.co.id/1gKdvaYOmv",
+   "kategori": "busana"
+  },
+  {
+   "nama": "Gamis Mermaid Luvita Dress Velvet Brokat Payet Mutiara",
+   "harga": "Rp124.900–Rp169.900",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gamis-mermaid-luvita-velvet-brokat.jpg",
+   "link": "https://s.shopee.co.id/9zzlqvNAYF",
+   "kategori": "busana"
+  },
+  {
+   "nama": "Aurelia Abaya Mahogany Ceruty Babydoll Mix Swarovski",
+   "harga": "Rp120.000–Rp300.000",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurelia-abaya-mahogany-ceruty-swarovski.jpg",
+   "link": "https://s.shopee.co.id/4qHfhSKvRN",
+   "kategori": "busana"
+  },
+  {
+   "nama": "Qudamah Thobe Ahsan Jubah Saudi Pria Kancing Snap",
+   "harga": "Rp162.690–Rp265.500",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/qudamah-thobe-ahsan-jubah-saudi-pria.jpg",
+   "link": "https://s.shopee.co.id/1qe47y5LWu",
+   "kategori": "busana"
+  },
+  {
+   "nama": "Jubah Pria Afshan Albarizi Bahan Bestway",
+   "harga": "Rp127.828",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/albarizi-jubah-pria-afshan-bestway.jpg",
+   "link": "https://s.shopee.co.id/5VXMUjZ7OZ",
+   "kategori": "busana"
+  },
+  {
+   "nama": "Sambal Dapoer Sumedang Baby Cumi & Varian Lain",
+   "harga": "Rp26.090–Rp27.600",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sambal-dapoer-sumedang-baby-cumi.jpg",
+   "link": "https://s.shopee.co.id/AUw2UlWulK",
+   "kategori": "rumah_tangga"
+  },
+  {
+   "nama": "Mancuy Ceker Mercon Tanpa Tulang Lauk Siap Saji",
+   "harga": "Rp24.172–Rp39.438",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mancuy-ceker-mercon-tanpa-tulang.jpg",
+   "link": "https://s.shopee.co.id/2gDBAOMscs",
+   "kategori": "rumah_tangga"
+  },
+  {
+   "nama": "Sambal Cumi Cabe Ijo 120g Makbe",
+   "harga": "Rp27.948",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sambal-cumi-cabe-ijo-makbe.jpg",
+   "link": "https://s.shopee.co.id/qlWz39npX",
+   "kategori": "rumah_tangga"
+  },
+  {
+   "nama": "Eniqno Kemeja Pria Lengan Pendek Katun Linen Sage",
+   "harga": "Rp115.305",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/eniqno-kemeja-pria-lengan-pendek-katun-linen-sage.jpg",
+   "link": "https://s.shopee.co.id/AAJC9s1IbB",
+   "kategori": "busana"
+  }
+ ]
+}
