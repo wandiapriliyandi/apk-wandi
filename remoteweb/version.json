@@ -1,5 +1,5 @@
 {
-  "version": "1.2.21",
-  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/remoteweb/RemoteWebMonitorHP-v1.2.21.apk",
-  "notes": "Filter per client: akses khusus dan blokir tambahan tiap PC."
+  "version": "1.2.22",
+  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/remoteweb/RemoteWebMonitorHP-v1.2.22.apk",
+  "notes": "Push aturan global ke semua client, akses khusus per PC dihapus."
 }
