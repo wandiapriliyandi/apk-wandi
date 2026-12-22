@@ -1,5 +1,5 @@
 {
-  "version": "1.2.13",
-  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/remoteweb/RemoteWebMonitorHP-v1.2.13.apk",
-  "notes": "Link dibuka di browser HP, Back kembali ke dashboard. Masukkan kode akses baru di Pengaturan."
+  "version": "1.2.14",
+  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/remoteweb/RemoteWebMonitorHP-v1.2.14.apk",
+  "notes": "Sesi login tetap tersimpan, kembali selalu ke dashboard tanpa login ulang."
 }
