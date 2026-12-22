@@ -1,5 +1,5 @@
 {
-  "version": "1.2.0",
-  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/remoteweb/RemoteWebMonitorHP-v1.2.0.apk",
-  "notes": "Kontrol dari mana pun lewat hub Cloudflare: tiap PC client konek langsung ke Cloudflare, HP tinggal isi kode akses admin."
+  "version": "1.2.1",
+  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/remoteweb/RemoteWebMonitorHP-v1.2.1.apk",
+  "notes": "Bisa dari mana pun lewat Cloudflare: tiap PC client konek langsung ke hub, server kirim perintah ke client, tanpa kiriman berkala dan tanpa heartbeat. History file lokal di client, malam di-post ke Cloudflare kalau ada isinya."
 }
