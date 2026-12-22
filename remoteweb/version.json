@@ -1,5 +1,5 @@
 {
-  "version": "1.2.7",
-  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/remoteweb/RemoteWebMonitorHP-v1.2.7.apk",
-  "notes": "Dashboard selalu dimuat segar tanpa cache, IP client tampil di list."
+  "version": "1.2.8",
+  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/remoteweb/RemoteWebMonitorHP-v1.2.8.apk",
+  "notes": "Lihat dan buka link yang sedang dibuka client dari detail PC."
 }
