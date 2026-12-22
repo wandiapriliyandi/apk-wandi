@@ -1,5 +1,5 @@
 {
-  "version": "1.2.4",
-  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/remoteweb/RemoteWebMonitorHP-v1.2.4.apk",
-  "notes": "List PC bernomor yang bisa dilebarkan, menampilkan nama device dan IP client."
+  "version": "1.2.5",
+  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/remoteweb/RemoteWebMonitorHP-v1.2.5.apk",
+  "notes": "Kirim pesan banner ke semua PC atau satu PC dari list bernomor."
 }
