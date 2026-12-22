@@ -1,5 +1,5 @@
 {
-  "version": "1.2.5",
-  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/remoteweb/RemoteWebMonitorHP-v1.2.5.apk",
-  "notes": "Kirim pesan banner ke semua PC atau satu PC dari list bernomor."
+  "version": "1.2.6",
+  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/remoteweb/RemoteWebMonitorHP-v1.2.6.apk",
+  "notes": "Kode akses tersimpan dipakai otomatis, tidak diminta lagi tiap aplikasi dibuka."
 }
