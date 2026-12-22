@@ -1,5 +1,5 @@
 {
-  "version": "1.2.9",
-  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/remoteweb/RemoteWebMonitorHP-v1.2.9.apk",
-  "notes": "Lihat Riwayat Terakhir menarik data langsung dari client."
+  "version": "1.2.10",
+  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/remoteweb/RemoteWebMonitorHP-v1.2.10.apk",
+  "notes": "Tombol Back dari dashboard keluar aplikasi, tidak ke halaman kode akses."
 }
