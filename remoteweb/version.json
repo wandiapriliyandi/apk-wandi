@@ -1,5 +1,5 @@
 {
-  "version": "1.2.3",
-  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/remoteweb/RemoteWebMonitorHP-v1.2.3.apk",
-  "notes": "Daftar PC client list yang bisa dilebarkan dan tiap PC diberi nomor urut."
+  "version": "1.2.4",
+  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/remoteweb/RemoteWebMonitorHP-v1.2.4.apk",
+  "notes": "List PC bernomor yang bisa dilebarkan, menampilkan nama device dan IP client."
 }
