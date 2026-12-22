@@ -1,5 +1,5 @@
 {
-  "version": "1.1.0",
-  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/remoteweb/RemoteWebMonitorHP-v1.1.0.apk",
-  "notes": "Kontrol dari mana pun: alamat bebas IP LAN, IP Tailscale, atau alamat https tunnel, plus kolom kode akses untuk tunnel. Server v1.11.20 menolak akses tunnel/publik tanpa kode akses."
+  "version": "1.1.1",
+  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/remoteweb/RemoteWebMonitorHP-v1.1.1.apk",
+  "notes": "Kontrol dari mana pun lewat Cloudflare Tunnel: isi alamat https tunnel + kode akses server. Di jaringan yang sama cukup IP server PC. Server menolak akses tunnel tanpa kode akses."
 }
