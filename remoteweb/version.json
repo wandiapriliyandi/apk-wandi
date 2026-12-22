@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
-  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/remoteweb/RemoteWebMonitorHP-v1.0.0.apk",
-  "notes": "Versi pertama: kontrol Server Admin RemoteWebMonitor dari HP lewat WiFi/LAN yang sama."
+  "version": "1.0.1",
+  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/remoteweb/RemoteWebMonitorHP-v1.0.1.apk",
+  "notes": "Panduan satu jaringan di layar awal: di rumah satu WiFi/LAN, di luar rumah pakai Tailscale di HP dan PC server lalu isi IP Tailscale-nya. Alamat server bebas diisi IP LAN maupun IP Tailscale/VPN."
 }
