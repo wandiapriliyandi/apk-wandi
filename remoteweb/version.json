@@ -1,5 +1,5 @@
 {
-  "version": "1.2.12",
-  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/remoteweb/RemoteWebMonitorHP-v1.2.12.apk",
-  "notes": "Link history dibuka di browser HP. Kode akses diganti, masukkan kode baru di Pengaturan. Bila update gagal tanda tangan, hapus aplikasi lama lalu pasang ini."
+  "version": "1.2.13",
+  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/remoteweb/RemoteWebMonitorHP-v1.2.13.apk",
+  "notes": "Link dibuka di browser HP, Back kembali ke dashboard. Masukkan kode akses baru di Pengaturan."
 }
