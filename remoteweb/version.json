@@ -1,5 +1,5 @@
 {
-  "version": "1.1.1",
-  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/remoteweb/RemoteWebMonitorHP-v1.1.1.apk",
-  "notes": "Kontrol dari mana pun lewat Cloudflare Tunnel: isi alamat https tunnel + kode akses server. Di jaringan yang sama cukup IP server PC. Server menolak akses tunnel tanpa kode akses."
+  "version": "1.2.0",
+  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/remoteweb/RemoteWebMonitorHP-v1.2.0.apk",
+  "notes": "Kontrol dari mana pun lewat hub Cloudflare: tiap PC client konek langsung ke Cloudflare, HP tinggal isi kode akses admin."
 }
