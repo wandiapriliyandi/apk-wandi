@@ -1,5 +1,5 @@
 {
-  "version": "1.2.1",
-  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/remoteweb/RemoteWebMonitorHP-v1.2.1.apk",
-  "notes": "Bisa dari mana pun lewat Cloudflare: tiap PC client konek langsung ke hub, server kirim perintah ke client, tanpa kiriman berkala dan tanpa heartbeat. History file lokal di client, malam di-post ke Cloudflare kalau ada isinya."
+  "version": "1.2.2",
+  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/remoteweb/RemoteWebMonitorHP-v1.2.2.apk",
+  "notes": "Daftar PC client sekarang list yang bisa dilebarkan: ketuk nama PC untuk membuka detail dan tombol perintah, ketuk lagi untuk menutup."
 }
