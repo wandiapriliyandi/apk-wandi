@@ -1,5 +1,5 @@
 {
-  "version": "1.23.21",
-  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/learn-inggris/LearnEnglish-v1.23.21.apk",
-  "notes": "XP diperbaiki (pelajaran sempurna 37 XP, ulangan 25%), kosakata CEFR dibersihkan dan soal dibedakan per level, simulasi penuh TOEIC 200 soal/120 menit dengan Part 2 tiga pilihan tanpa teks, materi TOEFL diganti tugas iBT 2026, skor simulasi anti-tebakan dan Speaking/Writing dinilai dari kerja. Tombol Back tetap mundur selangkah."
+  "version": "1.23.22",
+  "apk": "https://raw.githubusercontent.com/wandiapriliyandi/apk-wandi/main/learn-inggris/LearnEnglish-v1.23.22.apk",
+  "notes": "Suara TTS diperlambat supaya lebih nyaman didengar saat belajar (laju 0,8)."
 }
