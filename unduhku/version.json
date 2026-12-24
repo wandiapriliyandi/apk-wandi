@@ -1,5 +1,5 @@
 {
-  "version": "1.1.6",
-  "apk": "https://apk-wandi.pages.dev/unduhku/UnduhKu-v1.1.6.apk",
-  "notes": "Perbaiki unduh TikTok gagal sesudah pratinjau berhasil: unduhan kini memakai hasil pratinjau tanpa mengekstrak ulang, dengan cadangan coba lagi otomatis."
+  "version": "1.1.7",
+  "apk": "https://apk-wandi.pages.dev/unduhku/UnduhKu-v1.1.7.apk",
+  "notes": "Pos foto/slideshow TikTok kini bisa diunduh, termasuk dari tautan pendek vt.tiktok.com: semua foto resolusi asli tanpa watermark tersimpan ke galeri Pictures/UnduhKu dan Download/UnduhKu."
 }
